@@ -1,200 +1,183 @@
 {
-  "date": { "display": "Friday, 20 November 2026", "edition": "084", "updated": "8:00 AM" },
-  "worldSentence": "The energy shock is becoming structural rather than temporary, while a record AI flotation and a widening chip-control regime show how much capital and state power are now concentrated around computing.",
-  "standfirst": "Friday’s edition begins with the IEA’s clearest account yet of how the Hormuz disruption could permanently reroute oil, gas and investment while leaving the Middle East central to energy security. Anthropic raised about $81.3 billion in the largest IPO on record, Walmart showed how delivery, advertising and membership can reinforce a value retailer, and new US controls now follow advanced chips into overseas data centres. The Shenzhen summit produced four commitments but no settlement on Ukraine or trade. Curiosity Corner follows a moth that navigates with both stars and a light-dependent magnetic compass. The Long View explains how the oil shock of 1973 became a treaty-backed system of emergency stocks and collective action.",
-  "listenTime": "16 min",
+  "date": { "display": "Sunday, 22 November 2026", "edition": "086", "updated": "8:00 AM" },
+  "worldSentence": "Iran struck shipping at the Strait of Hormuz while Qatar kept a narrow diplomatic channel open, and an AI-led market correction turned scrutiny from demand forecasts toward financing, disclosure and trust.",
+  "standfirst": "Sunday’s edition begins at the Strait of Hormuz, where three tankers were hit and Iran said its most intense interdiction operations yet were under way. Qatari mediators visited Tehran, but contact still falls short of a bargain. The week’s global equity sell-off became a test of the AI investment case after Reuters reported that US regulators are examining potential accounting issues at Nvidia; no wrongdoing has been established and the focus remains unspecified. In Doha, the inaugural Rubaiya Qatar opened with 120 artists from 45 countries, giving the country a new five-month cultural platform rather than a one-off exhibition. Curiosity Corner follows the aye-aye’s newly described frictional-gliding foraging motion. The Long View explains how the durable transatlantic telegraph cable compressed weeks of information into hours and changed markets, diplomacy and organisational power.",
+  "listenTime": "15 min",
   "coverage": [
-    { "count": 11, "label": "Qatar & Gulf" },
-    { "count": 15, "label": "World & politics" },
+    { "count": 15, "label": "Qatar & Gulf" },
+    { "count": 19, "label": "World & politics" },
     { "count": 18, "label": "Economy & markets" },
     { "count": 16, "label": "AI & technology" },
-    { "count": 13, "label": "Consumer & travel" }
+    { "count": 17, "label": "Consumer & travel" }
   ],
   "connected": {
-    "title": "Today’s common thread is infrastructure becoming strategy: routes, compute, fulfilment and reserves now determine who can keep operating when conditions tighten.",
+    "title": "Today’s common thread is trust in systems whose workings are partly hidden.",
     "signals": [
-      { "label": "HORMUZ SHOCK", "value": "2.8bn barrels", "text": "The IEA estimates cumulative lost Middle Eastern oil supply through October 2026." },
-      { "label": "ANTHROPIC IPO", "value": "$81.3bn", "text": "The 980-million-share offering became the largest stock-market flotation on record." },
-      { "label": "WALMART DIGITAL", "value": "+23%", "text": "US ecommerce growth outpaced the retailer’s 2.9% comparable-sales increase." },
-      { "label": "CHIP CONTROLS", "value": "Effective now", "text": "The remote-compute and third-country semiconductor rules took effect on 19 November." }
+      { "label": "HORMUZ", "value": "3 tankers", "text": "Two vessels were struck by projectiles and Iran said a third hit a naval mine." },
+      { "label": "QATAR CHANNEL", "value": "Still open", "text": "An Iranian official confirmed Qatari mediators visited Tehran to test whether diplomacy has another opening." },
+      { "label": "AI RESET", "value": "Nasdaq −5.3%", "text": "The index erased its gain for the year as chip and data-centre stocks sold off together." },
+      { "label": "RUBAIYA", "value": "120 artists", "text": "Qatar’s first contemporary-art quadrennial spans 45 countries and runs through April." }
     ],
-    "note": "The distinction to keep is between a scenario and an outcome. The IEA models possible structural change; Anthropic has raised the capital but not proved the valuation; Walmart has reported growth but still has to preserve economics; and the Shenzhen declaration has not yet produced an implementation process."
+    "note": "The vessel attacks, market closes and Rubaiya opening are confirmed. The Nvidia inquiry is reported by Reuters from unnamed sources; the SEC declined comment, Nvidia had not responded, and an investigation would not establish wrongdoing. The diplomatic channel is active, but no negotiating breakthrough is reported."
   },
   "stories": [
     {
-      "id": "iea-hormuz-energy-system-rerouting",
+      "id": "iran-tanker-strikes-hormuz-qatar-mediation",
       "number": "01",
-      "category": "Qatar, energy & global economy",
-      "sourceNote": "International Energy Agency · Thursday",
-      "title": "The IEA says the Hormuz shock can permanently reroute energy—without making the Middle East replaceable.",
-      "changed": "The World Energy Outlook 2026 estimates that the disruption has removed a cumulative 2.8 billion barrels of oil and 60 billion cubic metres of gas from Gulf supply, then models a prolonged-risk case in which oil transit through Hormuz falls from 20 million barrels a day before the crisis to 8.5 million in 2030 and below 2 million in 2035.",
-      "matters": "This is a direct strategic issue for Qatar: oil can gain expensive bypass capacity, but the IEA says there is no feasible alternative route for Gulf LNG, while importers are accelerating diversification, electrification, solar, nuclear and efficiency to reduce exposure.",
-      "watch": "The duration of the Hormuz disruption, final approvals for roughly 7 million barrels a day of proposed bypass pipelines, LNG contract behaviour, inventory rebuilding and whether importers convert emergency measures into lasting demand reduction.",
+      "category": "Qatar, energy security & regional diplomacy",
+      "sourceNote": "Associated Press and Qatar reporting · Saturday",
+      "title": "Three tankers were hit around Hormuz as Qatar tested whether the diplomatic channel still has room to work.",
+      "changed": "Two tankers were struck by projectiles while leaving the Gulf and Iran said a third hit a naval mine; Tehran also confirmed that Qatari mediators visited on Friday to explore another diplomatic opening.",
+      "matters": "The attacks move pressure from threatened disruption to repeated physical damage at the world’s most important oil chokepoint, while Qatar remains one of the few actors carrying proposals between Iran and the United States.",
+      "watch": "Vessel identities and damage, insurer and tanker responses, export volumes, further interdictions, a formal negotiating mandate and whether Qatar can turn exploratory contact into expert talks on a ceasefire, Hormuz and the nuclear file.",
       "lead": true,
-      "group": { "label": "The lead", "title": "The old map can survive a short shock; a long shock causes customers, routes and technologies to reorganise around it.", "note": "The IEA’s pathways are scenarios, not forecasts. Their value is showing what would have to change for each outcome to occur.", "break": false },
+      "group": { "label": "The lead", "title": "The channel is still open, but shipping is absorbing the cost of the stalemate.", "note": "The attacks are reported by maritime authorities and Iranian state media; responsibility and the exact mine incident remain incompletely verified.", "break": false },
       "background": {
-        "title": "The most important finding is not that Hormuz becomes irrelevant, but that the cost of depending on it becomes investable",
-        "text": "The IEA describes the 2026 disruption as the largest energy-supply shock on record. In its prolonged-risk case, about 7 million barrels a day of bypass-pipeline capacity is built or considered at an estimated cost of $40 billion, adding roughly $2 to each Middle Eastern export barrel using those routes. Importers also substitute supply and reduce demand. Together those changes could cut oil transit sharply, yet the Middle East remains the world’s largest oil exporter. LNG is more exposed: the report identifies no feasible bypass from the Gulf, leaving alternative global supply and customer demand response as the main buffers. The crisis is also accelerating electricity use, solar, batteries and electric vehicles. Cooling demand has overtaken heating demand for the first time, and electricity approaches 30% of final energy consumption by 2035 across the report’s exploratory scenarios.",
-        "known": "The IEA estimates the cumulative 2026 supply loss, documents depleted buffers and identifies diversification and electrification already under way.",
-        "new": "The report quantifies a plausible low-Hormuz route for oil while explicitly showing that Gulf LNG cannot be rerouted the same way.",
-        "unknown": "How long the conflict and shipping risk persist, which bypass projects are actually financed and built, and how much emergency demand reduction becomes permanent remain unsettled."
+        "title": "Iran is using shipping risk as leverage while Qatar tests whether there is a negotiable package",
+        "text": "The UK Maritime Trade Operations centre reported two projectile strikes without casualties. Iranian state media said a third tanker hit a naval mine and that Iran had conducted its most intense and varied interdiction operations yet. The campaign is intended to raise the cost of the US blockade by making energy flows riskier. Separately, Deputy Foreign Minister Kazem Gharibabadi said Qatar had sent mediators to Tehran to ask whether diplomacy deserved another opportunity. That contact adds public confirmation to the recent chain of meetings, but the key terms remain unresolved: a ceasefire, reopening the strait, confidence-building steps and treatment of Iran’s enriched-uranium stockpile.",
+        "known": "At least three tankers were hit or damaged around the strait on Saturday, and an Iranian official publicly confirmed the Qatari mediation visit.",
+        "new": "The maritime campaign intensified on the same day that Tehran acknowledged fresh Qatari contact, sharpening the contrast between coercion and diplomacy.",
+        "unknown": "Independent attribution for every incident, the full damage, effects on export volumes and whether either side has authorised substantive negotiations remain unclear."
       },
       "evidence": {
-        "left": { "label": "Oil can buy another route", "text": "About $40 billion of bypass projects could add roughly 7 million barrels a day of capacity, but at a higher transport cost." },
-        "right": { "label": "LNG cannot", "text": "The IEA finds no feasible physical bypass for Gulf LNG; resilience must come from other suppliers, stocks and lower demand." }
+        "left": { "label": "Physical pressure", "text": "Three vessel incidents in one day make the risk operational rather than rhetorical." },
+        "right": { "label": "Diplomatic limit", "text": "A mediator’s visit shows access; it does not show that the parties accept the same bargain." }
       },
       "sources": [
-        { "label": "IEA · World Energy Outlook 2026 executive summary", "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary" },
-        { "label": "IEA · release and scenario findings", "url": "https://www.iea.org/news/as-an-unprecedented-shock-reshapes-the-energy-world-its-duration-will-determine-the-scale-of-the-change" },
-        { "label": "IEA · complete World Energy Outlook 2026", "url": "https://www.iea.org/reports/world-energy-outlook-2026" }
+        { "label": "Associated Press · tanker attacks and Qatar contact", "url": "https://apnews.com/article/mideast-iran-gaza-israel-november-21-2026-29159a6f3365ff447c0ccbd1d7260f75" },
+        { "label": "Gulf Times · Qatar–US defence talks in Doha", "url": "https://www.gulf-times.com/article/738728/qatar/qatar-us-discuss-defence-relations/amp" },
+        { "label": "Axios · the mediation channel before Saturday’s visit", "url": "https://www.axios.com/2026/11/20/witkoff-kushner-meet-qatari-mediators-iran" }
       ]
     },
     {
-      "id": "anthropic-record-ipo-public-market-test",
+      "id": "nvidia-accounting-probe-ai-market-correction",
       "number": "02",
-      "category": "AI, capital markets & business models",
-      "sourceNote": "Anthropic, SEC and Reuters · Thursday",
-      "title": "Anthropic raised about $81.3 billion in the largest IPO on record—and public markets now have to price a frontier AI lab in real time.",
-      "changed": "Anthropic sold 980 million Class A shares at $83, valuing the company at about $1.5 trillion; the stock opened at $111.50 and closed at $97.17, 17% above the offer price and roughly $1.77 trillion on a fully diluted basis.",
-      "matters": "The flotation gives one frontier-model developer exceptional funding capacity and creates a public benchmark for the economics, governance and risk of AI labs that were previously valued mainly in private rounds.",
-      "watch": "Anthropic’s first quarterly disclosures, cash use and compute commitments, revenue concentration, the quality of recurring enterprise demand, governance under the public-benefit structure and what happens when lock-ups expire.",
+      "category": "Markets, AI infrastructure & disclosure",
+      "sourceNote": "Reuters and Associated Press · Friday–Saturday",
+      "title": "The AI trade’s correction became a trust test after Reuters reported an accounting focus in the Nvidia inquiry.",
+      "changed": "The S&P 500 fell 3.7% into correction territory and the Nasdaq lost 5.3%, erasing its 2026 gain; Reuters reported that SEC staff are examining potential accounting issues at Nvidia, without identifying the specific issue.",
+      "matters": "Nvidia sits at the centre of AI hardware, customer financing and data-centre commitments, so uncertainty about disclosure quality can reprice a much wider network even while underlying chip demand remains strong.",
+      "watch": "Any public SEC order, Nvidia’s response, the scope of the inquiry, cash collection, customer concentration, guarantees and financing exposure, data-centre utilisation and whether credit stress spreads beyond equity valuations.",
       "lead": false,
-      "group": { "label": "Economy & markets", "title": "A record flotation solves access to capital; it does not solve the question of what that capital earns.", "note": "First-day price action measures demand for a scarce new security, not the long-run value of the business.", "break": true },
+      "group": { "label": "Economy & markets", "title": "The market is no longer rewarding AI spending without asking how demand, finance and disclosure connect.", "note": "Reuters cites two people briefed on the inquiry. The SEC declined comment, Nvidia had not responded, and investigations are not evidence of wrongdoing.", "break": true },
       "background": {
-        "title": "The IPO creates both a financing event and a new disclosure regime for frontier AI",
-        "text": "Anthropic priced above its marketed range and increased the offering to 980 million shares. The company itself sold 956.35 million of them, while existing holders sold 23.65 million; the company receives no proceeds from the secondary portion. Underwriters also have a 30-day option for up to 147 million additional shares. The record raise matters because model training, inference capacity, data centres and talent require capital at a scale that few companies can fund internally. Public ownership also changes the information environment: quarterly revenue, expense, customer and cash-flow evidence will now arrive on a fixed timetable. The closing valuation shows extraordinary confidence in future AI demand, but the retreat from the $111.50 opening also shows that scarcity and excitement can create a wide first-day range before operating evidence catches up.",
-        "known": "The offer size, price, share allocation and SEC prospectus are filed; the stock closed its first session at $97.17.",
-        "new": "A frontier-model developer now has a liquid public valuation and a record pool of fresh equity capital rather than only private-market marks.",
-        "unknown": "The sustainable margin on model access, the future cost of compute, customer concentration and whether growth can support the valuation have not been proved."
+        "title": "Strong reported demand no longer answers the market’s questions about the quality and financing of that demand",
+        "text": "The sell-off spread from Nvidia through chipmakers, optical suppliers and power companies tied to the data-centre build-out. Nvidia closed 14% lower, while the Philadelphia semiconductor index fell 10.7%. Reuters said the reported inquiry concerns potential accounting issues but could not determine when it began or what practice is being examined. The article points to two areas already under scrutiny rather than proven misconduct: Nvidia’s change in geographic revenue reporting and complex arrangements that help customers finance chips and data centres. Those structures can be commercially rational, but investors need enough disclosure to separate independent end demand from demand supported by a supplier’s own capital or guarantees.",
+        "known": "Major US and Asian equity indices fell sharply, Nvidia lost 14% on Friday and Reuters reported an SEC accounting focus from two confidential sources.",
+        "new": "A broad valuation correction now includes a specific disclosure and governance uncertainty at the company most central to the AI capital cycle.",
+        "unknown": "The SEC has not confirmed the focus, no violation has been established and the relationship between any inquiry and Nvidia’s reported results is unknown."
       },
       "evidence": {
-        "left": { "label": "Capital raised", "text": "980 million shares at $83 produced about $81.3 billion of gross proceeds, mostly from newly issued shares." },
-        "right": { "label": "Public-market verdict", "text": "The shares opened 34% above the offer but closed 17% higher, leaving a very large valuation with a wide first-day range." }
+        "left": { "label": "Broad repricing", "text": "The Nasdaq fell 5.3%; chip, optical and data-centre power names declined together." },
+        "right": { "label": "Unresolved scope", "text": "Reuters could not determine the accounting issue, timing or whether enforcement will follow." }
       },
       "sources": [
-        { "label": "Anthropic · IPO pricing announcement", "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering" },
-        { "label": "SEC · final Anthropic prospectus", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm" },
-        { "label": "Reuters · first-day close and valuation", "url": "https://www.investing.com/news/stock-market-news/wall-street-ends-sharply-lower-asanthropics-debut-fails-to-revive-ai-fervor-5040108" }
+        { "label": "Reuters · reported SEC accounting focus", "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460" },
+        { "label": "Associated Press · global AI-led sell-off", "url": "https://apnews.com/article/stock-markets-anthropic-ai-chips-boom-c4c3f4878b12989347f8a930ed813dad" },
+        { "label": "Nvidia · fiscal Q3 transcript", "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf" }
       ]
     },
     {
-      "id": "walmart-retail-media-membership-flywheel",
+      "id": "rubaiya-qatar-inaugural-quadrennial-opens",
       "number": "03",
-      "category": "Consumer behaviour, retail & operating models",
-      "sourceNote": "Walmart and LSEG · Thursday",
-      "title": "Walmart’s quarter shows a retailer using delivery, advertising and membership to fund a stronger value proposition.",
-      "changed": "Revenue rose 5.2%, Walmart US ecommerce grew 23%, Walmart Connect advertising grew 36% excluding acquired businesses, global membership-fee revenue rose 17%, and US marketplace and fulfilment-services net sales increased 49%.",
-      "matters": "The useful business lesson is the reinforcement between low prices and higher-margin services: traffic creates advertising inventory, marketplace selection and membership value, while those revenues create more room to invest in price and fulfilment.",
-      "watch": "Holiday traffic and average ticket, gross margin after price investment, delivery economics, marketplace quality, advertising growth and whether higher-income customers continue shifting spend toward value retailers.",
+      "category": "Qatar, culture & destination strategy",
+      "sourceNote": "Qatar Museums and QNA · Saturday",
+      "title": "Rubaiya Qatar opened as a five-month cultural platform, not a single blockbuster exhibition.",
+      "changed": "Qatar Museums opened the country’s first international contemporary-art quadrennial, bringing together 120 artists from 45 countries across exhibitions, public art, performances, residencies and education through 30 April 2027.",
+      "matters": "A recurring, distributed programme can build reasons to revisit Doha, deepen the local creative ecosystem and give Qatar a cultural format distinct from a temporary event or imported museum show.",
+      "watch": "Visitor numbers and repeat attendance, participation by residents, the performance and education programme, international critical response, links to hospitality and whether commissions and residencies leave durable local capability.",
       "lead": false,
-      "group": { "label": "Consumer & enterprise", "title": "The strongest retailers are no longer paid only when a product crosses the till.", "note": "All operating figures are company-reported; the holiday period will test how durable the mix is under promotional pressure.", "break": true },
+      "group": { "label": "Culture, consumer & travel", "title": "The useful measure is not opening-night scale but whether the programme creates repeat participation over five months.", "note": "The artist count, venues and programme are confirmed; tourism impact and long-term cultural value remain propositions to test.", "break": true },
       "background": {
-        "title": "Walmart is turning the same customer visit into several different economic relationships",
-        "text": "US comparable sales increased 2.9% excluding fuel, while digital and service businesses grew much faster. Ecommerce creates convenience and more frequent contact; the marketplace widens assortment without owning every unit of inventory; fulfilment can be sold to third-party merchants; advertising monetises purchase intent; and membership collects recurring revenue while making customers more likely to return. LSEG notes that traffic and average ticket both increased and that Walmart gained share across income groups, including households earning more than $100,000. Walmart says it now has about 7,700 US rollbacks and is using tariff refunds to support price investment. The model is powerful only if fulfilment quality, seller standards and advertising load preserve trust rather than extracting it.",
-        "known": "Revenue, ecommerce, advertising, marketplace and membership all grew in the reported quarter, with US comparable sales up 2.9% excluding fuel.",
-        "new": "The service layers are becoming large enough to reinforce the core price-and-convenience offer rather than sit beside it as experiments.",
-        "unknown": "Walmart does not disclose every layer’s standalone unit economics, and the holiday quarter will test whether promotion and delivery costs dilute the benefit."
+        "title": "The format is designed as an institution with a rhythm, not merely an exhibition with an end date",
+        "text": "Rubaiya Qatar was developed over four years through research, international partnerships and residencies. Its main programme sits at ALRIWAQ Arts + Architecture and reaches the Museum of Islamic Art, MIA Park, Katara, Mathaf and public spaces. The opening theme uses water, trade routes, ecology and Qatar’s maritime history to connect regional and global work. The programme also includes live performance, literary and educational collaborations, academic activity and seasonal milestones. That breadth gives it potential as both cultural infrastructure and destination programming. The harder test is whether residents return, international visitors plan around it and local artists gain networks, commissions and institutional continuity.",
+        "known": "The quadrennial opened on 21 November with 120 artists from 45 countries and is scheduled to run through 30 April 2027.",
+        "new": "Qatar now has a recurring contemporary-art platform spanning multiple venues, commissions and public programmes.",
+        "unknown": "Attendance, visitor origin, repeat engagement, commercial spillovers and the programme’s long-term funding and cadence are not yet established."
       },
       "evidence": {
-        "left": { "label": "Core retail", "text": "US comparable sales rose 2.9% excluding fuel, supported by both traffic and average ticket." },
-        "right": { "label": "Service layers", "text": "US ecommerce rose 23%, advertising 36%, and marketplace plus fulfilment-services net sales 49%." }
+        "left": { "label": "Programme scale", "text": "Multiple venues, 120 artists and five months create more touchpoints than a single exhibition." },
+        "right": { "label": "Value test", "text": "Scale becomes cultural capital only through repeat audiences, local capability and strong work." }
       },
       "sources": [
-        { "label": "Walmart · Q3 FY27 results", "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings" },
-        { "label": "LSEG · retail and restaurant earnings scorecard", "url": "https://lipperalpha.refinitiv.com/2026/11/q3-2026-u-s-retail-scorecard-update-november-19-2026/" }
-      ]
-    },
-    {
-      "id": "us-remote-ai-chip-access-controls-effective",
-      "number": "04",
-      "category": "AI infrastructure, trade & regulation",
-      "sourceNote": "US Commerce Department · Thursday",
-      "title": "US chip controls now follow advanced computing into overseas data centres, not only across a physical border.",
-      "changed": "A new interim rule effective 19 November requires licences when advanced US-origin computing is supplied to overseas data centres that provide significant remote capacity to entities headquartered in Macau or US arms-embargo countries, and adds licensing for advanced-chip shipments to Indonesia, Malaysia, Singapore, Thailand and Brazil, subject to defined exceptions.",
-      "matters": "Cloud access had become a route around physical export controls; the rule shifts compliance toward customer ownership, end use and compute delivery, affecting data-centre operators, chip exporters and AI companies well beyond China itself.",
-      "watch": "Licence decisions, how ‘significant volume’ is applied, the 60-day comment process, enforcement against indirect ownership, responses from affected governments and whether Chinese labs materially slow or accelerate substitution toward domestic chips.",
-      "lead": false,
-      "group": { "label": "Technology & state power", "title": "When computing can cross borders as a service, export control has to follow access rather than hardware location.", "note": "The rule is in force, but its operational reach will emerge through licensing, due diligence and enforcement.", "break": true },
-      "sources": [
-        { "label": "Federal Register · Addressing Remote Access to Advanced Semiconductors", "url": "https://www.federalregister.gov/d/2026-23529" },
-        { "label": "Bureau of Industry and Security · rule announcement", "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology" },
-        { "label": "Associated Press · Chinese technology-company response", "url": "https://apnews.com/article/alibaba-ai-chip-china-us-nvidia-huang-922a7ccb3ee1b1336af112ace0e3b288" }
-      ]
-    },
-    {
-      "id": "shenzhen-declaration-process-gap",
-      "number": "05",
-      "category": "Geopolitics, energy & nuclear risk",
-      "sourceNote": "Joint declaration · Thursday",
-      "title": "The Shenzhen summit produced four commitments—but no settlement on Ukraine, Iran or trade.",
-      "changed": "The United States, China and Russia committed to a dialogue on nuclear-risk reduction, increased refined-product supply, UN reform and limits on international-court jurisdiction after their leaders met on Thursday.",
-      "matters": "A three-power nuclear dialogue could become consequential after the expiry of New START, while a refined-products pledge addresses immediate energy strain; neither commitment yet has a timetable, negotiating mandate or quantified contribution.",
-      "watch": "Named officials, dates and terms of reference for nuclear talks; measurable fuel-supply additions; any separate bilateral trade action; and whether the broad language changes conduct in Ukraine or Iran.",
-      "lead": false,
-      "group": { "label": "World beyond the lead", "title": "The meeting cleared the first test—a written text—but the harder test is whether any sentence becomes an operating process.", "note": "The declaration is confirmed. The mechanism, scale and durability of each commitment remain unknown.", "break": true },
-      "sources": [
-        { "label": "Joint declaration · US, Russia and China", "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/" }
+        { "label": "QNA · public opening and programme", "url": "https://qna.org.qa/en/news/news-details?date=22%2F11%2F2026&id=qm-launches-inaugural-edition-of-rubaiya-qatar-featuring-120-artists-from-45-countries" },
+        { "label": "Qatar Museums · Fall 2026 exhibition calendar", "url": "https://qm.org.qa/en/stories/all-stories/fall-2026-exhibitions/" },
+        { "label": "Qatar Museums · Rubaiya events calendar", "url": "https://qm.org.qa/en/calendar/?organiser=rubaiyat-qatar&page=1" }
       ]
     }
   ],
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "Bogong moths navigate 1,000 kilometres with a compass that needs violet-blue light.",
-      "text": "Researchers flew migratory moths in a non-magnetic laboratory under a randomized star field. Rotating the Earth-strength magnetic field by 180 degrees reversed their heading; reversing polarity alone did not, showing that the insects read the field’s angle of inclination rather than magnetic north and south. Remove violet-blue light below 500 nanometres, or add weak broadband radio-frequency noise, and the magnetic orientation disappears—evidence consistent with a light-driven radical-pair mechanism, possibly involving cryptochrome. The moths already use the stars, so the discovery is a second independent compass: a tiny brain combines celestial and quantum-sensitive cues to reach alpine caves it has never visited.",
-      "url": "https://www.nature.com/articles/s41586-026-11322-9"
+      "title": "The aye-aye may read wood with a sliding finger as well as a tapping one.",
+      "text": "A Scientific Reports study describes a compound foraging motion in which an aye-aye drags its elongated third finger across wood after rapid tap-scanning. The frictional glide produces high-frequency acoustic components that match the animal’s sensitive hearing range, suggesting a tightly coupled system of touch, sound production and listening for hidden cavities or prey. The study is observational and the underlying sensing contribution still needs experimental testing, but the behaviour is a striking example of one limb acting as hammer, probe and possible acoustic scanner.",
+      "url": "https://doi.org/10.1038/s41598-026-80083-2"
     },
     {
-      "label": "Qatar watch",
-      "title": "The Amir’s Germany visit moves from diplomatic framing to the evidence test today.",
-      "text": "The Amir arrived in Berlin on Thursday and is scheduled to meet Chancellor Friedrich Merz at 2 PM local time on Friday. Energy, investment, regional stability and bilateral relations are the stated agenda. At publication time there is no new signed outcome to report; watch for named projects, capital, delivery institutions and formal agreements rather than treating the visit itself as an economic result.",
-      "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressemitteilungen/bundeskanzler-merz-empfaengt-den-emir-von-katar-scheich-tamim-bin-hamad-al-thani-2461046"
+      "label": "Aviation & consumer watch",
+      "title": "US holiday travel is testing demand resilience against high fares and fragile infrastructure.",
+      "text": "Thanksgiving travel remains strong despite a recent nationwide ground stop and airline technology outage. AP reports domestic holiday fares roughly 39% to 40% above last year in booking-company estimates, while September airfares were 22% higher year on year. The useful signal is whether travellers absorb the price, switch to driving, redeem loyalty points or cut other spending—and whether operational reliability fails before demand does.",
+      "url": "https://apnews.com/article/americans-air-travel-disruptions-holiday-43fd1d097a7ebcb8c1c583952bb9efef"
     }
   ],
   "attention": {
-    "title": "The IEA’s World Energy Outlook 2026 executive summary",
-    "text": "It is today’s best source because it separates observed losses from exploratory scenarios and makes the asymmetry between oil and LNG explicit. Read the sections on Hormuz routes, the Middle East’s continuing export role, electrification and the conditions that could produce a buyers’ market after the crisis.",
-    "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary"
+    "title": "Reuters on the reported Nvidia accounting inquiry",
+    "text": "It is the most consequential source today because it states both the new information and its limits: two confidential sources describe an accounting focus, while the specific practice, start date and likelihood of enforcement remain unknown.",
+    "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460"
   },
   "ignore": {
-    "title": "Treating Thursday’s broad AI-stock selloff as a verdict on the technology",
-    "text": "One session mixed an enormous new listing, valuation anxiety and portfolio rebalancing. The durable evidence is Anthropic’s capital raised, the disclosures that follow and whether AI businesses convert compute spending into recurring cash flow—not the colour of one market close."
+    "title": "Calling the AI boom finished—or vindicated—from one violent market week",
+    "text": "Price action can expose crowded positioning and financing risk, but it does not settle adoption, productivity or the economics of specific systems. Track utilisation, cash conversion, credit exposure and customer outcomes instead."
   },
   "history": {
-    "id": "history-iea-emergency-oil-insurance",
-    "number": "06",
+    "id": "history-transatlantic-telegraph-information-system",
+    "number": "04",
     "readTime": "5 min",
-    "era": "1973–2026",
-    "title": "The oil shock of 1973 created a treaty-backed insurance system for energy importers",
-    "deck": "The International Energy Agency was not built mainly as a forecasting shop. It began as a legally binding answer to a coordination problem: how to stop importing countries from competing against one another when oil disappears.",
+    "era": "1857–1871",
+    "title": "The transatlantic telegraph did not merely speed up news—it reorganised markets and diplomacy around the expectation of immediacy",
+    "deck": "The durable 1866 cable compressed an ocean crossing from days or weeks into hours. Its deeper effect was institutional: prices converged, ministries centralised decisions, newspapers changed tempo and organisations had to learn what instant information was for.",
     "sections": [
-      { "title": "The 1973–74 crisis exposed a political weakness as much as a physical shortage", "text": "The embargo and production cuts pushed prices sharply higher and revealed how dependent industrial economies had become on imported oil. Each government faced a strong temptation to secure its own supply, restrict exports or strike a separate arrangement. That reaction could deepen a shortage for everyone else. The problem was therefore not only how many barrels existed, but whether importing states could share information, restrain demand and accept rules that still bound them when domestic pressure was highest. A voluntary promise made in calm conditions was unlikely to survive a severe crisis." },
-      { "title": "Importers answered with a treaty, not merely another committee", "text": "A Washington energy conference in February 1974 created the negotiating machinery. On 18 November, sixteen countries signed the Agreement on an International Energy Program and placed the new autonomous International Energy Agency within the OECD in Paris. The legal form was deliberate. The founders had watched countries pull apart during the previous crisis and wanted emergency sharing to remain binding even when compliance became costly. The agreement combined oil-security obligations with conservation, long-term reduction of import dependence and a common information system." },
-      { "title": "The system stored time before it stored policy ambition", "text": "Members first committed to reserves sufficient for 60 days without net imports, later rising to the familiar 90-day obligation. The emergency design also included demand restraint, fuel switching and allocation of available supply. A shortfall of 7% could trigger the sharing machinery for the group or an individual member. Companies would provide current supply data so the agency could calculate needs and obligations. The reserves were not meant to replace production indefinitely. They bought governments weeks or months in which to avoid panic, organise logistics and adjust consumption." },
-      { "title": "A rigid trigger proved less useful than a flexible collective signal", "text": "The disruptions around the Iranian Revolution did not cleanly activate the treaty threshold, despite severe economic damage. That experience pushed the agency toward more flexible use of stocks and demand restraint. Its first collective action came before the 1991 Gulf War. It acted again after Hurricanes Katrina and Rita in 2005, during Libya’s supply disruption in 2011 and twice after Russia’s full-scale invasion of Ukraine in 2022. Each release was partly physical supply and partly communication: it told markets that members would draw a shared buffer rather than hoard it." },
-      { "title": "The sixth action in 2026 was the largest—and showed both the system’s reach and its limit", "text": "In March 2026 members made 400 million barrels available in response to Middle Eastern disruption. The mechanism had grown from a club protecting a few importers into a stabiliser operating alongside non-member consumers, producers and OPEC. Yet the IEA still describes releases as short-term responses to severe supply loss, not a device for choosing a preferred price or replacing long-term supply. Its deeper legacy is institutional: stock obligations, data, demand plans and agreed decision rules exist before the emergency begins. That does not remove geopolitical risk. It changes the first response from improvisation to a rehearsed collective option." }
+      {
+        "title": "The celebrated first cable was a failure, not the finished invention",
+        "text": "Cyrus Field’s consortium connected Ireland and Newfoundland in 1858 after repeated attempts, and leaders exchanged ceremonial messages across the Atlantic. The signal soon weakened and the cable failed within weeks. That collapse mattered because the problem was not only laying copper on the seabed. Engineers needed better insulation, testing, electrical theory, manufacturing quality and control of mechanical tension across roughly 1,600 miles of ocean. The public spectacle came before dependable infrastructure."
+      },
+      {
+        "title": "The Great Eastern turned scale into a technical advantage",
+        "text": "A new expedition in 1865 used the enormous Great Eastern, large enough to carry the full cable and stable enough for controlled laying. That attempt still snapped near Newfoundland, but the crew had proved the design and recorded where the cable was lost. In 1866 the ship completed a new line, then recovered and finished the 1865 cable. Redundancy arrived almost with reliability: two working links replaced a single heroic thread."
+      },
+      {
+        "title": "Information crossed the Atlantic before goods could react to it",
+        "text": "Before the cable, news travelled by steamship; Abraham Lincoln’s assassination took 12 days to reach British newspapers. After July 1866, market prices and political messages could arrive within a day. Merchants in grain, coffee, cotton and gold gained current prices before committing ships or inventories. Research cited by the Richmond Fed finds that price differences for securities traded in London and New York narrowed materially after the cable. The technology reduced an invisible trade barrier: uncertainty about what the other market knew."
+      },
+      {
+        "title": "Faster communication shifted authority upward",
+        "text": "Ambassadors had once made consequential decisions because instructions could not reach them in time. Telegraphy let foreign ministries intervene from the capital, reducing diplomats’ autonomy and increasing pressure for immediate answers. Britain hired resident clerks for after-hours telegrams; the US State Department created a telegraph office in 1866. Messages became shorter because transmission was expensive, codes became more important, and the centre expected to be consulted. Speed changed the organisation, not only the message."
+      },
+      {
+        "title": "The cable created a new operating tempo—and removed useful delay",
+        "text": "Rapid information helped coordinate shipping, finance and government, but it also compressed reflection. Newspapers and publics could learn of crises nearly as quickly as officials, making silence harder and reaction faster. Diplomacy lost some of the cooling time previously imposed by distance. The enduring lesson is not that faster networks automatically improve decisions. They make coordination possible at a new scale, then force institutions to design filters, authority and restraint for a world in which information arrives before judgment is ready."
+      }
     ],
     "timeline": [
-      { "date": "1973–74", "text": "The oil embargo and production cuts expose import dependence and the danger of competing national responses." },
-      { "date": "Feb 1974", "text": "The Washington Energy Conference launches coordinated negotiations among major consuming countries." },
-      { "date": "18 Nov 1974", "text": "Sixteen states sign the International Energy Program and establish the IEA within the OECD." },
-      { "date": "1974–76", "text": "Emergency reserve obligations rise from 60 toward 90 days of net imports." },
-      { "date": "1991", "text": "The IEA undertakes its first collective action during the Gulf crisis." },
-      { "date": "2005 & 2011", "text": "Collective releases respond to US hurricane damage and the Libyan supply disruption." },
-      { "date": "2022", "text": "Two actions after Russia’s invasion of Ukraine make 182.7 million barrels available." },
-      { "date": "Mar 2026", "text": "Members announce a record 400-million-barrel response to Middle Eastern disruption." }
+      { "date": "1857", "text": "Field’s Atlantic Telegraph Company begins its first full cable-laying attempt." },
+      { "date": "Aug 1858", "text": "The first transatlantic cable carries messages but fails within weeks." },
+      { "date": "1865", "text": "The Great Eastern lays most of a stronger cable before it snaps and is lost." },
+      { "date": "27 Jul 1866", "text": "The Great Eastern reaches Heart’s Content, Newfoundland, with a durable new connection." },
+      { "date": "Sep 1866", "text": "The expedition retrieves and completes the lost 1865 cable, creating a second working link." },
+      { "date": "1866", "text": "The US State Department establishes a telegraph office as transatlantic diplomacy accelerates." },
+      { "date": "1871", "text": "The New York Cotton Exchange forms within a market increasingly connected by telegraph prices and reports." }
     ],
     "sources": [
-      { "label": "IEA · history of the agency", "url": "https://www.iea.org/about/mission/history-of-the-iea" },
-      { "label": "OECD · The History of the IEA: The First 20 Years", "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1994/03/the-history-of-the-international-energy-agency-the-first-20-years_g1gh4393/9789264020931-en.pdf" },
-      { "label": "IEA · oil security and emergency response", "url": "https://www.iea.org/about/oil-security-and-emergency-response" },
-      { "label": "US Office of the Historian · International Energy Program in operation", "url": "https://history.state.gov/historicaldocuments/frus1969-76v37/d100" }
+      { "label": "Institution of Engineering and Technology · the 1865–66 cables", "url": "https://www.theiet.org/membership/library-and-archives/the-iet-archives/archives-highlights/the-transatlantic-telegraph-cables-1865-1866" },
+      { "label": "Richmond Fed · markets and information frictions", "url": "https://www.richmondfed.org/publications/research/econ_focus/2018/q2/economic_history" },
+      { "label": "US State Department Historian · diplomacy and the telegraph", "url": "https://history.state.gov/milestones/1866-1898/telegraph" },
+      { "label": "Smithsonian · Cyrus Field and the successful cable", "url": "https://americanhistory.si.edu/explore/exhibitions/cyrus-field-and-transatlantic-telegraph-cable" }
     ]
   },
   "threads": [
-    { "status": "Structural response", "title": "Hormuz and energy security", "text": "The key question is which emergency diversifications become permanent routes, contracts and technologies.", "progress": 79 },
-    { "status": "Public-market test", "title": "AI economics", "text": "Anthropic’s record raise creates a liquid benchmark; quarterly evidence now has to justify the capital intensity.", "progress": 74 },
-    { "status": "Controls follow access", "title": "AI infrastructure policy", "text": "US restrictions now reach remote compute and third-country data centres, shifting the burden to ownership and end-use checks.", "progress": 68 },
-    { "status": "Flywheel strengthening", "title": "Consumer value systems", "text": "Walmart is using ecommerce, ads, marketplace and membership to reinforce price and convenience rather than relying on product margin alone.", "progress": 64 }
+    { "status": "Physical pressure rising", "title": "Hormuz and Qatar’s mediation channel", "text": "Three vessel incidents raise the cost of delay; Qatar still has access, but no shared bargain is visible.", "progress": 39 },
+    { "status": "Disclosure test", "title": "AI infrastructure capital cycle", "text": "The market is separating reported demand from the financing and disclosure structures beneath it.", "progress": 43 },
+    { "status": "Now open", "title": "Rubaiya Qatar", "text": "The platform has scale and duration; repeat participation and local capability are the next evidence.", "progress": 51 },
+    { "status": "Implementation next", "title": "Global aviation economics", "text": "ICAO’s reform agenda now depends on Council choices and national execution.", "progress": 61 }
   ]
 }

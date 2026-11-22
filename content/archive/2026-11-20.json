@@ -1,0 +1,200 @@
+{
+  "date": { "display": "Friday, 20 November 2026", "edition": "084", "updated": "8:00 AM" },
+  "worldSentence": "The energy shock is becoming structural rather than temporary, while a record AI flotation and a widening chip-control regime show how much capital and state power are now concentrated around computing.",
+  "standfirst": "Friday’s edition begins with the IEA’s clearest account yet of how the Hormuz disruption could permanently reroute oil, gas and investment while leaving the Middle East central to energy security. Anthropic raised about $81.3 billion in the largest IPO on record, Walmart showed how delivery, advertising and membership can reinforce a value retailer, and new US controls now follow advanced chips into overseas data centres. The Shenzhen summit produced four commitments but no settlement on Ukraine or trade. Curiosity Corner follows a moth that navigates with both stars and a light-dependent magnetic compass. The Long View explains how the oil shock of 1973 became a treaty-backed system of emergency stocks and collective action.",
+  "listenTime": "16 min",
+  "coverage": [
+    { "count": 11, "label": "Qatar & Gulf" },
+    { "count": 15, "label": "World & politics" },
+    { "count": 18, "label": "Economy & markets" },
+    { "count": 16, "label": "AI & technology" },
+    { "count": 13, "label": "Consumer & travel" }
+  ],
+  "connected": {
+    "title": "Today’s common thread is infrastructure becoming strategy: routes, compute, fulfilment and reserves now determine who can keep operating when conditions tighten.",
+    "signals": [
+      { "label": "HORMUZ SHOCK", "value": "2.8bn barrels", "text": "The IEA estimates cumulative lost Middle Eastern oil supply through October 2026." },
+      { "label": "ANTHROPIC IPO", "value": "$81.3bn", "text": "The 980-million-share offering became the largest stock-market flotation on record." },
+      { "label": "WALMART DIGITAL", "value": "+23%", "text": "US ecommerce growth outpaced the retailer’s 2.9% comparable-sales increase." },
+      { "label": "CHIP CONTROLS", "value": "Effective now", "text": "The remote-compute and third-country semiconductor rules took effect on 19 November." }
+    ],
+    "note": "The distinction to keep is between a scenario and an outcome. The IEA models possible structural change; Anthropic has raised the capital but not proved the valuation; Walmart has reported growth but still has to preserve economics; and the Shenzhen declaration has not yet produced an implementation process."
+  },
+  "stories": [
+    {
+      "id": "iea-hormuz-energy-system-rerouting",
+      "number": "01",
+      "category": "Qatar, energy & global economy",
+      "sourceNote": "International Energy Agency · Thursday",
+      "title": "The IEA says the Hormuz shock can permanently reroute energy—without making the Middle East replaceable.",
+      "changed": "The World Energy Outlook 2026 estimates that the disruption has removed a cumulative 2.8 billion barrels of oil and 60 billion cubic metres of gas from Gulf supply, then models a prolonged-risk case in which oil transit through Hormuz falls from 20 million barrels a day before the crisis to 8.5 million in 2030 and below 2 million in 2035.",
+      "matters": "This is a direct strategic issue for Qatar: oil can gain expensive bypass capacity, but the IEA says there is no feasible alternative route for Gulf LNG, while importers are accelerating diversification, electrification, solar, nuclear and efficiency to reduce exposure.",
+      "watch": "The duration of the Hormuz disruption, final approvals for roughly 7 million barrels a day of proposed bypass pipelines, LNG contract behaviour, inventory rebuilding and whether importers convert emergency measures into lasting demand reduction.",
+      "lead": true,
+      "group": { "label": "The lead", "title": "The old map can survive a short shock; a long shock causes customers, routes and technologies to reorganise around it.", "note": "The IEA’s pathways are scenarios, not forecasts. Their value is showing what would have to change for each outcome to occur.", "break": false },
+      "background": {
+        "title": "The most important finding is not that Hormuz becomes irrelevant, but that the cost of depending on it becomes investable",
+        "text": "The IEA describes the 2026 disruption as the largest energy-supply shock on record. In its prolonged-risk case, about 7 million barrels a day of bypass-pipeline capacity is built or considered at an estimated cost of $40 billion, adding roughly $2 to each Middle Eastern export barrel using those routes. Importers also substitute supply and reduce demand. Together those changes could cut oil transit sharply, yet the Middle East remains the world’s largest oil exporter. LNG is more exposed: the report identifies no feasible bypass from the Gulf, leaving alternative global supply and customer demand response as the main buffers. The crisis is also accelerating electricity use, solar, batteries and electric vehicles. Cooling demand has overtaken heating demand for the first time, and electricity approaches 30% of final energy consumption by 2035 across the report’s exploratory scenarios.",
+        "known": "The IEA estimates the cumulative 2026 supply loss, documents depleted buffers and identifies diversification and electrification already under way.",
+        "new": "The report quantifies a plausible low-Hormuz route for oil while explicitly showing that Gulf LNG cannot be rerouted the same way.",
+        "unknown": "How long the conflict and shipping risk persist, which bypass projects are actually financed and built, and how much emergency demand reduction becomes permanent remain unsettled."
+      },
+      "evidence": {
+        "left": { "label": "Oil can buy another route", "text": "About $40 billion of bypass projects could add roughly 7 million barrels a day of capacity, but at a higher transport cost." },
+        "right": { "label": "LNG cannot", "text": "The IEA finds no feasible physical bypass for Gulf LNG; resilience must come from other suppliers, stocks and lower demand." }
+      },
+      "sources": [
+        { "label": "IEA · World Energy Outlook 2026 executive summary", "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary" },
+        { "label": "IEA · release and scenario findings", "url": "https://www.iea.org/news/as-an-unprecedented-shock-reshapes-the-energy-world-its-duration-will-determine-the-scale-of-the-change" },
+        { "label": "IEA · complete World Energy Outlook 2026", "url": "https://www.iea.org/reports/world-energy-outlook-2026" }
+      ]
+    },
+    {
+      "id": "anthropic-record-ipo-public-market-test",
+      "number": "02",
+      "category": "AI, capital markets & business models",
+      "sourceNote": "Anthropic, SEC and Reuters · Thursday",
+      "title": "Anthropic raised about $81.3 billion in the largest IPO on record—and public markets now have to price a frontier AI lab in real time.",
+      "changed": "Anthropic sold 980 million Class A shares at $83, valuing the company at about $1.5 trillion; the stock opened at $111.50 and closed at $97.17, 17% above the offer price and roughly $1.77 trillion on a fully diluted basis.",
+      "matters": "The flotation gives one frontier-model developer exceptional funding capacity and creates a public benchmark for the economics, governance and risk of AI labs that were previously valued mainly in private rounds.",
+      "watch": "Anthropic’s first quarterly disclosures, cash use and compute commitments, revenue concentration, the quality of recurring enterprise demand, governance under the public-benefit structure and what happens when lock-ups expire.",
+      "lead": false,
+      "group": { "label": "Economy & markets", "title": "A record flotation solves access to capital; it does not solve the question of what that capital earns.", "note": "First-day price action measures demand for a scarce new security, not the long-run value of the business.", "break": true },
+      "background": {
+        "title": "The IPO creates both a financing event and a new disclosure regime for frontier AI",
+        "text": "Anthropic priced above its marketed range and increased the offering to 980 million shares. The company itself sold 956.35 million of them, while existing holders sold 23.65 million; the company receives no proceeds from the secondary portion. Underwriters also have a 30-day option for up to 147 million additional shares. The record raise matters because model training, inference capacity, data centres and talent require capital at a scale that few companies can fund internally. Public ownership also changes the information environment: quarterly revenue, expense, customer and cash-flow evidence will now arrive on a fixed timetable. The closing valuation shows extraordinary confidence in future AI demand, but the retreat from the $111.50 opening also shows that scarcity and excitement can create a wide first-day range before operating evidence catches up.",
+        "known": "The offer size, price, share allocation and SEC prospectus are filed; the stock closed its first session at $97.17.",
+        "new": "A frontier-model developer now has a liquid public valuation and a record pool of fresh equity capital rather than only private-market marks.",
+        "unknown": "The sustainable margin on model access, the future cost of compute, customer concentration and whether growth can support the valuation have not been proved."
+      },
+      "evidence": {
+        "left": { "label": "Capital raised", "text": "980 million shares at $83 produced about $81.3 billion of gross proceeds, mostly from newly issued shares." },
+        "right": { "label": "Public-market verdict", "text": "The shares opened 34% above the offer but closed 17% higher, leaving a very large valuation with a wide first-day range." }
+      },
+      "sources": [
+        { "label": "Anthropic · IPO pricing announcement", "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering" },
+        { "label": "SEC · final Anthropic prospectus", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm" },
+        { "label": "Reuters · first-day close and valuation", "url": "https://www.investing.com/news/stock-market-news/wall-street-ends-sharply-lower-asanthropics-debut-fails-to-revive-ai-fervor-5040108" }
+      ]
+    },
+    {
+      "id": "walmart-retail-media-membership-flywheel",
+      "number": "03",
+      "category": "Consumer behaviour, retail & operating models",
+      "sourceNote": "Walmart and LSEG · Thursday",
+      "title": "Walmart’s quarter shows a retailer using delivery, advertising and membership to fund a stronger value proposition.",
+      "changed": "Revenue rose 5.2%, Walmart US ecommerce grew 23%, Walmart Connect advertising grew 36% excluding acquired businesses, global membership-fee revenue rose 17%, and US marketplace and fulfilment-services net sales increased 49%.",
+      "matters": "The useful business lesson is the reinforcement between low prices and higher-margin services: traffic creates advertising inventory, marketplace selection and membership value, while those revenues create more room to invest in price and fulfilment.",
+      "watch": "Holiday traffic and average ticket, gross margin after price investment, delivery economics, marketplace quality, advertising growth and whether higher-income customers continue shifting spend toward value retailers.",
+      "lead": false,
+      "group": { "label": "Consumer & enterprise", "title": "The strongest retailers are no longer paid only when a product crosses the till.", "note": "All operating figures are company-reported; the holiday period will test how durable the mix is under promotional pressure.", "break": true },
+      "background": {
+        "title": "Walmart is turning the same customer visit into several different economic relationships",
+        "text": "US comparable sales increased 2.9% excluding fuel, while digital and service businesses grew much faster. Ecommerce creates convenience and more frequent contact; the marketplace widens assortment without owning every unit of inventory; fulfilment can be sold to third-party merchants; advertising monetises purchase intent; and membership collects recurring revenue while making customers more likely to return. LSEG notes that traffic and average ticket both increased and that Walmart gained share across income groups, including households earning more than $100,000. Walmart says it now has about 7,700 US rollbacks and is using tariff refunds to support price investment. The model is powerful only if fulfilment quality, seller standards and advertising load preserve trust rather than extracting it.",
+        "known": "Revenue, ecommerce, advertising, marketplace and membership all grew in the reported quarter, with US comparable sales up 2.9% excluding fuel.",
+        "new": "The service layers are becoming large enough to reinforce the core price-and-convenience offer rather than sit beside it as experiments.",
+        "unknown": "Walmart does not disclose every layer’s standalone unit economics, and the holiday quarter will test whether promotion and delivery costs dilute the benefit."
+      },
+      "evidence": {
+        "left": { "label": "Core retail", "text": "US comparable sales rose 2.9% excluding fuel, supported by both traffic and average ticket." },
+        "right": { "label": "Service layers", "text": "US ecommerce rose 23%, advertising 36%, and marketplace plus fulfilment-services net sales 49%." }
+      },
+      "sources": [
+        { "label": "Walmart · Q3 FY27 results", "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings" },
+        { "label": "LSEG · retail and restaurant earnings scorecard", "url": "https://lipperalpha.refinitiv.com/2026/11/q3-2026-u-s-retail-scorecard-update-november-19-2026/" }
+      ]
+    },
+    {
+      "id": "us-remote-ai-chip-access-controls-effective",
+      "number": "04",
+      "category": "AI infrastructure, trade & regulation",
+      "sourceNote": "US Commerce Department · Thursday",
+      "title": "US chip controls now follow advanced computing into overseas data centres, not only across a physical border.",
+      "changed": "A new interim rule effective 19 November requires licences when advanced US-origin computing is supplied to overseas data centres that provide significant remote capacity to entities headquartered in Macau or US arms-embargo countries, and adds licensing for advanced-chip shipments to Indonesia, Malaysia, Singapore, Thailand and Brazil, subject to defined exceptions.",
+      "matters": "Cloud access had become a route around physical export controls; the rule shifts compliance toward customer ownership, end use and compute delivery, affecting data-centre operators, chip exporters and AI companies well beyond China itself.",
+      "watch": "Licence decisions, how ‘significant volume’ is applied, the 60-day comment process, enforcement against indirect ownership, responses from affected governments and whether Chinese labs materially slow or accelerate substitution toward domestic chips.",
+      "lead": false,
+      "group": { "label": "Technology & state power", "title": "When computing can cross borders as a service, export control has to follow access rather than hardware location.", "note": "The rule is in force, but its operational reach will emerge through licensing, due diligence and enforcement.", "break": true },
+      "sources": [
+        { "label": "Federal Register · Addressing Remote Access to Advanced Semiconductors", "url": "https://www.federalregister.gov/d/2026-23529" },
+        { "label": "Bureau of Industry and Security · rule announcement", "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology" },
+        { "label": "Associated Press · Chinese technology-company response", "url": "https://apnews.com/article/alibaba-ai-chip-china-us-nvidia-huang-922a7ccb3ee1b1336af112ace0e3b288" }
+      ]
+    },
+    {
+      "id": "shenzhen-declaration-process-gap",
+      "number": "05",
+      "category": "Geopolitics, energy & nuclear risk",
+      "sourceNote": "Joint declaration · Thursday",
+      "title": "The Shenzhen summit produced four commitments—but no settlement on Ukraine, Iran or trade.",
+      "changed": "The United States, China and Russia committed to a dialogue on nuclear-risk reduction, increased refined-product supply, UN reform and limits on international-court jurisdiction after their leaders met on Thursday.",
+      "matters": "A three-power nuclear dialogue could become consequential after the expiry of New START, while a refined-products pledge addresses immediate energy strain; neither commitment yet has a timetable, negotiating mandate or quantified contribution.",
+      "watch": "Named officials, dates and terms of reference for nuclear talks; measurable fuel-supply additions; any separate bilateral trade action; and whether the broad language changes conduct in Ukraine or Iran.",
+      "lead": false,
+      "group": { "label": "World beyond the lead", "title": "The meeting cleared the first test—a written text—but the harder test is whether any sentence becomes an operating process.", "note": "The declaration is confirmed. The mechanism, scale and durability of each commitment remain unknown.", "break": true },
+      "sources": [
+        { "label": "Joint declaration · US, Russia and China", "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/" }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Bogong moths navigate 1,000 kilometres with a compass that needs violet-blue light.",
+      "text": "Researchers flew migratory moths in a non-magnetic laboratory under a randomized star field. Rotating the Earth-strength magnetic field by 180 degrees reversed their heading; reversing polarity alone did not, showing that the insects read the field’s angle of inclination rather than magnetic north and south. Remove violet-blue light below 500 nanometres, or add weak broadband radio-frequency noise, and the magnetic orientation disappears—evidence consistent with a light-driven radical-pair mechanism, possibly involving cryptochrome. The moths already use the stars, so the discovery is a second independent compass: a tiny brain combines celestial and quantum-sensitive cues to reach alpine caves it has never visited.",
+      "url": "https://www.nature.com/articles/s41586-026-11322-9"
+    },
+    {
+      "label": "Qatar watch",
+      "title": "The Amir’s Germany visit moves from diplomatic framing to the evidence test today.",
+      "text": "The Amir arrived in Berlin on Thursday and is scheduled to meet Chancellor Friedrich Merz at 2 PM local time on Friday. Energy, investment, regional stability and bilateral relations are the stated agenda. At publication time there is no new signed outcome to report; watch for named projects, capital, delivery institutions and formal agreements rather than treating the visit itself as an economic result.",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressemitteilungen/bundeskanzler-merz-empfaengt-den-emir-von-katar-scheich-tamim-bin-hamad-al-thani-2461046"
+    }
+  ],
+  "attention": {
+    "title": "The IEA’s World Energy Outlook 2026 executive summary",
+    "text": "It is today’s best source because it separates observed losses from exploratory scenarios and makes the asymmetry between oil and LNG explicit. Read the sections on Hormuz routes, the Middle East’s continuing export role, electrification and the conditions that could produce a buyers’ market after the crisis.",
+    "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary"
+  },
+  "ignore": {
+    "title": "Treating Thursday’s broad AI-stock selloff as a verdict on the technology",
+    "text": "One session mixed an enormous new listing, valuation anxiety and portfolio rebalancing. The durable evidence is Anthropic’s capital raised, the disclosures that follow and whether AI businesses convert compute spending into recurring cash flow—not the colour of one market close."
+  },
+  "history": {
+    "id": "history-iea-emergency-oil-insurance",
+    "number": "06",
+    "readTime": "5 min",
+    "era": "1973–2026",
+    "title": "The oil shock of 1973 created a treaty-backed insurance system for energy importers",
+    "deck": "The International Energy Agency was not built mainly as a forecasting shop. It began as a legally binding answer to a coordination problem: how to stop importing countries from competing against one another when oil disappears.",
+    "sections": [
+      { "title": "The 1973–74 crisis exposed a political weakness as much as a physical shortage", "text": "The embargo and production cuts pushed prices sharply higher and revealed how dependent industrial economies had become on imported oil. Each government faced a strong temptation to secure its own supply, restrict exports or strike a separate arrangement. That reaction could deepen a shortage for everyone else. The problem was therefore not only how many barrels existed, but whether importing states could share information, restrain demand and accept rules that still bound them when domestic pressure was highest. A voluntary promise made in calm conditions was unlikely to survive a severe crisis." },
+      { "title": "Importers answered with a treaty, not merely another committee", "text": "A Washington energy conference in February 1974 created the negotiating machinery. On 18 November, sixteen countries signed the Agreement on an International Energy Program and placed the new autonomous International Energy Agency within the OECD in Paris. The legal form was deliberate. The founders had watched countries pull apart during the previous crisis and wanted emergency sharing to remain binding even when compliance became costly. The agreement combined oil-security obligations with conservation, long-term reduction of import dependence and a common information system." },
+      { "title": "The system stored time before it stored policy ambition", "text": "Members first committed to reserves sufficient for 60 days without net imports, later rising to the familiar 90-day obligation. The emergency design also included demand restraint, fuel switching and allocation of available supply. A shortfall of 7% could trigger the sharing machinery for the group or an individual member. Companies would provide current supply data so the agency could calculate needs and obligations. The reserves were not meant to replace production indefinitely. They bought governments weeks or months in which to avoid panic, organise logistics and adjust consumption." },
+      { "title": "A rigid trigger proved less useful than a flexible collective signal", "text": "The disruptions around the Iranian Revolution did not cleanly activate the treaty threshold, despite severe economic damage. That experience pushed the agency toward more flexible use of stocks and demand restraint. Its first collective action came before the 1991 Gulf War. It acted again after Hurricanes Katrina and Rita in 2005, during Libya’s supply disruption in 2011 and twice after Russia’s full-scale invasion of Ukraine in 2022. Each release was partly physical supply and partly communication: it told markets that members would draw a shared buffer rather than hoard it." },
+      { "title": "The sixth action in 2026 was the largest—and showed both the system’s reach and its limit", "text": "In March 2026 members made 400 million barrels available in response to Middle Eastern disruption. The mechanism had grown from a club protecting a few importers into a stabiliser operating alongside non-member consumers, producers and OPEC. Yet the IEA still describes releases as short-term responses to severe supply loss, not a device for choosing a preferred price or replacing long-term supply. Its deeper legacy is institutional: stock obligations, data, demand plans and agreed decision rules exist before the emergency begins. That does not remove geopolitical risk. It changes the first response from improvisation to a rehearsed collective option." }
+    ],
+    "timeline": [
+      { "date": "1973–74", "text": "The oil embargo and production cuts expose import dependence and the danger of competing national responses." },
+      { "date": "Feb 1974", "text": "The Washington Energy Conference launches coordinated negotiations among major consuming countries." },
+      { "date": "18 Nov 1974", "text": "Sixteen states sign the International Energy Program and establish the IEA within the OECD." },
+      { "date": "1974–76", "text": "Emergency reserve obligations rise from 60 toward 90 days of net imports." },
+      { "date": "1991", "text": "The IEA undertakes its first collective action during the Gulf crisis." },
+      { "date": "2005 & 2011", "text": "Collective releases respond to US hurricane damage and the Libyan supply disruption." },
+      { "date": "2022", "text": "Two actions after Russia’s invasion of Ukraine make 182.7 million barrels available." },
+      { "date": "Mar 2026", "text": "Members announce a record 400-million-barrel response to Middle Eastern disruption." }
+    ],
+    "sources": [
+      { "label": "IEA · history of the agency", "url": "https://www.iea.org/about/mission/history-of-the-iea" },
+      { "label": "OECD · The History of the IEA: The First 20 Years", "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1994/03/the-history-of-the-international-energy-agency-the-first-20-years_g1gh4393/9789264020931-en.pdf" },
+      { "label": "IEA · oil security and emergency response", "url": "https://www.iea.org/about/oil-security-and-emergency-response" },
+      { "label": "US Office of the Historian · International Energy Program in operation", "url": "https://history.state.gov/historicaldocuments/frus1969-76v37/d100" }
+    ]
+  },
+  "threads": [
+    { "status": "Structural response", "title": "Hormuz and energy security", "text": "The key question is which emergency diversifications become permanent routes, contracts and technologies.", "progress": 79 },
+    { "status": "Public-market test", "title": "AI economics", "text": "Anthropic’s record raise creates a liquid benchmark; quarterly evidence now has to justify the capital intensity.", "progress": 74 },
+    { "status": "Controls follow access", "title": "AI infrastructure policy", "text": "US restrictions now reach remote compute and third-country data centres, shifting the burden to ownership and end-use checks.", "progress": 68 },
+    { "status": "Flywheel strengthening", "title": "Consumer value systems", "text": "Walmart is using ecommerce, ads, marketplace and membership to reinforce price and convenience rather than relying on product margin alone.", "progress": 64 }
+  ]
+}
