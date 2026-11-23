@@ -1,183 +1,373 @@
 {
-  "date": { "display": "Sunday, 22 November 2026", "edition": "086", "updated": "8:00 AM" },
-  "worldSentence": "Iran struck shipping at the Strait of Hormuz while Qatar kept a narrow diplomatic channel open, and an AI-led market correction turned scrutiny from demand forecasts toward financing, disclosure and trust.",
-  "standfirst": "Sunday’s edition begins at the Strait of Hormuz, where three tankers were hit and Iran said its most intense interdiction operations yet were under way. Qatari mediators visited Tehran, but contact still falls short of a bargain. The week’s global equity sell-off became a test of the AI investment case after Reuters reported that US regulators are examining potential accounting issues at Nvidia; no wrongdoing has been established and the focus remains unspecified. In Doha, the inaugural Rubaiya Qatar opened with 120 artists from 45 countries, giving the country a new five-month cultural platform rather than a one-off exhibition. Curiosity Corner follows the aye-aye’s newly described frictional-gliding foraging motion. The Long View explains how the durable transatlantic telegraph cable compressed weeks of information into hours and changed markets, diplomacy and organisational power.",
+  "date": {
+    "display": "Monday, 23 November 2026",
+    "edition": "087",
+    "updated": "8:00 AM"
+  },
+  "worldSentence": "Qatar paired long-horizon industrial capital with a deeper German strategic relationship, while the climate system lost political coordination and the AI sell-off began drawing explicit market-stability responses.",
+  "standfirst": "Monday’s edition leads with QIA and Brookfield’s plan to pursue €15 billion of investment in German critical industries and defence, now embedded in a broader Qatar–Germany partnership spanning security, energy and technology. COP31 ended without an overarching agreement after countries failed to bridge a dispute over naming fossil fuels. South Korea prepared a stock-market stabilisation fund as the global AI sell-off reached its chip-heavy market. Delta restored a safety-critical weight-and-balance system after more than 1,000 delays, and US Democrats secured at least 258 House seats. Curiosity Corner follows the first observed common-envelope inspiral of one star inside another. The Long View explains how the Zollverein turned fragmented German markets into a negotiated customs system before political unification.",
   "listenTime": "15 min",
   "coverage": [
-    { "count": 15, "label": "Qatar & Gulf" },
-    { "count": 19, "label": "World & politics" },
-    { "count": 18, "label": "Economy & markets" },
-    { "count": 16, "label": "AI & technology" },
-    { "count": 17, "label": "Consumer & travel" }
+    {
+      "count": 16,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 20,
+      "label": "World & politics"
+    },
+    {
+      "count": 19,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 17,
+      "label": "AI & technology"
+    },
+    {
+      "count": 18,
+      "label": "Consumer & travel"
+    }
   ],
   "connected": {
-    "title": "Today’s common thread is trust in systems whose workings are partly hidden.",
+    "title": "Today’s common thread is institutional capacity: capital, climate diplomacy and operational systems all depend on coordination that survives stress.",
     "signals": [
-      { "label": "HORMUZ", "value": "3 tankers", "text": "Two vessels were struck by projectiles and Iran said a third hit a naval mine." },
-      { "label": "QATAR CHANNEL", "value": "Still open", "text": "An Iranian official confirmed Qatari mediators visited Tehran to test whether diplomacy has another opening." },
-      { "label": "AI RESET", "value": "Nasdaq −5.3%", "text": "The index erased its gain for the year as chip and data-centre stocks sold off together." },
-      { "label": "RUBAIYA", "value": "120 artists", "text": "Qatar’s first contemporary-art quadrennial spans 45 countries and runs through April." }
+      {
+        "label": "QIA–BROOKFIELD",
+        "value": "€15bn",
+        "text": "The partners aim to identify and execute investments in German critical industries and defence."
+      },
+      {
+        "label": "COP31",
+        "value": "No cover deal",
+        "text": "The summit closed without an overarching agreement after more than 50 hours of overtime."
+      },
+      {
+        "label": "KOREA",
+        "value": "−4%+",
+        "text": "The Kospi fell more than 4% Monday morning as officials prepared a market-stabilisation backstop."
+      },
+      {
+        "label": "DELTA",
+        "value": "1,000+ delays",
+        "text": "A failed automated weight-and-balance system forced manual workarounds at the start of Thanksgiving week."
+      }
     ],
-    "note": "The vessel attacks, market closes and Rubaiya opening are confirmed. The Nvidia inquiry is reported by Reuters from unnamed sources; the SEC declined comment, Nvidia had not responded, and an investigation would not establish wrongdoing. The diplomatic channel is active, but no negotiating breakthrough is reported."
+    "note": "The investment initiative, bilateral declarations, COP outcome, Korean measures, flight delays and House seat count are confirmed. The €15 billion is an investment aim subject to deal selection, not capital already deployed; South Korea had prepared but not activated its fund at publication."
   },
   "stories": [
     {
-      "id": "iran-tanker-strikes-hormuz-qatar-mediation",
+      "id": "qia-brookfield-germany-critical-industries",
       "number": "01",
-      "category": "Qatar, energy security & regional diplomacy",
-      "sourceNote": "Associated Press and Qatar reporting · Saturday",
-      "title": "Three tankers were hit around Hormuz as Qatar tested whether the diplomatic channel still has room to work.",
-      "changed": "Two tankers were struck by projectiles while leaving the Gulf and Iran said a third hit a naval mine; Tehran also confirmed that Qatari mediators visited on Friday to explore another diplomatic opening.",
-      "matters": "The attacks move pressure from threatened disruption to repeated physical damage at the world’s most important oil chokepoint, while Qatar remains one of the few actors carrying proposals between Iran and the United States.",
-      "watch": "Vessel identities and damage, insurer and tanker responses, export volumes, further interdictions, a formal negotiating mandate and whether Qatar can turn exploratory contact into expert talks on a ceasefire, Hormuz and the nuclear file.",
+      "category": "Qatar, sovereign capital & industrial strategy",
+      "sourceNote": "QIA and German federal government · Friday–Sunday",
+      "title": "QIA and Brookfield set a €15 billion target for German critical industries as Doha and Berlin widened the relationship.",
+      "changed": "QIA and Brookfield signed an agreement to explore a combined €15 billion of investment in German critical industries and defence, while Qatar and Germany added security agreements, a status-of-forces accord and a wider economic programme.",
+      "matters": "The initiative moves Qatari capital toward industrial capacity, technology sovereignty and defence at a moment when Germany is spending more on resilience, giving QIA both long-duration opportunity and exposure to execution, political and procurement risk.",
+      "watch": "The first transactions, QIA and Brookfield’s respective capital commitments, governance and return hurdles, regulatory review, defence-sector boundaries, the North Rhine-Westphalia office in Doha and the inaugural strategic dialogue in early 2027.",
       "lead": true,
-      "group": { "label": "The lead", "title": "The channel is still open, but shipping is absorbing the cost of the stalemate.", "note": "The attacks are reported by maritime authorities and Iranian state media; responsibility and the exact mine incident remain incompletely verified.", "break": false },
+      "group": {
+        "label": "The lead",
+        "title": "The headline is not only the size of the capital pool; it is the strategic territory the partnership is entering.",
+        "note": "The €15 billion is a stated combined investment aim under a memorandum of understanding. It remains subject to identifying suitable deals and independent investment decisions.",
+        "break": false
+      },
       "background": {
-        "title": "Iran is using shipping risk as leverage while Qatar tests whether there is a negotiable package",
-        "text": "The UK Maritime Trade Operations centre reported two projectile strikes without casualties. Iranian state media said a third tanker hit a naval mine and that Iran had conducted its most intense and varied interdiction operations yet. The campaign is intended to raise the cost of the US blockade by making energy flows riskier. Separately, Deputy Foreign Minister Kazem Gharibabadi said Qatar had sent mediators to Tehran to ask whether diplomacy deserved another opportunity. That contact adds public confirmation to the recent chain of meetings, but the key terms remain unresolved: a ceasefire, reopening the strait, confidence-building steps and treatment of Iran’s enriched-uranium stockpile.",
-        "known": "At least three tankers were hit or damaged around the strait on Saturday, and an Iranian official publicly confirmed the Qatari mediation visit.",
-        "new": "The maritime campaign intensified on the same day that Tehran acknowledged fresh Qatari contact, sharpening the contrast between coercion and diplomacy.",
-        "unknown": "Independent attribution for every incident, the full damage, effects on export volumes and whether either side has authorised substantive negotiations remain unclear."
+        "title": "Qatar is pairing sovereign capital with an operating partner and a government-to-government framework",
+        "text": "The QIA–Brookfield memorandum covers potential investments in German critical industries and defence, sectors Germany links to domestic capacity, technological sovereignty and a more resilient European industrial base. The bilateral declaration places that initiative inside a larger architecture: security and interior-ministry agreements, a status-of-forces accord, energy cooperation across LNG, renewables and ammonia, and intended work on artificial intelligence, quantum technology and digital administration. North Rhine-Westphalia will open an economic office in Doha, and the first Qatar–Germany Strategic Dialogue is planned for early 2027. The combination can improve sourcing and operating access, but the public figure is a pipeline ambition, not a completed portfolio.",
+        "known": "QIA and Brookfield signed the memorandum, the two governments published the broader declaration and €15 billion is the combined target.",
+        "new": "Qatari investment, German industrial policy and bilateral security cooperation are now being developed through one connected framework.",
+        "unknown": "No individual asset, deployment timetable, ownership split, financing structure, expected return or completed investment has been disclosed."
       },
       "evidence": {
-        "left": { "label": "Physical pressure", "text": "Three vessel incidents in one day make the risk operational rather than rhetorical." },
-        "right": { "label": "Diplomatic limit", "text": "A mediator’s visit shows access; it does not show that the parties accept the same bargain." }
+        "left": {
+          "label": "Capital thesis",
+          "text": "Germany wants more domestic capacity in strategically important sectors; QIA and Brookfield bring patient capital, sourcing and operating expertise."
+        },
+        "right": {
+          "label": "Execution test",
+          "text": "A headline allocation creates value only if projects clear commercial, regulatory and governance hurdles without political distortion."
+        }
       },
       "sources": [
-        { "label": "Associated Press · tanker attacks and Qatar contact", "url": "https://apnews.com/article/mideast-iran-gaza-israel-november-21-2026-29159a6f3365ff447c0ccbd1d7260f75" },
-        { "label": "Gulf Times · Qatar–US defence talks in Doha", "url": "https://www.gulf-times.com/article/738728/qatar/qatar-us-discuss-defence-relations/amp" },
-        { "label": "Axios · the mediation channel before Saturday’s visit", "url": "https://www.axios.com/2026/11/20/witkoff-kushner-meet-qatari-mediators-iran" }
+        {
+          "label": "QIA · investment initiative with Brookfield",
+          "url": "https://qia.qa/en/Newsroom/Pages/QIA-and-Brookfield-Announce-Initiative-to-Invest-in-Germany%E2%80%99s-Critical-Industries.aspx"
+        },
+        {
+          "label": "German federal government · Qatar–Germany joint declaration",
+          "url": "https://www.bundesregierung.de/resource/blob/975228/2462134/63533f06ed77e46b0d795370c918501d/2026-11-20-joint-declaration-katar-en-data.pdf"
+        },
+        {
+          "label": "QNA · full bilateral declaration",
+          "url": "https://qna.org.qa/en/news/news-details?date=21%2F11%2F2026&id=joint-declaration-of-the-state-of-qatar-and-the-federal-republic-of-germany-on-occasion-of-visit-of-hh-the-amir-to-germany"
+        }
       ]
     },
     {
-      "id": "nvidia-accounting-probe-ai-market-correction",
+      "id": "cop31-no-cover-agreement",
       "number": "02",
-      "category": "Markets, AI infrastructure & disclosure",
-      "sourceNote": "Reuters and Associated Press · Friday–Saturday",
-      "title": "The AI trade’s correction became a trust test after Reuters reported an accounting focus in the Nvidia inquiry.",
-      "changed": "The S&P 500 fell 3.7% into correction territory and the Nasdaq lost 5.3%, erasing its 2026 gain; Reuters reported that SEC staff are examining potential accounting issues at Nvidia, without identifying the specific issue.",
-      "matters": "Nvidia sits at the centre of AI hardware, customer financing and data-centre commitments, so uncertainty about disclosure quality can reprice a much wider network even while underlying chip demand remains strong.",
-      "watch": "Any public SEC order, Nvidia’s response, the scope of the inquiry, cash collection, customer concentration, guarantees and financing exposure, data-centre utilisation and whether credit stress spreads beyond equity valuations.",
+      "category": "Climate policy, energy & multilateral coordination",
+      "sourceNote": "Associated Press · Sunday night",
+      "title": "COP31 ended without an overarching agreement after the fossil-fuel dispute broke the usual compromise.",
+      "changed": "The Antalya summit closed more than 50 hours late without a cover decision because negotiators could not reconcile demands to name fossil fuels with opposition to doing so, although narrower agreements survived.",
+      "matters": "Failure at the coordinating layer leaves governments and investors with less common direction just as energy security, industrial policy and carbon-removal spending are becoming more expensive and politically contested.",
+      "watch": "Whether countries preserve the smaller deals, proposals to reform the COP process, financing commitments, national emissions plans, the treatment of carbon removal and whether Ethiopia can rebuild consensus at COP32.",
       "lead": false,
-      "group": { "label": "Economy & markets", "title": "The market is no longer rewarding AI spending without asking how demand, finance and disclosure connect.", "note": "Reuters cites two people briefed on the inquiry. The SEC declined comment, Nvidia had not responded, and investigations are not evidence of wrongdoing.", "break": true },
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "The climate process did not merely produce a weak text; it failed to produce the text that normally gives the year a common direction.",
+        "note": "The absence of a cover decision is confirmed. It does not erase every narrower outcome from the summit, and its effect on national policy will vary.",
+        "break": true
+      },
       "background": {
-        "title": "Strong reported demand no longer answers the market’s questions about the quality and financing of that demand",
-        "text": "The sell-off spread from Nvidia through chipmakers, optical suppliers and power companies tied to the data-centre build-out. Nvidia closed 14% lower, while the Philadelphia semiconductor index fell 10.7%. Reuters said the reported inquiry concerns potential accounting issues but could not determine when it began or what practice is being examined. The article points to two areas already under scrutiny rather than proven misconduct: Nvidia’s change in geographic revenue reporting and complex arrangements that help customers finance chips and data centres. Those structures can be commercially rational, but investors need enough disclosure to separate independent end demand from demand supported by a supplier’s own capital or guarantees.",
-        "known": "Major US and Asian equity indices fell sharply, Nvidia lost 14% on Friday and Reuters reported an SEC accounting focus from two confidential sources.",
-        "new": "A broad valuation correction now includes a specific disclosure and governance uncertainty at the company most central to the AI capital cycle.",
-        "unknown": "The SEC has not confirmed the focus, no violation has been established and the relationship between any inquiry and Nvidia’s reported results is unknown."
+        "title": "Consensus failed at the point where energy language became inseparable from burden-sharing",
+        "text": "COP cover decisions require near-unanimous support. The European Union and several countries rejected a final proposal that omitted fossil fuels, while Russia and Saudi Arabia sought to keep that language out. Disagreement also extended to money and to language encouraging carbon-removal technologies, which remain costly and far from deployment at the scale implied by warming trajectories. The summit still advanced some smaller matters, but the breakdown matters because the cover decision is the political signal that links national plans, development finance and corporate expectations. The next test is whether countries treat this as a reason to redesign the process or as permission to fragment into narrower coalitions.",
+        "known": "COP31 closed on Sunday night without an overarching cover decision after more than 50 hours of overtime.",
+        "new": "For the first time in this cycle, the annual talks ended without the common political outcome countries normally preserve despite objections.",
+        "unknown": "It is too early to know whether the failure weakens national action, accelerates smaller coalitions or produces meaningful reform of the COP format."
       },
       "evidence": {
-        "left": { "label": "Broad repricing", "text": "The Nasdaq fell 5.3%; chip, optical and data-centre power names declined together." },
-        "right": { "label": "Unresolved scope", "text": "Reuters could not determine the accounting issue, timing or whether enforcement will follow." }
+        "left": {
+          "label": "Broken consensus",
+          "text": "The EU and others would not accept a text omitting fossil fuels; opposing states would not accept one that named them."
+        },
+        "right": {
+          "label": "Not total collapse",
+          "text": "Narrower agreements remain, so implementation must be judged item by item rather than from the missing cover text alone."
+        }
       },
       "sources": [
-        { "label": "Reuters · reported SEC accounting focus", "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460" },
-        { "label": "Associated Press · global AI-led sell-off", "url": "https://apnews.com/article/stock-markets-anthropic-ai-chips-boom-c4c3f4878b12989347f8a930ed813dad" },
-        { "label": "Nvidia · fiscal Q3 transcript", "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf" }
+        {
+          "label": "Associated Press · COP31 closes without overarching agreement",
+          "url": "https://apnews.com/article/climate-un-turkey-fossil-fuels-global-warming-f6e36c4caf13ec6fed57c9f077cbd067"
+        },
+        {
+          "label": "Associated Press · analysis of the negotiating breakdown",
+          "url": "https://apnews.com/article/f571df2b9d6dc6fd6b4b991e988c3bdd"
+        }
       ]
     },
     {
-      "id": "rubaiya-qatar-inaugural-quadrennial-opens",
+      "id": "korea-market-stabilisation-ai-selloff",
       "number": "03",
-      "category": "Qatar, culture & destination strategy",
-      "sourceNote": "Qatar Museums and QNA · Saturday",
-      "title": "Rubaiya Qatar opened as a five-month cultural platform, not a single blockbuster exhibition.",
-      "changed": "Qatar Museums opened the country’s first international contemporary-art quadrennial, bringing together 120 artists from 45 countries across exhibitions, public art, performances, residencies and education through 30 April 2027.",
-      "matters": "A recurring, distributed programme can build reasons to revisit Doha, deepen the local creative ecosystem and give Qatar a cultural format distinct from a temporary event or imported museum show.",
-      "watch": "Visitor numbers and repeat attendance, participation by residents, the performance and education programme, international critical response, links to hospitality and whether commissions and residencies leave durable local capability.",
+      "category": "Markets, semiconductors & policy response",
+      "sourceNote": "Reuters and Yonhap · Sunday–Monday",
+      "title": "South Korea prepared a market-stabilisation fund as the AI sell-off moved from valuation shock to policy response.",
+      "changed": "Korean authorities began preparing a securities-market stabilisation fund, relaxed companies’ daily share-buyback limits for three months and intensified monitoring as the Kospi fell more than 4% on Monday after a 5% Friday drop.",
+      "matters": "A government backstop in a chip-heavy market shows that the AI repricing is no longer only an investor debate; officials are now managing leverage, liquidity and feedback loops around the sector.",
+      "watch": "Whether the fund is activated, its size and purchase rules, margin calls and forced selling, foreign flows, Samsung and SK Hynix performance, Thursday’s Bank of Korea decision and whether policy support stabilises liquidity without masking solvency or valuation problems.",
       "lead": false,
-      "group": { "label": "Culture, consumer & travel", "title": "The useful measure is not opening-night scale but whether the programme creates repeat participation over five months.", "note": "The artist count, venues and programme are confirmed; tourism impact and long-term cultural value remain propositions to test.", "break": true },
+      "group": {
+        "label": "Economy & markets",
+        "title": "The first policy responses are aimed at market plumbing, not at proving the AI investment case.",
+        "note": "Authorities have prepared the fund and other measures but had not activated it at publication. A backstop can slow disorderly selling; it cannot determine fair value.",
+        "break": true
+      },
       "background": {
-        "title": "The format is designed as an institution with a rhythm, not merely an exhibition with an end date",
-        "text": "Rubaiya Qatar was developed over four years through research, international partnerships and residencies. Its main programme sits at ALRIWAQ Arts + Architecture and reaches the Museum of Islamic Art, MIA Park, Katara, Mathaf and public spaces. The opening theme uses water, trade routes, ecology and Qatar’s maritime history to connect regional and global work. The programme also includes live performance, literary and educational collaborations, academic activity and seasonal milestones. That breadth gives it potential as both cultural infrastructure and destination programming. The harder test is whether residents return, international visitors plan around it and local artists gain networks, commissions and institutional continuity.",
-        "known": "The quadrennial opened on 21 November with 120 artists from 45 countries and is scheduled to run through 30 April 2027.",
-        "new": "Qatar now has a recurring contemporary-art platform spanning multiple venues, commissions and public programmes.",
-        "unknown": "Attendance, visitor origin, repeat engagement, commercial spillovers and the programme’s long-term funding and cadence are not yet established."
+        "title": "The sell-off is testing how quickly concentrated technology exposure can become a financial-stability concern",
+        "text": "South Korea’s benchmark index had already fallen more than 5% on Friday and traded down more than 4% Monday morning. Finance officials, the Bank of Korea and market regulators prepared a fund last used after the 2008 crisis, while temporarily loosening corporate buyback limits and increasing scrutiny of illegal short selling, leveraged positions and margin calls. Korea is unusually exposed because Samsung Electronics and SK Hynix sit at the centre of the global memory-chip cycle. The measures therefore address liquidity and forced-sale dynamics around a market whose fundamental debate remains unresolved: how much AI infrastructure demand is durable, independently financed and profitable.",
+        "known": "Authorities announced preparatory measures and the Kospi extended its decline on Monday morning.",
+        "new": "The global AI correction has elicited an explicit national market-stability response in one of the semiconductor supply chain’s core markets.",
+        "unknown": "Officials have not committed to activation, and it is unclear whether the decline is a temporary liquidity event or a deeper earnings and valuation reset."
       },
       "evidence": {
-        "left": { "label": "Programme scale", "text": "Multiple venues, 120 artists and five months create more touchpoints than a single exhibition." },
-        "right": { "label": "Value test", "text": "Scale becomes cultural capital only through repeat audiences, local capability and strong work." }
+        "left": {
+          "label": "Liquidity defence",
+          "text": "Fund preparation, wider buyback capacity and short-selling surveillance can reduce disorderly market mechanics."
+        },
+        "right": {
+          "label": "Fundamental limit",
+          "text": "None of those tools resolves demand quality, financing exposure or the earnings path for AI infrastructure."
+        }
       },
       "sources": [
-        { "label": "QNA · public opening and programme", "url": "https://qna.org.qa/en/news/news-details?date=22%2F11%2F2026&id=qm-launches-inaugural-edition-of-rubaiya-qatar-featuring-120-artists-from-45-countries" },
-        { "label": "Qatar Museums · Fall 2026 exhibition calendar", "url": "https://qm.org.qa/en/stories/all-stories/fall-2026-exhibitions/" },
-        { "label": "Qatar Museums · Rubaiya events calendar", "url": "https://qm.org.qa/en/calendar/?organiser=rubaiyat-qatar&page=1" }
+        {
+          "label": "Reuters · South Korea prepares stabilisation funds",
+          "url": "https://www.fidelity.com/news/article/international/202611220613RTRSNEWSCOMBINED_L2N47301B_1"
+        },
+        {
+          "label": "Yonhap · finance minister and Monday market update",
+          "url": "https://en.yna.co.kr/view/AEN20261123004700320"
+        }
+      ]
+    },
+    {
+      "id": "delta-weight-balance-outage",
+      "number": "04",
+      "category": "Aviation, operations & technology resilience",
+      "sourceNote": "Associated Press · Sunday",
+      "title": "Delta restored a weight-and-balance system after more than 1,000 delays exposed a safety-critical digital dependency.",
+      "changed": "The automated system that checks whether aircraft are within safe weight limits failed on Sunday, forcing manual workarounds and an hour-long Atlanta ground stop before service was restored; more than 1,000 Delta flights were delayed.",
+      "matters": "A narrow operational application can constrain an entire hub because its output sits inside every safe dispatch decision, making fallback speed and recovery design as important as headline technology investment.",
+      "watch": "The technical cause, whether Delta publishes a post-incident review, recovery of the Thanksgiving schedule, passenger compensation, the performance of manual procedures and whether regulators or airlines require stronger redundancy.",
+      "lead": false,
+      "group": {
+        "label": "Technology, consumer & aviation",
+        "title": "The failure was resolved, but its location in the operating chain made the impact system-wide.",
+        "note": "Delta said the system was restored on Sunday. The cause had not been publicly established, and there was no indication that aircraft were dispatched outside safe limits.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · Delta automation failure and flight delays",
+          "url": "https://apnews.com/article/delta-atlanta-flight-delays-d4bdb732da930205ec3453d35c28daa2"
+        }
+      ]
+    },
+    {
+      "id": "us-house-democratic-majority",
+      "number": "05",
+      "category": "United States politics & policy capacity",
+      "sourceNote": "Associated Press · Sunday",
+      "title": "US Democrats secured at least 258 House seats, confirming their largest majority since 1992.",
+      "changed": "A North Carolina recount brought Democrats to at least 258 seats with four races still unresolved, alongside a 56-seat Senate majority and a Republican president.",
+      "matters": "The scale of the result gives Congress room to legislate and investigate, but divided government means implementation will still depend on veto bargaining, courts and administrative control.",
+      "watch": "The remaining races, House leadership, the promised 100-day agenda, budget negotiations, oversight priorities and which measures can attract enough support to survive a presidential veto.",
+      "lead": false,
+      "group": {
+        "label": "Politics in brief",
+        "title": "The election result has moved from a wave narrative to a governing arithmetic.",
+        "note": "The 258-seat count is confirmed; four House races remained unresolved at publication, so the final majority can still grow.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · historic Democratic House majority",
+          "url": "https://apnews.com/article/democrats-house-majority-election-2026-congress-721096a4d9ba2cd68683692361798cdb"
+        }
       ]
     }
   ],
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "The aye-aye may read wood with a sliding finger as well as a tapping one.",
-      "text": "A Scientific Reports study describes a compound foraging motion in which an aye-aye drags its elongated third finger across wood after rapid tap-scanning. The frictional glide produces high-frequency acoustic components that match the animal’s sensitive hearing range, suggesting a tightly coupled system of touch, sound production and listening for hidden cavities or prey. The study is observational and the underlying sensing contribution still needs experimental testing, but the behaviour is a striking example of one limb acting as hammer, probe and possible acoustic scanner.",
-      "url": "https://doi.org/10.1038/s41598-026-80083-2"
+      "title": "Astronomers watched one star spiral inside another before the pair erupted.",
+      "text": "Seven years of observations of AT 2025abao in the Andromeda galaxy captured the frictional brightening of a roughly 0.7-solar-mass companion moving through the envelope of a giant star about seven times the Sun’s mass. The final eruption ejected the outermost portion of the envelope at roughly ten times the giant’s escape speed. It is the first direct observational sequence of a common-envelope inspiral, a phase long used in models of close binaries and compact-object mergers; continued monitoring must still determine the exact remnant.",
+      "url": "https://www.nature.com/articles/s41586-026-11221-z"
     },
     {
-      "label": "Aviation & consumer watch",
-      "title": "US holiday travel is testing demand resilience against high fares and fragile infrastructure.",
-      "text": "Thanksgiving travel remains strong despite a recent nationwide ground stop and airline technology outage. AP reports domestic holiday fares roughly 39% to 40% above last year in booking-company estimates, while September airfares were 22% higher year on year. The useful signal is whether travellers absorb the price, switch to driving, redeem loyalty points or cut other spending—and whether operational reliability fails before demand does.",
-      "url": "https://apnews.com/article/americans-air-travel-disruptions-holiday-43fd1d097a7ebcb8c1c583952bb9efef"
+      "label": "Consumer signal",
+      "title": "US Thanksgiving demand is holding even as fares and operational risk rise.",
+      "text": "AAA expects travel volumes to remain high, while airline bookings were running only 1.6% below last year despite September airfares being 22% higher year on year. Delta’s outage is the sharper near-term test: travellers may absorb prices, but concentrated operational failures can still destroy the value of peak demand.",
+      "url": "https://apnews.com/article/e7f3f746bcbaa3edbb6b2b2ff0f519c6"
     }
   ],
   "attention": {
-    "title": "Reuters on the reported Nvidia accounting inquiry",
-    "text": "It is the most consequential source today because it states both the new information and its limits: two confidential sources describe an accounting focus, while the specific practice, start date and likelihood of enforcement remain unknown.",
-    "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460"
+    "title": "The Qatar–Germany joint declaration",
+    "text": "It is the most useful document today because it shows that the €15 billion investment headline sits inside a much wider structure spanning industrial policy, security, energy, technology, trade and a formal strategic dialogue.",
+    "url": "https://www.bundesregierung.de/resource/blob/975228/2462134/63533f06ed77e46b0d795370c918501d/2026-11-20-joint-declaration-katar-en-data.pdf"
   },
   "ignore": {
-    "title": "Calling the AI boom finished—or vindicated—from one violent market week",
-    "text": "Price action can expose crowded positioning and financing risk, but it does not settle adoption, productivity or the economics of specific systems. Track utilisation, cash conversion, credit exposure and customer outcomes instead."
+    "title": "Treating a prepared market backstop as proof that the AI sell-off is over",
+    "text": "South Korea can reduce forced selling and disorderly mechanics. It cannot answer whether current valuations, financed demand and expected returns are sustainable."
   },
   "history": {
-    "id": "history-transatlantic-telegraph-information-system",
-    "number": "04",
+    "id": "history-zollverein-negotiated-common-market",
+    "number": "06",
     "readTime": "5 min",
-    "era": "1857–1871",
-    "title": "The transatlantic telegraph did not merely speed up news—it reorganised markets and diplomacy around the expectation of immediacy",
-    "deck": "The durable 1866 cable compressed an ocean crossing from days or weeks into hours. Its deeper effect was institutional: prices converged, ministries centralised decisions, newspapers changed tempo and organisations had to learn what instant information was for.",
+    "era": "1818–1871",
+    "title": "The Zollverein built an economic Germany before there was a political Germany",
+    "deck": "Dozens of sovereign states did not wake up and choose a common market at once. Prussia simplified its own borders, negotiated a sequence of customs coalitions and created incentives that made staying outside increasingly costly.",
     "sections": [
       {
-        "title": "The celebrated first cable was a failure, not the finished invention",
-        "text": "Cyrus Field’s consortium connected Ireland and Newfoundland in 1858 after repeated attempts, and leaders exchanged ceremonial messages across the Atlantic. The signal soon weakened and the cable failed within weeks. That collapse mattered because the problem was not only laying copper on the seabed. Engineers needed better insulation, testing, electrical theory, manufacturing quality and control of mechanical tension across roughly 1,600 miles of ocean. The public spectacle came before dependable infrastructure."
+        "title": "Political fragmentation appeared on every merchant’s route",
+        "text": "After the Congress of Vienna, the German Confederation contained 39 sovereign states, while the commercial landscape inherited hundreds of administrative borders. Traders crossing the region faced different tariffs, transit charges, measures and currencies. Prussia’s own territory was split between eastern and western lands, so its 1818 tariff reform first removed internal customs barriers and established a common external frontier. The immediate project was administrative and fiscal: make a scattered state governable as one market."
       },
       {
-        "title": "The Great Eastern turned scale into a technical advantage",
-        "text": "A new expedition in 1865 used the enormous Great Eastern, large enough to carry the full cable and stable enough for controlled laying. That attempt still snapped near Newfoundland, but the crew had proved the design and recorded where the cable was lost. In 1866 the ship completed a new line, then recovered and finished the 1865 cable. Redundancy arrived almost with reliability: two working links replaced a single heroic thread."
+        "title": "The union emerged through rival blocs, not a single founding bargain",
+        "text": "Southern states attempted their own arrangements. Bavaria and Württemberg formed a customs union in 1827; Hesse-Darmstadt joined Prussia in 1828; other central states built a looser trading association. The decisive change came when the Prussian-Hessian and southern unions agreed to merge, with Saxony and the Thuringian principalities joining. On 1 January 1834 the Zollverein came into force. Baden, Nassau and Frankfurt followed in 1836, with further accessions over the next two decades."
       },
       {
-        "title": "Information crossed the Atlantic before goods could react to it",
-        "text": "Before the cable, news travelled by steamship; Abraham Lincoln’s assassination took 12 days to reach British newspapers. After July 1866, market prices and political messages could arrive within a day. Merchants in grain, coffee, cotton and gold gained current prices before committing ships or inventories. Research cited by the Richmond Fed finds that price differences for securities traded in London and New York narrowed materially after the cable. The technology reduced an invisible trade barrier: uncertainty about what the other market knew."
+        "title": "Its institutional design made cooperation tangible",
+        "text": "Members abolished internal tariffs and adopted a common external tariff. Customs decisions required unanimity at a congress that met roughly every three years, while net revenue was distributed by population after administrative costs. A small standing office in Berlin performed the calculations. The union also pushed harmonisation of weights, measures and currency acceptance. It was not a federal state, but it made interdependence routine through shared rules, revenue and information."
       },
       {
-        "title": "Faster communication shifted authority upward",
-        "text": "Ambassadors had once made consequential decisions because instructions could not reach them in time. Telegraphy let foreign ministries intervene from the capital, reducing diplomats’ autonomy and increasing pressure for immediate answers. Britain hired resident clerks for after-hours telegrams; the US State Department created a telegraph office in 1866. Messages became shorter because transmission was expensive, codes became more important, and the centre expected to be consulted. Speed changed the organisation, not only the message."
+        "title": "Expansion changed the bargaining power of those still outside",
+        "text": "Prussia negotiated sequentially rather than trying to assemble every state at once. Each accession enlarged the market and altered the costs faced by non-members, particularly southern states seeking routes to northern ports. Research on wheat prices finds that the union materially narrowed price gaps between member cities; work on Saxon towns finds stronger growth near the newly opened Thuringian border. Those gains were uneven, and the common external tariff could raise barriers against neighbours such as Bohemia."
       },
       {
-        "title": "The cable created a new operating tempo—and removed useful delay",
-        "text": "Rapid information helped coordinate shipping, finance and government, but it also compressed reflection. Newspapers and publics could learn of crises nearly as quickly as officials, making silence harder and reaction faster. Diplomacy lost some of the cooling time previously imposed by distance. The enduring lesson is not that faster networks automatically improve decisions. They make coordination possible at a new scale, then force institutions to design filters, authority and restraint for a world in which information arrives before judgment is ready."
+        "title": "Economic integration helped political unification, but did not mechanically cause it",
+        "text": "The Zollverein gave Prussia administrative weight and connected states through commerce long before the empire of 1871. Yet historians caution against reading it as a simple master plan for nationhood. Fiscal incentives, market access and bargaining mattered alongside state power. After the 1866 war, the union gained a customs council and elected parliament; in 1871 its functions passed to the new empire. Economic integration created shared machinery, but military victory and political settlement still determined the state."
       }
     ],
     "timeline": [
-      { "date": "1857", "text": "Field’s Atlantic Telegraph Company begins its first full cable-laying attempt." },
-      { "date": "Aug 1858", "text": "The first transatlantic cable carries messages but fails within weeks." },
-      { "date": "1865", "text": "The Great Eastern lays most of a stronger cable before it snaps and is lost." },
-      { "date": "27 Jul 1866", "text": "The Great Eastern reaches Heart’s Content, Newfoundland, with a durable new connection." },
-      { "date": "Sep 1866", "text": "The expedition retrieves and completes the lost 1865 cable, creating a second working link." },
-      { "date": "1866", "text": "The US State Department establishes a telegraph office as transatlantic diplomacy accelerates." },
-      { "date": "1871", "text": "The New York Cotton Exchange forms within a market increasingly connected by telegraph prices and reports." }
+      {
+        "date": "1818",
+        "text": "Prussia removes most internal customs barriers and establishes a common external tariff."
+      },
+      {
+        "date": "1827",
+        "text": "Bavaria and Württemberg form a southern customs union."
+      },
+      {
+        "date": "1828",
+        "text": "Hesse-Darmstadt joins the Prussian tariff system; central states form a rival association."
+      },
+      {
+        "date": "1 Jan 1834",
+        "text": "The Zollverein takes effect after the principal customs blocs agree to merge."
+      },
+      {
+        "date": "1836",
+        "text": "Baden, Nassau and Frankfurt join, extending the common market southwest."
+      },
+      {
+        "date": "1854",
+        "text": "Hanover and Oldenburg accede as the union expands toward the North Sea."
+      },
+      {
+        "date": "1867",
+        "text": "The reformed Zollverein gains a customs council and elected customs parliament."
+      },
+      {
+        "date": "1871",
+        "text": "Its customs functions pass to the newly founded German Empire."
+      }
     ],
     "sources": [
-      { "label": "Institution of Engineering and Technology · the 1865–66 cables", "url": "https://www.theiet.org/membership/library-and-archives/the-iet-archives/archives-highlights/the-transatlantic-telegraph-cables-1865-1866" },
-      { "label": "Richmond Fed · markets and information frictions", "url": "https://www.richmondfed.org/publications/research/econ_focus/2018/q2/economic_history" },
-      { "label": "US State Department Historian · diplomacy and the telegraph", "url": "https://history.state.gov/milestones/1866-1898/telegraph" },
-      { "label": "Smithsonian · Cyrus Field and the successful cable", "url": "https://americanhistory.si.edu/explore/exhibitions/cyrus-field-and-transatlantic-telegraph-cable" }
+      {
+        "label": "University of Oxford · formation and accession sequence",
+        "url": "https://www.nuff.ox.ac.uk/economics/history/Paper84/ploeckl84.pdf"
+      },
+      {
+        "label": "German Federal Agency for Civic Education · economic integration",
+        "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/revolution-1848-1849/517430/die-wirtschaft-mitte-des-19-jahrhunderts/"
+      },
+      {
+        "label": "Keller and Shiue · trade impact of the Zollverein",
+        "url": "https://spot.colorado.edu/~kellerw/Zollverein.pdf"
+      },
+      {
+        "label": "German Historical Museum · the 1867 reform",
+        "url": "https://www.dhm.de/lemo/kapitel/reaktionszeit/wirtschaft/zollvereinsreform-1867"
+      }
     ]
   },
   "threads": [
-    { "status": "Physical pressure rising", "title": "Hormuz and Qatar’s mediation channel", "text": "Three vessel incidents raise the cost of delay; Qatar still has access, but no shared bargain is visible.", "progress": 39 },
-    { "status": "Disclosure test", "title": "AI infrastructure capital cycle", "text": "The market is separating reported demand from the financing and disclosure structures beneath it.", "progress": 43 },
-    { "status": "Now open", "title": "Rubaiya Qatar", "text": "The platform has scale and duration; repeat participation and local capability are the next evidence.", "progress": 51 },
-    { "status": "Implementation next", "title": "Global aviation economics", "text": "ICAO’s reform agenda now depends on Council choices and national execution.", "progress": 61 }
+    {
+      "status": "Deal sourcing begins",
+      "title": "QIA–Brookfield in Germany",
+      "text": "The strategic frame and capital target are public; individual investments, governance and return hurdles remain to be seen.",
+      "progress": 18
+    },
+    {
+      "status": "Physical pressure rising",
+      "title": "Hormuz and Qatar’s mediation channel",
+      "text": "Shipping risk remains elevated while the diplomatic channel is open without a reported bargain.",
+      "progress": 39
+    },
+    {
+      "status": "Policy response",
+      "title": "AI infrastructure capital cycle",
+      "text": "The correction has reached market-stability policy; demand quality, financing and disclosure remain the fundamental test.",
+      "progress": 47
+    },
+    {
+      "status": "Resilience test",
+      "title": "Global aviation operations",
+      "text": "Recent outages show how concentrated digital dependencies can overwhelm otherwise strong peak demand.",
+      "progress": 64
+    }
   ]
 }

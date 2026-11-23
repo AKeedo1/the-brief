@@ -1,0 +1,183 @@
+{
+  "date": { "display": "Sunday, 22 November 2026", "edition": "086", "updated": "8:00 AM" },
+  "worldSentence": "Iran struck shipping at the Strait of Hormuz while Qatar kept a narrow diplomatic channel open, and an AI-led market correction turned scrutiny from demand forecasts toward financing, disclosure and trust.",
+  "standfirst": "Sunday’s edition begins at the Strait of Hormuz, where three tankers were hit and Iran said its most intense interdiction operations yet were under way. Qatari mediators visited Tehran, but contact still falls short of a bargain. The week’s global equity sell-off became a test of the AI investment case after Reuters reported that US regulators are examining potential accounting issues at Nvidia; no wrongdoing has been established and the focus remains unspecified. In Doha, the inaugural Rubaiya Qatar opened with 120 artists from 45 countries, giving the country a new five-month cultural platform rather than a one-off exhibition. Curiosity Corner follows the aye-aye’s newly described frictional-gliding foraging motion. The Long View explains how the durable transatlantic telegraph cable compressed weeks of information into hours and changed markets, diplomacy and organisational power.",
+  "listenTime": "15 min",
+  "coverage": [
+    { "count": 15, "label": "Qatar & Gulf" },
+    { "count": 19, "label": "World & politics" },
+    { "count": 18, "label": "Economy & markets" },
+    { "count": 16, "label": "AI & technology" },
+    { "count": 17, "label": "Consumer & travel" }
+  ],
+  "connected": {
+    "title": "Today’s common thread is trust in systems whose workings are partly hidden.",
+    "signals": [
+      { "label": "HORMUZ", "value": "3 tankers", "text": "Two vessels were struck by projectiles and Iran said a third hit a naval mine." },
+      { "label": "QATAR CHANNEL", "value": "Still open", "text": "An Iranian official confirmed Qatari mediators visited Tehran to test whether diplomacy has another opening." },
+      { "label": "AI RESET", "value": "Nasdaq −5.3%", "text": "The index erased its gain for the year as chip and data-centre stocks sold off together." },
+      { "label": "RUBAIYA", "value": "120 artists", "text": "Qatar’s first contemporary-art quadrennial spans 45 countries and runs through April." }
+    ],
+    "note": "The vessel attacks, market closes and Rubaiya opening are confirmed. The Nvidia inquiry is reported by Reuters from unnamed sources; the SEC declined comment, Nvidia had not responded, and an investigation would not establish wrongdoing. The diplomatic channel is active, but no negotiating breakthrough is reported."
+  },
+  "stories": [
+    {
+      "id": "iran-tanker-strikes-hormuz-qatar-mediation",
+      "number": "01",
+      "category": "Qatar, energy security & regional diplomacy",
+      "sourceNote": "Associated Press and Qatar reporting · Saturday",
+      "title": "Three tankers were hit around Hormuz as Qatar tested whether the diplomatic channel still has room to work.",
+      "changed": "Two tankers were struck by projectiles while leaving the Gulf and Iran said a third hit a naval mine; Tehran also confirmed that Qatari mediators visited on Friday to explore another diplomatic opening.",
+      "matters": "The attacks move pressure from threatened disruption to repeated physical damage at the world’s most important oil chokepoint, while Qatar remains one of the few actors carrying proposals between Iran and the United States.",
+      "watch": "Vessel identities and damage, insurer and tanker responses, export volumes, further interdictions, a formal negotiating mandate and whether Qatar can turn exploratory contact into expert talks on a ceasefire, Hormuz and the nuclear file.",
+      "lead": true,
+      "group": { "label": "The lead", "title": "The channel is still open, but shipping is absorbing the cost of the stalemate.", "note": "The attacks are reported by maritime authorities and Iranian state media; responsibility and the exact mine incident remain incompletely verified.", "break": false },
+      "background": {
+        "title": "Iran is using shipping risk as leverage while Qatar tests whether there is a negotiable package",
+        "text": "The UK Maritime Trade Operations centre reported two projectile strikes without casualties. Iranian state media said a third tanker hit a naval mine and that Iran had conducted its most intense and varied interdiction operations yet. The campaign is intended to raise the cost of the US blockade by making energy flows riskier. Separately, Deputy Foreign Minister Kazem Gharibabadi said Qatar had sent mediators to Tehran to ask whether diplomacy deserved another opportunity. That contact adds public confirmation to the recent chain of meetings, but the key terms remain unresolved: a ceasefire, reopening the strait, confidence-building steps and treatment of Iran’s enriched-uranium stockpile.",
+        "known": "At least three tankers were hit or damaged around the strait on Saturday, and an Iranian official publicly confirmed the Qatari mediation visit.",
+        "new": "The maritime campaign intensified on the same day that Tehran acknowledged fresh Qatari contact, sharpening the contrast between coercion and diplomacy.",
+        "unknown": "Independent attribution for every incident, the full damage, effects on export volumes and whether either side has authorised substantive negotiations remain unclear."
+      },
+      "evidence": {
+        "left": { "label": "Physical pressure", "text": "Three vessel incidents in one day make the risk operational rather than rhetorical." },
+        "right": { "label": "Diplomatic limit", "text": "A mediator’s visit shows access; it does not show that the parties accept the same bargain." }
+      },
+      "sources": [
+        { "label": "Associated Press · tanker attacks and Qatar contact", "url": "https://apnews.com/article/mideast-iran-gaza-israel-november-21-2026-29159a6f3365ff447c0ccbd1d7260f75" },
+        { "label": "Gulf Times · Qatar–US defence talks in Doha", "url": "https://www.gulf-times.com/article/738728/qatar/qatar-us-discuss-defence-relations/amp" },
+        { "label": "Axios · the mediation channel before Saturday’s visit", "url": "https://www.axios.com/2026/11/20/witkoff-kushner-meet-qatari-mediators-iran" }
+      ]
+    },
+    {
+      "id": "nvidia-accounting-probe-ai-market-correction",
+      "number": "02",
+      "category": "Markets, AI infrastructure & disclosure",
+      "sourceNote": "Reuters and Associated Press · Friday–Saturday",
+      "title": "The AI trade’s correction became a trust test after Reuters reported an accounting focus in the Nvidia inquiry.",
+      "changed": "The S&P 500 fell 3.7% into correction territory and the Nasdaq lost 5.3%, erasing its 2026 gain; Reuters reported that SEC staff are examining potential accounting issues at Nvidia, without identifying the specific issue.",
+      "matters": "Nvidia sits at the centre of AI hardware, customer financing and data-centre commitments, so uncertainty about disclosure quality can reprice a much wider network even while underlying chip demand remains strong.",
+      "watch": "Any public SEC order, Nvidia’s response, the scope of the inquiry, cash collection, customer concentration, guarantees and financing exposure, data-centre utilisation and whether credit stress spreads beyond equity valuations.",
+      "lead": false,
+      "group": { "label": "Economy & markets", "title": "The market is no longer rewarding AI spending without asking how demand, finance and disclosure connect.", "note": "Reuters cites two people briefed on the inquiry. The SEC declined comment, Nvidia had not responded, and investigations are not evidence of wrongdoing.", "break": true },
+      "background": {
+        "title": "Strong reported demand no longer answers the market’s questions about the quality and financing of that demand",
+        "text": "The sell-off spread from Nvidia through chipmakers, optical suppliers and power companies tied to the data-centre build-out. Nvidia closed 14% lower, while the Philadelphia semiconductor index fell 10.7%. Reuters said the reported inquiry concerns potential accounting issues but could not determine when it began or what practice is being examined. The article points to two areas already under scrutiny rather than proven misconduct: Nvidia’s change in geographic revenue reporting and complex arrangements that help customers finance chips and data centres. Those structures can be commercially rational, but investors need enough disclosure to separate independent end demand from demand supported by a supplier’s own capital or guarantees.",
+        "known": "Major US and Asian equity indices fell sharply, Nvidia lost 14% on Friday and Reuters reported an SEC accounting focus from two confidential sources.",
+        "new": "A broad valuation correction now includes a specific disclosure and governance uncertainty at the company most central to the AI capital cycle.",
+        "unknown": "The SEC has not confirmed the focus, no violation has been established and the relationship between any inquiry and Nvidia’s reported results is unknown."
+      },
+      "evidence": {
+        "left": { "label": "Broad repricing", "text": "The Nasdaq fell 5.3%; chip, optical and data-centre power names declined together." },
+        "right": { "label": "Unresolved scope", "text": "Reuters could not determine the accounting issue, timing or whether enforcement will follow." }
+      },
+      "sources": [
+        { "label": "Reuters · reported SEC accounting focus", "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460" },
+        { "label": "Associated Press · global AI-led sell-off", "url": "https://apnews.com/article/stock-markets-anthropic-ai-chips-boom-c4c3f4878b12989347f8a930ed813dad" },
+        { "label": "Nvidia · fiscal Q3 transcript", "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf" }
+      ]
+    },
+    {
+      "id": "rubaiya-qatar-inaugural-quadrennial-opens",
+      "number": "03",
+      "category": "Qatar, culture & destination strategy",
+      "sourceNote": "Qatar Museums and QNA · Saturday",
+      "title": "Rubaiya Qatar opened as a five-month cultural platform, not a single blockbuster exhibition.",
+      "changed": "Qatar Museums opened the country’s first international contemporary-art quadrennial, bringing together 120 artists from 45 countries across exhibitions, public art, performances, residencies and education through 30 April 2027.",
+      "matters": "A recurring, distributed programme can build reasons to revisit Doha, deepen the local creative ecosystem and give Qatar a cultural format distinct from a temporary event or imported museum show.",
+      "watch": "Visitor numbers and repeat attendance, participation by residents, the performance and education programme, international critical response, links to hospitality and whether commissions and residencies leave durable local capability.",
+      "lead": false,
+      "group": { "label": "Culture, consumer & travel", "title": "The useful measure is not opening-night scale but whether the programme creates repeat participation over five months.", "note": "The artist count, venues and programme are confirmed; tourism impact and long-term cultural value remain propositions to test.", "break": true },
+      "background": {
+        "title": "The format is designed as an institution with a rhythm, not merely an exhibition with an end date",
+        "text": "Rubaiya Qatar was developed over four years through research, international partnerships and residencies. Its main programme sits at ALRIWAQ Arts + Architecture and reaches the Museum of Islamic Art, MIA Park, Katara, Mathaf and public spaces. The opening theme uses water, trade routes, ecology and Qatar’s maritime history to connect regional and global work. The programme also includes live performance, literary and educational collaborations, academic activity and seasonal milestones. That breadth gives it potential as both cultural infrastructure and destination programming. The harder test is whether residents return, international visitors plan around it and local artists gain networks, commissions and institutional continuity.",
+        "known": "The quadrennial opened on 21 November with 120 artists from 45 countries and is scheduled to run through 30 April 2027.",
+        "new": "Qatar now has a recurring contemporary-art platform spanning multiple venues, commissions and public programmes.",
+        "unknown": "Attendance, visitor origin, repeat engagement, commercial spillovers and the programme’s long-term funding and cadence are not yet established."
+      },
+      "evidence": {
+        "left": { "label": "Programme scale", "text": "Multiple venues, 120 artists and five months create more touchpoints than a single exhibition." },
+        "right": { "label": "Value test", "text": "Scale becomes cultural capital only through repeat audiences, local capability and strong work." }
+      },
+      "sources": [
+        { "label": "QNA · public opening and programme", "url": "https://qna.org.qa/en/news/news-details?date=22%2F11%2F2026&id=qm-launches-inaugural-edition-of-rubaiya-qatar-featuring-120-artists-from-45-countries" },
+        { "label": "Qatar Museums · Fall 2026 exhibition calendar", "url": "https://qm.org.qa/en/stories/all-stories/fall-2026-exhibitions/" },
+        { "label": "Qatar Museums · Rubaiya events calendar", "url": "https://qm.org.qa/en/calendar/?organiser=rubaiyat-qatar&page=1" }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The aye-aye may read wood with a sliding finger as well as a tapping one.",
+      "text": "A Scientific Reports study describes a compound foraging motion in which an aye-aye drags its elongated third finger across wood after rapid tap-scanning. The frictional glide produces high-frequency acoustic components that match the animal’s sensitive hearing range, suggesting a tightly coupled system of touch, sound production and listening for hidden cavities or prey. The study is observational and the underlying sensing contribution still needs experimental testing, but the behaviour is a striking example of one limb acting as hammer, probe and possible acoustic scanner.",
+      "url": "https://doi.org/10.1038/s41598-026-80083-2"
+    },
+    {
+      "label": "Aviation & consumer watch",
+      "title": "US holiday travel is testing demand resilience against high fares and fragile infrastructure.",
+      "text": "Thanksgiving travel remains strong despite a recent nationwide ground stop and airline technology outage. AP reports domestic holiday fares roughly 39% to 40% above last year in booking-company estimates, while September airfares were 22% higher year on year. The useful signal is whether travellers absorb the price, switch to driving, redeem loyalty points or cut other spending—and whether operational reliability fails before demand does.",
+      "url": "https://apnews.com/article/americans-air-travel-disruptions-holiday-43fd1d097a7ebcb8c1c583952bb9efef"
+    }
+  ],
+  "attention": {
+    "title": "Reuters on the reported Nvidia accounting inquiry",
+    "text": "It is the most consequential source today because it states both the new information and its limits: two confidential sources describe an accounting focus, while the specific practice, start date and likelihood of enforcement remain unknown.",
+    "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460"
+  },
+  "ignore": {
+    "title": "Calling the AI boom finished—or vindicated—from one violent market week",
+    "text": "Price action can expose crowded positioning and financing risk, but it does not settle adoption, productivity or the economics of specific systems. Track utilisation, cash conversion, credit exposure and customer outcomes instead."
+  },
+  "history": {
+    "id": "history-transatlantic-telegraph-information-system",
+    "number": "04",
+    "readTime": "5 min",
+    "era": "1857–1871",
+    "title": "The transatlantic telegraph did not merely speed up news—it reorganised markets and diplomacy around the expectation of immediacy",
+    "deck": "The durable 1866 cable compressed an ocean crossing from days or weeks into hours. Its deeper effect was institutional: prices converged, ministries centralised decisions, newspapers changed tempo and organisations had to learn what instant information was for.",
+    "sections": [
+      {
+        "title": "The celebrated first cable was a failure, not the finished invention",
+        "text": "Cyrus Field’s consortium connected Ireland and Newfoundland in 1858 after repeated attempts, and leaders exchanged ceremonial messages across the Atlantic. The signal soon weakened and the cable failed within weeks. That collapse mattered because the problem was not only laying copper on the seabed. Engineers needed better insulation, testing, electrical theory, manufacturing quality and control of mechanical tension across roughly 1,600 miles of ocean. The public spectacle came before dependable infrastructure."
+      },
+      {
+        "title": "The Great Eastern turned scale into a technical advantage",
+        "text": "A new expedition in 1865 used the enormous Great Eastern, large enough to carry the full cable and stable enough for controlled laying. That attempt still snapped near Newfoundland, but the crew had proved the design and recorded where the cable was lost. In 1866 the ship completed a new line, then recovered and finished the 1865 cable. Redundancy arrived almost with reliability: two working links replaced a single heroic thread."
+      },
+      {
+        "title": "Information crossed the Atlantic before goods could react to it",
+        "text": "Before the cable, news travelled by steamship; Abraham Lincoln’s assassination took 12 days to reach British newspapers. After July 1866, market prices and political messages could arrive within a day. Merchants in grain, coffee, cotton and gold gained current prices before committing ships or inventories. Research cited by the Richmond Fed finds that price differences for securities traded in London and New York narrowed materially after the cable. The technology reduced an invisible trade barrier: uncertainty about what the other market knew."
+      },
+      {
+        "title": "Faster communication shifted authority upward",
+        "text": "Ambassadors had once made consequential decisions because instructions could not reach them in time. Telegraphy let foreign ministries intervene from the capital, reducing diplomats’ autonomy and increasing pressure for immediate answers. Britain hired resident clerks for after-hours telegrams; the US State Department created a telegraph office in 1866. Messages became shorter because transmission was expensive, codes became more important, and the centre expected to be consulted. Speed changed the organisation, not only the message."
+      },
+      {
+        "title": "The cable created a new operating tempo—and removed useful delay",
+        "text": "Rapid information helped coordinate shipping, finance and government, but it also compressed reflection. Newspapers and publics could learn of crises nearly as quickly as officials, making silence harder and reaction faster. Diplomacy lost some of the cooling time previously imposed by distance. The enduring lesson is not that faster networks automatically improve decisions. They make coordination possible at a new scale, then force institutions to design filters, authority and restraint for a world in which information arrives before judgment is ready."
+      }
+    ],
+    "timeline": [
+      { "date": "1857", "text": "Field’s Atlantic Telegraph Company begins its first full cable-laying attempt." },
+      { "date": "Aug 1858", "text": "The first transatlantic cable carries messages but fails within weeks." },
+      { "date": "1865", "text": "The Great Eastern lays most of a stronger cable before it snaps and is lost." },
+      { "date": "27 Jul 1866", "text": "The Great Eastern reaches Heart’s Content, Newfoundland, with a durable new connection." },
+      { "date": "Sep 1866", "text": "The expedition retrieves and completes the lost 1865 cable, creating a second working link." },
+      { "date": "1866", "text": "The US State Department establishes a telegraph office as transatlantic diplomacy accelerates." },
+      { "date": "1871", "text": "The New York Cotton Exchange forms within a market increasingly connected by telegraph prices and reports." }
+    ],
+    "sources": [
+      { "label": "Institution of Engineering and Technology · the 1865–66 cables", "url": "https://www.theiet.org/membership/library-and-archives/the-iet-archives/archives-highlights/the-transatlantic-telegraph-cables-1865-1866" },
+      { "label": "Richmond Fed · markets and information frictions", "url": "https://www.richmondfed.org/publications/research/econ_focus/2018/q2/economic_history" },
+      { "label": "US State Department Historian · diplomacy and the telegraph", "url": "https://history.state.gov/milestones/1866-1898/telegraph" },
+      { "label": "Smithsonian · Cyrus Field and the successful cable", "url": "https://americanhistory.si.edu/explore/exhibitions/cyrus-field-and-transatlantic-telegraph-cable" }
+    ]
+  },
+  "threads": [
+    { "status": "Physical pressure rising", "title": "Hormuz and Qatar’s mediation channel", "text": "Three vessel incidents raise the cost of delay; Qatar still has access, but no shared bargain is visible.", "progress": 39 },
+    { "status": "Disclosure test", "title": "AI infrastructure capital cycle", "text": "The market is separating reported demand from the financing and disclosure structures beneath it.", "progress": 43 },
+    { "status": "Now open", "title": "Rubaiya Qatar", "text": "The platform has scale and duration; repeat participation and local capability are the next evidence.", "progress": 51 },
+    { "status": "Implementation next", "title": "Global aviation economics", "text": "ICAO’s reform agenda now depends on Council choices and national execution.", "progress": 61 }
+  ]
+}
