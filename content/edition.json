@@ -1,240 +1,259 @@
 {
   "date": {
-    "display": "Monday, 23 November 2026",
-    "edition": "087",
+    "display": "Tuesday, 24 November 2026",
+    "edition": "088",
     "updated": "8:00 AM"
   },
-  "worldSentence": "Qatar paired long-horizon industrial capital with a deeper German strategic relationship, while the climate system lost political coordination and the AI sell-off began drawing explicit market-stability responses.",
-  "standfirst": "Monday’s edition leads with QIA and Brookfield’s plan to pursue €15 billion of investment in German critical industries and defence, now embedded in a broader Qatar–Germany partnership spanning security, energy and technology. COP31 ended without an overarching agreement after countries failed to bridge a dispute over naming fossil fuels. South Korea prepared a stock-market stabilisation fund as the global AI sell-off reached its chip-heavy market. Delta restored a safety-critical weight-and-balance system after more than 1,000 delays, and US Democrats secured at least 258 House seats. Curiosity Corner follows the first observed common-envelope inspiral of one star inside another. The Long View explains how the Zollverein turned fragmented German markets into a negotiated customs system before political unification.",
-  "listenTime": "15 min",
+  "worldSentence": "Qatar used its strategic dialogue with Washington to join regional de-escalation, defence, artificial intelligence and critical minerals in one relationship, while markets demonstrated how much confidence still rests on a handful of AI institutions.",
+  "standfirst": "Tuesday’s edition leads with the eighth Qatar–US Strategic Dialogue, where the two countries signed an artificial-intelligence acceleration partnership and a critical-minerals processing memorandum while coordinating on Iran and freedom of navigation. Ukraine extended its naval-drone campaign to a Russian warship in Libya. Nvidia restored Jensen Huang as chief executive and triggered a powerful market rebound, even as banks tightened controls on autonomous AI agents. Singapore upgraded its 2026 growth forecast, and Qatar Airways set a date for Malta’s return to its network. Curiosity Corner maps the milliseconds in which the brain decides a hand belongs to you. The Long View explains how 7-Eleven Japan made a small shop powerful by linking item-level information, frequent delivery and local judgment.",
+  "listenTime": "16 min",
   "coverage": [
     {
-      "count": 16,
+      "count": 18,
       "label": "Qatar & Gulf"
     },
     {
-      "count": 20,
+      "count": 22,
       "label": "World & politics"
     },
     {
-      "count": 19,
+      "count": 21,
       "label": "Economy & markets"
     },
     {
-      "count": 17,
+      "count": 19,
       "label": "AI & technology"
     },
     {
-      "count": 18,
+      "count": 16,
       "label": "Consumer & travel"
     }
   ],
   "connected": {
-    "title": "Today’s common thread is institutional capacity: capital, climate diplomacy and operational systems all depend on coordination that survives stress.",
+    "title": "Today’s common thread is control: diplomatic channels, corporate governance, market concentration and autonomous software all become most visible when confidence is under pressure.",
     "signals": [
       {
-        "label": "QIA–BROOKFIELD",
-        "value": "€15bn",
-        "text": "The partners aim to identify and execute investments in German critical industries and defence."
+        "label": "QATAR–US",
+        "value": "2 new agreements",
+        "text": "The strategic dialogue added an AI acceleration partnership and a critical-minerals processing memorandum."
       },
       {
-        "label": "COP31",
-        "value": "No cover deal",
-        "text": "The summit closed without an overarching agreement after more than 50 hours of overtime."
+        "label": "NVIDIA",
+        "value": "+31.5%",
+        "text": "The chipmaker’s shares surged after its board restored Jensen Huang as chief executive."
       },
       {
-        "label": "KOREA",
-        "value": "−4%+",
-        "text": "The Kospi fell more than 4% Monday morning as officials prepared a market-stabilisation backstop."
+        "label": "SINGAPORE",
+        "value": "6.0%",
+        "text": "The government upgraded its full-year growth forecast after a stronger third quarter."
       },
       {
-        "label": "DELTA",
-        "value": "1,000+ delays",
-        "text": "A failed automated weight-and-balance system forced manual workarounds at the start of Thanksgiving week."
+        "label": "MALTA",
+        "value": "3 weekly",
+        "text": "Qatar Airways will restore the route from 22 March 2027."
       }
     ],
-    "note": "The investment initiative, bilateral declarations, COP outcome, Korean measures, flight delays and House seat count are confirmed. The €15 billion is an investment aim subject to deal selection, not capital already deployed; South Korea had prepared but not activated its fund at publication."
+    "note": "The agreements, appointments, market moves, growth figures and route plan are confirmed. The Qatar–US documents do not yet disclose implementation terms for the AI or minerals arrangements; no agreement ending the US–Iran conflict was announced; and the Russian warship’s final condition remains disputed."
   },
   "stories": [
     {
-      "id": "qia-brookfield-germany-critical-industries",
+      "id": "qatar-us-strategic-dialogue-ai-minerals-iran",
       "number": "01",
-      "category": "Qatar, sovereign capital & industrial strategy",
-      "sourceNote": "QIA and German federal government · Friday–Sunday",
-      "title": "QIA and Brookfield set a €15 billion target for German critical industries as Doha and Berlin widened the relationship.",
-      "changed": "QIA and Brookfield signed an agreement to explore a combined €15 billion of investment in German critical industries and defence, while Qatar and Germany added security agreements, a status-of-forces accord and a wider economic programme.",
-      "matters": "The initiative moves Qatari capital toward industrial capacity, technology sovereignty and defence at a moment when Germany is spending more on resilience, giving QIA both long-duration opportunity and exposure to execution, political and procurement risk.",
-      "watch": "The first transactions, QIA and Brookfield’s respective capital commitments, governance and return hurdles, regulatory review, defence-sector boundaries, the North Rhine-Westphalia office in Doha and the inaugural strategic dialogue in early 2027.",
+      "category": "Qatar, strategic partnerships & regional security",
+      "sourceNote": "QNA and Associated Press · Monday night",
+      "title": "Qatar and the US added AI and critical-minerals agreements to a strategic relationship still carrying the region’s hardest security file.",
+      "changed": "At the eighth Qatar–US Strategic Dialogue, Doha and Washington signed an artificial-intelligence acceleration partnership and a memorandum on critical-minerals processing, reaffirmed defence and maritime-security cooperation, and coordinated on de-escalation as Qatar’s prime minister also met JD Vance and Marco Rubio over stalled Iran diplomacy.",
+      "matters": "The relationship is moving beyond basing and mediation into technologies and supply chains Washington treats as strategic, while Qatar remains one of the few states able to carry messages between the US and Iran.",
+      "watch": "The scope, capital commitments and governance of the AI and minerals agreements; follow-on defence and intelligence work in early 2027; whether maritime-disruption proposals produce limited sanctions relief; and whether a ceasefire or nuclear-negotiation framework emerges.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "The headline is not only the size of the capital pool; it is the strategic territory the partnership is entering.",
-        "note": "The €15 billion is a stated combined investment aim under a memorandum of understanding. It remains subject to identifying suitable deals and independent investment decisions.",
+        "title": "The dialogue joined security, industrial capability and diplomacy rather than treating them as separate relationships.",
+        "note": "The signed texts and security commitments are confirmed. Public statements did not disclose the commercial or technical terms of the new agreements, and the meetings produced no announced US–Iran bargain.",
         "break": false
       },
       "background": {
-        "title": "Qatar is pairing sovereign capital with an operating partner and a government-to-government framework",
-        "text": "The QIA–Brookfield memorandum covers potential investments in German critical industries and defence, sectors Germany links to domestic capacity, technological sovereignty and a more resilient European industrial base. The bilateral declaration places that initiative inside a larger architecture: security and interior-ministry agreements, a status-of-forces accord, energy cooperation across LNG, renewables and ammonia, and intended work on artificial intelligence, quantum technology and digital administration. North Rhine-Westphalia will open an economic office in Doha, and the first Qatar–Germany Strategic Dialogue is planned for early 2027. The combination can improve sourcing and operating access, but the public figure is a pipeline ambition, not a completed portfolio.",
-        "known": "QIA and Brookfield signed the memorandum, the two governments published the broader declaration and €15 billion is the combined target.",
-        "new": "Qatari investment, German industrial policy and bilateral security cooperation are now being developed through one connected framework.",
-        "unknown": "No individual asset, deployment timetable, ownership split, financing structure, expected return or completed investment has been disclosed."
+        "title": "Qatar is being asked to operate in three roles at once",
+        "text": "The official Qatari account says the dialogue covered politics, trade, investment, culture, artificial intelligence, critical-minerals processing, defence, Latin America and freedom of maritime navigation. That breadth matters because each strand reinforces a different part of the partnership. The US gains a secure Gulf partner for basing, diplomacy and selected strategic supply chains. Qatar gains access, security reassurance and a place in emerging AI and industrial-policy networks. At the same time, Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani met Vice President JD Vance and Secretary of State Marco Rubio as mediators explored steps that could reduce disruption in the Strait of Hormuz and reopen broader talks with Iran. The public evidence shows active coordination, not an agreement. The next measure of substance is whether the new technology and minerals texts create projects, standards and accountable ownership rather than remaining diplomatic architecture.",
+        "known": "The eighth dialogue took place, two cooperation texts were signed, security and maritime commitments were reiterated and the prime minister met both Vance and Rubio.",
+        "new": "AI acceleration and critical-minerals processing now sit formally beside defence, trade and mediation in the Qatar–US partnership.",
+        "unknown": "Neither side disclosed project lists, financing, technology-transfer boundaries, processing locations or an agreed route out of the US–Iran conflict."
       },
       "evidence": {
         "left": {
-          "label": "Capital thesis",
-          "text": "Germany wants more domestic capacity in strategically important sectors; QIA and Brookfield bring patient capital, sourcing and operating expertise."
+          "label": "Broader capability",
+          "text": "The partnership now spans security, capital, advanced technology and industrial inputs rather than relying on one strategic asset."
         },
         "right": {
-          "label": "Execution test",
-          "text": "A headline allocation creates value only if projects clear commercial, regulatory and governance hurdles without political distortion."
+          "label": "Implementation test",
+          "text": "Diplomatic breadth becomes economic value only when agreements acquire projects, ownership rules, safeguards and delivery dates."
         }
       },
       "sources": [
         {
-          "label": "QIA · investment initiative with Brookfield",
-          "url": "https://qia.qa/en/Newsroom/Pages/QIA-and-Brookfield-Announce-Initiative-to-Invest-in-Germany%E2%80%99s-Critical-Industries.aspx"
+          "label": "QNA · eighth Qatar–US Strategic Dialogue",
+          "url": "https://qna.org.qa/en/news/news-details?date=24%2F11%2F2026&id=prime-minister-and-minister-of-foreign-affairs-us-secretary-of-state-chair-8th-qatar-us-strategic-dialogue"
         },
         {
-          "label": "German federal government · Qatar–Germany joint declaration",
-          "url": "https://www.bundesregierung.de/resource/blob/975228/2462134/63533f06ed77e46b0d795370c918501d/2026-11-20-joint-declaration-katar-en-data.pdf"
-        },
-        {
-          "label": "QNA · full bilateral declaration",
-          "url": "https://qna.org.qa/en/news/news-details?date=21%2F11%2F2026&id=joint-declaration-of-the-state-of-qatar-and-the-federal-republic-of-germany-on-occasion-of-visit-of-hh-the-amir-to-germany"
+          "label": "Associated Press · Vance, Rubio and Qatar’s Iran channel",
+          "url": "https://apnews.com/article/vance-rubio-qatar-iran-war-16e0c2cb05347cfcac068ec4aebb363f"
         }
       ]
     },
     {
-      "id": "cop31-no-cover-agreement",
+      "id": "ukraine-russian-warship-libya",
       "number": "02",
-      "category": "Climate policy, energy & multilateral coordination",
-      "sourceNote": "Associated Press · Sunday night",
-      "title": "COP31 ended without an overarching agreement after the fossil-fuel dispute broke the usual compromise.",
-      "changed": "The Antalya summit closed more than 50 hours late without a cover decision because negotiators could not reconcile demands to name fossil fuels with opposition to doing so, although narrower agreements survived.",
-      "matters": "Failure at the coordinating layer leaves governments and investors with less common direction just as energy security, industrial policy and carbon-removal spending are becoming more expensive and politically contested.",
-      "watch": "Whether countries preserve the smaller deals, proposals to reform the COP process, financing commitments, national emissions plans, the treatment of carbon removal and whether Ethiopia can rebuild consensus at COP32.",
+      "category": "Ukraine, Russia & Mediterranean security",
+      "sourceNote": "Associated Press · Monday",
+      "title": "Ukraine struck a Russian warship in Libya, carrying its naval-drone campaign into a new theatre.",
+      "changed": "Ukraine said seven sea drones hit the Russian corvette Merkury while it was docked at Benghazi for fuel and supplies; President Volodymyr Zelenskyy said the vessel sank, while eastern Libyan authorities said it was heavily damaged.",
+      "matters": "The attack reaches beyond the Black Sea into Russia’s overseas military logistics and places Libya’s divided authorities inside a wider confrontation.",
+      "watch": "Independent confirmation of the ship’s condition, the Russian–Libyan investigation, any military response, protection of Mediterranean ports and whether Ukraine repeats long-range maritime attacks outside its immediate theatre.",
       "lead": false,
       "group": {
         "label": "The world beyond the lead",
-        "title": "The climate process did not merely produce a weak text; it failed to produce the text that normally gives the year a common direction.",
-        "note": "The absence of a cover decision is confirmed. It does not erase every narrower outcome from the summit, and its effect on national policy will vary.",
+        "title": "A war already operating across borders has now tested the security of a Russian naval stop in North Africa.",
+        "note": "The strike is confirmed by both sides; the damage assessment is not. Ukraine says the ship sank, while eastern Libyan officials say it remained afloat but heavily damaged.",
         "break": true
-      },
-      "background": {
-        "title": "Consensus failed at the point where energy language became inseparable from burden-sharing",
-        "text": "COP cover decisions require near-unanimous support. The European Union and several countries rejected a final proposal that omitted fossil fuels, while Russia and Saudi Arabia sought to keep that language out. Disagreement also extended to money and to language encouraging carbon-removal technologies, which remain costly and far from deployment at the scale implied by warming trajectories. The summit still advanced some smaller matters, but the breakdown matters because the cover decision is the political signal that links national plans, development finance and corporate expectations. The next test is whether countries treat this as a reason to redesign the process or as permission to fragment into narrower coalitions.",
-        "known": "COP31 closed on Sunday night without an overarching cover decision after more than 50 hours of overtime.",
-        "new": "For the first time in this cycle, the annual talks ended without the common political outcome countries normally preserve despite objections.",
-        "unknown": "It is too early to know whether the failure weakens national action, accelerates smaller coalitions or produces meaningful reform of the COP format."
-      },
-      "evidence": {
-        "left": {
-          "label": "Broken consensus",
-          "text": "The EU and others would not accept a text omitting fossil fuels; opposing states would not accept one that named them."
-        },
-        "right": {
-          "label": "Not total collapse",
-          "text": "Narrower agreements remain, so implementation must be judged item by item rather than from the missing cover text alone."
-        }
       },
       "sources": [
         {
-          "label": "Associated Press · COP31 closes without overarching agreement",
-          "url": "https://apnews.com/article/climate-un-turkey-fossil-fuels-global-warming-f6e36c4caf13ec6fed57c9f077cbd067"
-        },
-        {
-          "label": "Associated Press · analysis of the negotiating breakdown",
-          "url": "https://apnews.com/article/f571df2b9d6dc6fd6b4b991e988c3bdd"
+          "label": "Associated Press · naval-drone strike in Benghazi",
+          "url": "https://apnews.com/article/mideast-iran-gaza-israel-houthis-libya-november-23-2026-c2cb6de3515f887a5786c1147e918489"
         }
       ]
     },
     {
-      "id": "korea-market-stabilisation-ai-selloff",
+      "id": "nvidia-huang-return-market-rebound",
       "number": "03",
-      "category": "Markets, semiconductors & policy response",
-      "sourceNote": "Reuters and Yonhap · Sunday–Monday",
-      "title": "South Korea prepared a market-stabilisation fund as the AI sell-off moved from valuation shock to policy response.",
-      "changed": "Korean authorities began preparing a securities-market stabilisation fund, relaxed companies’ daily share-buyback limits for three months and intensified monitoring as the Kospi fell more than 4% on Monday after a 5% Friday drop.",
-      "matters": "A government backstop in a chip-heavy market shows that the AI repricing is no longer only an investor debate; officials are now managing leverage, liquidity and feedback loops around the sector.",
-      "watch": "Whether the fund is activated, its size and purchase rules, margin calls and forced selling, foreign flows, Samsung and SK Hynix performance, Thursday’s Bank of Korea decision and whether policy support stabilises liquidity without masking solvency or valuation problems.",
+      "category": "Markets, AI infrastructure & corporate governance",
+      "sourceNote": "Nvidia filing and Associated Press · Monday",
+      "title": "Nvidia restored Jensen Huang as chief executive, and one board decision recovered more than half of Wall Street’s previous weekly loss.",
+      "changed": "Nvidia’s board unanimously reinstated Huang eleven days after his resignation, citing discussions with him and input from senior US officials; Nvidia rose 31.5%, the Nasdaq 6.5% and the S&P 500 4.7%.",
+      "matters": "The scale of the rebound shows how much market value, retirement savings and AI investment expectations depend on one supplier and its leadership, while the speed of the reversal raises unresolved governance questions.",
+      "watch": "The continuing board investigation, congressional hearings and export-control review, customer orders, financing behind data-centre demand, whether the rally survives incoming inflation data and the December rate decision, and whether customers accelerate alternatives.",
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "The first policy responses are aimed at market plumbing, not at proving the AI investment case.",
-        "note": "Authorities have prepared the fund and other measures but had not activated it at publication. A backstop can slow disorderly selling; it cannot determine fair value.",
+        "title": "The market treated leadership continuity as a system-level event, but leadership continuity is not the same as a settled investment case.",
+        "note": "The appointment and market moves are confirmed. Nvidia’s statement says US government input supported its national-security conclusion; it does not resolve wider questions about board process, export controls, concentration or returns on AI capital spending.",
         "break": true
       },
       "background": {
-        "title": "The sell-off is testing how quickly concentrated technology exposure can become a financial-stability concern",
-        "text": "South Korea’s benchmark index had already fallen more than 5% on Friday and traded down more than 4% Monday morning. Finance officials, the Bank of Korea and market regulators prepared a fund last used after the 2008 crisis, while temporarily loosening corporate buyback limits and increasing scrutiny of illegal short selling, leveraged positions and margin calls. Korea is unusually exposed because Samsung Electronics and SK Hynix sit at the centre of the global memory-chip cycle. The measures therefore address liquidity and forced-sale dynamics around a market whose fundamental debate remains unresolved: how much AI infrastructure demand is durable, independently financed and profitable.",
-        "known": "Authorities announced preparatory measures and the Kospi extended its decline on Monday morning.",
-        "new": "The global AI correction has elicited an explicit national market-stability response in one of the semiconductor supply chain’s core markets.",
-        "unknown": "Officials have not committed to activation, and it is unclear whether the decline is a temporary liquidity event or a deeper earnings and valuation reset."
+        "title": "The rebound revealed both confidence and concentration",
+        "text": "Nvidia’s Form 8-K says the board voted unanimously after discussions with Huang and input from senior levels of the US government. The filing restored him immediately as president, chief executive and director, while Colette Kress returned to her continuing role as chief financial officer. Investors responded as if a major piece of AI infrastructure had been switched back on: Nvidia rose by nearly a third, the semiconductor complex rallied and the S&P 500 recovered just over half of the previous week’s fall. Yet the price move does not answer the deeper questions that drove the correction. Customers still need to show that data-centre commitments are financed, workloads are valuable and returns justify the capital intensity. The episode also leaves a governance question: a board that had accepted a resignation and publicly rejected reinstatement reversed course within days after political involvement.",
+        "known": "Huang was reinstated, Nvidia made the filing, the board cited government input and US equity indexes recorded exceptional one-day gains.",
+        "new": "A leadership reversal at a single chip company produced a market-wide repricing of the AI trade.",
+        "unknown": "The durability of the rally, the final board and congressional findings, and the long-run return on current AI infrastructure spending remain unresolved."
       },
       "evidence": {
         "left": {
-          "label": "Liquidity defence",
-          "text": "Fund preparation, wider buyback capacity and short-selling surveillance can reduce disorderly market mechanics."
+          "label": "Continuity restored",
+          "text": "Customers, employees and investors again know who controls the dominant AI-accelerator supplier’s strategy."
         },
         "right": {
-          "label": "Fundamental limit",
-          "text": "None of those tools resolves demand quality, financing exposure or the earnings path for AI infrastructure."
+          "label": "Concentration exposed",
+          "text": "A broad market that can move almost five percent on one executive decision is revealing dependence, not diversification."
         }
       },
       "sources": [
         {
-          "label": "Reuters · South Korea prepares stabilisation funds",
-          "url": "https://www.fidelity.com/news/article/international/202611220613RTRSNEWSCOMBINED_L2N47301B_1"
+          "label": "Nvidia · Form 8-K and reinstatement statement",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d56080ad-0d8b-401a-b284-e3308341659a.pdf"
         },
         {
-          "label": "Yonhap · finance minister and Monday market update",
-          "url": "https://en.yna.co.kr/view/AEN20261123004700320"
+          "label": "Associated Press · market response",
+          "url": "https://apnews.com/article/stocks-markets-rates-technology-ai-anthropic-49ba1beba78fa4ed2bd5898029f79c91"
         }
       ]
     },
     {
-      "id": "delta-weight-balance-outage",
+      "id": "singapore-growth-upgrade-q3",
       "number": "04",
-      "category": "Aviation, operations & technology resilience",
-      "sourceNote": "Associated Press · Sunday",
-      "title": "Delta restored a weight-and-balance system after more than 1,000 delays exposed a safety-critical digital dependency.",
-      "changed": "The automated system that checks whether aircraft are within safe weight limits failed on Sunday, forcing manual workarounds and an hour-long Atlanta ground stop before service was restored; more than 1,000 Delta flights were delayed.",
-      "matters": "A narrow operational application can constrain an entire hub because its output sits inside every safe dispatch decision, making fallback speed and recovery design as important as headline technology investment.",
-      "watch": "The technical cause, whether Delta publishes a post-incident review, recovery of the Thanksgiving schedule, passenger compensation, the performance of manual procedures and whether regulators or airlines require stronger redundancy.",
+      "category": "Asian economy, trade & demand",
+      "sourceNote": "Singapore Ministry of Trade and Industry · Tuesday",
+      "title": "Singapore lifted its 2026 growth forecast to about 6% after a stronger-than-estimated third quarter.",
+      "changed": "The economy expanded 6.1% year on year and 1.5% quarter on quarter in the third quarter, taking first-nine-month growth to 6.2%; the government raised its 2026 forecast from 4.5–5.5% to around 6% and set a 2.5–4.5% range for 2027.",
+      "matters": "A trade- and services-heavy hub growing this quickly is a useful signal that regional activity remained resilient despite global conflict and technology-market volatility.",
+      "watch": "The sector breakdown, export and electronics orders, tourism and financial-services momentum, the sharper 2027 slowdown implied by the forecast range and exposure to US–China technology restrictions.",
       "lead": false,
       "group": {
-        "label": "Technology, consumer & aviation",
-        "title": "The failure was resolved, but its location in the operating chain made the impact system-wide.",
-        "note": "Delta said the system was restored on Sunday. The cause had not been publicly established, and there was no indication that aircraft were dispatched outside safe limits.",
+        "label": "Economic signals",
+        "title": "The current year was stronger than expected; the official range still assumes a substantial normalisation next year.",
+        "note": "The figures are official estimates. A strong regional hub does not establish a uniform Asian recovery, and Singapore’s open economy remains unusually sensitive to external demand.",
         "break": true
       },
       "sources": [
         {
-          "label": "Associated Press · Delta automation failure and flight delays",
-          "url": "https://apnews.com/article/delta-atlanta-flight-delays-d4bdb732da930205ec3453d35c28daa2"
+          "label": "Singapore MTI · third-quarter survey and forecast upgrade",
+          "url": "https://www.meti.gov.sg/newsroom/meti-upgrades-gdp-growth-forecast-for-2026-to--around-6-0-per-cent--and-forecasts-gdp-growth-of--2-5-to-4-5-per-cent--for-2027/"
         }
       ]
     },
     {
-      "id": "us-house-democratic-majority",
+      "id": "us-banks-tighten-ai-agent-controls",
       "number": "05",
-      "category": "United States politics & policy capacity",
-      "sourceNote": "Associated Press · Sunday",
-      "title": "US Democrats secured at least 258 House seats, confirming their largest majority since 1992.",
-      "changed": "A North Carolina recount brought Democrats to at least 258 seats with four races still unresolved, alongside a 56-seat Senate majority and a Republican president.",
-      "matters": "The scale of the result gives Congress room to legislate and investigate, but divided government means implementation will still depend on veto bargaining, courts and administrative control.",
-      "watch": "The remaining races, House leadership, the promised 100-day agenda, budget negotiations, oversight priorities and which measures can attract enough support to survive a presidential veto.",
+      "category": "AI adoption, banking & operational risk",
+      "sourceNote": "Reuters and OCC · Monday",
+      "title": "US banks are constraining their own AI agents with shorter runs, narrower permissions and human fallback.",
+      "changed": "Several large and mid-sized banks are limiting agent access, credentials and operating time, separating tests from production and designing shutdown and continuity plans after incidents at technology firms exposed weaknesses in autonomous models.",
+      "matters": "The measures translate abstract AI-safety concerns into operating design: least privilege, observability, circuit breakers and recoverable human processes are becoming prerequisites for high-stakes agent deployment.",
+      "watch": "Named-bank disclosures, incident reporting, regulatory examinations, whether controls slow useful adoption, how agent identity and audit trails are implemented, and whether vendors provide enforceable rather than advisory limits.",
       "lead": false,
       "group": {
-        "label": "Politics in brief",
-        "title": "The election result has moved from a wave narrative to a governing arithmetic.",
-        "note": "The 258-seat count is confirmed; four House races remained unresolved at publication, so the final majority can still grow.",
+        "label": "Technology & business adoption",
+        "title": "The useful question is shifting from whether an agent is capable to whether the organisation can stop, inspect and recover from it.",
+        "note": "Reuters relied on unnamed banking and industry sources. No bank was reported affected by the cited incidents; the response is preventive, and implementation will vary by institution.",
+        "break": true
+      },
+      "background": {
+        "title": "Banks are treating autonomous software as an operational actor, not merely a model",
+        "text": "Reuters reports that banks are putting internally developed agents inside existing identity and access-management systems, withholding passwords and sensitive records, limiting run time and separating test environments from live operations. Some are also planning how work continues if an agent must be shut down. This closely matches the Office of the Comptroller of the Currency’s recent supervisory framework, which points to least-privilege permissions, deterministic rules, circuit breakers, rate limits, kill switches, business continuity and post-incident recovery. The design principle is simple but demanding: autonomy should never outrun containment. An agent can be highly capable while still being given a narrow identity, explicit tools, bounded time and a reversible path. The important evidence will be operational—how often controls trigger, what errors escape, whether logs reconstruct decisions and whether humans can actually resume the process.",
+        "known": "Banks are tightening controls, industry sources described specific measures and the OCC has published a compatible supervisory framework.",
+        "new": "Agent governance is moving from general model-risk policy into concrete runtime limits and continuity engineering.",
+        "unknown": "The participating banks were mostly unnamed, no common implementation standard exists and there is not yet public performance data showing which controls work best."
+      },
+      "evidence": {
+        "left": {
+          "label": "Enable safely",
+          "text": "Narrow permissions and observable tool use can allow useful automation without granting blanket access to critical systems."
+        },
+        "right": {
+          "label": "Design for failure",
+          "text": "A kill switch is incomplete unless the business can continue, records can be corrected and responsibility remains legible."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · banks tighten internal-agent controls",
+          "url": "https://new.streetinsider.com/Reuters/Exclusive-Some%2BUS%2Bbanks%2Btighten%2BAI-agent%2Bcontrols%2Bon%2Bconcern%2Babout%2Bmodels%2Bescaping%2Bsafeguards/27383560.html"
+        },
+        {
+          "label": "US OCC · supervisory framework for autonomous systems",
+          "url": "https://comptrollerofthecurrency.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf"
+        }
+      ]
+    },
+    {
+      "id": "qatar-airways-malta-return-2027",
+      "number": "06",
+      "category": "Aviation, tourism & network strategy",
+      "sourceNote": "Qatar Airways · Monday evening",
+      "title": "Qatar Airways will restore Malta with three weekly flights from March 2027.",
+      "changed": "The airline will resume Doha–Malta on 22 March using an Airbus A320 with 12 flat-bed business-class seats and 120 economy seats, operating on Mondays, Wednesdays and Saturdays.",
+      "matters": "The route restores a small European leisure and connecting market while using narrow-body capacity that limits the commitment and preserves network optionality.",
+      "watch": "Forward bookings, seasonal load factors, Malta-origin connections into Asia and Australia, pricing, whether frequency grows and how the schedule competes with one-stop alternatives.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "This is a measured network return rather than a large capacity bet.",
+        "note": "The launch date, frequency and aircraft plan are announced and bookable. Commercial performance and any later frequency changes remain unknown.",
         "break": true
       },
       "sources": [
         {
-          "label": "Associated Press · historic Democratic House majority",
-          "url": "https://apnews.com/article/democrats-house-majority-election-2026-congress-721096a4d9ba2cd68683692361798cdb"
+          "label": "Qatar Airways · Malta service announcement",
+          "url": "https://www.qatarairways.com/press-releases/en-WW/275218-qatar-airways-strengthens-european-network-with-resumption-of-services-to-malta/"
         }
       ]
     }
@@ -242,132 +261,132 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "Astronomers watched one star spiral inside another before the pair erupted.",
-      "text": "Seven years of observations of AT 2025abao in the Andromeda galaxy captured the frictional brightening of a roughly 0.7-solar-mass companion moving through the envelope of a giant star about seven times the Sun’s mass. The final eruption ejected the outermost portion of the envelope at roughly ten times the giant’s escape speed. It is the first direct observational sequence of a common-envelope inspiral, a phase long used in models of close binaries and compact-object mergers; continued monitoring must still determine the exact remnant.",
-      "url": "https://www.nature.com/articles/s41586-026-11221-z"
+      "title": "The brain begins deciding that a hand is yours before the touch arrives.",
+      "text": "Researchers used the rubber-hand illusion, robotic touch and magnetoencephalography to track body ownership every four milliseconds. In the 28 participants who clearly experienced the illusion, a three-phase sequence began in the right hemisphere before touch, then moved through frontal and parietal areas and the cerebellum before involving the left hemisphere. The experiment does not show that ownership is decided by one spot; it maps a distributed predictive process. The team’s proposed link to left-arm ownership disturbances after right-hemisphere stroke is plausible but has not yet been tested in patients.",
+      "url": "https://www.nature.com/articles/s41467-026-79003-9"
     },
     {
-      "label": "Consumer signal",
-      "title": "US Thanksgiving demand is holding even as fares and operational risk rise.",
-      "text": "AAA expects travel volumes to remain high, while airline bookings were running only 1.6% below last year despite September airfares being 22% higher year on year. Delta’s outage is the sharper near-term test: travellers may absorb prices, but concentrated operational failures can still destroy the value of peak demand.",
-      "url": "https://apnews.com/article/e7f3f746bcbaa3edbb6b2b2ff0f519c6"
+      "label": "Travel signal",
+      "title": "Qatar Airways is offering up to 25% off eligible Doha-origin returns through 30 November.",
+      "text": "The Amazing Friday offer covers travel through 30 October 2027 and permits one complimentary date change, although fare differences, booking-class limits, blackout dates and route exclusions apply. Treat the percentage as a ceiling: compare the final fare and rules against the ordinary booking price before buying.",
+      "url": "https://www.qatarairways.com/en/fragments/qr/ai-agents/campaign-agent.html"
     }
   ],
   "attention": {
-    "title": "The Qatar–Germany joint declaration",
-    "text": "It is the most useful document today because it shows that the €15 billion investment headline sits inside a much wider structure spanning industrial policy, security, energy, technology, trade and a formal strategic dialogue.",
-    "url": "https://www.bundesregierung.de/resource/blob/975228/2462134/63533f06ed77e46b0d795370c918501d/2026-11-20-joint-declaration-katar-en-data.pdf"
+    "title": "The Qatar–US Strategic Dialogue account",
+    "text": "It is the most useful source today because it shows the full architecture behind the Iran headline: AI, critical minerals, defence, trade, investment, maritime navigation and regional diplomacy were handled as parts of one strategic relationship.",
+    "url": "https://qna.org.qa/en/news/news-details?date=24%2F11%2F2026&id=prime-minister-and-minister-of-foreign-affairs-us-secretary-of-state-chair-8th-qatar-us-strategic-dialogue"
   },
   "ignore": {
-    "title": "Treating a prepared market backstop as proof that the AI sell-off is over",
-    "text": "South Korea can reduce forced selling and disorderly mechanics. It cannot answer whether current valuations, financed demand and expected returns are sustainable."
+    "title": "Reading Nvidia’s one-day rally as proof that the AI correction is finished",
+    "text": "A restored chief executive changed confidence and removed immediate succession uncertainty. It did not settle export controls, board accountability, customer financing, demand quality or the returns on hundreds of billions of dollars of infrastructure."
   },
   "history": {
-    "id": "history-zollverein-negotiated-common-market",
-    "number": "06",
+    "id": "history-seven-eleven-japan-information-logistics",
+    "number": "07",
     "readTime": "5 min",
-    "era": "1818–1871",
-    "title": "The Zollverein built an economic Germany before there was a political Germany",
-    "deck": "Dozens of sovereign states did not wake up and choose a common market at once. Prussia simplified its own borders, negotiated a sequence of customs coalitions and created incentives that made staying outside increasingly costly.",
+    "era": "1973–2005",
+    "title": "7-Eleven Japan made a small shop powerful by connecting item-level information to frequent delivery",
+    "deck": "The format arrived from the United States, but its Japanese transformation came from a different operating idea: let each store observe tiny shifts in demand, order in small lots and replenish through a coordinated network.",
     "sections": [
       {
-        "title": "Political fragmentation appeared on every merchant’s route",
-        "text": "After the Congress of Vienna, the German Confederation contained 39 sovereign states, while the commercial landscape inherited hundreds of administrative borders. Traders crossing the region faced different tariffs, transit charges, measures and currencies. Prussia’s own territory was split between eastern and western lands, so its 1818 tariff reform first removed internal customs barriers and established a common external frontier. The immediate project was administrative and fiscal: make a scattered state governable as one market."
+        "title": "The imported format began as a local experiment",
+        "text": "Ito-Yokado established York Seven in 1973 under a licensing agreement with the Southland Corporation. The first Japanese 7-Eleven opened in Toyosu in May 1974, and a store began 24-hour trading the next year. A small footprint created an obvious constraint: the shop could not carry a supermarket’s inventory, so every shelf position had to work harder. Scale would require a system that improved local selection rather than simply filling small stores with a fixed national assortment."
       },
       {
-        "title": "The union emerged through rival blocs, not a single founding bargain",
-        "text": "Southern states attempted their own arrangements. Bavaria and Württemberg formed a customs union in 1827; Hesse-Darmstadt joined Prussia in 1828; other central states built a looser trading association. The decisive change came when the Prussian-Hessian and southern unions agreed to merge, with Saxony and the Thuringian principalities joining. On 1 January 1834 the Zollverein came into force. Baden, Nassau and Frankfurt followed in 1836, with further accessions over the next two decades."
+        "title": "Orders became data before checkout did",
+        "text": "In 1978 the company introduced Terminal Seven. Store managers scanned bar-coded order books and quantities, sending orders directly to headquarters and vendors instead of moving paper through hundreds of franchises. The first system solved a transaction problem, but it also created a shared stream of information. By 1980 stores could send next-day orders in the Tokyo area, while headquarters could coordinate accounting, messages and supplier transactions across a network that had already passed 1,000 locations."
       },
       {
-        "title": "Its institutional design made cooperation tangible",
-        "text": "Members abolished internal tariffs and adopted a common external tariff. Customs decisions required unanimity at a congress that met roughly every three years, while net revenue was distributed by population after administrative costs. A small standing office in Berlin performed the calculations. The union also pushed harmonisation of weights, measures and currency acceptance. It was not a federal state, but it made interdependence routine through shared rules, revenue and information."
+        "title": "Point-of-sale records turned replenishment into repeated hypothesis testing",
+        "text": "In 1982 Seven-Eleven Japan introduced point-of-sale registers and electronic order books across the chain. The system captured which item sold, when it sold, when it stocked out and what was discarded. Managers could compare those records with weather, events and local customer patterns, decide what would sell, then test the decision against the next day’s result. Technology did not remove local judgment. It gave each manager faster evidence and made the consequences of an order visible at item level."
       },
       {
-        "title": "Expansion changed the bargaining power of those still outside",
-        "text": "Prussia negotiated sequentially rather than trying to assemble every state at once. Each accession enlarged the market and altered the costs faced by non-members, particularly southern states seeking routes to northern ports. Research on wheat prices finds that the union materially narrowed price gaps between member cities; work on Saxon towns finds stronger growth near the newly opened Thuringian border. Those gains were uneven, and the common external tariff could raise barriers against neighbours such as Bohemia."
+        "title": "Logistics had to move at the same rhythm as information",
+        "text": "Better ordering would have failed if products still arrived in large, infrequent manufacturer shipments. Suppliers were integrated into joint delivery from the 1970s, and the network developed small-lot distribution organised by temperature range. Cooked-rice products reached stores three times a day from 1987, while factories, trucks and display cases later maintained a controlled 20-degree chain. Multiple manufacturers could share vehicles, reducing delivery traffic while allowing fresh products to turn quickly inside a tiny back room."
       },
       {
-        "title": "Economic integration helped political unification, but did not mechanically cause it",
-        "text": "The Zollverein gave Prussia administrative weight and connected states through commerce long before the empire of 1871. Yet historians caution against reading it as a simple master plan for nationhood. Fiscal incentives, market access and bargaining mattered alongside state power. After the 1866 war, the union gained a customs council and elected parliament; in 1871 its functions passed to the new empire. Economic integration created shared machinery, but military victory and political settlement still determined the state."
+        "title": "The shop became infrastructure for more than merchandise",
+        "text": "Once stores, information and logistics were dependable, the network could carry new services. Electricity-bill payment began in 1987, followed by gas and broadcasting fees, prepaid cards, ticketing, ATMs and public documents. In 1991 the Japanese company acquired control of the struggling US parent; in 2005 the American business became a wholly owned subsidiary. The imported brand had been remade into a retail operating system whose advantage came from the fit among local observation, central data, supplier coordination and dense physical presence."
       }
     ],
     "timeline": [
       {
-        "date": "1818",
-        "text": "Prussia removes most internal customs barriers and establishes a common external tariff."
+        "date": "1973",
+        "text": "Ito-Yokado establishes York Seven and licenses the US convenience-store format."
       },
       {
-        "date": "1827",
-        "text": "Bavaria and Württemberg form a southern customs union."
+        "date": "May 1974",
+        "text": "The first Japanese 7-Eleven opens in Toyosu, Tokyo."
       },
       {
-        "date": "1828",
-        "text": "Hesse-Darmstadt joins the Prussian tariff system; central states form a rival association."
+        "date": "1976",
+        "text": "Supplier integration and joint delivery begin."
       },
       {
-        "date": "1 Jan 1834",
-        "text": "The Zollverein takes effect after the principal customs blocs agree to merge."
+        "date": "1978",
+        "text": "Terminal Seven lets stores transmit orders electronically."
       },
       {
-        "date": "1836",
-        "text": "Baden, Nassau and Frankfurt join, extending the common market southwest."
+        "date": "1982",
+        "text": "Point-of-sale registers and electronic order books are introduced across the chain."
       },
       {
-        "date": "1854",
-        "text": "Hanover and Oldenburg accede as the union expands toward the North Sea."
+        "date": "1987",
+        "text": "Cooked-rice items move to three deliveries a day; utility-bill payment begins."
       },
       {
-        "date": "1867",
-        "text": "The reformed Zollverein gains a customs council and elected customs parliament."
+        "date": "1991",
+        "text": "Seven-Eleven Japan acquires a controlling stake in the US Southland Corporation."
       },
       {
-        "date": "1871",
-        "text": "Its customs functions pass to the newly founded German Empire."
+        "date": "2005",
+        "text": "The US 7-Eleven business becomes wholly owned by Seven-Eleven Japan."
       }
     ],
     "sources": [
       {
-        "label": "University of Oxford · formation and accession sequence",
-        "url": "https://www.nuff.ox.ac.uk/economics/history/Paper84/ploeckl84.pdf"
+        "label": "Seven-Eleven Japan · corporate history",
+        "url": "https://www.sej.co.jp/company/en/history.html"
       },
       {
-        "label": "German Federal Agency for Civic Education · economic integration",
-        "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/revolution-1848-1849/517430/die-wirtschaft-mitte-des-19-jahrhunderts/"
+        "label": "Japan MLIT · history of retail and logistics innovation",
+        "url": "https://www.mlit.go.jp/common/001216008.pdf"
       },
       {
-        "label": "Keller and Shiue · trade impact of the Zollverein",
-        "url": "https://spot.colorado.edu/~kellerw/Zollverein.pdf"
+        "label": "Minami and Nishioka · development of the information system",
+        "url": "https://www.jstage.jst.go.jp/article/joms/3/1/3_74/_pdf/-char/en"
       },
       {
-        "label": "German Historical Museum · the 1867 reform",
-        "url": "https://www.dhm.de/lemo/kapitel/reaktionszeit/wirtschaft/zollvereinsreform-1867"
+        "label": "MIT Sloan CISR · reinventing the retail business model",
+        "url": "https://dspace.mit.edu/entities/publication/659ac85d-dbbf-4b86-8382-7f269a02a970"
       }
     ]
   },
   "threads": [
     {
-      "status": "Deal sourcing begins",
-      "title": "QIA–Brookfield in Germany",
-      "text": "The strategic frame and capital target are public; individual investments, governance and return hurdles remain to be seen.",
-      "progress": 18
+      "status": "Implementation begins",
+      "title": "Qatar’s strategic-technology partnerships",
+      "text": "Germany and the US now provide two strategic frameworks; project selection, ownership, safeguards and commercial returns are the next test.",
+      "progress": 23
     },
     {
-      "status": "Physical pressure rising",
-      "title": "Hormuz and Qatar’s mediation channel",
-      "text": "Shipping risk remains elevated while the diplomatic channel is open without a reported bargain.",
-      "progress": 39
+      "status": "Channel active",
+      "title": "Hormuz and Qatar’s mediation",
+      "text": "Senior US meetings continued without an announced bargain; maritime access and limited sanctions relief remain the immediate negotiating terrain.",
+      "progress": 43
     },
     {
-      "status": "Policy response",
+      "status": "Confidence rebound",
       "title": "AI infrastructure capital cycle",
-      "text": "The correction has reached market-stability policy; demand quality, financing and disclosure remain the fundamental test.",
-      "progress": 47
+      "text": "Leadership continuity restored market confidence, while demand quality, financing, export controls and returns remain unresolved.",
+      "progress": 51
     },
     {
-      "status": "Resilience test",
-      "title": "Global aviation operations",
-      "text": "Recent outages show how concentrated digital dependencies can overwhelm otherwise strong peak demand.",
-      "progress": 64
+      "status": "Controls hardening",
+      "title": "Enterprise AI agents",
+      "text": "Banks are moving from broad policy to runtime limits, isolated permissions, continuity plans and recoverable human processes.",
+      "progress": 36
     }
   ]
 }

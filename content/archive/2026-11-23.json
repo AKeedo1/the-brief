@@ -1,0 +1,373 @@
+{
+  "date": {
+    "display": "Monday, 23 November 2026",
+    "edition": "087",
+    "updated": "8:00 AM"
+  },
+  "worldSentence": "Qatar paired long-horizon industrial capital with a deeper German strategic relationship, while the climate system lost political coordination and the AI sell-off began drawing explicit market-stability responses.",
+  "standfirst": "Monday’s edition leads with QIA and Brookfield’s plan to pursue €15 billion of investment in German critical industries and defence, now embedded in a broader Qatar–Germany partnership spanning security, energy and technology. COP31 ended without an overarching agreement after countries failed to bridge a dispute over naming fossil fuels. South Korea prepared a stock-market stabilisation fund as the global AI sell-off reached its chip-heavy market. Delta restored a safety-critical weight-and-balance system after more than 1,000 delays, and US Democrats secured at least 258 House seats. Curiosity Corner follows the first observed common-envelope inspiral of one star inside another. The Long View explains how the Zollverein turned fragmented German markets into a negotiated customs system before political unification.",
+  "listenTime": "15 min",
+  "coverage": [
+    {
+      "count": 16,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 20,
+      "label": "World & politics"
+    },
+    {
+      "count": 19,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 17,
+      "label": "AI & technology"
+    },
+    {
+      "count": 18,
+      "label": "Consumer & travel"
+    }
+  ],
+  "connected": {
+    "title": "Today’s common thread is institutional capacity: capital, climate diplomacy and operational systems all depend on coordination that survives stress.",
+    "signals": [
+      {
+        "label": "QIA–BROOKFIELD",
+        "value": "€15bn",
+        "text": "The partners aim to identify and execute investments in German critical industries and defence."
+      },
+      {
+        "label": "COP31",
+        "value": "No cover deal",
+        "text": "The summit closed without an overarching agreement after more than 50 hours of overtime."
+      },
+      {
+        "label": "KOREA",
+        "value": "−4%+",
+        "text": "The Kospi fell more than 4% Monday morning as officials prepared a market-stabilisation backstop."
+      },
+      {
+        "label": "DELTA",
+        "value": "1,000+ delays",
+        "text": "A failed automated weight-and-balance system forced manual workarounds at the start of Thanksgiving week."
+      }
+    ],
+    "note": "The investment initiative, bilateral declarations, COP outcome, Korean measures, flight delays and House seat count are confirmed. The €15 billion is an investment aim subject to deal selection, not capital already deployed; South Korea had prepared but not activated its fund at publication."
+  },
+  "stories": [
+    {
+      "id": "qia-brookfield-germany-critical-industries",
+      "number": "01",
+      "category": "Qatar, sovereign capital & industrial strategy",
+      "sourceNote": "QIA and German federal government · Friday–Sunday",
+      "title": "QIA and Brookfield set a €15 billion target for German critical industries as Doha and Berlin widened the relationship.",
+      "changed": "QIA and Brookfield signed an agreement to explore a combined €15 billion of investment in German critical industries and defence, while Qatar and Germany added security agreements, a status-of-forces accord and a wider economic programme.",
+      "matters": "The initiative moves Qatari capital toward industrial capacity, technology sovereignty and defence at a moment when Germany is spending more on resilience, giving QIA both long-duration opportunity and exposure to execution, political and procurement risk.",
+      "watch": "The first transactions, QIA and Brookfield’s respective capital commitments, governance and return hurdles, regulatory review, defence-sector boundaries, the North Rhine-Westphalia office in Doha and the inaugural strategic dialogue in early 2027.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "The headline is not only the size of the capital pool; it is the strategic territory the partnership is entering.",
+        "note": "The €15 billion is a stated combined investment aim under a memorandum of understanding. It remains subject to identifying suitable deals and independent investment decisions.",
+        "break": false
+      },
+      "background": {
+        "title": "Qatar is pairing sovereign capital with an operating partner and a government-to-government framework",
+        "text": "The QIA–Brookfield memorandum covers potential investments in German critical industries and defence, sectors Germany links to domestic capacity, technological sovereignty and a more resilient European industrial base. The bilateral declaration places that initiative inside a larger architecture: security and interior-ministry agreements, a status-of-forces accord, energy cooperation across LNG, renewables and ammonia, and intended work on artificial intelligence, quantum technology and digital administration. North Rhine-Westphalia will open an economic office in Doha, and the first Qatar–Germany Strategic Dialogue is planned for early 2027. The combination can improve sourcing and operating access, but the public figure is a pipeline ambition, not a completed portfolio.",
+        "known": "QIA and Brookfield signed the memorandum, the two governments published the broader declaration and €15 billion is the combined target.",
+        "new": "Qatari investment, German industrial policy and bilateral security cooperation are now being developed through one connected framework.",
+        "unknown": "No individual asset, deployment timetable, ownership split, financing structure, expected return or completed investment has been disclosed."
+      },
+      "evidence": {
+        "left": {
+          "label": "Capital thesis",
+          "text": "Germany wants more domestic capacity in strategically important sectors; QIA and Brookfield bring patient capital, sourcing and operating expertise."
+        },
+        "right": {
+          "label": "Execution test",
+          "text": "A headline allocation creates value only if projects clear commercial, regulatory and governance hurdles without political distortion."
+        }
+      },
+      "sources": [
+        {
+          "label": "QIA · investment initiative with Brookfield",
+          "url": "https://qia.qa/en/Newsroom/Pages/QIA-and-Brookfield-Announce-Initiative-to-Invest-in-Germany%E2%80%99s-Critical-Industries.aspx"
+        },
+        {
+          "label": "German federal government · Qatar–Germany joint declaration",
+          "url": "https://www.bundesregierung.de/resource/blob/975228/2462134/63533f06ed77e46b0d795370c918501d/2026-11-20-joint-declaration-katar-en-data.pdf"
+        },
+        {
+          "label": "QNA · full bilateral declaration",
+          "url": "https://qna.org.qa/en/news/news-details?date=21%2F11%2F2026&id=joint-declaration-of-the-state-of-qatar-and-the-federal-republic-of-germany-on-occasion-of-visit-of-hh-the-amir-to-germany"
+        }
+      ]
+    },
+    {
+      "id": "cop31-no-cover-agreement",
+      "number": "02",
+      "category": "Climate policy, energy & multilateral coordination",
+      "sourceNote": "Associated Press · Sunday night",
+      "title": "COP31 ended without an overarching agreement after the fossil-fuel dispute broke the usual compromise.",
+      "changed": "The Antalya summit closed more than 50 hours late without a cover decision because negotiators could not reconcile demands to name fossil fuels with opposition to doing so, although narrower agreements survived.",
+      "matters": "Failure at the coordinating layer leaves governments and investors with less common direction just as energy security, industrial policy and carbon-removal spending are becoming more expensive and politically contested.",
+      "watch": "Whether countries preserve the smaller deals, proposals to reform the COP process, financing commitments, national emissions plans, the treatment of carbon removal and whether Ethiopia can rebuild consensus at COP32.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "The climate process did not merely produce a weak text; it failed to produce the text that normally gives the year a common direction.",
+        "note": "The absence of a cover decision is confirmed. It does not erase every narrower outcome from the summit, and its effect on national policy will vary.",
+        "break": true
+      },
+      "background": {
+        "title": "Consensus failed at the point where energy language became inseparable from burden-sharing",
+        "text": "COP cover decisions require near-unanimous support. The European Union and several countries rejected a final proposal that omitted fossil fuels, while Russia and Saudi Arabia sought to keep that language out. Disagreement also extended to money and to language encouraging carbon-removal technologies, which remain costly and far from deployment at the scale implied by warming trajectories. The summit still advanced some smaller matters, but the breakdown matters because the cover decision is the political signal that links national plans, development finance and corporate expectations. The next test is whether countries treat this as a reason to redesign the process or as permission to fragment into narrower coalitions.",
+        "known": "COP31 closed on Sunday night without an overarching cover decision after more than 50 hours of overtime.",
+        "new": "For the first time in this cycle, the annual talks ended without the common political outcome countries normally preserve despite objections.",
+        "unknown": "It is too early to know whether the failure weakens national action, accelerates smaller coalitions or produces meaningful reform of the COP format."
+      },
+      "evidence": {
+        "left": {
+          "label": "Broken consensus",
+          "text": "The EU and others would not accept a text omitting fossil fuels; opposing states would not accept one that named them."
+        },
+        "right": {
+          "label": "Not total collapse",
+          "text": "Narrower agreements remain, so implementation must be judged item by item rather than from the missing cover text alone."
+        }
+      },
+      "sources": [
+        {
+          "label": "Associated Press · COP31 closes without overarching agreement",
+          "url": "https://apnews.com/article/climate-un-turkey-fossil-fuels-global-warming-f6e36c4caf13ec6fed57c9f077cbd067"
+        },
+        {
+          "label": "Associated Press · analysis of the negotiating breakdown",
+          "url": "https://apnews.com/article/f571df2b9d6dc6fd6b4b991e988c3bdd"
+        }
+      ]
+    },
+    {
+      "id": "korea-market-stabilisation-ai-selloff",
+      "number": "03",
+      "category": "Markets, semiconductors & policy response",
+      "sourceNote": "Reuters and Yonhap · Sunday–Monday",
+      "title": "South Korea prepared a market-stabilisation fund as the AI sell-off moved from valuation shock to policy response.",
+      "changed": "Korean authorities began preparing a securities-market stabilisation fund, relaxed companies’ daily share-buyback limits for three months and intensified monitoring as the Kospi fell more than 4% on Monday after a 5% Friday drop.",
+      "matters": "A government backstop in a chip-heavy market shows that the AI repricing is no longer only an investor debate; officials are now managing leverage, liquidity and feedback loops around the sector.",
+      "watch": "Whether the fund is activated, its size and purchase rules, margin calls and forced selling, foreign flows, Samsung and SK Hynix performance, Thursday’s Bank of Korea decision and whether policy support stabilises liquidity without masking solvency or valuation problems.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "The first policy responses are aimed at market plumbing, not at proving the AI investment case.",
+        "note": "Authorities have prepared the fund and other measures but had not activated it at publication. A backstop can slow disorderly selling; it cannot determine fair value.",
+        "break": true
+      },
+      "background": {
+        "title": "The sell-off is testing how quickly concentrated technology exposure can become a financial-stability concern",
+        "text": "South Korea’s benchmark index had already fallen more than 5% on Friday and traded down more than 4% Monday morning. Finance officials, the Bank of Korea and market regulators prepared a fund last used after the 2008 crisis, while temporarily loosening corporate buyback limits and increasing scrutiny of illegal short selling, leveraged positions and margin calls. Korea is unusually exposed because Samsung Electronics and SK Hynix sit at the centre of the global memory-chip cycle. The measures therefore address liquidity and forced-sale dynamics around a market whose fundamental debate remains unresolved: how much AI infrastructure demand is durable, independently financed and profitable.",
+        "known": "Authorities announced preparatory measures and the Kospi extended its decline on Monday morning.",
+        "new": "The global AI correction has elicited an explicit national market-stability response in one of the semiconductor supply chain’s core markets.",
+        "unknown": "Officials have not committed to activation, and it is unclear whether the decline is a temporary liquidity event or a deeper earnings and valuation reset."
+      },
+      "evidence": {
+        "left": {
+          "label": "Liquidity defence",
+          "text": "Fund preparation, wider buyback capacity and short-selling surveillance can reduce disorderly market mechanics."
+        },
+        "right": {
+          "label": "Fundamental limit",
+          "text": "None of those tools resolves demand quality, financing exposure or the earnings path for AI infrastructure."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · South Korea prepares stabilisation funds",
+          "url": "https://www.fidelity.com/news/article/international/202611220613RTRSNEWSCOMBINED_L2N47301B_1"
+        },
+        {
+          "label": "Yonhap · finance minister and Monday market update",
+          "url": "https://en.yna.co.kr/view/AEN20261123004700320"
+        }
+      ]
+    },
+    {
+      "id": "delta-weight-balance-outage",
+      "number": "04",
+      "category": "Aviation, operations & technology resilience",
+      "sourceNote": "Associated Press · Sunday",
+      "title": "Delta restored a weight-and-balance system after more than 1,000 delays exposed a safety-critical digital dependency.",
+      "changed": "The automated system that checks whether aircraft are within safe weight limits failed on Sunday, forcing manual workarounds and an hour-long Atlanta ground stop before service was restored; more than 1,000 Delta flights were delayed.",
+      "matters": "A narrow operational application can constrain an entire hub because its output sits inside every safe dispatch decision, making fallback speed and recovery design as important as headline technology investment.",
+      "watch": "The technical cause, whether Delta publishes a post-incident review, recovery of the Thanksgiving schedule, passenger compensation, the performance of manual procedures and whether regulators or airlines require stronger redundancy.",
+      "lead": false,
+      "group": {
+        "label": "Technology, consumer & aviation",
+        "title": "The failure was resolved, but its location in the operating chain made the impact system-wide.",
+        "note": "Delta said the system was restored on Sunday. The cause had not been publicly established, and there was no indication that aircraft were dispatched outside safe limits.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · Delta automation failure and flight delays",
+          "url": "https://apnews.com/article/delta-atlanta-flight-delays-d4bdb732da930205ec3453d35c28daa2"
+        }
+      ]
+    },
+    {
+      "id": "us-house-democratic-majority",
+      "number": "05",
+      "category": "United States politics & policy capacity",
+      "sourceNote": "Associated Press · Sunday",
+      "title": "US Democrats secured at least 258 House seats, confirming their largest majority since 1992.",
+      "changed": "A North Carolina recount brought Democrats to at least 258 seats with four races still unresolved, alongside a 56-seat Senate majority and a Republican president.",
+      "matters": "The scale of the result gives Congress room to legislate and investigate, but divided government means implementation will still depend on veto bargaining, courts and administrative control.",
+      "watch": "The remaining races, House leadership, the promised 100-day agenda, budget negotiations, oversight priorities and which measures can attract enough support to survive a presidential veto.",
+      "lead": false,
+      "group": {
+        "label": "Politics in brief",
+        "title": "The election result has moved from a wave narrative to a governing arithmetic.",
+        "note": "The 258-seat count is confirmed; four House races remained unresolved at publication, so the final majority can still grow.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · historic Democratic House majority",
+          "url": "https://apnews.com/article/democrats-house-majority-election-2026-congress-721096a4d9ba2cd68683692361798cdb"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Astronomers watched one star spiral inside another before the pair erupted.",
+      "text": "Seven years of observations of AT 2025abao in the Andromeda galaxy captured the frictional brightening of a roughly 0.7-solar-mass companion moving through the envelope of a giant star about seven times the Sun’s mass. The final eruption ejected the outermost portion of the envelope at roughly ten times the giant’s escape speed. It is the first direct observational sequence of a common-envelope inspiral, a phase long used in models of close binaries and compact-object mergers; continued monitoring must still determine the exact remnant.",
+      "url": "https://www.nature.com/articles/s41586-026-11221-z"
+    },
+    {
+      "label": "Consumer signal",
+      "title": "US Thanksgiving demand is holding even as fares and operational risk rise.",
+      "text": "AAA expects travel volumes to remain high, while airline bookings were running only 1.6% below last year despite September airfares being 22% higher year on year. Delta’s outage is the sharper near-term test: travellers may absorb prices, but concentrated operational failures can still destroy the value of peak demand.",
+      "url": "https://apnews.com/article/e7f3f746bcbaa3edbb6b2b2ff0f519c6"
+    }
+  ],
+  "attention": {
+    "title": "The Qatar–Germany joint declaration",
+    "text": "It is the most useful document today because it shows that the €15 billion investment headline sits inside a much wider structure spanning industrial policy, security, energy, technology, trade and a formal strategic dialogue.",
+    "url": "https://www.bundesregierung.de/resource/blob/975228/2462134/63533f06ed77e46b0d795370c918501d/2026-11-20-joint-declaration-katar-en-data.pdf"
+  },
+  "ignore": {
+    "title": "Treating a prepared market backstop as proof that the AI sell-off is over",
+    "text": "South Korea can reduce forced selling and disorderly mechanics. It cannot answer whether current valuations, financed demand and expected returns are sustainable."
+  },
+  "history": {
+    "id": "history-zollverein-negotiated-common-market",
+    "number": "06",
+    "readTime": "5 min",
+    "era": "1818–1871",
+    "title": "The Zollverein built an economic Germany before there was a political Germany",
+    "deck": "Dozens of sovereign states did not wake up and choose a common market at once. Prussia simplified its own borders, negotiated a sequence of customs coalitions and created incentives that made staying outside increasingly costly.",
+    "sections": [
+      {
+        "title": "Political fragmentation appeared on every merchant’s route",
+        "text": "After the Congress of Vienna, the German Confederation contained 39 sovereign states, while the commercial landscape inherited hundreds of administrative borders. Traders crossing the region faced different tariffs, transit charges, measures and currencies. Prussia’s own territory was split between eastern and western lands, so its 1818 tariff reform first removed internal customs barriers and established a common external frontier. The immediate project was administrative and fiscal: make a scattered state governable as one market."
+      },
+      {
+        "title": "The union emerged through rival blocs, not a single founding bargain",
+        "text": "Southern states attempted their own arrangements. Bavaria and Württemberg formed a customs union in 1827; Hesse-Darmstadt joined Prussia in 1828; other central states built a looser trading association. The decisive change came when the Prussian-Hessian and southern unions agreed to merge, with Saxony and the Thuringian principalities joining. On 1 January 1834 the Zollverein came into force. Baden, Nassau and Frankfurt followed in 1836, with further accessions over the next two decades."
+      },
+      {
+        "title": "Its institutional design made cooperation tangible",
+        "text": "Members abolished internal tariffs and adopted a common external tariff. Customs decisions required unanimity at a congress that met roughly every three years, while net revenue was distributed by population after administrative costs. A small standing office in Berlin performed the calculations. The union also pushed harmonisation of weights, measures and currency acceptance. It was not a federal state, but it made interdependence routine through shared rules, revenue and information."
+      },
+      {
+        "title": "Expansion changed the bargaining power of those still outside",
+        "text": "Prussia negotiated sequentially rather than trying to assemble every state at once. Each accession enlarged the market and altered the costs faced by non-members, particularly southern states seeking routes to northern ports. Research on wheat prices finds that the union materially narrowed price gaps between member cities; work on Saxon towns finds stronger growth near the newly opened Thuringian border. Those gains were uneven, and the common external tariff could raise barriers against neighbours such as Bohemia."
+      },
+      {
+        "title": "Economic integration helped political unification, but did not mechanically cause it",
+        "text": "The Zollverein gave Prussia administrative weight and connected states through commerce long before the empire of 1871. Yet historians caution against reading it as a simple master plan for nationhood. Fiscal incentives, market access and bargaining mattered alongside state power. After the 1866 war, the union gained a customs council and elected parliament; in 1871 its functions passed to the new empire. Economic integration created shared machinery, but military victory and political settlement still determined the state."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1818",
+        "text": "Prussia removes most internal customs barriers and establishes a common external tariff."
+      },
+      {
+        "date": "1827",
+        "text": "Bavaria and Württemberg form a southern customs union."
+      },
+      {
+        "date": "1828",
+        "text": "Hesse-Darmstadt joins the Prussian tariff system; central states form a rival association."
+      },
+      {
+        "date": "1 Jan 1834",
+        "text": "The Zollverein takes effect after the principal customs blocs agree to merge."
+      },
+      {
+        "date": "1836",
+        "text": "Baden, Nassau and Frankfurt join, extending the common market southwest."
+      },
+      {
+        "date": "1854",
+        "text": "Hanover and Oldenburg accede as the union expands toward the North Sea."
+      },
+      {
+        "date": "1867",
+        "text": "The reformed Zollverein gains a customs council and elected customs parliament."
+      },
+      {
+        "date": "1871",
+        "text": "Its customs functions pass to the newly founded German Empire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of Oxford · formation and accession sequence",
+        "url": "https://www.nuff.ox.ac.uk/economics/history/Paper84/ploeckl84.pdf"
+      },
+      {
+        "label": "German Federal Agency for Civic Education · economic integration",
+        "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/revolution-1848-1849/517430/die-wirtschaft-mitte-des-19-jahrhunderts/"
+      },
+      {
+        "label": "Keller and Shiue · trade impact of the Zollverein",
+        "url": "https://spot.colorado.edu/~kellerw/Zollverein.pdf"
+      },
+      {
+        "label": "German Historical Museum · the 1867 reform",
+        "url": "https://www.dhm.de/lemo/kapitel/reaktionszeit/wirtschaft/zollvereinsreform-1867"
+      }
+    ]
+  },
+  "threads": [
+    {
+      "status": "Deal sourcing begins",
+      "title": "QIA–Brookfield in Germany",
+      "text": "The strategic frame and capital target are public; individual investments, governance and return hurdles remain to be seen.",
+      "progress": 18
+    },
+    {
+      "status": "Physical pressure rising",
+      "title": "Hormuz and Qatar’s mediation channel",
+      "text": "Shipping risk remains elevated while the diplomatic channel is open without a reported bargain.",
+      "progress": 39
+    },
+    {
+      "status": "Policy response",
+      "title": "AI infrastructure capital cycle",
+      "text": "The correction has reached market-stability policy; demand quality, financing and disclosure remain the fundamental test.",
+      "progress": 47
+    },
+    {
+      "status": "Resilience test",
+      "title": "Global aviation operations",
+      "text": "Recent outages show how concentrated digital dependencies can overwhelm otherwise strong peak demand.",
+      "progress": 64
+    }
+  ]
+}
