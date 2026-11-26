@@ -1,0 +1,384 @@
+{
+  "date": {
+    "display": "Wednesday, 25 November 2026",
+    "edition": "089",
+    "updated": "7:03 AM"
+  },
+  "worldSentence": "Dell’s AI server orders show how much equipment buyers are committing to even as investors grow more selective about which AI businesses can turn spending into returns.",
+  "standfirst": "Dell’s earnings put numbers on the gap between AI orders, shipments and cash. A US jury convicted Huawei on ten counts, while a new report recorded the highest annual toll from landmines and other explosive remnants in five years. US lawmakers want answers on the rollout of AI-assisted flight routing. In Doha, five heritage sites now form one walking trail. Abercrombie’s holiday outlook comes with a margin detail worth reading. Curiosity Corner follows barn owls across the Atlantic. The Long View opens a grain ledger from ancient Mesopotamia.",
+  "listenTime": "15 min",
+  "coverage": [
+    {
+      "count": 2,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 2,
+      "label": "World & politics"
+    },
+    {
+      "count": 2,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation"
+    },
+    {
+      "count": 1,
+      "label": "Retail"
+    }
+  ],
+  "connected": {
+    "title": "Orders, forecasts and actual results answer different questions.",
+    "signals": [
+      {
+        "label": "DELL AI SERVERS",
+        "value": "$132.3bn",
+        "text": "Reported quarter-end backlog, versus $22bn in quarterly AI-server revenue."
+      },
+      {
+        "label": "LANDMINE MONITOR",
+        "value": "6,929+",
+        "text": "People killed or injured worldwide in 2025, the highest recorded annual total since 2020."
+      },
+      {
+        "label": "ABERCROMBIE & FITCH",
+        "value": "+6%",
+        "text": "Comparable sales growth, alongside an 11% rise in total net sales."
+      },
+      {
+        "label": "SKEEK AL DOHA",
+        "value": "5 stops",
+        "text": "A walking trail links a historic neighbourhood, houses, a stadium and a library."
+      }
+    ],
+    "note": "Dell and Abercrombie reported past-quarter results and issued forecasts for the rest of their financial years. The landmine figures are a documented minimum. The Doha route has opened and runs through mid-May."
+  },
+  "stories": [
+    {
+      "id": "dell-ai-server-backlog-cash",
+      "number": "01",
+      "category": "Markets, capital spending & AI infrastructure",
+      "sourceNote": "Dell filing and Associated Press · Tuesday",
+      "title": "Dell reported $132.3 billion of AI backlog as investors pulled back from AI stocks",
+      "changed": "Dell booked $60.2bn of AI orders in fiscal Q3, recognised $22bn in AI-server revenue and lifted full-year company revenue guidance from $192bn to $202bn.",
+      "matters": "Server orders reveal what infrastructure buyers are committing to. Revenue and operating cash flow show how much of that demand a supplier has turned into delivered business and cash.",
+      "watch": "How fast the backlog converts, whether cancellations or deployment delays creep in, and what happens to cash flow and margins as the racks ship.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "A full order book still has to turn into shipped equipment and collected cash.",
+        "note": "The backlog and results are company-reported. Management says it checks customers’ access to capital, land and power. The pace and economics of future deployments remain uncertain.",
+        "break": false
+      },
+      "background": {
+        "title": "What has to happen between an order and an operating server",
+        "text": "Dell’s order intake and backlog measure the supplier side of the AI build-out, a different part of the chain from AI subscriptions or cloud usage. Dell says it screens orders for access to finance, land and power and configures complete racks before delivery. The quarter produced $4.5bn in company-wide operating cash flow, a second lens on growth alongside reported revenue. Existing commitments still have to clear datacentre construction, power availability and customer funding, and the filing offers no read-through to the buyers’ returns. The Tuesday US market pullback preceded Dell’s after-close release.",
+        "known": "Dell reported $132.3bn of AI backlog, $22bn in quarterly AI-server revenue and $4.5bn in total operating cash flow.",
+        "new": "The company lifted full-year AI-server revenue guidance to $78bn from $74bn and total revenue guidance to $202bn from $192bn.",
+        "unknown": "The filing leaves open the pace of conversion, the economics for the buyers and the durability of orders across customers."
+      },
+      "evidence": {
+        "left": {
+          "label": "Supplier economics",
+          "text": "Compare backlog and revenue conversion with company-wide operating cash flow and working-capital demands."
+        },
+        "right": {
+          "label": "Customer economics",
+          "text": "Watch how quickly customers can fund and energise sites, install the equipment and find paying workloads."
+        }
+      },
+      "sources": [
+        {
+          "label": "Dell Technologies · fiscal Q3 earnings filed with the SEC",
+          "url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm"
+        },
+        {
+          "label": "Associated Press · Tuesday US market close",
+          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-feec0e25b9994b1c86b16329cf770192"
+        }
+      ]
+    },
+    {
+      "id": "huawei-us-criminal-verdict",
+      "number": "02",
+      "category": "US–China, sanctions & technology",
+      "sourceNote": "US Justice Department and Reuters · Tuesday",
+      "title": "A US jury convicted Huawei on 10 of 12 counts in its long-running criminal case",
+      "changed": "The Brooklyn jury found Huawei guilty on counts including bank fraud, Iran sanctions violations and conspiracy to steal trade secrets, and acquitted it on racketeering and obstruction conspiracies.",
+      "matters": "The verdict is a legal milestone in an eight-year dispute spanning access to US technology, confidential business information and how banks assess sanctions exposure.",
+      "watch": "Sentencing, any appeal and separate US decisions on export restrictions.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "An eight-year case reached a jury verdict in Brooklyn.",
+        "note": "The convictions and acquittals are confirmed. The sentence and consequences for Huawei’s operations remain open.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "US Justice Department · verdict",
+          "url": "https://www.justice.gov/usao-edny/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted-sanctions"
+        },
+        {
+          "label": "Reuters · ruling and sentencing outlook",
+          "url": "https://www.streetinsider.com/Reuters/Chinas%2BHuawei%2Bconvicted%2Bat%2BUS%2Bcriminal%2Btrial%2Bstemming%2Bfrom%2BIran%2Bbusiness/27394509.html"
+        }
+      ]
+    },
+    {
+      "id": "landmine-monitor-civilian-toll-2025",
+      "number": "03",
+      "category": "Myanmar, Syria & humanitarian recovery",
+      "sourceNote": "International Campaign to Ban Landmines · Tuesday",
+      "title": "Landmines and explosive remnants took their highest recorded toll in five years",
+      "changed": "Landmine Monitor counted at least 6,929 people killed or injured in 2025, up 10% from 2024. Myanmar recorded the most casualties, followed by Syria.",
+      "matters": "Civilians made up 84% of casualties whose status was known. In Syria, the report links the rising toll to people returning to contaminated land.",
+      "watch": "Which areas receive survey and clearance funding, and whether people returning home can reach farms and services safely.",
+      "lead": false,
+      "group": {
+        "label": "Humanitarian consequences",
+        "title": "The danger follows people long after they flee or a battle moves elsewhere.",
+        "note": "The 6,929 figure is a recorded minimum for 2025. The monitor published those annual figures on 24 November 2026.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "International Campaign to Ban Landmines · key findings",
+          "url": "https://icblcmc.org/our-impact/landmine-monitor-2026-landmine-casualties-reach-five-year-high-as-new-use-spreads"
+        },
+        {
+          "label": "Landmine Monitor 2026 · full report and chapters",
+          "url": "https://the-monitor.org/reports/landmine-monitor-2026"
+        }
+      ]
+    },
+    {
+      "id": "faa-smart-rollout-oversight",
+      "number": "04",
+      "category": "Aviation operations & AI oversight",
+      "sourceNote": "US House transportation committee letter · Tuesday",
+      "title": "US lawmakers asked the FAA to show how it tested AI-assisted flight routing before expanding nationwide",
+      "changed": "Four House Democrats requested the FAA’s validation results, controller feedback and oversight procedures after SMART reached all 22 en-route centres on 10 November.",
+      "matters": "Predicting congestion could reduce reroutes, delay and fuel burn. The gains depend on specialists receiving timely advice they can review and reject under real operating pressure.",
+      "watch": "The requested 30 November response, especially evidence on recommendation accuracy, which suggestions controllers accept and what happens when the tool is unavailable.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & technology",
+        "title": "The rollout puts the burden of proof on the whole operating process.",
+        "note": "Congress’s letter confirms the inquiry. Published FAA material describes SMART as advisory, and US officials said the 13 November nationwide ground stop was unrelated.",
+        "break": true
+      },
+      "background": {
+        "title": "A prediction has to get through the operations desk",
+        "text": "SMART combines information such as weather, planned routes, traffic and staffing to flag congestion early and suggest changes. The FAA says its specialists review recommendations and local staff choose whether to act. The lawmakers ask how that review changed as the system expanded, what controller feedback was collected and what reliability metrics the agency uses. A useful evaluation would count accepted recommendations, compare performance under similar weather and traffic conditions and record how staff handle recommendations that arrive too late to use.",
+        "known": "SMART began in limited mode around Washington in September and expanded across the US en-route network on 10 November.",
+        "new": "Tuesday’s letter set a 30 November deadline for evidence on rollout, safety validation and fallback.",
+        "unknown": "The public documents leave open independently measured performance at nationwide scale and how usage differs among centres."
+      },
+      "evidence": {
+        "left": {
+          "label": "Inputs and handoff",
+          "text": "The FAA says the tool draws on about 200 data streams and leaves recommendations subject to review."
+        },
+        "right": {
+          "label": "Evidence request",
+          "text": "Lawmakers seek performance measures, risk-management results, training records and a description of operational redundancies."
+        }
+      },
+      "sources": [
+        {
+          "label": "US House transportation committee members · 24 November letter",
+          "url": "https://democrats-transportation.house.gov/imo/media/doc/2026-11-24%20Larsen%20Dems%20Letter%20on%20SMART%20Deployment.pdf"
+        },
+        {
+          "label": "Federal Aviation Administration · how SMART recommendations are used",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-delivers-state-art-air-traffic-control"
+        },
+        {
+          "label": "Associated Press · officials’ account of the ground stop",
+          "url": "https://apnews.com/article/faa-smart-ai-outage-08af345749c81fd8364299cd75275fa6"
+        }
+      ]
+    },
+    {
+      "id": "skeek-al-doha-heritage-trail-opens",
+      "number": "05",
+      "category": "Qatar, tourism & urban design",
+      "sourceNote": "Qatar Tourism and Gulf Times · Tuesday launch",
+      "title": "Skeek Al Doha opened, linking five historic sites in one walk through central Doha",
+      "changed": "Qatar Tourism launched a route through Fereej Al Asmakh, Bayt Al Zaman, the Founder’s House, Doha Stadium and Dar Al Kutub Al Qatariya, with activities planned through mid-May.",
+      "matters": "Putting the sites on one route makes it easier to spend time in the old centre and discover a second or third stop along the way.",
+      "watch": "How the route works between venues, whether visitors continue beyond the first stop, and which events bring people back.",
+      "lead": false,
+      "group": {
+        "label": "Doha & travel",
+        "title": "A new walk tells the city’s story through a neighbourhood, a family house, sport and books.",
+        "note": "The opening and seasonal programme are confirmed. The public launch materials include no estimates for visitor traffic or local spending.",
+        "break": true
+      },
+      "background": {
+        "title": "Five stops give a neighbourhood several reasons to visit",
+        "text": "The route uses existing, restored places, each telling a different part of Doha’s story. Fereej Al Asmakh is about neighbourhood life. Bayt Al Zaman covers buildings, trade and family memories. The Founder’s House covers early national history, Doha Stadium tells the football story, and Dar Al Kutub Al Qatariya brings in books and archives. Qatar Tourism plans to change the programme across National Day, National Sport Day and Ramadan. How well the trail works will depend on clear directions between venues, places to pause and whether the changing programme gives people reason to return.",
+        "known": "The five sites were officially linked on 24 November, and the programme is scheduled through mid-May 2027.",
+        "new": "Visitors can use a single walking route and seasonal programme to explore sites with different themes.",
+        "unknown": "Footfall, repeat visits and the effect on nearby businesses will only become clear after launch."
+      },
+      "evidence": {
+        "left": {
+          "label": "The physical route",
+          "text": "Five restored sites offer different ways into the history of the same part of town."
+        },
+        "right": {
+          "label": "The seasonal route",
+          "text": "Promised workshops and events give residents a reason to walk it again as the programme changes."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar Tourism · stops and seasonal programme",
+          "url": "https://www.qatartourism.com/en/news-and-media/press-releases/qatar-launches-skeek-al-doha-cultural-walking-route"
+        },
+        {
+          "label": "Gulf Times · opening report",
+          "url": "https://www.gulf-times.com/article/738957/qatar/introducing-skeek-al-doha-to-revive-capitals-historic-heart/amp"
+        }
+      ]
+    },
+    {
+      "id": "abercrombie-hollister-inventory-margin",
+      "number": "06",
+      "category": "Apparel, consumer demand & retail margins",
+      "sourceNote": "Abercrombie & Fitch filing · Tuesday",
+      "title": "Abercrombie raised its outlook as both brands grew and promotions came in lighter than expected",
+      "changed": "Quarterly sales rose 11%, comparable sales rose 6% and management lifted full-year sales growth guidance to around 6%.",
+      "matters": "Management credited inventory discipline for higher average selling prices. Tariff refunds also added about $20m to operating income, helping lift reported margin to 15.5%.",
+      "watch": "Holiday sell-through, markdowns and profitability once the tariff refunds drop out of the comparison.",
+      "lead": false,
+      "group": {
+        "label": "Consumer & retail",
+        "title": "A quarter with firmer selling prices also got a one-off boost.",
+        "note": "Reported sales and the refund are in the filing. Management’s outlook remains a forecast, and its account of pricing is specific to this retailer.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Abercrombie & Fitch · fiscal third-quarter earnings filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm"
+        },
+        {
+          "label": "Reuters · retail outlook",
+          "url": "https://www.investing.com/news/stock-market-news/abercrombie-raises-annual-sales-profit-forecast-on-strong-apparel-demand-5048722"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Barn owls may have landed in the Caribbean before reaching the American mainland",
+      "text": "From an October study. Researchers combined DNA from museum owl specimens with evidence from fossils to reconstruct the family tree. Some of the oldest branches in the Americas are Caribbean, where several giant barn owls lived before going extinct. The tree supports an Atlantic crossing from Eurasia and later dispersal to the mainland. It leaves the exact flight path unresolved.",
+      "url": "https://www.floridamuseum.ufl.edu/science/caribbean-islands-were-once-the-center-of-diversity-for-barn-owls/"
+    },
+    {
+      "label": "US demand",
+      "title": "US consumer confidence rose to 103.3 from 91.9 in October",
+      "text": "The Conference Board’s Tuesday survey showed a jump led by Democrats and independents after the midterms. Holiday sales will show how much of the lift translates into purchases.",
+      "url": "https://apnews.com/article/consumer-economy-confidence-inflation-9d13d96cc3e4bac8f334f9145c718e42"
+    },
+    {
+      "label": "Qatar AI adoption",
+      "title": "Ooredoo outlined a proposed joint AI delivery programme",
+      "text": "In its 24 November release, Ooredoo described a memorandum signed at MWC Doha with PwC Middle East and Strategy&. The proposal brings infrastructure and engineering together for sector-specific pilots. Customers, budgets and an operating launch are still unannounced.",
+      "url": "https://www.ooredoo.qa/web/en/press-release/ooredoo-pwc-middle-east-and-strategy-partner-to-advance-industry-focused-ai-in-qatar/"
+    }
+  ],
+  "attention": {
+    "title": "The Dell earnings filing",
+    "text": "Read the opening release and the guidance table together. They put orders, booked revenue, cash and updated forecasts side by side, making it easier to see where the AI spending is already showing up and where it still has to convert.",
+    "url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm"
+  },
+  "ignore": {
+    "title": "Treating a single AI stock session as a verdict on infrastructure demand",
+    "text": "The Tuesday selloff and Dell’s subsequent report describe different things. To follow demand, track new orders, installations, and cash collections over time."
+  },
+  "history": {
+    "id": "history-uruk-grain-ledger-writing",
+    "number": "07",
+    "readTime": "4 min",
+    "era": "c. 3300–2500 BCE",
+    "title": "Before it carried poems, writing kept track of grain",
+    "deck": "A clay tablet small enough to hold in one hand shows what early writing could do for a growing Mesopotamian city. It recorded what had been distributed so the next person could check the account.",
+    "sections": [
+      {
+        "title": "An account that survived its accountant",
+        "text": "The Metropolitan Museum of Art holds a palm-sized tablet from around 3100 to 2900 BCE, probably from Uruk in what is now southern Iraq. Its marks concern malt and crushed barley, most likely distributed by a large temple. The subject is ordinary. The achievement is that an allocation could survive the moment of exchange and be checked by somebody who was absent when it happened."
+      },
+      {
+        "title": "A city needed a record that could travel",
+        "text": "Late fourth-millennium Uruk was a large city in which temple estates collected and distributed goods. The scale of those movements made a durable record valuable. Clay was cheap and abundant. An administrator could put quantities beside commodity signs in wet clay, then keep the tablet after it dried. A Louvre tablet discussed by the Getty carries a sign combining a head and a bowl to mark rations. Its other entries distinguish allocations across places or kinds of workers."
+      },
+      {
+        "title": "A useful ledger could leave the language out",
+        "text": "An aide with a shared understanding of the signs could read a quantity and a commodity without needing a complete sentence. That economy made the format practical for trained users. It also sets a limit on what survives. Many marks are still obscure because writers could assume their colleagues knew what a sign meant and what an entry referred to. Similar early material may also have existed outside Uruk, including on less durable media. The surviving tablets give us an unusually clear record of how early writing worked, with no way to identify the first person or place to use it."
+      },
+      {
+        "title": "The same sign learned to carry a sound",
+        "text": "Over time, scribes pressed wedges into clay and increasingly used some signs for sound as well as meaning. In a rebus, a drawing of an eye can stand for the sound of the pronoun I. Combining signs gave scribes ways to capture names, words and eventually ideas a commodity list could never express. By the middle of the third millennium BCE, cuneiform carried legal, religious and literary material alongside administrative records. The grain tablet preserves the earlier achievement on which those uses depended. A piece of knowledge could outlast the person who recorded it."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 3300 BCE",
+        "text": "Some of the earliest surviving Uruk tablets record economic information with numerals and pictographs."
+      },
+      {
+        "date": "c. 3100–2900 BCE",
+        "text": "The Met’s malt-and-barley tablet records an allocation, probably from a temple estate."
+      },
+      {
+        "date": "After c. 2600 BCE",
+        "text": "Phonetic use of signs becomes more consistent in surviving texts."
+      },
+      {
+        "date": "Mid-third millennium BCE",
+        "text": "Cuneiform is used for administrative, religious, legal and literary writing."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Metropolitan Museum of Art · malt and barley tablet",
+        "url": "https://www.metmuseum.org/art/collection/search/327385"
+      },
+      {
+        "label": "The Metropolitan Museum of Art · the origins of writing",
+        "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+      },
+      {
+        "label": "Getty · rations tablet and the development of cuneiform",
+        "url": "https://www.getty.edu/news/where-did-writing-come-from/"
+      }
+    ]
+  },
+  "threads": [
+    {
+      "status": "Orders still growing",
+      "title": "AI infrastructure capital cycle",
+      "text": "Dell disclosed $60.2bn in fresh AI orders. Conversion, power and customer financing are the next evidence to watch.",
+      "progress": 51
+    },
+    {
+      "status": "Validation requested",
+      "title": "Aviation AI in operations",
+      "text": "US lawmakers asked for evidence that flight-routing advice works nationwide and that staff can reject it and fall back safely.",
+      "progress": 32
+    },
+    {
+      "status": "Pilots proposed",
+      "title": "Qatar’s strategic technology partnerships",
+      "text": "Ooredoo’s proposal takes the focus down to sector pilots. A named customer and a live workflow would show what the partnership can deliver.",
+      "progress": 24
+    }
+  ]
+}

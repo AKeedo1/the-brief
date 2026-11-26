@@ -10,12 +10,12 @@ const depths = {
   briefing: {
     label: "BRIEFING MODE",
     caption: "Context, mechanisms and what is genuinely new are now visible.",
-    copy: "Background and interpretation added beneath every story."
+    copy: "Background and interpretation for selected stories."
   },
   dossier: {
     label: "DOSSIER MODE",
-    caption: "Evidence, uncertainty, scenarios and a full living thread are open.",
-    copy: "The complete intelligence layer—not just longer summaries."
+    caption: "The lead story’s evidence, uncertainties and sources are open.",
+    copy: "Read the supporting details and follow what could change."
   }
 };
 
