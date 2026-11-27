@@ -1,20 +1,20 @@
 {
   "date": {
-    "display": "Thursday, 26 November 2026",
-    "edition": "090",
-    "updated": "7:01 AM"
+    "display": "Friday, 27 November 2026",
+    "edition": "091",
+    "updated": "7:06 AM"
   },
-  "worldSentence": "Washington put new import duties on the table as US inflation picked up and households bought slightly less after adjusting for prices.",
-  "standfirst": "The US set out new tariff proposals for 14 economies. Qatar’s overall price index barely moved in October, while grocery inflation reached double digits year on year. Walmart is testing how people shop when they start with an AI agent, and Tokyo is getting its first nonstop to Kazakhstan. Curiosity Corner looks inside a crater made by a spacecraft. The Long View traces how Chicago sent fresh beef across a continent.",
+  "worldSentence": "US chip controls are reaching data centre delivery schedules, while South Korea raised rates as its semiconductor exports strengthened.",
+  "standfirst": "Nvidia reportedly paused AI server shipments to four Southeast Asian markets. Italy confirmed two deaths after a drone attack in Kuwait, South Korea lifted rates, and Doha opened travel packages for next year’s Basketball World Cup. A new retail outlook looks at what Europeans spend on going out. Curiosity Corner follows clues left by fermenting milk, and the Long View visits inland Great Zimbabwe and its trading links to the Indian Ocean.",
   "listenTime": "15 min",
   "coverage": [
     {
       "count": 1,
-      "label": "Qatar & Gulf"
+      "label": "AI & technology"
     },
     {
       "count": 1,
-      "label": "Trade & geopolitics"
+      "label": "Qatar & Gulf"
     },
     {
       "count": 1,
@@ -22,182 +22,198 @@
     },
     {
       "count": 1,
-      "label": "Aviation & tourism"
+      "label": "Consumer & retail"
     },
     {
-      "count": 2,
-      "label": "AI, consumer & retail"
+      "count": 1,
+      "label": "Aviation & tourism"
     }
   ],
   "connected": {
-    "title": "Tariff proposals and October’s price readings",
+    "title": "Three numbers from Thursday",
     "signals": [
       {
-        "label": "US TARIFFS",
-        "value": "14 economies",
-        "text": "Subject to findings and new duty proposals. Written comments are due 5 January."
+        "label": "AI SERVER SHIPMENTS",
+        "value": "4 markets",
+        "text": "The reported Nvidia shipment pause covers four Southeast Asian destinations."
       },
       {
-        "label": "QATAR FOOD PRICES",
-        "value": "+14.34%",
-        "text": "October food and non-alcoholic beverage prices versus a year earlier."
+        "label": "KOREAN BASE RATE",
+        "value": "3.25%",
+        "text": "The Bank of Korea raised its policy rate by a quarter point."
       },
       {
-        "label": "US PCE PRICES",
-        "value": "+3.8%",
-        "text": "October inflation from a year earlier. Real spending edged down from September."
+        "label": "DOHA 2027",
+        "value": "92 games",
+        "text": "The basketball tournament is scheduled to play every game in one city."
       }
     ],
-    "note": "The tariffs are proposals. The price releases report October estimates on different measures and for different economies."
+    "note": "The Nvidia pause is reported. The central bank published the rate decision, and tournament organisers announced the Doha schedule."
   },
   "stories": [
     {
-      "id": "us-factory-capacity-tariff-proposals",
+      "id": "nvidia-southeast-asia-server-pause",
       "number": "01",
-      "category": "Trade, industry & supply chains",
-      "sourceNote": "US Trade Representative · Wednesday",
-      "title": "The US proposed new factory-capacity tariffs covering 14 economies",
-      "changed": "Washington published Section 301 findings and proposed duties covering China, the EU, Indonesia and 11 other economies, with rates and exemptions that vary by origin and product.",
-      "matters": "The proposals can change where firms buy and assemble goods. Existing duties, exemptions and trade deals affect the actual cost at the border.",
-      "watch": "Product annexes, written comments due 5 January and hearings starting 25 January.",
+      "category": "AI infrastructure & capital spending",
+      "sourceNote": "Financial Times reporting via Reuters and US Federal Register · Thursday",
+      "title": "Nvidia reportedly paused AI server shipments to four Southeast Asian markets",
+      "changed": "The Financial Times reported that Nvidia told manufacturing partners including Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia after US chip export rules tightened.",
+      "matters": "An installation can slip even when a customer has ordered its servers and the data centre has secured power and space.",
+      "watch": "Licensing decisions and revised delivery dates from server makers.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "The rate in the headline is only the beginning of the landed-cost calculation.",
-        "note": "The findings are official. The tariff schedules are proposals open for comment, with final rates, exemptions and effective dates still to come.",
+        "title": "The reported halt puts delivery schedules for Southeast Asian AI projects in question.",
+        "note": "The US rule is public. The shipment halt comes from reporting that cites people familiar with the matter, and its scope and duration remain unclear.",
         "break": false
       },
       "background": {
-        "title": "How to read a tariff before it exists",
-        "text": "The US Trade Representative says certain manufacturing policies in 14 economies burden US commerce. Its proposals use different baselines. For the EU it would consider a 15% rate net of normal tariff rates and existing Section 301 duties, with exemptions. For Vietnam it would consider up to 35% net of existing Section 301 tariffs and asks whether other duties or a trade agreement should change the amount. A business estimating its exposure needs a product classification, a country of origin and the duties already paid before it can price the effect.",
-        "known": "USTR completed findings in 14 investigations and published notices with proposed rates, annexes and a hearing timetable.",
-        "new": "The notices move the process from investigating manufacturing practices to consulting on specific duties.",
-        "unknown": "The final treatment of individual products, any negotiated relief and the implementation dates remain open."
+        "title": "A data centre needs the hardware and permission to use it",
+        "text": "The 19 November US rule introduces licensing requirements for covered chips in five destinations, including Brazil, with exceptions for certain entities. It separately regulates some uses of advanced computing by customers accessing it remotely. The Financial Times reported a halt to server shipments in four Southeast Asian countries. For a project waiting on equipment, the immediate question is how far a postponed delivery can push back installation and the start of paid service.",
+        "known": "The rule took effect on 19 November and specifies the destinations and activities it covers.",
+        "new": "On Thursday, Reuters carried the FT’s report that Dell and Supermicro had informed buyers their orders could not ship.",
+        "unknown": "The affected configurations, order volume and resumption timetable have yet to be established publicly."
       },
       "evidence": {
         "left": {
-          "label": "Where to look first",
-          "text": "The country notice leads to the product annexes, where exemptions and alternative rates are specified."
+          "label": "What the rule covers",
+          "text": "The Federal Register sets out which advanced semiconductors, destinations and remote uses require licences."
         },
         "right": {
-          "label": "What changes the outcome",
-          "text": "Existing duties and negotiated terms can change what gets collected on the same product."
+          "label": "What would show the commercial impact",
+          "text": "Supplier delivery notices and changes to data centre opening dates would show how much of the planned capacity is delayed."
         }
       },
       "sources": [
         {
-          "label": "US Trade Representative · findings, proposals and country notices",
-          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+          "label": "Reuters via The Economic Times · Financial Times shipment reporting",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-halts-chip-shipments-to-southeast-asia-ft-reports/articleshow/136180352.cms"
+        },
+        {
+          "label": "US Federal Register · 19 November advanced semiconductor rule",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
         }
       ]
     },
     {
-      "id": "qatar-food-price-gap-october",
+      "id": "kuwait-drone-attack-italian-technicians",
       "number": "02",
-      "category": "Qatar, household budgets & restaurants",
-      "sourceNote": "Qatar National Planning Council figures via QNA · Wednesday",
-      "title": "Qatar food prices rose 14.3% from a year earlier while the overall index barely moved in October",
-      "changed": "October consumer prices were down 0.01% from September and up 3.33% year on year. Food and non-alcoholic beverages rose 14.34% year on year.",
-      "matters": "Restaurant and accommodation prices rose 2.74% over the year. The gap highlights how different the grocery aisle and a meal out can feel to households.",
-      "watch": "Whether food inflation cools over the next few releases and how restaurants’ own supplier invoices compare with the consumer data.",
+      "category": "Qatar, Gulf & diplomacy",
+      "sourceNote": "Italian Foreign Ministry and Reuters · Thursday",
+      "title": "Two Italian technicians died after a drone attack in Kuwait",
+      "changed": "Italy confirmed that two technicians died after a drone attack on Thursday. Kuwait and Italy blamed Iran, which denied responsibility.",
+      "matters": "Italy said it would lodge a complaint with Iran’s embassy. Qatar and other Gulf states expressed solidarity with Kuwait.",
+      "watch": "Italy’s diplomatic response and whether regional contacts produce concrete de-escalation steps.",
       "lead": false,
       "group": {
         "label": "Qatar & the Gulf",
-        "title": "A flat month for the national basket hides a much sharper change in food prices over the year.",
-        "note": "The National Planning Council updated the basket, base year and weights in July. Its new index levels cannot be directly compared with older published levels.",
+        "title": "Italy confirmed two deaths as Gulf states expressed solidarity with Kuwait.",
+        "note": "The deaths are confirmed. Kuwait and Iran gave conflicting accounts of responsibility.",
         "break": true
-      },
-      "background": {
-        "title": "Three price measures answer three different questions",
-        "text": "The headline compares an entire household basket, while the food group isolates changes at the consumer level for food and non-alcoholic drinks. Restaurants and accommodation are a separate category. An operator checking margin pressure needs to measure actual supplier prices, quantities and yields, since the national basket does not tell a kitchen what it paid. The Council’s new weights are based on its 2023–24 household spending survey.",
-        "known": "The Council reported 3.33% headline inflation and 14.34% food and non-alcoholic beverage inflation year on year.",
-        "new": "Restaurant and accommodation prices rose 0.71% month on month and 2.74% year on year.",
-        "unknown": "This release gives little basis to infer the purchasing costs or price decisions of individual restaurants."
       },
       "sources": [
         {
-          "label": "Qatar News Agency · National Planning Council’s October figures",
-          "url": "https://qna.org.qa/en/news/news-details?date=25%2F11%2F2026&id=npc-qatar-records-slight-decline-in-consumer-prices-in-october-2026"
+          "label": "Italian Foreign Ministry · confirmation of the deaths",
+          "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/11/attacco-con-droni-in-kuwait-due-cittadini-italiani-deceduti/"
+        },
+        {
+          "label": "Reuters via ThePrint · Kuwait’s account and Iran’s denial",
+          "url": "https://theprint.in/world/two-italians-killed-in-attack-on-kuwait-site-iran-denies-involvement/3110342/"
+        },
+        {
+          "label": "Kuwait Times · Kuwaiti statement and regional reactions",
+          "url": "https://kuwaittimes.com/article/54417/kuwait/kuwait-condemns-continued-iranian-aggression-after-drone-attack-kills-2-italians/"
+        },
+        {
+          "label": "The Peninsula · Qatar’s statement in support of Kuwait",
+          "url": "https://thepeninsulaqatar.com/article/26/11/2026/qatar-strongly-condemns-repeated-iranian-attacks-on-kuwait-1"
         }
       ]
     },
     {
-      "id": "us-october-pce-prices-spending",
+      "id": "bank-of-korea-november-rate-rise",
       "number": "03",
-      "category": "Global economy & markets",
-      "sourceNote": "US Bureau of Economic Analysis · Wednesday",
-      "title": "US inflation reached 3.8% in October as inflation-adjusted spending edged down",
-      "changed": "The PCE price index rose 3.8% year on year, up from 3.7% in September. Core prices rose 3.3%, and real household spending fell by less than 0.1% from September.",
-      "matters": "The report complicates the US rate outlook. Prices kept climbing as consumers bought slightly less in aggregate after adjusting for inflation.",
-      "watch": "The Federal Reserve’s December meeting and the November PCE release on 23 December.",
+      "category": "Economy & markets",
+      "sourceNote": "Bank of Korea · Thursday",
+      "title": "South Korea raised its policy rate to 3.25% as chip exports lifted its outlook",
+      "changed": "The Bank of Korea raised its rate by a quarter percentage point and lifted its 2027 growth forecast from 2.9% to 4.1%.",
+      "matters": "The bank sees stronger semiconductor exports and investment alongside above-target inflation and risks from housing and household debt.",
+      "watch": "Whether the export boom reaches domestic demand and whether household borrowing slows.",
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "US households spent more dollars while buying slightly less overall.",
-        "note": "Prices and spending are BEA estimates subject to revision. The report leaves the Federal Reserve’s next decision open.",
+        "title": "Korea is tightening even as it expects faster growth.",
+        "note": "The rate increase is a decision. The upgraded growth figures are forecasts that depend in part on continued semiconductor demand.",
         "break": true
       },
       "sources": [
         {
-          "label": "Bureau of Economic Analysis · October income and spending",
-          "url": "https://bea.gov/news/2026/personal-income-and-outlays-october-2026"
-        },
-        {
-          "label": "Bureau of Economic Analysis · monthly inflation comparison",
-          "url": "https://bea.gov/data/personal-consumption-expenditures-price-index"
+          "label": "Bank of Korea · rate decision, updated forecasts and press conference",
+          "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11067086"
         }
       ]
     },
     {
-      "id": "walmart-meta-muse-black-friday",
+      "id": "allianz-europe-experience-spending",
       "number": "04",
-      "category": "Retail, AI & consumer behaviour",
-      "sourceNote": "Walmart · Tuesday US launch",
-      "title": "Walmart let Meta’s AI agent shop its Black Friday deals",
-      "changed": "Shoppers can use Meta’s Muse to find Walmart products, build a basket and check out in the conversation through Walmart’s Agent Gateway.",
-      "matters": "Meta gets the shopping conversation. Walmart still matches the request to its own products and controls the transaction through the customer’s Walmart account.",
-      "watch": "Whether shoppers make repeat purchases and whether other retailers can retain similar control when AI agents send them customers.",
+      "category": "Consumer, restaurants & retail",
+      "sourceNote": "Allianz Research · Thursday",
+      "title": "Travel, leisure and dining took a bigger share of European household budgets",
+      "changed": "Allianz reported that travel, leisure, restaurants and entertainment took 23.4% of European household spending in 2025, up from 21.9% in 2019. The non-food retail share fell from 18.9% to 17.5%.",
+      "matters": "The household budget mix gives restaurants and experience-led businesses more room to compete for discretionary spending, even when retail sales figures tell a different story.",
+      "watch": "Whether the next round of spending data shows customers buying more visits and trips, or mainly paying higher prices for them.",
       "lead": false,
       "group": {
-        "label": "Technology & consumer",
-        "title": "A shopper can start and finish in Meta’s assistant while Walmart still gets to select the products it offers.",
-        "note": "Walmart confirmed the launch and described spending controls. Sales volume, repeat use and how often shoppers change the agent’s choices remain unknown.",
+        "label": "Consumer & retail",
+        "title": "Europeans allocated more of their budgets to experiences than they did before the pandemic.",
+        "note": "These are historical spending shares compiled in Thursday’s outlook. They reflect both prices and quantities.",
         "break": true
       },
       "background": {
-        "title": "Who gets to choose what goes into the basket?",
-        "text": "Muse passes the list to the retailer. Walmart describes its gateway as finding relevant Walmart items and enforcing permissions set in the customer’s Walmart account. The shopping experience therefore has two points where choices can be shaped. The assistant interprets what the shopper wants and the retailer returns products that meet the request. The launch gives merchants a reason to pay attention to how clearly their product information captures price, pack size and availability, particularly when a shopper starts with a description instead of a brand name.",
-        "known": "Walmart says customers can set spending limits, approve purchases and see which orders an agent made.",
-        "new": "The 24 November rollout opened Walmart’s Black Friday assortment to the Meta assistant.",
-        "unknown": "Walmart has yet to publish conversion, repeat usage or evidence of how the new channel affects brands’ visibility."
+        "title": "A bigger budget share leaves the volume question open",
+        "text": "A restaurant, a weekend away and a new jacket can all compete for the same discretionary money. Allianz’s comparison suggests that the first two belong to categories that have gained ground collectively since 2019. Since the figures measure money spent, they cannot reveal how many extra meals or trips customers bought. Within restaurants, traffic, average spend and repeat visits would give a clearer picture of demand than revenue alone.",
+        "known": "Allianz’s comparison puts Europe’s travel, leisure, restaurants and entertainment category 1.5 percentage points higher in 2025 than in 2019.",
+        "new": "Thursday’s outlook puts that historical shift alongside differences in sales growth and margins across retail formats.",
+        "unknown": "The aggregate shares give little information about individual operators, locations or cuisines."
       },
       "sources": [
         {
-          "label": "Walmart · launch and breakdown of the shopping flow",
-          "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+          "label": "Allianz Research · 26 November retail outlook",
+          "url": "https://www.allianz.com/en/economic_research/insights/publications/specials_fmo/261126-retail-outlook.html"
+        },
+        {
+          "label": "Allianz Research · full report and charts",
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/november/2026_11_26_Retail_report.pdf"
         }
       ]
     },
     {
-      "id": "narita-almaty-air-astana-nonstop",
+      "id": "doha-fiba-fan-travel-packages",
       "number": "05",
-      "category": "Aviation, tourism & route development",
-      "sourceNote": "Narita International Airport · Wednesday",
-      "title": "Air Astana is set to open the first scheduled nonstop between Japan and Kazakhstan",
-      "changed": "Narita Airport says Air Astana will start twice-weekly Tokyo Narita–Almaty flights on 1 December, subject to regulatory approval.",
-      "matters": "Narita estimates the route will cut about three hours versus commonly used East Asian connections, lowering the time cost of visiting either country.",
-      "watch": "The December start and whether Air Astana adds frequencies after the route has had time to build demand.",
+      "category": "Aviation, sport & tourism",
+      "sourceNote": "Qatar Olympic Committee · Thursday package launch",
+      "title": "Doha’s 2027 Basketball World Cup put fan travel packages on sale",
+      "changed": "The organisers and Qatar Airways Holidays set Thursday as the launch for bundles combining game tickets with flights, hotels and optional services.",
+      "matters": "A single checkout can turn choosing a game into booking a multi-night Doha trip, with hotel tiers and add-ons for different budgets.",
+      "watch": "Which bundles sell, how long visitors stay and whether transfers or sightseeing see meaningful uptake.",
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "A first nonstop gives Tokyo and Almaty a shorter point-to-point link.",
-        "note": "Narita announced the schedule, subject to approval. Its time saving is an estimate against selected connecting itineraries.",
+        "title": "The tournament is selling the trip around the ticket.",
+        "note": "The package launch and 27 August to 12 September 2027 tournament dates are announced. The organisers have yet to report sales or visitor stays.",
         "break": true
+      },
+      "background": {
+        "title": "The match ticket anchors the booking",
+        "text": "All 92 games are scheduled in Doha. The organising committee says fans can choose tickets alongside three-, four- or five-star accommodation, flights, transfers and activities. The event gives travellers a reason and a set of dates. A flexible package can help convert that interest into a trip, while hotels and local activity operators get a channel to reach fans before they arrive.",
+        "known": "The organising committee signed the agreement on 25 November and set 26 November as the launch.",
+        "new": "Fans can plan the flight, stay and game tickets through one dedicated booking platform.",
+        "unknown": "There are no reported booking totals, stay lengths or figures for how much demand the package adds."
       },
       "sources": [
         {
-          "label": "Narita Airport · route announcement and schedule",
-          "url": "https://www.narita-airport.jp/files/f6c5819cb1fef368de65356cf8abe8cbb0564e3cecfb53e712c11e3c3ac622e9"
+          "label": "Qatar Olympic Committee · launch, package details and tournament schedule",
+          "url": "https://www.olympic.qa/node/20754"
         }
       ]
     }
@@ -205,111 +221,99 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "The asteroid NASA nudged now has a crater across one face",
-      "text": "The first close-up images released by ESA on Wednesday show that the 2022 DART collision flattened one face of the roughly 151-metre Dimorphos moonlet and left it tumbling as it orbits a larger asteroid. Earth-based observations had already established that the impact shortened its orbit by 33 minutes. Hera can now investigate why it responded so strongly and what that might mean for a different asteroid.",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+      "title": "The marks that fermenting milk leaves in a clay pot",
+      "text": "Archaeologists examined 330 Neolithic vessels from western Zealand, Denmark. Of the 31 with corrosion, 29 came from passage tombs. Fresh milk left to ferment in replica pottery produced the closest match to the ancient pitting. That points to fermented dairy as a possible burial offering without identifying what every pot held or why it was placed there.",
+      "url": "https://antiquity.ac.uk/news/2026/fermented-milk-may-have-held-ritual-power-neolithic-denmark"
     },
     {
-      "label": "AI research",
-      "title": "OpenAI posted new claims about the cost of basic computations",
-      "text": "The new public repository update contains nine manuscripts and formal checks for selected results, including a claim about the best possible exponent for multiplying large square matrices. The manuscripts lay out what the researchers claim. Independent mathematicians still need to assess how the claims and the checked statements line up.",
-      "url": "https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f"
+      "label": "Qatar technology",
+      "title": "Doha’s WSJ Tech programme starts Monday",
+      "text": "Doha hosts the second edition from 30 November to 2 December. The programme includes how companies measure returns from AI at work and how utilities can supply the power that new computing capacity needs.",
+      "url": "https://www.gco.gov.qa/en/media-centre/major-events/wsj-tech-live-qatar/wsj-tech-qatar-2026/"
     }
   ],
   "attention": {
-    "title": "The first close-up look at Dimorphos after DART",
-    "text": "Open ESA’s side-by-side images. The before-and-after view turns a measured change in orbital period into something you can actually see in the shape of the moonlet.",
-    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+    "title": "See where the liquid sat inside a Neolithic pot",
+    "text": "Antiquity shows the pale deposit at the old liquid line and the areas where the pottery surface has flaked. Look at the vessel before reading how the team tried to reproduce the damage.",
+    "url": "https://antiquity.ac.uk/news/2026/fermented-milk-may-have-held-ritual-power-neolithic-denmark"
   },
   "ignore": {
-    "title": "The holiday week’s swings in AI stocks",
-    "text": "Wednesday’s market rebounded sharply from its early lows, with AI stocks still under pressure. Orders, deployed computing capacity and cash flow will tell you more about demand than one shortened trading week."
+    "title": "A Black Friday spending record on its own",
+    "text": "A dollar total can rise with prices even when shops sell fewer items. Holiday volumes and margins will say more about demand than a single day’s spending record."
   },
   "history": {
-    "id": "history-chicago-refrigerated-rail",
+    "id": "history-great-zimbabwe-inland-trade",
     "number": "06",
     "readTime": "4 min",
-    "era": "1867–1920",
-    "title": "How Chicago shipped fresh beef a thousand miles",
-    "deck": "Moving the slaughterhouse to the start of the journey took insulated cars, ice along the route and a place at the other end to keep the meat cold. It changed where America’s meat was prepared and who controlled the trade.",
+    "era": "11th–16th centuries",
+    "title": "How Great Zimbabwe became an inland trading capital",
+    "deck": "Chinese ceramics and imported glass reached a city far from the coast. Its walls, cattle bones and metalworking debris reveal the local economy that made those distant connections possible.",
     "sections": [
       {
-        "title": "A train full of live cattle",
-        "text": "In the nineteenth century, an eastern butcher who wanted fresh beef could buy cattle that had come by rail from the West and slaughter them near the point of sale. The train hauled the whole animal and a long journey could leave the cattle lighter by the time they arrived. Gustavus Swift saw another possibility. If he could slaughter in Chicago and keep the dressed beef cold to the East Coast, he could send the part his customers wanted and handle useful by-products at the packing plant. Meat spoilage could wipe out that freight advantage in one trip."
+        "title": "A city built from the hill beneath it",
+        "text": "Great Zimbabwe rose on a plateau in southern Africa from the eleventh century. Its builders used granite from the surrounding hills. The rock split into relatively flat slabs, which could be laid in carefully fitted courses without mortar. The Hill Complex, Great Enclosure and Valley Enclosures survive in stone. Many homes and other buildings were made from packed earth and weathered away. The remains give us only part of the city that people lived and worked in."
       },
       {
-        "title": "An icebox that could move",
-        "text": "An 1867 patent from Detroit shows how inventors were already tackling the problem. J. B. Sutherland proposed double walls and ice chests at the ends of the car, arranged to keep air moving past the ice. Swift tried sending beef in ordinary cars with the doors open during the winter of 1877. In 1878 he commissioned Andrew Chase to design a refrigerated car. Chase’s design used refillable ice bins and circulation to cool the load. Stored cold could now travel with the shipment in warmer weather, provided the ice could be replenished."
+        "title": "Look at the bones and the slag",
+        "text": "A city needs food long before it can trade for fine ceramics. Cattle bones and charred grain tell part of that story at Great Zimbabwe. Cattle were a source of wealth and could provide draft power in the fields. Farmers grew sorghum and millet. Ores, slag and crucibles show people working metals for tools and ornaments. Researchers also find evidence of production and exchange outside the monumental walls. The houses and workshops around the enclosures helped sustain the capital."
       },
       {
-        "title": "The hardest part was outside the car",
-        "text": "Railroads were reluctant to invest in the new cars. Chicago packers bought their own and leased them to the railroads. They also built cold warehouses and sales offices in eastern cities. The warehouse mattered as much to a butcher as the train. It meant a reliable place to buy chilled meat in usable quantities after the shipment arrived. The ice supply, the car, the timetable and the receiving warehouse all had to work together. Failure at any of those points meant the freight and the meat could both lose their value."
+        "title": "How a shard of porcelain reached the plateau",
+        "text": "Imported glass beads and glazed ceramics survived in the ruins. A shard made in China could reach the interior through Indian Ocean shipping and several exchanges on land and sea. Traders on the coast linked the plateau to markets farther away. Gold and ivory moved out through those wider networks. An imported vessel shows how far goods could travel. It tells us less about who handled each sale, how many people could afford imported goods or how much trade rulers controlled."
       },
       {
-        "title": "The people who owned the chain gained power",
-        "text": "Chicago packers Armour, Swift and Morris gained influence on both sides of the business. They could buy livestock at one end and control refrigerated stock and distribution at the other. Packing also concentrated difficult industrial work. In 1886 Chicago packinghouse workers struck for an eight-hour day. Decades later, the 1920 Packer Consent Decree required major packers to divest holdings including stockyards, cold-storage facilities and retail meat businesses. Refrigeration made fresh meat available across far greater distances and made the ownership of the route to market a public issue."
+        "title": "The walls are evidence of power, and a limit on what we can see",
+        "text": "Great Zimbabwe’s rulers could organise enough labour to build high, curving walls and maintain an important inland centre. Long-distance goods helped communicate wealth and authority. Archaeologists have also found ordinary materials and specialist production in several parts of the site, complicating any account in which all economic life ran through the court. The Met’s account traces a loss of influence in the late fifteenth century as the nearby state centred on Khami grew stronger. The archaeological record gives us no single agreed reason for Great Zimbabwe’s decline."
       }
     ],
     "timeline": [
       {
-        "date": "1867",
-        "text": "J. B. Sutherland patents a double-walled refrigerator car with ice chests and circulating air."
+        "date": "11th century",
+        "text": "Great Zimbabwe develops as a settlement on the southern African plateau."
       },
       {
-        "date": "1877–78",
-        "text": "Swift tests dressed-beef shipments in winter and commissions Andrew Chase to design a refrigerated car."
+        "date": "13th–14th centuries",
+        "text": "The monumental stone complexes expand as the settlement grows."
       },
       {
-        "date": "1880s",
-        "text": "Chicago packers build distribution and cold-storage networks in eastern markets."
+        "date": "14th–15th centuries",
+        "text": "Imported glass and ceramics attest to links with the Indian Ocean trading world."
       },
       {
-        "date": "1920",
-        "text": "The Packer Consent Decree requires divestments across the meat trade."
+        "date": "Late 15th century",
+        "text": "Great Zimbabwe begins to lose influence as Khami rises to the southwest."
       }
     ],
     "sources": [
       {
-        "label": "US Patent 71,423 · Sutherland’s 1867 refrigerator-car specification",
-        "url": "https://patents.google.com/patent/US71423A/en"
+        "label": "Metropolitan Museum of Art · architecture, crafts and exchange at Great Zimbabwe",
+        "url": "https://www.metmuseum.org/essays/great-zimbabwe"
       },
       {
-        "label": "PBS American Experience · refrigerated rail and the Chicago stockyards",
-        "url": "https://www.pbs.org/wgbh/americanexperience/features/chicago-made/"
-      },
-      {
-        "label": "Oxford Research Archive · economics of the refrigerated meat trade",
-        "url": "https://ora.ox.ac.uk/objects/uuid%3A375f1c2f-3b87-4fc5-a0cf-f40c22bea102/files/m0e6e886a9df2b7239691cf24e2e0ef19"
-      },
-      {
-        "label": "University of Pennsylvania · concentration and labour in Chicago meatpacking",
-        "url": "https://collaborativehistory.gse.upenn.edu/node/813"
-      },
-      {
-        "label": "Federal Trade Commission · the terms of the 1920 consent decree",
-        "url": "https://www.govinfo.gov/content/pkg/SERIALSET-08413_00_00-048-0219-0000/pdf/SERIALSET-08413_00_00-048-0219-0000.pdf"
+        "label": "Journal of Archaeological Research · excavated evidence and the city’s political economy",
+        "url": "https://link.springer.com/article/10.1007/s10814-019-09133-w"
       }
     ],
-    "thesis": "A cold railcar created a national market only when packers could keep the meat cold from the slaughterhouse to the buyer."
+    "thesis": "Coastal and overseas trade mattered to Great Zimbabwe because an inland economy could produce goods, sustain specialists and get commodities to the coast."
   },
   "threads": [
     {
-      "status": "Duty proposals published",
-      "title": "US tariff policy and supply chains",
-      "text": "USTR has put proposed country rates and product annexes on the record. The January comment period and hearings mark the next chance for those schedules to change.",
-      "progress": 42
-    },
-    {
-      "status": "Checkout open",
-      "title": "AI agents in retail",
-      "text": "Walmart’s gateway now takes live holiday orders through Meta’s Muse. Repeat purchases and the choices the gateway returns will show how the channel works for shoppers and brands.",
-      "progress": 28
-    },
-    {
-      "status": "October data published",
-      "title": "Qatar’s food and hospitality prices",
-      "text": "Local grocery prices rose much faster than the overall basket. Look for persistence in the next readings and compare the consumer data with purchasing data when judging restaurant costs.",
+      "status": "Reported delivery pause",
+      "title": "Where the AI buildout can turn into revenue",
+      "text": "The first test of the reported Nvidia pause is whether suppliers adjust delivery dates. A delayed opening would show an impact on usable computing capacity.",
       "progress": 31
+    },
+    {
+      "status": "Attribution disputed",
+      "title": "Gulf security and de-escalation",
+      "text": "Italy confirmed the deaths in Kuwait, and Tehran denied responsibility. Track official diplomatic contacts and new statements from Kuwait and Italy.",
+      "progress": 36
+    },
+    {
+      "status": "Retail outlook published",
+      "title": "AI agents in retail",
+      "text": "After Walmart’s pilot opened, Allianz estimated that agent-led traffic and purchases remain a small part of the market. Measured orders and repeat use are the next tests.",
+      "progress": 29
     }
   ]
 }

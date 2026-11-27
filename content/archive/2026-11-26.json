@@ -1,0 +1,315 @@
+{
+  "date": {
+    "display": "Thursday, 26 November 2026",
+    "edition": "090",
+    "updated": "7:01 AM"
+  },
+  "worldSentence": "Washington put new import duties on the table as US inflation picked up and households bought slightly less after adjusting for prices.",
+  "standfirst": "The US set out new tariff proposals for 14 economies. Qatar’s overall price index barely moved in October, while grocery inflation reached double digits year on year. Walmart is testing how people shop when they start with an AI agent, and Tokyo is getting its first nonstop to Kazakhstan. Curiosity Corner looks inside a crater made by a spacecraft. The Long View traces how Chicago sent fresh beef across a continent.",
+  "listenTime": "15 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "Trade & geopolitics"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 2,
+      "label": "AI, consumer & retail"
+    }
+  ],
+  "connected": {
+    "title": "Tariff proposals and October’s price readings",
+    "signals": [
+      {
+        "label": "US TARIFFS",
+        "value": "14 economies",
+        "text": "Subject to findings and new duty proposals. Written comments are due 5 January."
+      },
+      {
+        "label": "QATAR FOOD PRICES",
+        "value": "+14.34%",
+        "text": "October food and non-alcoholic beverage prices versus a year earlier."
+      },
+      {
+        "label": "US PCE PRICES",
+        "value": "+3.8%",
+        "text": "October inflation from a year earlier. Real spending edged down from September."
+      }
+    ],
+    "note": "The tariffs are proposals. The price releases report October estimates on different measures and for different economies."
+  },
+  "stories": [
+    {
+      "id": "us-factory-capacity-tariff-proposals",
+      "number": "01",
+      "category": "Trade, industry & supply chains",
+      "sourceNote": "US Trade Representative · Wednesday",
+      "title": "The US proposed new factory-capacity tariffs covering 14 economies",
+      "changed": "Washington published Section 301 findings and proposed duties covering China, the EU, Indonesia and 11 other economies, with rates and exemptions that vary by origin and product.",
+      "matters": "The proposals can change where firms buy and assemble goods. Existing duties, exemptions and trade deals affect the actual cost at the border.",
+      "watch": "Product annexes, written comments due 5 January and hearings starting 25 January.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "The rate in the headline is only the beginning of the landed-cost calculation.",
+        "note": "The findings are official. The tariff schedules are proposals open for comment, with final rates, exemptions and effective dates still to come.",
+        "break": false
+      },
+      "background": {
+        "title": "How to read a tariff before it exists",
+        "text": "The US Trade Representative says certain manufacturing policies in 14 economies burden US commerce. Its proposals use different baselines. For the EU it would consider a 15% rate net of normal tariff rates and existing Section 301 duties, with exemptions. For Vietnam it would consider up to 35% net of existing Section 301 tariffs and asks whether other duties or a trade agreement should change the amount. A business estimating its exposure needs a product classification, a country of origin and the duties already paid before it can price the effect.",
+        "known": "USTR completed findings in 14 investigations and published notices with proposed rates, annexes and a hearing timetable.",
+        "new": "The notices move the process from investigating manufacturing practices to consulting on specific duties.",
+        "unknown": "The final treatment of individual products, any negotiated relief and the implementation dates remain open."
+      },
+      "evidence": {
+        "left": {
+          "label": "Where to look first",
+          "text": "The country notice leads to the product annexes, where exemptions and alternative rates are specified."
+        },
+        "right": {
+          "label": "What changes the outcome",
+          "text": "Existing duties and negotiated terms can change what gets collected on the same product."
+        }
+      },
+      "sources": [
+        {
+          "label": "US Trade Representative · findings, proposals and country notices",
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+        }
+      ]
+    },
+    {
+      "id": "qatar-food-price-gap-october",
+      "number": "02",
+      "category": "Qatar, household budgets & restaurants",
+      "sourceNote": "Qatar National Planning Council figures via QNA · Wednesday",
+      "title": "Qatar food prices rose 14.3% from a year earlier while the overall index barely moved in October",
+      "changed": "October consumer prices were down 0.01% from September and up 3.33% year on year. Food and non-alcoholic beverages rose 14.34% year on year.",
+      "matters": "Restaurant and accommodation prices rose 2.74% over the year. The gap highlights how different the grocery aisle and a meal out can feel to households.",
+      "watch": "Whether food inflation cools over the next few releases and how restaurants’ own supplier invoices compare with the consumer data.",
+      "lead": false,
+      "group": {
+        "label": "Qatar & the Gulf",
+        "title": "A flat month for the national basket hides a much sharper change in food prices over the year.",
+        "note": "The National Planning Council updated the basket, base year and weights in July. Its new index levels cannot be directly compared with older published levels.",
+        "break": true
+      },
+      "background": {
+        "title": "Three price measures answer three different questions",
+        "text": "The headline compares an entire household basket, while the food group isolates changes at the consumer level for food and non-alcoholic drinks. Restaurants and accommodation are a separate category. An operator checking margin pressure needs to measure actual supplier prices, quantities and yields, since the national basket does not tell a kitchen what it paid. The Council’s new weights are based on its 2023–24 household spending survey.",
+        "known": "The Council reported 3.33% headline inflation and 14.34% food and non-alcoholic beverage inflation year on year.",
+        "new": "Restaurant and accommodation prices rose 0.71% month on month and 2.74% year on year.",
+        "unknown": "This release gives little basis to infer the purchasing costs or price decisions of individual restaurants."
+      },
+      "sources": [
+        {
+          "label": "Qatar News Agency · National Planning Council’s October figures",
+          "url": "https://qna.org.qa/en/news/news-details?date=25%2F11%2F2026&id=npc-qatar-records-slight-decline-in-consumer-prices-in-october-2026"
+        }
+      ]
+    },
+    {
+      "id": "us-october-pce-prices-spending",
+      "number": "03",
+      "category": "Global economy & markets",
+      "sourceNote": "US Bureau of Economic Analysis · Wednesday",
+      "title": "US inflation reached 3.8% in October as inflation-adjusted spending edged down",
+      "changed": "The PCE price index rose 3.8% year on year, up from 3.7% in September. Core prices rose 3.3%, and real household spending fell by less than 0.1% from September.",
+      "matters": "The report complicates the US rate outlook. Prices kept climbing as consumers bought slightly less in aggregate after adjusting for inflation.",
+      "watch": "The Federal Reserve’s December meeting and the November PCE release on 23 December.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "US households spent more dollars while buying slightly less overall.",
+        "note": "Prices and spending are BEA estimates subject to revision. The report leaves the Federal Reserve’s next decision open.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Bureau of Economic Analysis · October income and spending",
+          "url": "https://bea.gov/news/2026/personal-income-and-outlays-october-2026"
+        },
+        {
+          "label": "Bureau of Economic Analysis · monthly inflation comparison",
+          "url": "https://bea.gov/data/personal-consumption-expenditures-price-index"
+        }
+      ]
+    },
+    {
+      "id": "walmart-meta-muse-black-friday",
+      "number": "04",
+      "category": "Retail, AI & consumer behaviour",
+      "sourceNote": "Walmart · Tuesday US launch",
+      "title": "Walmart let Meta’s AI agent shop its Black Friday deals",
+      "changed": "Shoppers can use Meta’s Muse to find Walmart products, build a basket and check out in the conversation through Walmart’s Agent Gateway.",
+      "matters": "Meta gets the shopping conversation. Walmart still matches the request to its own products and controls the transaction through the customer’s Walmart account.",
+      "watch": "Whether shoppers make repeat purchases and whether other retailers can retain similar control when AI agents send them customers.",
+      "lead": false,
+      "group": {
+        "label": "Technology & consumer",
+        "title": "A shopper can start and finish in Meta’s assistant while Walmart still gets to select the products it offers.",
+        "note": "Walmart confirmed the launch and described spending controls. Sales volume, repeat use and how often shoppers change the agent’s choices remain unknown.",
+        "break": true
+      },
+      "background": {
+        "title": "Who gets to choose what goes into the basket?",
+        "text": "Muse passes the list to the retailer. Walmart describes its gateway as finding relevant Walmart items and enforcing permissions set in the customer’s Walmart account. The shopping experience therefore has two points where choices can be shaped. The assistant interprets what the shopper wants and the retailer returns products that meet the request. The launch gives merchants a reason to pay attention to how clearly their product information captures price, pack size and availability, particularly when a shopper starts with a description instead of a brand name.",
+        "known": "Walmart says customers can set spending limits, approve purchases and see which orders an agent made.",
+        "new": "The 24 November rollout opened Walmart’s Black Friday assortment to the Meta assistant.",
+        "unknown": "Walmart has yet to publish conversion, repeat usage or evidence of how the new channel affects brands’ visibility."
+      },
+      "sources": [
+        {
+          "label": "Walmart · launch and breakdown of the shopping flow",
+          "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+        }
+      ]
+    },
+    {
+      "id": "narita-almaty-air-astana-nonstop",
+      "number": "05",
+      "category": "Aviation, tourism & route development",
+      "sourceNote": "Narita International Airport · Wednesday",
+      "title": "Air Astana is set to open the first scheduled nonstop between Japan and Kazakhstan",
+      "changed": "Narita Airport says Air Astana will start twice-weekly Tokyo Narita–Almaty flights on 1 December, subject to regulatory approval.",
+      "matters": "Narita estimates the route will cut about three hours versus commonly used East Asian connections, lowering the time cost of visiting either country.",
+      "watch": "The December start and whether Air Astana adds frequencies after the route has had time to build demand.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "A first nonstop gives Tokyo and Almaty a shorter point-to-point link.",
+        "note": "Narita announced the schedule, subject to approval. Its time saving is an estimate against selected connecting itineraries.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Narita Airport · route announcement and schedule",
+          "url": "https://www.narita-airport.jp/files/f6c5819cb1fef368de65356cf8abe8cbb0564e3cecfb53e712c11e3c3ac622e9"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The asteroid NASA nudged now has a crater across one face",
+      "text": "The first close-up images released by ESA on Wednesday show that the 2022 DART collision flattened one face of the roughly 151-metre Dimorphos moonlet and left it tumbling as it orbits a larger asteroid. Earth-based observations had already established that the impact shortened its orbit by 33 minutes. Hera can now investigate why it responded so strongly and what that might mean for a different asteroid.",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+    },
+    {
+      "label": "AI research",
+      "title": "OpenAI posted new claims about the cost of basic computations",
+      "text": "The new public repository update contains nine manuscripts and formal checks for selected results, including a claim about the best possible exponent for multiplying large square matrices. The manuscripts lay out what the researchers claim. Independent mathematicians still need to assess how the claims and the checked statements line up.",
+      "url": "https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f"
+    }
+  ],
+  "attention": {
+    "title": "The first close-up look at Dimorphos after DART",
+    "text": "Open ESA’s side-by-side images. The before-and-after view turns a measured change in orbital period into something you can actually see in the shape of the moonlet.",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+  },
+  "ignore": {
+    "title": "The holiday week’s swings in AI stocks",
+    "text": "Wednesday’s market rebounded sharply from its early lows, with AI stocks still under pressure. Orders, deployed computing capacity and cash flow will tell you more about demand than one shortened trading week."
+  },
+  "history": {
+    "id": "history-chicago-refrigerated-rail",
+    "number": "06",
+    "readTime": "4 min",
+    "era": "1867–1920",
+    "title": "How Chicago shipped fresh beef a thousand miles",
+    "deck": "Moving the slaughterhouse to the start of the journey took insulated cars, ice along the route and a place at the other end to keep the meat cold. It changed where America’s meat was prepared and who controlled the trade.",
+    "sections": [
+      {
+        "title": "A train full of live cattle",
+        "text": "In the nineteenth century, an eastern butcher who wanted fresh beef could buy cattle that had come by rail from the West and slaughter them near the point of sale. The train hauled the whole animal and a long journey could leave the cattle lighter by the time they arrived. Gustavus Swift saw another possibility. If he could slaughter in Chicago and keep the dressed beef cold to the East Coast, he could send the part his customers wanted and handle useful by-products at the packing plant. Meat spoilage could wipe out that freight advantage in one trip."
+      },
+      {
+        "title": "An icebox that could move",
+        "text": "An 1867 patent from Detroit shows how inventors were already tackling the problem. J. B. Sutherland proposed double walls and ice chests at the ends of the car, arranged to keep air moving past the ice. Swift tried sending beef in ordinary cars with the doors open during the winter of 1877. In 1878 he commissioned Andrew Chase to design a refrigerated car. Chase’s design used refillable ice bins and circulation to cool the load. Stored cold could now travel with the shipment in warmer weather, provided the ice could be replenished."
+      },
+      {
+        "title": "The hardest part was outside the car",
+        "text": "Railroads were reluctant to invest in the new cars. Chicago packers bought their own and leased them to the railroads. They also built cold warehouses and sales offices in eastern cities. The warehouse mattered as much to a butcher as the train. It meant a reliable place to buy chilled meat in usable quantities after the shipment arrived. The ice supply, the car, the timetable and the receiving warehouse all had to work together. Failure at any of those points meant the freight and the meat could both lose their value."
+      },
+      {
+        "title": "The people who owned the chain gained power",
+        "text": "Chicago packers Armour, Swift and Morris gained influence on both sides of the business. They could buy livestock at one end and control refrigerated stock and distribution at the other. Packing also concentrated difficult industrial work. In 1886 Chicago packinghouse workers struck for an eight-hour day. Decades later, the 1920 Packer Consent Decree required major packers to divest holdings including stockyards, cold-storage facilities and retail meat businesses. Refrigeration made fresh meat available across far greater distances and made the ownership of the route to market a public issue."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1867",
+        "text": "J. B. Sutherland patents a double-walled refrigerator car with ice chests and circulating air."
+      },
+      {
+        "date": "1877–78",
+        "text": "Swift tests dressed-beef shipments in winter and commissions Andrew Chase to design a refrigerated car."
+      },
+      {
+        "date": "1880s",
+        "text": "Chicago packers build distribution and cold-storage networks in eastern markets."
+      },
+      {
+        "date": "1920",
+        "text": "The Packer Consent Decree requires divestments across the meat trade."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US Patent 71,423 · Sutherland’s 1867 refrigerator-car specification",
+        "url": "https://patents.google.com/patent/US71423A/en"
+      },
+      {
+        "label": "PBS American Experience · refrigerated rail and the Chicago stockyards",
+        "url": "https://www.pbs.org/wgbh/americanexperience/features/chicago-made/"
+      },
+      {
+        "label": "Oxford Research Archive · economics of the refrigerated meat trade",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3A375f1c2f-3b87-4fc5-a0cf-f40c22bea102/files/m0e6e886a9df2b7239691cf24e2e0ef19"
+      },
+      {
+        "label": "University of Pennsylvania · concentration and labour in Chicago meatpacking",
+        "url": "https://collaborativehistory.gse.upenn.edu/node/813"
+      },
+      {
+        "label": "Federal Trade Commission · the terms of the 1920 consent decree",
+        "url": "https://www.govinfo.gov/content/pkg/SERIALSET-08413_00_00-048-0219-0000/pdf/SERIALSET-08413_00_00-048-0219-0000.pdf"
+      }
+    ],
+    "thesis": "A cold railcar created a national market only when packers could keep the meat cold from the slaughterhouse to the buyer."
+  },
+  "threads": [
+    {
+      "status": "Duty proposals published",
+      "title": "US tariff policy and supply chains",
+      "text": "USTR has put proposed country rates and product annexes on the record. The January comment period and hearings mark the next chance for those schedules to change.",
+      "progress": 42
+    },
+    {
+      "status": "Checkout open",
+      "title": "AI agents in retail",
+      "text": "Walmart’s gateway now takes live holiday orders through Meta’s Muse. Repeat purchases and the choices the gateway returns will show how the channel works for shoppers and brands.",
+      "progress": 28
+    },
+    {
+      "status": "October data published",
+      "title": "Qatar’s food and hospitality prices",
+      "text": "Local grocery prices rose much faster than the overall basket. Look for persistence in the next readings and compare the consumer data with purchasing data when judging restaurant costs.",
+      "progress": 31
+    }
+  ]
+}
