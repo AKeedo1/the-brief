@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Friday, 27 November 2026",
-    "edition": "091",
-    "updated": "7:06 AM"
+    "display": "Saturday, 28 November 2026",
+    "edition": "092",
+    "updated": "7:02 AM"
   },
-  "worldSentence": "US chip controls are reaching data centre delivery schedules, while South Korea raised rates as its semiconductor exports strengthened.",
-  "standfirst": "Nvidia reportedly paused AI server shipments to four Southeast Asian markets. Italy confirmed two deaths after a drone attack in Kuwait, South Korea lifted rates, and Doha opened travel packages for next year’s Basketball World Cup. A new retail outlook looks at what Europeans spend on going out. Curiosity Corner follows clues left by fermenting milk, and the Long View visits inland Great Zimbabwe and its trading links to the Indian Ocean.",
+  "worldSentence": "Doha closed a three-week telecom conference with decisions on network resilience and lunar radio, while EU leaders left Brussels without a deal on their next budget or Ukraine’s proposed loan.",
+  "standfirst": "The Doha talks put undersea cables, land networks and satellites in one resilience plan. In Brussels, a proposed Ukraine loan remains open. Saturday’s edition also checks French investment, the logistics of the Qatar Grand Prix and a London restaurant built around its fire. Curiosity Corner goes six kilometres underwater, and the Long View traces how France’s experimental metre became an international standard.",
   "listenTime": "15 min",
   "coverage": [
     {
@@ -13,8 +13,8 @@
       "label": "AI & technology"
     },
     {
-      "count": 1,
-      "label": "Qatar & Gulf"
+      "count": 2,
+      "label": "World affairs"
     },
     {
       "count": 1,
@@ -22,198 +22,229 @@
     },
     {
       "count": 1,
-      "label": "Consumer & retail"
+      "label": "Aviation & tourism"
     },
     {
       "count": 1,
-      "label": "Aviation & tourism"
+      "label": "Restaurants & retail"
     }
   ],
   "connected": {
-    "title": "Three numbers from Thursday",
+    "title": "Three figures from Friday",
     "signals": [
       {
-        "label": "AI SERVER SHIPMENTS",
-        "value": "4 markets",
-        "text": "The reported Nvidia shipment pause covers four Southeast Asian destinations."
+        "label": "DOHA AGREEMENTS",
+        "value": "158 states",
+        "text": "The ITU says 158 member states signed the conference’s Final Acts."
       },
       {
-        "label": "KOREAN BASE RATE",
-        "value": "3.25%",
-        "text": "The Bank of Korea raised its policy rate by a quarter point."
+        "label": "UKRAINE FINANCING",
+        "value": "€45bn",
+        "text": "The EU’s proposed loan for 2027 remains unresolved."
       },
       {
-        "label": "DOHA 2027",
-        "value": "92 games",
-        "text": "The basketball tournament is scheduled to play every game in one city."
+        "label": "FRENCH INVESTMENT",
+        "value": "−0.9%",
+        "text": "French fixed investment fell from the previous quarter, Insee says."
       }
     ],
-    "note": "The Nvidia pause is reported. The central bank published the rate decision, and tournament organisers announced the Doha schedule."
+    "note": "The Doha signatures are recorded, the EU loan remains a proposal, and the French figure is a published estimate of past activity."
   },
   "stories": [
     {
-      "id": "nvidia-southeast-asia-server-pause",
+      "id": "itu-doha-lunar-radio",
       "number": "01",
-      "category": "AI infrastructure & capital spending",
-      "sourceNote": "Financial Times reporting via Reuters and US Federal Register · Thursday",
-      "title": "Nvidia reportedly paused AI server shipments to four Southeast Asian markets",
-      "changed": "The Financial Times reported that Nvidia told manufacturing partners including Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia after US chip export rules tightened.",
-      "matters": "An installation can slip even when a customer has ordered its servers and the data centre has secured power and space.",
-      "watch": "Licensing decisions and revised delivery dates from server makers.",
+      "category": "Qatar, AI & telecommunications",
+      "sourceNote": "International Telecommunication Union and Qatar News Agency · Friday",
+      "title": "Doha’s telecom conference closes with a plan for lunar radio and network resilience",
+      "changed": "The International Telecommunication Union closed its Doha conference on Friday. Its new decisions cover network resilience, technical standards for AI and future radio coordination around the Moon.",
+      "matters": "The UN agency will bring cables, land networks and satellites into one resilience workstream and study how lunar services can share radio frequencies.",
+      "watch": "Technical proposals on lunar radio before the 2027 World Radiocommunication Conference and the first ITU work on shared resilience practices.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "The reported halt puts delivery schedules for Southeast Asian AI projects in question.",
-        "note": "The US rule is public. The shipment halt comes from reporting that cites people familiar with the matter, and its scope and duration remain unclear.",
+        "title": "Doha helped set the agenda for how networks recover from outages and how Moon missions use radio.",
+        "note": "The formal decisions are signed. Detailed technical standards and any lunar frequency rules still require follow-up.",
         "break": false
       },
       "background": {
-        "title": "A data centre needs the hardware and permission to use it",
-        "text": "The 19 November US rule introduces licensing requirements for covered chips in five destinations, including Brazil, with exceptions for certain entities. It separately regulates some uses of advanced computing by customers accessing it remotely. The Financial Times reported a halt to server shipments in four Southeast Asian countries. For a project waiting on equipment, the immediate question is how far a postponed delivery can push back installation and the start of paid service.",
-        "known": "The rule took effect on 19 November and specifies the destinations and activities it covers.",
-        "new": "On Thursday, Reuters carried the FT’s report that Dell and Supermicro had informed buyers their orders could not ship.",
-        "unknown": "The affected configurations, order volume and resumption timetable have yet to be established publicly."
+        "title": "Even a lunar mission has neighbours on the radio",
+        "text": "Picture a lander sending data to a relay satellite while another mission in the same region tries to reach Earth. Each system can work on its own, yet simultaneous signals can still interfere. The Doha decision supports study of which frequencies lunar missions may need and how they could share them with other users. Separately, the ITU will develop approaches to resilience across subsea cables, land networks and satellites, and continue its work on standards for secure AI systems that can work together.",
+        "known": "Delegations agreed the work priorities and 158 member states signed the Final Acts on Friday.",
+        "new": "The ITU’s first plenipotentiary resolution dedicated to lunar radiocommunications gives existing technical work a clearer role ahead of the 2027 conference.",
+        "unknown": "Which bands may be suitable, how networks would apply resilience guidance and when any resulting standards would take effect."
       },
       "evidence": {
         "left": {
-          "label": "What the rule covers",
-          "text": "The Federal Register sets out which advanced semiconductors, destinations and remote uses require licences."
+          "label": "The decisions adopted",
+          "text": "The ITU’s closing account lists a lunar communications mandate, a common approach to network resilience, and work on secure, interoperable AI."
         },
         "right": {
-          "label": "What would show the commercial impact",
-          "text": "Supplier delivery notices and changes to data centre opening dates would show how much of the planned capacity is delayed."
+          "label": "Where rules would take shape",
+          "text": "Qatar News Agency describes the studies on spectrum needs and compatibility that could inform the 2027 World Radiocommunication Conference."
         }
       },
       "sources": [
         {
-          "label": "Reuters via The Economic Times · Financial Times shipment reporting",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-halts-chip-shipments-to-southeast-asia-ft-reports/articleshow/136180352.cms"
+          "label": "International Telecommunication Union · decisions and signatures in Doha",
+          "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-27-PP26-closing.aspx"
         },
         {
-          "label": "US Federal Register · 19 November advanced semiconductor rule",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+          "label": "Qatar News Agency · lunar spectrum work and the 2027 conference",
+          "url": "https://qna.org.qa/en/news/news-details?date=26%2F11%2F2026&id=landmark-decision-on-radiocommunications-to-support-lunar-exploration-adopted-in-doha-at-pp-26"
+        },
+        {
+          "label": "ITU secretary-general · closing remarks on the new resolutions",
+          "url": "https://www.itu.int/en/osg/Pages/Speeches.aspx?ItemID=93"
         }
       ]
     },
     {
-      "id": "kuwait-drone-attack-italian-technicians",
+      "id": "eu-budget-ukraine-loan-stalls",
       "number": "02",
-      "category": "Qatar, Gulf & diplomacy",
-      "sourceNote": "Italian Foreign Ministry and Reuters · Thursday",
-      "title": "Two Italian technicians died after a drone attack in Kuwait",
-      "changed": "Italy confirmed that two technicians died after a drone attack on Thursday. Kuwait and Italy blamed Iran, which denied responsibility.",
-      "matters": "Italy said it would lodge a complaint with Iran’s embassy. Qatar and other Gulf states expressed solidarity with Kuwait.",
-      "watch": "Italy’s diplomatic response and whether regional contacts produce concrete de-escalation steps.",
+      "category": "World affairs & public finance",
+      "sourceNote": "European Commission and Associated Press · Friday",
+      "title": "EU budget talks end without a deal, leaving Ukraine’s €45bn loan open",
+      "changed": "EU leaders wrapped up their Brussels summit early Friday without a deal on the 2028–34 budget or the Commission’s €45bn loan proposal for Ukraine in 2027.",
+      "matters": "Agreement would give Kyiv more certainty over its funding next year. EU governments still differ on how to cover the interest.",
+      "watch": "The 17–18 December summit and any compromise on who pays the interest.",
       "lead": false,
       "group": {
-        "label": "Qatar & the Gulf",
-        "title": "Italy confirmed two deaths as Gulf states expressed solidarity with Kuwait.",
-        "note": "The deaths are confirmed. Kuwait and Iran gave conflicting accounts of responsibility.",
+        "label": "The world beyond the lead",
+        "title": "Europe’s financing debate and the shipping dispute off Iran both carried into the weekend.",
+        "note": "EU leaders will return to the loan. In the Gulf, the damage and crew status come from the US military’s account.",
         "break": true
       },
       "sources": [
         {
-          "label": "Italian Foreign Ministry · confirmation of the deaths",
-          "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/11/attacco-con-droni-in-kuwait-due-cittadini-italiani-deceduti/"
+          "label": "European Commission · post-summit statement and loan proposal",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/statement-president-von-der-leyen-president-costa-following-special-european-council-meeting_en"
         },
         {
-          "label": "Reuters via ThePrint · Kuwait’s account and Iran’s denial",
-          "url": "https://theprint.in/world/two-italians-killed-in-attack-on-kuwait-site-iran-denies-involvement/3110342/"
-        },
-        {
-          "label": "Kuwait Times · Kuwaiti statement and regional reactions",
-          "url": "https://kuwaittimes.com/article/54417/kuwait/kuwait-condemns-continued-iranian-aggression-after-drone-attack-kills-2-italians/"
-        },
-        {
-          "label": "The Peninsula · Qatar’s statement in support of Kuwait",
-          "url": "https://thepeninsulaqatar.com/article/26/11/2026/qatar-strongly-condemns-repeated-iranian-attacks-on-kuwait-1"
+          "label": "Associated Press · Brussels summit, interest costs and December dates",
+          "url": "https://apnews.com/article/europe-budget-ukraine-2028-summit-costa-fd025046850b824b2e62def18408c6b6"
         }
       ]
     },
     {
-      "id": "bank-of-korea-november-rate-rise",
+      "id": "gulf-oman-pacific-archer",
       "number": "03",
+      "category": "Gulf shipping & diplomacy",
+      "sourceNote": "Associated Press, citing US Central Command · Friday",
+      "title": "US military says it disabled a merchant ship in the Gulf of Oman",
+      "changed": "US Central Command said Friday that it disabled the Pacific Archer on Thursday after the merchant vessel tried to evade the blockade of Iranian ports. It said the civilian crew was unharmed.",
+      "matters": "Enforcement against a commercial ship shows the continuing risk for vessels calling at Iranian ports.",
+      "watch": "Independent confirmation of the incident and any change in commercial operators’ routing or port calls.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Enforcement of the blockade continued off Iran.",
+        "note": "The ship’s reported route, damage and crew status come from the US military’s account.",
+        "break": false
+      },
+      "sources": [
+        {
+          "label": "Associated Press · ship’s reported movements and US account",
+          "url": "https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375"
+        }
+      ]
+    },
+    {
+      "id": "france-gdp-investment-q3",
+      "number": "04",
       "category": "Economy & markets",
-      "sourceNote": "Bank of Korea · Thursday",
-      "title": "South Korea raised its policy rate to 3.25% as chip exports lifted its outlook",
-      "changed": "The Bank of Korea raised its rate by a quarter percentage point and lifted its 2027 growth forecast from 2.9% to 4.1%.",
-      "matters": "The bank sees stronger semiconductor exports and investment alongside above-target inflation and risks from housing and household debt.",
-      "watch": "Whether the export boom reaches domestic demand and whether household borrowing slows.",
+      "sourceNote": "Insee quarterly national accounts · Friday",
+      "title": "France’s economy shrank 0.2% as investment and exports fell",
+      "changed": "Insee’s detailed estimate put real GDP down 0.2% from the previous quarter. Exports fell 1.6% and fixed investment fell 0.9%, while household spending rose 0.3%.",
+      "matters": "Investment and exports were weak even as household spending picked up. That makes business demand worth watching alongside the headline GDP figure.",
+      "watch": "Whether exports rebound and investment stops falling in the fourth quarter.",
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "Korea is tightening even as it expects faster growth.",
-        "note": "The rate increase is a decision. The upgraded growth figures are forecasts that depend in part on continued semiconductor demand.",
+        "title": "France’s contraction came with softer investment and exports.",
+        "note": "These are seasonally adjusted changes from the previous quarter. Fourth-quarter direction remains open.",
         "break": true
       },
       "sources": [
         {
-          "label": "Bank of Korea · rate decision, updated forecasts and press conference",
-          "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11067086"
+          "label": "Insee · detailed third-quarter national accounts",
+          "url": "https://www.insee.fr/en/statistiques/9167414"
         }
       ]
     },
     {
-      "id": "allianz-europe-experience-spending",
-      "number": "04",
-      "category": "Consumer, restaurants & retail",
-      "sourceNote": "Allianz Research · Thursday",
-      "title": "Travel, leisure and dining took a bigger share of European household budgets",
-      "changed": "Allianz reported that travel, leisure, restaurants and entertainment took 23.4% of European household spending in 2025, up from 21.9% in 2019. The non-food retail share fell from 18.9% to 17.5%.",
-      "matters": "The household budget mix gives restaurants and experience-led businesses more room to compete for discretionary spending, even when retail sales figures tell a different story.",
-      "watch": "Whether the next round of spending data shows customers buying more visits and trips, or mainly paying higher prices for them.",
+      "id": "lusail-f1-event-transport",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "Lusail International Circuit, Formula 1 and Discover Qatar · Friday",
+      "title": "The Qatar Grand Prix opens with free Metro-to-circuit transport",
+      "changed": "Friday practice opened the Grand Prix weekend at Lusail. Race ticket holders can ride the Doha Metro and the circuit shuttle free, and qualifying is scheduled tonight.",
+      "matters": "The train and shuttle reduce the cost and uncertainty of getting to an out-of-town circuit for visitors arriving without a car.",
+      "watch": "How quickly the network clears the circuit after the evening sessions, when more people are likely to leave at once.",
       "lead": false,
       "group": {
-        "label": "Consumer & retail",
-        "title": "Europeans allocated more of their budgets to experiences than they did before the pandemic.",
-        "note": "These are historical spending shares compiled in Thursday’s outlook. They reflect both prices and quantities.",
+        "label": "Aviation, tourism & consumer",
+        "title": "A Grand Prix ticket can double as a ride to the circuit.",
+        "note": "The supported routes and schedules are public. The weekend’s travel and visitor-spending results are still ahead.",
         "break": true
       },
       "background": {
-        "title": "A bigger budget share leaves the volume question open",
-        "text": "A restaurant, a weekend away and a new jacket can all compete for the same discretionary money. Allianz’s comparison suggests that the first two belong to categories that have gained ground collectively since 2019. Since the figures measure money spent, they cannot reveal how many extra meals or trips customers bought. Within restaurants, traffic, average spend and repeat visits would give a clearer picture of demand than revenue alone.",
-        "known": "Allianz’s comparison puts Europe’s travel, leisure, restaurants and entertainment category 1.5 percentage points higher in 2025 than in 2019.",
-        "new": "Thursday’s outlook puts that historical shift alongside differences in sales growth and margins across retail formats.",
-        "unknown": "The aggregate shares give little information about individual operators, locations or cuisines."
+        "title": "The race ticket now solves part of the trip",
+        "text": "Qatar Airways distributes race tickets through Discover Qatar. On the ground, the circuit’s official guide directs fans to the Red Line and a complimentary shuttle from Qatar University station to the circuit. That handoff matters for a visitor choosing between a short Doha trip and watching at home. An event operator can check how easy it was to get in and out separately from how many people came. A smooth arrival can still be followed by a long queue when a session ends.",
+        "known": "Friday practice ran, and the circuit lists qualifying on Saturday at 9 p.m. and the Grand Prix on Sunday at 7 p.m. Qatar time.",
+        "new": "The race and its transport plan are now in operation after Friday’s opening sessions.",
+        "unknown": "How many travellers came specifically for the event, how much they spent and how much queueing they faced."
       },
       "sources": [
         {
-          "label": "Allianz Research · 26 November retail outlook",
-          "url": "https://www.allianz.com/en/economic_research/insights/publications/specials_fmo/261126-retail-outlook.html"
+          "label": "Lusail International Circuit · Metro and shuttle guide",
+          "url": "https://beta.lcsc.qa/formula1/2026/spectators-guide"
         },
         {
-          "label": "Allianz Research · full report and charts",
-          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/november/2026_11_26_Retail_report.pdf"
+          "label": "Lusail International Circuit · qualifying and race schedule",
+          "url": "https://www.lcsc.qa/formula1-2026-event-schedule"
+        },
+        {
+          "label": "Formula 1 · Friday practice report",
+          "url": "https://www.formula1.com/en/latest/article/fp2-antonelli-tops-extended-second-practice-from-russell-and-norris-in-qatar.6jAa2kcIAVqOPHW30oipfm.6jAa2kcIAVqOPHW30oipfm"
+        },
+        {
+          "label": "Discover Qatar · Grand Prix ticket programme",
+          "url": "https://www.discoverqatar.qa/main-grandstand-3-day-ticket-formula-1-qatar-airways-qatar-grand-prix-2026/overview"
         }
       ]
     },
     {
-      "id": "doha-fiba-fan-travel-packages",
-      "number": "05",
-      "category": "Aviation, sport & tourism",
-      "sourceNote": "Qatar Olympic Committee · Thursday package launch",
-      "title": "Doha’s 2027 Basketball World Cup put fan travel packages on sale",
-      "changed": "The organisers and Qatar Airways Holidays set Thursday as the launch for bundles combining game tickets with flights, hotels and optional services.",
-      "matters": "A single checkout can turn choosing a game into booking a multi-night Doha trip, with hotel tiers and add-ons for different budgets.",
-      "watch": "Which bundles sell, how long visitors stay and whether transfers or sightseeing see meaningful uptake.",
+      "id": "osteria-panzano-tuscan-opening",
+      "number": "06",
+      "category": "Restaurants, retail & entrepreneurship",
+      "sourceNote": "Hot Dinners and London x London · scheduled Friday opening",
+      "title": "A Zuma co-founder brings a Tuscan grill and a shop to one London address",
+      "changed": "Arjun Waney’s Osteria Panzano was scheduled to open in Belgravia on Friday, pairing a seasonal Tuscan menu with a cheese and charcuterie counter.",
+      "matters": "The open grill makes the cooking visible, while the shop lets a passer-by buy something without booking a table.",
+      "watch": "Whether the counter attracts repeat neighbourhood customers once opening interest settles.",
       "lead": false,
       "group": {
-        "label": "Aviation & tourism",
-        "title": "The tournament is selling the trip around the ticket.",
-        "note": "The package launch and 27 August to 12 September 2027 tournament dates are announced. The organisers have yet to report sales or visitor stays.",
-        "break": true
+        "label": "Aviation, tourism & consumer",
+        "title": "A restaurateur known for Zuma gives the neighbourhood two ways to buy from one room.",
+        "note": "Specialist outlets reported the opening date and format. Trading and repeat demand are unreported.",
+        "break": false
       },
       "background": {
-        "title": "The match ticket anchors the booking",
-        "text": "All 92 games are scheduled in Doha. The organising committee says fans can choose tickets alongside three-, four- or five-star accommodation, flights, transfers and activities. The event gives travellers a reason and a set of dates. A flexible package can help convert that interest into a trip, while hotels and local activity operators get a channel to reach fans before they arrive.",
-        "known": "The organising committee signed the agreement on 25 November and set 26 November as the launch.",
-        "new": "Fans can plan the flight, stay and game tickets through one dedicated booking platform.",
-        "unknown": "There are no reported booking totals, stay lengths or figures for how much demand the package adds."
+        "title": "A seat by the fire and a purchase to take home",
+        "text": "The grill and rotisserie are in view of diners, with a chef’s table close to the cooking. The ingredients give the restaurant and the counter a shared identity: a customer can eat at the table or leave with Tuscan salumi and cheese. Some produce is expected to come from Waney’s estate in Tuscany. The question for the operator is whether the counter earns its floor space in its own right or mainly extends the meal for diners who were already coming.",
+        "known": "The launch reporting describes the open fire, chef’s table and counter alongside Paolo Parlanti’s seasonal menu.",
+        "new": "Friday was the published opening date for the Belgravia restaurant.",
+        "unknown": "How much demand will come from walk-in retail, and what it contributes after ingredient, staff and floor-space costs."
       },
       "sources": [
         {
-          "label": "Qatar Olympic Committee · launch, package details and tournament schedule",
-          "url": "https://www.olympic.qa/node/20754"
+          "label": "Hot Dinners · opening date, seasonal menu and retail counter",
+          "url": "https://www.hot-dinners.com/2026102115462/Gastroblog/Latest-news/osteria-manzano-arjun-waney-tuscan-italian-restaurant-belgravia"
+        },
+        {
+          "label": "London x London · chef, layout and launch menu",
+          "url": "https://www.londonxlondon.com/osteria-panzano-belgravia-arjun-waney/"
         }
       ]
     }
@@ -221,99 +252,107 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "The marks that fermenting milk leaves in a clay pot",
-      "text": "Archaeologists examined 330 Neolithic vessels from western Zealand, Denmark. Of the 31 with corrosion, 29 came from passage tombs. Fresh milk left to ferment in replica pottery produced the closest match to the ancient pitting. That points to fermented dairy as a possible burial offering without identifying what every pot held or why it was placed there.",
-      "url": "https://antiquity.ac.uk/news/2026/fermented-milk-may-have-held-ritual-power-neolithic-denmark"
+      "title": "A volcanic blast left its trace six kilometres underwater",
+      "text": "In a study published this week, a team reported that a robotic dive near Challenger Deep recovered volcanic rock made of ash and fragments fused while hot. The texture points to an explosive eruption under more than 600 bars of water pressure. The team suspects a very hot, pressurised fluid released by the magma helped it fragment. Researchers reconstructed the eruption from its deposits and have yet to locate the vent.",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1929806/full"
     },
     {
-      "label": "Qatar technology",
-      "title": "Doha’s WSJ Tech programme starts Monday",
-      "text": "Doha hosts the second edition from 30 November to 2 December. The programme includes how companies measure returns from AI at work and how utilities can supply the power that new computing capacity needs.",
-      "url": "https://www.gco.gov.qa/en/media-centre/major-events/wsj-tech-live-qatar/wsj-tech-qatar-2026/"
+      "label": "New Zealand",
+      "title": "Final count gives a seven-seat party leverage",
+      "text": "New Zealand’s final results put Christopher Luxon’s incumbent bloc on 65 of 130 seats. Its path to a majority runs through the new Opportunity Party, which won seven seats. The official count is in and coalition negotiations are ahead.",
+      "url": "https://elections.nz/media-and-news/2026/2026-general-election-official-results"
     }
   ],
   "attention": {
-    "title": "See where the liquid sat inside a Neolithic pot",
-    "text": "Antiquity shows the pale deposit at the old liquid line and the areas where the pottery surface has flaked. Look at the vessel before reading how the team tried to reproduce the damage.",
-    "url": "https://antiquity.ac.uk/news/2026/fermented-milk-may-have-held-ritual-power-neolithic-denmark"
+    "title": "Look for the evidence in the rock",
+    "text": "Open the Challenger Deep paper and scroll to Figures 8 and 10. The team uses the texture of the recovered rock, down to flattened volcanic fragments, to reconstruct a blast nobody was there to see.",
+    "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1929806/full"
   },
   "ignore": {
-    "title": "A Black Friday spending record on its own",
-    "text": "A dollar total can rise with prices even when shops sell fewer items. Holiday volumes and margins will say more about demand than a single day’s spending record."
+    "title": "The scorecard from one shortened US trading session",
+    "text": "Friday’s index moves followed the Thanksgiving break and came in a shortened session. Subsequent earnings, guidance and a full week’s trading will tell more about whether there has been a lasting change."
   },
   "history": {
-    "id": "history-great-zimbabwe-inland-trade",
-    "number": "06",
+    "id": "history-metre-survey-and-convention",
+    "number": "07",
     "readTime": "4 min",
-    "era": "11th–16th centuries",
-    "title": "How Great Zimbabwe became an inland trading capital",
-    "deck": "Chinese ceramics and imported glass reached a city far from the coast. Its walls, cattle bones and metalworking debris reveal the local economy that made those distant connections possible.",
+    "era": "1790s–1889",
+    "title": "How a French survey became the world’s metre",
+    "deck": "Revolutionary France asked two astronomers to help define a universal unit. It took decades of resistance over familiar measures and a treaty among governments to make the standard travel.",
     "sections": [
       {
-        "title": "A city built from the hill beneath it",
-        "text": "Great Zimbabwe rose on a plateau in southern Africa from the eleventh century. Its builders used granite from the surrounding hills. The rock split into relatively flat slabs, which could be laid in carefully fitted courses without mortar. The Hill Complex, Great Enclosure and Valley Enclosures survive in stone. Many homes and other buildings were made from packed earth and weathered away. The remains give us only part of the city that people lived and worked in."
+        "title": "A foot depended on where you stood",
+        "text": "In eighteenth-century France, towns and trades used a patchwork of measures. A familiar name could mean a different quantity in another place. For a merchant, a move between towns could mean learning a new set of conversions or trusting someone else’s scales. In 1791, the French Academy proposed setting the new metre at one ten-millionth of the distance from the equator to the North Pole along a meridian. A measurement drawn from the Earth could be explained abroad without asking anyone to adopt the length of a French ruler."
       },
       {
-        "title": "Look at the bones and the slag",
-        "text": "A city needs food long before it can trade for fine ceramics. Cattle bones and charred grain tell part of that story at Great Zimbabwe. Cattle were a source of wealth and could provide draft power in the fields. Farmers grew sorghum and millet. Ores, slag and crucibles show people working metals for tools and ornaments. Researchers also find evidence of production and exchange outside the monumental walls. The houses and workshops around the enclosures helped sustain the capital."
+        "title": "Two astronomers measured a fraction of the Earth",
+        "text": "Jean-Baptiste Delambre surveyed south from Dunkirk and Pierre Méchain worked north from Barcelona. By measuring angles between points they could see, the surveyors built a chain of triangles over part of the meridian. They combined ground measurements and astronomical observations to estimate the length of the much longer arc from equator to pole. France began legislating the system while the fieldwork was still underway. The resulting platinum metre and kilogram standards went into the French archives in 1799."
       },
       {
-        "title": "How a shard of porcelain reached the plateau",
-        "text": "Imported glass beads and glazed ceramics survived in the ruins. A shard made in China could reach the interior through Indian Ocean shipping and several exchanges on land and sea. Traders on the coast linked the plateau to markets farther away. Gold and ivory moved out through those wider networks. An imported vessel shows how far goods could travel. It tells us less about who handled each sale, how many people could afford imported goods or how much trade rulers controlled."
+        "title": "A law could change the measuring stick before it changed the sale",
+        "text": "People still had familiar measures, equipment and prices. An 1812 decree allowed customary names and sizes derived from metric units. A trader could use a new half-kilogram livre while keeping a familiar word for the transaction. The compromise bought continuity at the counter and delayed the disappearance of the old vocabulary. France eventually made the metric system compulsory for public commerce from 1840. That was more than four decades after the platinum standards had been deposited."
       },
       {
-        "title": "The walls are evidence of power, and a limit on what we can see",
-        "text": "Great Zimbabwe’s rulers could organise enough labour to build high, curving walls and maintain an important inland centre. Long-distance goods helped communicate wealth and authority. Archaeologists have also found ordinary materials and specialist production in several parts of the site, complicating any account in which all economic life ran through the court. The Met’s account traces a loss of influence in the late fifteenth century as the nearby state centred on Khami grew stronger. The archaeological record gives us no single agreed reason for Great Zimbabwe’s decline."
+        "title": "A standard needs a place where disagreements can be settled",
+        "text": "In 1875, seventeen governments signed the Metre Convention and set up the International Bureau of Weights and Measures. Copies of the international metre could be compared against a common prototype, approved in 1889, so that countries had a way to check whether they were still measuring the same length. Scientists later redefined the unit using light. The survey, the metal bar and the light-based definition are different ways of realising the same unit. The institution made it possible to change the method together."
       }
     ],
     "timeline": [
       {
-        "date": "11th century",
-        "text": "Great Zimbabwe develops as a settlement on the southern African plateau."
+        "date": "1791",
+        "text": "The French Academy proposes a metre based on the Earth’s meridian."
       },
       {
-        "date": "13th–14th centuries",
-        "text": "The monumental stone complexes expand as the settlement grows."
+        "date": "1799",
+        "text": "Platinum metre and kilogram standards are deposited in the French archives."
       },
       {
-        "date": "14th–15th centuries",
-        "text": "Imported glass and ceramics attest to links with the Indian Ocean trading world."
+        "date": "1840",
+        "text": "The metric system becomes compulsory in French public commerce."
       },
       {
-        "date": "Late 15th century",
-        "text": "Great Zimbabwe begins to lose influence as Khami rises to the southwest."
+        "date": "1875–1889",
+        "text": "Seventeen governments sign the Metre Convention. The first international metre prototype is approved in 1889."
       }
     ],
     "sources": [
       {
-        "label": "Metropolitan Museum of Art · architecture, crafts and exchange at Great Zimbabwe",
-        "url": "https://www.metmuseum.org/essays/great-zimbabwe"
+        "label": "NIST · French survey, early legislation and adoption",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/MP/nbsmiscellaneouspub286.pdf"
       },
       {
-        "label": "Journal of Archaeological Research · excavated evidence and the city’s political economy",
-        "url": "https://link.springer.com/article/10.1007/s10814-019-09133-w"
+        "label": "BIPM · the Metre Convention and its institution",
+        "url": "https://www.bipm.org/en/metre-convention/"
+      },
+      {
+        "label": "BIPM · the changing definition of the metre",
+        "url": "https://www.bipm.org/en/history-si/metre"
+      },
+      {
+        "label": "NIST · chronology of the international system",
+        "url": "https://www.nist.gov/pml/special-publication-330/sp-330-appendix-4"
       }
     ],
-    "thesis": "Coastal and overseas trade mattered to Great Zimbabwe because an inland economy could produce goods, sustain specialists and get commodities to the coast."
+    "thesis": "A universal measure becomes practical when people can use it in ordinary transactions and different institutions can check it against a shared reference."
   },
   "threads": [
     {
-      "status": "Reported delivery pause",
-      "title": "Where the AI buildout can turn into revenue",
-      "text": "The first test of the reported Nvidia pause is whether suppliers adjust delivery dates. A delayed opening would show an impact on usable computing capacity.",
-      "progress": 31
+      "status": "Final Acts signed",
+      "title": "Shared standards for critical digital networks",
+      "text": "The Doha decisions set the ITU’s work on connectivity, resilience and lunar radio in motion. Follow technical proposals for the 2027 radio conference.",
+      "progress": 23
     },
     {
-      "status": "Attribution disputed",
+      "status": "Blockade enforced",
       "title": "Gulf security and de-escalation",
-      "text": "Italy confirmed the deaths in Kuwait, and Tehran denied responsibility. Track official diplomatic contacts and new statements from Kuwait and Italy.",
-      "progress": 36
+      "text": "The US reported a new action against a merchant ship as diplomatic efforts continue. Keep reported claims distinct from confirmed changes in commercial traffic.",
+      "progress": 37
     },
     {
-      "status": "Retail outlook published",
-      "title": "AI agents in retail",
-      "text": "After Walmart’s pilot opened, Allianz estimated that agent-led traffic and purchases remain a small part of the market. Measured orders and repeat use are the next tests.",
-      "progress": 29
+      "status": "December talks ahead",
+      "title": "Ukraine’s 2027 financing",
+      "text": "The EU proposal is still under negotiation. The next sign of progress would be a settlement on how governments carry the loan’s interest costs.",
+      "progress": 32
     }
   ]
 }

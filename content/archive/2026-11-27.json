@@ -1,0 +1,319 @@
+{
+  "date": {
+    "display": "Friday, 27 November 2026",
+    "edition": "091",
+    "updated": "7:06 AM"
+  },
+  "worldSentence": "US chip controls are reaching data centre delivery schedules, while South Korea raised rates as its semiconductor exports strengthened.",
+  "standfirst": "Nvidia reportedly paused AI server shipments to four Southeast Asian markets. Italy confirmed two deaths after a drone attack in Kuwait, South Korea lifted rates, and Doha opened travel packages for next year’s Basketball World Cup. A new retail outlook looks at what Europeans spend on going out. Curiosity Corner follows clues left by fermenting milk, and the Long View visits inland Great Zimbabwe and its trading links to the Indian Ocean.",
+  "listenTime": "15 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Consumer & retail"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from Thursday",
+    "signals": [
+      {
+        "label": "AI SERVER SHIPMENTS",
+        "value": "4 markets",
+        "text": "The reported Nvidia shipment pause covers four Southeast Asian destinations."
+      },
+      {
+        "label": "KOREAN BASE RATE",
+        "value": "3.25%",
+        "text": "The Bank of Korea raised its policy rate by a quarter point."
+      },
+      {
+        "label": "DOHA 2027",
+        "value": "92 games",
+        "text": "The basketball tournament is scheduled to play every game in one city."
+      }
+    ],
+    "note": "The Nvidia pause is reported. The central bank published the rate decision, and tournament organisers announced the Doha schedule."
+  },
+  "stories": [
+    {
+      "id": "nvidia-southeast-asia-server-pause",
+      "number": "01",
+      "category": "AI infrastructure & capital spending",
+      "sourceNote": "Financial Times reporting via Reuters and US Federal Register · Thursday",
+      "title": "Nvidia reportedly paused AI server shipments to four Southeast Asian markets",
+      "changed": "The Financial Times reported that Nvidia told manufacturing partners including Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia after US chip export rules tightened.",
+      "matters": "An installation can slip even when a customer has ordered its servers and the data centre has secured power and space.",
+      "watch": "Licensing decisions and revised delivery dates from server makers.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "The reported halt puts delivery schedules for Southeast Asian AI projects in question.",
+        "note": "The US rule is public. The shipment halt comes from reporting that cites people familiar with the matter, and its scope and duration remain unclear.",
+        "break": false
+      },
+      "background": {
+        "title": "A data centre needs the hardware and permission to use it",
+        "text": "The 19 November US rule introduces licensing requirements for covered chips in five destinations, including Brazil, with exceptions for certain entities. It separately regulates some uses of advanced computing by customers accessing it remotely. The Financial Times reported a halt to server shipments in four Southeast Asian countries. For a project waiting on equipment, the immediate question is how far a postponed delivery can push back installation and the start of paid service.",
+        "known": "The rule took effect on 19 November and specifies the destinations and activities it covers.",
+        "new": "On Thursday, Reuters carried the FT’s report that Dell and Supermicro had informed buyers their orders could not ship.",
+        "unknown": "The affected configurations, order volume and resumption timetable have yet to be established publicly."
+      },
+      "evidence": {
+        "left": {
+          "label": "What the rule covers",
+          "text": "The Federal Register sets out which advanced semiconductors, destinations and remote uses require licences."
+        },
+        "right": {
+          "label": "What would show the commercial impact",
+          "text": "Supplier delivery notices and changes to data centre opening dates would show how much of the planned capacity is delayed."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters via The Economic Times · Financial Times shipment reporting",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-halts-chip-shipments-to-southeast-asia-ft-reports/articleshow/136180352.cms"
+        },
+        {
+          "label": "US Federal Register · 19 November advanced semiconductor rule",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+        }
+      ]
+    },
+    {
+      "id": "kuwait-drone-attack-italian-technicians",
+      "number": "02",
+      "category": "Qatar, Gulf & diplomacy",
+      "sourceNote": "Italian Foreign Ministry and Reuters · Thursday",
+      "title": "Two Italian technicians died after a drone attack in Kuwait",
+      "changed": "Italy confirmed that two technicians died after a drone attack on Thursday. Kuwait and Italy blamed Iran, which denied responsibility.",
+      "matters": "Italy said it would lodge a complaint with Iran’s embassy. Qatar and other Gulf states expressed solidarity with Kuwait.",
+      "watch": "Italy’s diplomatic response and whether regional contacts produce concrete de-escalation steps.",
+      "lead": false,
+      "group": {
+        "label": "Qatar & the Gulf",
+        "title": "Italy confirmed two deaths as Gulf states expressed solidarity with Kuwait.",
+        "note": "The deaths are confirmed. Kuwait and Iran gave conflicting accounts of responsibility.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Italian Foreign Ministry · confirmation of the deaths",
+          "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/11/attacco-con-droni-in-kuwait-due-cittadini-italiani-deceduti/"
+        },
+        {
+          "label": "Reuters via ThePrint · Kuwait’s account and Iran’s denial",
+          "url": "https://theprint.in/world/two-italians-killed-in-attack-on-kuwait-site-iran-denies-involvement/3110342/"
+        },
+        {
+          "label": "Kuwait Times · Kuwaiti statement and regional reactions",
+          "url": "https://kuwaittimes.com/article/54417/kuwait/kuwait-condemns-continued-iranian-aggression-after-drone-attack-kills-2-italians/"
+        },
+        {
+          "label": "The Peninsula · Qatar’s statement in support of Kuwait",
+          "url": "https://thepeninsulaqatar.com/article/26/11/2026/qatar-strongly-condemns-repeated-iranian-attacks-on-kuwait-1"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-korea-november-rate-rise",
+      "number": "03",
+      "category": "Economy & markets",
+      "sourceNote": "Bank of Korea · Thursday",
+      "title": "South Korea raised its policy rate to 3.25% as chip exports lifted its outlook",
+      "changed": "The Bank of Korea raised its rate by a quarter percentage point and lifted its 2027 growth forecast from 2.9% to 4.1%.",
+      "matters": "The bank sees stronger semiconductor exports and investment alongside above-target inflation and risks from housing and household debt.",
+      "watch": "Whether the export boom reaches domestic demand and whether household borrowing slows.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "Korea is tightening even as it expects faster growth.",
+        "note": "The rate increase is a decision. The upgraded growth figures are forecasts that depend in part on continued semiconductor demand.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Bank of Korea · rate decision, updated forecasts and press conference",
+          "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11067086"
+        }
+      ]
+    },
+    {
+      "id": "allianz-europe-experience-spending",
+      "number": "04",
+      "category": "Consumer, restaurants & retail",
+      "sourceNote": "Allianz Research · Thursday",
+      "title": "Travel, leisure and dining took a bigger share of European household budgets",
+      "changed": "Allianz reported that travel, leisure, restaurants and entertainment took 23.4% of European household spending in 2025, up from 21.9% in 2019. The non-food retail share fell from 18.9% to 17.5%.",
+      "matters": "The household budget mix gives restaurants and experience-led businesses more room to compete for discretionary spending, even when retail sales figures tell a different story.",
+      "watch": "Whether the next round of spending data shows customers buying more visits and trips, or mainly paying higher prices for them.",
+      "lead": false,
+      "group": {
+        "label": "Consumer & retail",
+        "title": "Europeans allocated more of their budgets to experiences than they did before the pandemic.",
+        "note": "These are historical spending shares compiled in Thursday’s outlook. They reflect both prices and quantities.",
+        "break": true
+      },
+      "background": {
+        "title": "A bigger budget share leaves the volume question open",
+        "text": "A restaurant, a weekend away and a new jacket can all compete for the same discretionary money. Allianz’s comparison suggests that the first two belong to categories that have gained ground collectively since 2019. Since the figures measure money spent, they cannot reveal how many extra meals or trips customers bought. Within restaurants, traffic, average spend and repeat visits would give a clearer picture of demand than revenue alone.",
+        "known": "Allianz’s comparison puts Europe’s travel, leisure, restaurants and entertainment category 1.5 percentage points higher in 2025 than in 2019.",
+        "new": "Thursday’s outlook puts that historical shift alongside differences in sales growth and margins across retail formats.",
+        "unknown": "The aggregate shares give little information about individual operators, locations or cuisines."
+      },
+      "sources": [
+        {
+          "label": "Allianz Research · 26 November retail outlook",
+          "url": "https://www.allianz.com/en/economic_research/insights/publications/specials_fmo/261126-retail-outlook.html"
+        },
+        {
+          "label": "Allianz Research · full report and charts",
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/november/2026_11_26_Retail_report.pdf"
+        }
+      ]
+    },
+    {
+      "id": "doha-fiba-fan-travel-packages",
+      "number": "05",
+      "category": "Aviation, sport & tourism",
+      "sourceNote": "Qatar Olympic Committee · Thursday package launch",
+      "title": "Doha’s 2027 Basketball World Cup put fan travel packages on sale",
+      "changed": "The organisers and Qatar Airways Holidays set Thursday as the launch for bundles combining game tickets with flights, hotels and optional services.",
+      "matters": "A single checkout can turn choosing a game into booking a multi-night Doha trip, with hotel tiers and add-ons for different budgets.",
+      "watch": "Which bundles sell, how long visitors stay and whether transfers or sightseeing see meaningful uptake.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "The tournament is selling the trip around the ticket.",
+        "note": "The package launch and 27 August to 12 September 2027 tournament dates are announced. The organisers have yet to report sales or visitor stays.",
+        "break": true
+      },
+      "background": {
+        "title": "The match ticket anchors the booking",
+        "text": "All 92 games are scheduled in Doha. The organising committee says fans can choose tickets alongside three-, four- or five-star accommodation, flights, transfers and activities. The event gives travellers a reason and a set of dates. A flexible package can help convert that interest into a trip, while hotels and local activity operators get a channel to reach fans before they arrive.",
+        "known": "The organising committee signed the agreement on 25 November and set 26 November as the launch.",
+        "new": "Fans can plan the flight, stay and game tickets through one dedicated booking platform.",
+        "unknown": "There are no reported booking totals, stay lengths or figures for how much demand the package adds."
+      },
+      "sources": [
+        {
+          "label": "Qatar Olympic Committee · launch, package details and tournament schedule",
+          "url": "https://www.olympic.qa/node/20754"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The marks that fermenting milk leaves in a clay pot",
+      "text": "Archaeologists examined 330 Neolithic vessels from western Zealand, Denmark. Of the 31 with corrosion, 29 came from passage tombs. Fresh milk left to ferment in replica pottery produced the closest match to the ancient pitting. That points to fermented dairy as a possible burial offering without identifying what every pot held or why it was placed there.",
+      "url": "https://antiquity.ac.uk/news/2026/fermented-milk-may-have-held-ritual-power-neolithic-denmark"
+    },
+    {
+      "label": "Qatar technology",
+      "title": "Doha’s WSJ Tech programme starts Monday",
+      "text": "Doha hosts the second edition from 30 November to 2 December. The programme includes how companies measure returns from AI at work and how utilities can supply the power that new computing capacity needs.",
+      "url": "https://www.gco.gov.qa/en/media-centre/major-events/wsj-tech-live-qatar/wsj-tech-qatar-2026/"
+    }
+  ],
+  "attention": {
+    "title": "See where the liquid sat inside a Neolithic pot",
+    "text": "Antiquity shows the pale deposit at the old liquid line and the areas where the pottery surface has flaked. Look at the vessel before reading how the team tried to reproduce the damage.",
+    "url": "https://antiquity.ac.uk/news/2026/fermented-milk-may-have-held-ritual-power-neolithic-denmark"
+  },
+  "ignore": {
+    "title": "A Black Friday spending record on its own",
+    "text": "A dollar total can rise with prices even when shops sell fewer items. Holiday volumes and margins will say more about demand than a single day’s spending record."
+  },
+  "history": {
+    "id": "history-great-zimbabwe-inland-trade",
+    "number": "06",
+    "readTime": "4 min",
+    "era": "11th–16th centuries",
+    "title": "How Great Zimbabwe became an inland trading capital",
+    "deck": "Chinese ceramics and imported glass reached a city far from the coast. Its walls, cattle bones and metalworking debris reveal the local economy that made those distant connections possible.",
+    "sections": [
+      {
+        "title": "A city built from the hill beneath it",
+        "text": "Great Zimbabwe rose on a plateau in southern Africa from the eleventh century. Its builders used granite from the surrounding hills. The rock split into relatively flat slabs, which could be laid in carefully fitted courses without mortar. The Hill Complex, Great Enclosure and Valley Enclosures survive in stone. Many homes and other buildings were made from packed earth and weathered away. The remains give us only part of the city that people lived and worked in."
+      },
+      {
+        "title": "Look at the bones and the slag",
+        "text": "A city needs food long before it can trade for fine ceramics. Cattle bones and charred grain tell part of that story at Great Zimbabwe. Cattle were a source of wealth and could provide draft power in the fields. Farmers grew sorghum and millet. Ores, slag and crucibles show people working metals for tools and ornaments. Researchers also find evidence of production and exchange outside the monumental walls. The houses and workshops around the enclosures helped sustain the capital."
+      },
+      {
+        "title": "How a shard of porcelain reached the plateau",
+        "text": "Imported glass beads and glazed ceramics survived in the ruins. A shard made in China could reach the interior through Indian Ocean shipping and several exchanges on land and sea. Traders on the coast linked the plateau to markets farther away. Gold and ivory moved out through those wider networks. An imported vessel shows how far goods could travel. It tells us less about who handled each sale, how many people could afford imported goods or how much trade rulers controlled."
+      },
+      {
+        "title": "The walls are evidence of power, and a limit on what we can see",
+        "text": "Great Zimbabwe’s rulers could organise enough labour to build high, curving walls and maintain an important inland centre. Long-distance goods helped communicate wealth and authority. Archaeologists have also found ordinary materials and specialist production in several parts of the site, complicating any account in which all economic life ran through the court. The Met’s account traces a loss of influence in the late fifteenth century as the nearby state centred on Khami grew stronger. The archaeological record gives us no single agreed reason for Great Zimbabwe’s decline."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "11th century",
+        "text": "Great Zimbabwe develops as a settlement on the southern African plateau."
+      },
+      {
+        "date": "13th–14th centuries",
+        "text": "The monumental stone complexes expand as the settlement grows."
+      },
+      {
+        "date": "14th–15th centuries",
+        "text": "Imported glass and ceramics attest to links with the Indian Ocean trading world."
+      },
+      {
+        "date": "Late 15th century",
+        "text": "Great Zimbabwe begins to lose influence as Khami rises to the southwest."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Metropolitan Museum of Art · architecture, crafts and exchange at Great Zimbabwe",
+        "url": "https://www.metmuseum.org/essays/great-zimbabwe"
+      },
+      {
+        "label": "Journal of Archaeological Research · excavated evidence and the city’s political economy",
+        "url": "https://link.springer.com/article/10.1007/s10814-019-09133-w"
+      }
+    ],
+    "thesis": "Coastal and overseas trade mattered to Great Zimbabwe because an inland economy could produce goods, sustain specialists and get commodities to the coast."
+  },
+  "threads": [
+    {
+      "status": "Reported delivery pause",
+      "title": "Where the AI buildout can turn into revenue",
+      "text": "The first test of the reported Nvidia pause is whether suppliers adjust delivery dates. A delayed opening would show an impact on usable computing capacity.",
+      "progress": 31
+    },
+    {
+      "status": "Attribution disputed",
+      "title": "Gulf security and de-escalation",
+      "text": "Italy confirmed the deaths in Kuwait, and Tehran denied responsibility. Track official diplomatic contacts and new statements from Kuwait and Italy.",
+      "progress": 36
+    },
+    {
+      "status": "Retail outlook published",
+      "title": "AI agents in retail",
+      "text": "After Walmart’s pilot opened, Allianz estimated that agent-led traffic and purchases remain a small part of the market. Measured orders and repeat use are the next tests.",
+      "progress": 29
+    }
+  ]
+}
