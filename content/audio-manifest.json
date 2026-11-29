@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "092",
-  "date": "Saturday, 28 November 2026",
-  "editionHash": "a358067d43314b4db690c6428dff4e0d6d998d1ced39f14b20c0d9eba239860e",
-  "scriptHash": "8c2eeba7dfc5d5a38c6c241f1cb54c03ac020bc7413d75b0a64cbe3a3c097952",
+  "edition": "093",
+  "date": "Sunday, 29 November 2026",
+  "editionHash": "318fd8960f7bb3796338695d560325532f1df0bc8971b7a5a2592897739c9092",
+  "scriptHash": "704b9ddb8f305ebd0dec59a04fd3a10da97b7aa74cca5d7b01b04d12aeb28e45",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/092/am_michael-sample-3db1b0afcc6b.mp3",
-        "duration": 9.14
+        "src": "audio/093/am_michael-sample-3181db91c164.mp3",
+        "duration": 9.96
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Short Briefing · Saturday, 28 November 2026",
-      "text": "Good morning. It’s Saturday, the twenty-eighth of November. Let’s start in Doha with a question about the Moon. If two missions are sending radio signals from the same area, how do you keep one from drowning out the other?\n\nThat was one subject at the big telecom conference that ended here yesterday. The International Telecommunication Union says a hundred and fifty-eight countries signed the final documents. The lunar decision backs work on what frequencies missions might need and how they could share them. The first deadline worth watching is next year’s big radio conference. Back on Earth, the agency is bringing undersea cables, land networks and satellites together in its work on what happens when connections fail. There’s also a commitment to work on how AI systems can operate securely and work with one another. The practical details still have to be worked out.\n\nIn Brussels, European Union leaders left their summit without agreeing on the next seven-year budget or a proposed forty-five-billion-euro loan for Ukraine next year. One sticking point is who carries the interest. There was broad backing for the loan, according to the Commission, and talks are due to resume in December. Kyiv still has to plan around money that hasn’t been approved.\n\nCloser to home, the United States military says it disabled a merchant vessel called the Pacific Archer in the Gulf of Oman on Thursday. It says the vessel tried to evade the blockade of Iranian ports and that the civilian crew was unharmed. That’s the military’s account, as reported Friday by the Associated Press. For shipping, watch whether companies actually change the routes they sail or the ports they call at.\n\nFrance released its detailed estimates for the third quarter. Output fell by two-tenths of a percent from the previous quarter. The breakdown is more revealing. Households spent a little more, and French fixed investment fell by nearly one percent. Exports declined as well. The next figures will tell us whether buyers abroad returned and whether investment started to recover.\n\nHere in Qatar, Friday practice kicked off the Grand Prix weekend. If you’re picturing how an overseas visitor gets from Doha to a race in Lusail, there’s a useful detail. Their ticket gets them onto the Metro and the official shuttle for free. The transfer is at Qatar University station. Qualifying is scheduled for nine tonight. The telling moment for that transport plan may come a little later, when a large part of the crowd heads back into town at once.\n\nAnd in London, yesterday was the scheduled opening for Osteria Panzano, a Tuscan restaurant from a co-founder of Zuma. An open grill and rotisserie put the cooking in view. A shop counter sells cheese and cured meats to people who may never sit down for dinner. It’ll be interesting to see whether the counter develops regulars of its own after the opening buzz.\n\nOn the radar, New Zealand’s final count left the governing bloc one seat short of a majority. And this week’s curiosity comes from six kilometres beneath the Pacific, where the texture of a volcanic rock records a blast researchers never saw. The paper has close-up images on Daymark. I’ll leave you there.",
+      "title": "Daymark Short Briefing · Sunday, 29 November 2026",
+      "text": "Good morning. It’s Sunday, the twenty-ninth of November. Let’s start with a question about a trade mission. You have a room full of buyers, you leave with a promising number, and then what?\n\nQatar Development Bank says more than forty Qatari companies held over three hundred and fifty meetings in Bahrain with importers, distributors and wholesalers. On Saturday it put the value of the potential deals at a hundred and seventy-two million riyals. Think of that as the value of leads. For a producer, the next test is concrete. Can you deliver the first order at a price that works for both sides? And will the buyer order again when that stock runs out? That second order would tell you more about the opportunity than a busy day of meetings.\n\nIn Ukraine, local officials said Russian drone attacks killed at least ten civilians on Saturday. Russia’s defence ministry separately claimed it had shot down more than twelve hundred Ukrainian drones overnight. It gave no total for how many were fired or how many got through. The two accounts describe different events. Alongside the diplomatic news, look for changes that can actually be verified on the ground.\n\nCanada’s Supreme Court upheld most of Quebec’s law restricting religious symbols for certain public employees. It made an exception for a separate face-covering requirement as applied to elected members of Quebec’s legislature. The broader ruling affirms Quebec’s use of constitutional override clauses and says courts can still examine whether an overridden law conflicts with protected rights.\n\nThe first American Black Friday numbers are out. Mastercard estimates sales rose nearly six percent from a year earlier, across stores and the web, excluding cars and petrol. Adobe puts online spending at just over thirteen billion dollars. Both measure money spent. A separate estimate shows fewer people went to stores. Once Cyber Monday passes, watch what retailers say about how much they sold and what margin they kept.\n\nIn aviation, the Norwegian operating company behind Norse Atlantic filed for bankruptcy after it failed to raise money to get through the short term. Flights have been cancelled and ticket sales stopped. The parent hopes to find a solution for its British operation. For now, Britain’s aviation regulator says all of that unit’s flights are cancelled too. We’ll see if other airlines put seats back on affected routes.\n\nAnd in Britain, some restaurants have a new voice on the line. The Guardian spoke to operators receiving booking requests from AI assistants. That can save the diner time. For the venue, an empty table is hard to sell once dinner service has started. There’s also been a controlled test where an AI agent paid for pizza directly from a bank account. Taking an order and trusting a reservation are two different jobs. It’ll be worth seeing what restaurants learn about who actually shows up.\n\nOil ministers are due to meet today. A rollover of output targets is an expectation reported by Reuters, and we’re waiting for the decision. Finally, if you open one science paper this morning, try the one about four fossil teeth from two caves in southern China. The enamel held proteins that helped place some of the teeth close to Denisovans. The others still have an unresolved identity. That’s all for this morning.",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-briefing-7b39ce5c1c98.mp3",
-          "duration": 207.72
+          "src": "audio/093/am_michael-briefing-985b5f8f786a.mp3",
+          "duration": 217.58
         }
       }
     },
-    "itu-doha-lunar-radio": {
-      "title": "Doha’s telecom conference closes with a plan for lunar radio and network resilience",
-      "text": "Imagine a lunar lander sending data to an orbiting satellite. A second mission nearby needs to communicate too. Each radio can work perfectly on its own, and the two transmissions can still interfere. That is the sort of problem the United Nations telecom agency is studying after decisions at the conference that closed in Doha on Friday.\n\nA hundred and fifty-eight member states signed the final conference documents, according to the agency. The lunar resolution backs technical work on which frequencies missions need and how they could share them with other services. The next big radio conference in twenty twenty-seven is where concrete options could come up for consideration. There’s a separate decision with more immediate relevance on Earth. The agency will look at resilience across undersea cables, land networks and satellites together. It will also continue work on secure AI systems that can work together. Watch for technical proposals and trials that show what any of this will change in practice.",
+    "qatar-exports-bahrain-pipeline": {
+      "title": "Qatar’s Bahrain trade mission reports QAR 172m in potential deals",
+      "text": "Qatar Development Bank says more than forty Qatari companies went on its Bahrain trade mission. They met importers, distributors and wholesalers more than three hundred and fifty times across the group. The bank puts the combined value of potential deals at a hundred and seventy-two million Qatari riyals.\n\nWhat does that mean if you make something in Doha and want someone in Bahrain to sell it? At the meeting, you can find out whether a buyer is interested. The next conversation has numbers you can both test. What’s the delivered price? How large is the first order? Can you deliver again quickly enough if the product sells well?\n\nThe bank’s estimate tells you the scale of the opportunities people identified. We don’t yet know what share will become signed orders or shipments. If there’s a follow-up, the number I’d look for is repeat orders. That starts to tell you whether the first batch reached real customers and whether the distributor wants more.",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-itu-doha-lunar-radio-0a5d69fa5a31.mp3",
-          "duration": 67.46
+          "src": "audio/093/am_michael-qatar-exports-bahrain-pipeline-09ca4360c428.mp3",
+          "duration": 61.01
         }
       }
     },
-    "eu-budget-ukraine-loan-stalls": {
-      "title": "EU budget talks end without a deal, leaving Ukraine’s €45bn loan open",
-      "text": "There are two pieces of money news out of Brussels. The European Union still has to agree how much it will spend over its next seven-year budget, which starts in twenty twenty-eight. And Ukraine is waiting on a separate forty-five-billion-euro loan proposal for next year. The two decisions are linked by one practical question: where the money to pay the interest will come from.\n\nThe European Commission described broad support for the loan after the summit ended Friday. The Associated Press reports that governments are arguing about whether the interest should come out of a future budget allocation for Ukraine or be covered with additional money. That choice would affect how much support remains available under the eventual budget. For Kyiv, predictable financing would make it easier to plan for next year. The leaders are due to meet again on the seventeenth and eighteenth of December. Watch for an agreement that survives all the way from the meeting room to a signed financing decision.",
+    "ukraine-saturday-drone-deaths": {
+      "title": "Ukrainian officials report at least 10 civilian deaths in Saturday’s drone attacks",
+      "text": "The Associated Press reported that Russian drone attacks killed at least ten civilians across Ukraine on Saturday, according to Ukrainian officials. Keep the words “at least” in mind. This is the toll authorities had reported when the story was published.\n\nThere was a separate claim from Russia’s defence ministry. It said its forces shot down one thousand two hundred and forty-six Ukrainian drones overnight. It didn’t say how many drones were launched, or how many reached where they were headed. That leaves an important gap. A count of claimed interceptions can sound like an account of the whole attack, even though it tells you little about what was hit.\n\nThe reports come as diplomatic contacts are still in play. One thing to watch is whether local authorities and independent reporting can pin down the damage. Another is whether any diplomatic development leads to limits on attacks that people can verify on the ground.",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-eu-budget-ukraine-loan-stalls-e119eb4688aa.mp3",
-          "duration": 62.23
+          "src": "audio/093/am_michael-ukraine-saturday-drone-deaths-7a33faa6b3f9.mp3",
+          "duration": 59.47
         }
       }
     },
-    "gulf-oman-pacific-archer": {
-      "title": "US military says it disabled a merchant ship in the Gulf of Oman",
-      "text": "The United States military says it disabled a commercial vessel in the Gulf of Oman on Thursday. The statement came on Friday. It identifies the ship as the Pacific Archer and says the crew was unharmed. The military’s account is that the vessel had left an Iranian port and tried to get past the blockade. The Associated Press reported the statement and cited ship tracking sites that listed Singapore as its destination.\n\nThe distinction worth keeping is between this particular vessel and what happens to commercial traffic more widely. What the military says happened to one ship is separate from a change in how many vessels sail, where they call or how long those journeys take. Independent confirmation from the operator would help establish the details of the incident. Over the next few days, any confirmed changes to port calls or routes would tell us more about what the ongoing blockade means for commerce.",
+    "quebec-bill-21-supreme-court": {
+      "title": "Canada’s top court upholds most of Quebec’s religious-symbols law",
+      "text": "Canada’s Supreme Court has upheld most of Quebec’s secularism law. The law restricts certain public employees from wearing religious symbols at work. Quebec relied on clauses that allow lawmakers to override some protected rights. The court found that Quebec had validly used those clauses.\n\nThe justices drew a line at a separate rule about face coverings. Where that rule prevents an elected member of Quebec’s National Assembly from taking their seat and doing the job, the court found it violates democratic rights. The exception applies to those legislators. The employment restrictions remain in place.\n\nThere’s a point in the ruling that reaches beyond Quebec. The court says that even when lawmakers use an override, a court can still examine whether the law conflicts with a protected right. The court chose to make no such declaration in this case. Watch how that part of the ruling is used next time a different law with an override is challenged.",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-gulf-oman-pacific-archer-e0c5bb1467ca.mp3",
-          "duration": 60.12
+          "src": "audio/093/am_michael-quebec-bill-21-supreme-court-539e6d864860.mp3",
+          "duration": 61.66
         }
       }
     },
-    "france-gdp-investment-q3": {
-      "title": "France’s economy shrank 0.2% as investment and exports fell",
-      "text": "France’s statistics office published the detailed accounts for the third quarter on Friday. The economy shrank two-tenths of a percent from the previous quarter, when it was flat. Look underneath that overall figure and households and businesses appear to be moving in different directions. Consumer spending rose three-tenths of a percent. Fixed investment fell nine-tenths, with construction and manufactured goods both weighing on it.\n\nExports fell one point six percent from the previous quarter. Domestic demand excluding inventories was broadly flat, and the positive contribution from inventories offset part of the drag from trade. All of those figures refer to changes from one quarter to the next. They give us a picture of what was happening this summer through September. For a sense of where the economy is going, watch whether the export fall reverses and whether investment finally stabilises. Those two categories can point to quite different kinds of recovery.",
+    "us-black-friday-spending-2026": {
+      "title": "US Black Friday spending rose 5.8%, according to preliminary Mastercard data",
+      "text": "The first American Black Friday readings look strong in dollars. Mastercard estimates sales were up five point eight percent from the same day last year. It counts spending online and in stores, across payment types, and excludes petrol and cars. Adobe tracks a different slice. The Associated Press puts Adobe’s online estimate at thirteen point one billion dollars, up eleven percent.\n\nBoth trackers can be right while physical stores draw fewer visitors. RetailNext’s early count showed store traffic fell. Shoppers could be buying online, spending more per trip or shifting where and when they shop. It’s too early to tell how much each of those effects contributed, and Mastercard’s number hasn’t been adjusted for inflation.\n\nThe next look comes after Cyber Monday. See whether spending holds up across the rest of the promotion window. And when retailers report results, listen for two details the spending totals can’t give you. How many items moved, and how much margin did they keep?",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-france-gdp-investment-q3-55570fcc4a56.mp3",
-          "duration": 63.29
+          "src": "audio/093/am_michael-us-black-friday-spending-2026-6441f6ae5214.mp3",
+          "duration": 65.81
         }
       }
     },
-    "lusail-f1-event-transport": {
-      "title": "The Qatar Grand Prix opens with free Metro-to-circuit transport",
-      "text": "Last night the cars were on track at Lusail. Today, one part of the Qatar Grand Prix worth watching is how the spectators get there. The circuit says a race ticket covers both the Doha Metro and the official shuttle. A visitor takes the Red Line to Qatar University station, switches to a shuttle and rides to the event. Discover Qatar is also one of the places where fans can get a race ticket.\n\nA visitor making a short trip can work out how to get to the circuit without arranging a car. That’s one less uncertainty when deciding whether to travel at all. The useful test for the organisers comes in two parts. People arrive from different places and at different times. When the cars stop and the entertainment finishes, a crowd can leave in much larger groups. Qualifying is scheduled for nine tonight, with the race at seven on Sunday. How long the trip back takes is one measure of how well the weekend works.",
+    "norse-atlantic-bankruptcy-flights": {
+      "title": "Norse Atlantic cancels flights as its Norwegian operator files for bankruptcy",
+      "text": "Norse Atlantic’s Norwegian operating subsidiary filed for bankruptcy on Friday. The company says it couldn’t secure enough money for its near-term needs. Britain’s aviation regulator says all flights from the separate UK operation are cancelled too. That affects routes including Gatwick to Bangkok, Cape Town and Orlando. The parent says it’s looking for a way to keep the British company operating.\n\nNorse built a budget long-haul service around leased Boeing seven eighty-sevens and also flew some aircraft on behalf of other airlines. Reuters says higher jet fuel costs added pressure. If an airline can’t cover short-term bills or obtain new financing, its ability to keep flying can disappear very quickly, including on routes where passengers have already paid.\n\nWatch for two developments. First, can the parent arrange something that lets the UK entity fly again? Second, how quickly do other airlines put seats back into the affected markets? The answers can differ route by route.",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-lusail-f1-event-transport-7c003fc7e82b.mp3",
-          "duration": 60.22
+          "src": "audio/093/am_michael-norse-atlantic-bankruptcy-flights-5933a04142ac.mp3",
+          "duration": 66.77
         }
       }
     },
-    "osteria-panzano-tuscan-opening": {
-      "title": "A Zuma co-founder brings a Tuscan grill and a shop to one London address",
-      "text": "Arjun Waney helped start Zuma. This time his restaurant is Tuscan, with an opening scheduled for Friday in London’s Belgravia. The name, Osteria Panzano, comes from a village in Chianti. The chef, Paolo Parlanti, has a seasonal menu. You can see the cooking from the room, and there’s a table close to the open grill and rotisserie.\n\nThe other part of the idea is a counter selling regional cheese and cured meats to take home. You can imagine two very different visits to the same address. One person spends a whole evening there. Another walks in for something to take away and leaves five minutes later. Some of the produce is expected to come from Waney’s own Tuscan estate, which gives the two sides a connection. What the launch coverage can’t tell us is who will use the counter. The interesting measure after a few months is how often people from the neighbourhood come back to shop, with or without a dinner reservation.",
+    "uk-restaurant-ai-reservations": {
+      "title": "UK restaurateurs are fielding bookings from AI assistants",
+      "text": "Some British restaurants are hearing from AI assistants that call or book on behalf of diners, according to reporting by the Guardian. One operator said a person could have better luck with a prime table by phoning his restaurants directly.\n\nImagine a customer asking an assistant to find dinner for four. Checking quickly with several places is handy for the customer. If the assistant actually holds multiple tables, though, each restaurant has to keep its own table free. If the diner goes elsewhere and fails to cancel, the restaurant may only find out at service. The reporting gives us examples of automated requests. It doesn’t tell us how often bookings like these go unused.\n\nSeparately, TrueLayer and Papa John’s ran a controlled trial in which an agent paid directly from a bank account. Authorising a payment and turning up at seven are different commitments. The useful evidence will be what happens to real restaurants’ cancellation and attendance rates.",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-osteria-panzano-tuscan-opening-ae90d89156f7.mp3",
-          "duration": 60.62
+          "src": "audio/093/am_michael-uk-restaurant-ai-reservations-a77a9a9f625a.mp3",
+          "duration": 63.24
         }
       }
     },
-    "history-metre-survey-and-convention": {
-      "title": "How a French survey became the world’s metre",
-      "text": "How a French survey became the world’s metre\n\nRevolutionary France asked two astronomers to help define a universal unit. It took decades of resistance over familiar measures and a treaty among governments to make the standard travel.\n\nA foot depended on where you stood. In eighteenth-century France, towns and trades used a patchwork of measures. A familiar name could mean a different quantity in another place. For a merchant, a move between towns could mean learning a new set of conversions or trusting someone else’s scales. In 1791, the French Academy proposed setting the new metre at one ten-millionth of the distance from the equator to the North Pole along a meridian. A measurement drawn from the Earth could be explained abroad without asking anyone to adopt the length of a French ruler.\n\nTwo astronomers measured a fraction of the Earth. Jean-Baptiste Delambre surveyed south from Dunkirk and Pierre Méchain worked north from Barcelona. By measuring angles between points they could see, the surveyors built a chain of triangles over part of the meridian. They combined ground measurements and astronomical observations to estimate the length of the much longer arc from equator to pole. France began legislating the system while the fieldwork was still underway. The resulting platinum metre and kilogram standards went into the French archives in 1799.\n\nA law could change the measuring stick before it changed the sale. People still had familiar measures, equipment and prices. An 1812 decree allowed customary names and sizes derived from metric units. A trader could use a new half-kilogram livre while keeping a familiar word for the transaction. The compromise bought continuity at the counter and delayed the disappearance of the old vocabulary. France eventually made the metric system compulsory for public commerce from 1840. That was more than four decades after the platinum standards had been deposited.\n\nA standard needs a place where disagreements can be settled. In 1875, seventeen governments signed the Metre Convention and set up the International Bureau of Weights and Measures. Copies of the international metre could be compared against a common prototype, approved in 1889, so that countries had a way to check whether they were still measuring the same length. Scientists later redefined the unit using light. The survey, the metal bar and the light-based definition are different ways of realising the same unit. The institution made it possible to change the method together.",
+    "history-kodak-brownie-snapshot-system": {
+      "title": "How Kodak made the snapshot an everyday habit",
+      "text": "How Kodak made the snapshot an everyday habit\n\nA one-dollar box camera helped make family photographs ordinary. Kodak had already built the system that let people take pictures without learning how to develop them.\n\nA photograph used to ask more of the photographer. Earlier processes could demand a glass plate, chemicals and skill. Wet-plate work meant preparing a plate and developing it while it was still wet. Later dry plates made the timing less demanding, yet photography still had a steep learning curve. George Eastman saw room for a camera that arrived ready to use, with the delicate chemical work already done or handled somewhere else.\n\nThe first Kodak turned processing into a service. The 1888 Kodak arrived loaded for a hundred exposures. It cost twenty-five dollars. When the roll was finished the owner sent the entire camera to Rochester. For ten dollars, Kodak developed and printed the pictures, loaded fresh film and sent the camera back. The owner could concentrate on what to photograph. Kodak took on the recurring job of handling film and returning usable prints.\n\nA dollar bought the camera and fifteen cents bought the next roll. The Brownie arrived in 1900 with a simple box, a one-dollar price and replaceable rolls that cost fifteen cents. Owners could change the roll without sending the whole camera back. The low price and marketing to children widened the audience. A holiday, a birthday or a moment in the garden could justify an exposure. Consumers had a reason to buy more film each time the camera became part of another occasion.\n\nThe product was bigger than the box. Kodak could earn revenue from film and processing long after a camera sale. It kept working on the entry point, too. The Cooper Hewitt traces how the inexpensive Baby Brownie of the 1930s helped create a mass market for a particular film size. The camera, consumables and processing worked together. That arrangement changed what families could record, while privately owned albums made everyday life part of the photographic record.",
       "recordings": {
         "am_michael": {
-          "src": "audio/092/am_michael-history-metre-survey-and-convention-b709a52234ed.mp3",
-          "duration": 168.53
+          "src": "audio/093/am_michael-history-kodak-brownie-snapshot-system-61a188cd1447.mp3",
+          "duration": 137.33
         }
       }
     }

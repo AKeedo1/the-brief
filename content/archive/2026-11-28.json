@@ -1,0 +1,358 @@
+{
+  "date": {
+    "display": "Saturday, 28 November 2026",
+    "edition": "092",
+    "updated": "7:02 AM"
+  },
+  "worldSentence": "Doha closed a three-week telecom conference with decisions on network resilience and lunar radio, while EU leaders left Brussels without a deal on their next budget or Ukraine’s proposed loan.",
+  "standfirst": "The Doha talks put undersea cables, land networks and satellites in one resilience plan. In Brussels, a proposed Ukraine loan remains open. Saturday’s edition also checks French investment, the logistics of the Qatar Grand Prix and a London restaurant built around its fire. Curiosity Corner goes six kilometres underwater, and the Long View traces how France’s experimental metre became an international standard.",
+  "listenTime": "15 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 2,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "Restaurants & retail"
+    }
+  ],
+  "connected": {
+    "title": "Three figures from Friday",
+    "signals": [
+      {
+        "label": "DOHA AGREEMENTS",
+        "value": "158 states",
+        "text": "The ITU says 158 member states signed the conference’s Final Acts."
+      },
+      {
+        "label": "UKRAINE FINANCING",
+        "value": "€45bn",
+        "text": "The EU’s proposed loan for 2027 remains unresolved."
+      },
+      {
+        "label": "FRENCH INVESTMENT",
+        "value": "−0.9%",
+        "text": "French fixed investment fell from the previous quarter, Insee says."
+      }
+    ],
+    "note": "The Doha signatures are recorded, the EU loan remains a proposal, and the French figure is a published estimate of past activity."
+  },
+  "stories": [
+    {
+      "id": "itu-doha-lunar-radio",
+      "number": "01",
+      "category": "Qatar, AI & telecommunications",
+      "sourceNote": "International Telecommunication Union and Qatar News Agency · Friday",
+      "title": "Doha’s telecom conference closes with a plan for lunar radio and network resilience",
+      "changed": "The International Telecommunication Union closed its Doha conference on Friday. Its new decisions cover network resilience, technical standards for AI and future radio coordination around the Moon.",
+      "matters": "The UN agency will bring cables, land networks and satellites into one resilience workstream and study how lunar services can share radio frequencies.",
+      "watch": "Technical proposals on lunar radio before the 2027 World Radiocommunication Conference and the first ITU work on shared resilience practices.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "Doha helped set the agenda for how networks recover from outages and how Moon missions use radio.",
+        "note": "The formal decisions are signed. Detailed technical standards and any lunar frequency rules still require follow-up.",
+        "break": false
+      },
+      "background": {
+        "title": "Even a lunar mission has neighbours on the radio",
+        "text": "Picture a lander sending data to a relay satellite while another mission in the same region tries to reach Earth. Each system can work on its own, yet simultaneous signals can still interfere. The Doha decision supports study of which frequencies lunar missions may need and how they could share them with other users. Separately, the ITU will develop approaches to resilience across subsea cables, land networks and satellites, and continue its work on standards for secure AI systems that can work together.",
+        "known": "Delegations agreed the work priorities and 158 member states signed the Final Acts on Friday.",
+        "new": "The ITU’s first plenipotentiary resolution dedicated to lunar radiocommunications gives existing technical work a clearer role ahead of the 2027 conference.",
+        "unknown": "Which bands may be suitable, how networks would apply resilience guidance and when any resulting standards would take effect."
+      },
+      "evidence": {
+        "left": {
+          "label": "The decisions adopted",
+          "text": "The ITU’s closing account lists a lunar communications mandate, a common approach to network resilience, and work on secure, interoperable AI."
+        },
+        "right": {
+          "label": "Where rules would take shape",
+          "text": "Qatar News Agency describes the studies on spectrum needs and compatibility that could inform the 2027 World Radiocommunication Conference."
+        }
+      },
+      "sources": [
+        {
+          "label": "International Telecommunication Union · decisions and signatures in Doha",
+          "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-27-PP26-closing.aspx"
+        },
+        {
+          "label": "Qatar News Agency · lunar spectrum work and the 2027 conference",
+          "url": "https://qna.org.qa/en/news/news-details?date=26%2F11%2F2026&id=landmark-decision-on-radiocommunications-to-support-lunar-exploration-adopted-in-doha-at-pp-26"
+        },
+        {
+          "label": "ITU secretary-general · closing remarks on the new resolutions",
+          "url": "https://www.itu.int/en/osg/Pages/Speeches.aspx?ItemID=93"
+        }
+      ]
+    },
+    {
+      "id": "eu-budget-ukraine-loan-stalls",
+      "number": "02",
+      "category": "World affairs & public finance",
+      "sourceNote": "European Commission and Associated Press · Friday",
+      "title": "EU budget talks end without a deal, leaving Ukraine’s €45bn loan open",
+      "changed": "EU leaders wrapped up their Brussels summit early Friday without a deal on the 2028–34 budget or the Commission’s €45bn loan proposal for Ukraine in 2027.",
+      "matters": "Agreement would give Kyiv more certainty over its funding next year. EU governments still differ on how to cover the interest.",
+      "watch": "The 17–18 December summit and any compromise on who pays the interest.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Europe’s financing debate and the shipping dispute off Iran both carried into the weekend.",
+        "note": "EU leaders will return to the loan. In the Gulf, the damage and crew status come from the US military’s account.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "European Commission · post-summit statement and loan proposal",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/statement-president-von-der-leyen-president-costa-following-special-european-council-meeting_en"
+        },
+        {
+          "label": "Associated Press · Brussels summit, interest costs and December dates",
+          "url": "https://apnews.com/article/europe-budget-ukraine-2028-summit-costa-fd025046850b824b2e62def18408c6b6"
+        }
+      ]
+    },
+    {
+      "id": "gulf-oman-pacific-archer",
+      "number": "03",
+      "category": "Gulf shipping & diplomacy",
+      "sourceNote": "Associated Press, citing US Central Command · Friday",
+      "title": "US military says it disabled a merchant ship in the Gulf of Oman",
+      "changed": "US Central Command said Friday that it disabled the Pacific Archer on Thursday after the merchant vessel tried to evade the blockade of Iranian ports. It said the civilian crew was unharmed.",
+      "matters": "Enforcement against a commercial ship shows the continuing risk for vessels calling at Iranian ports.",
+      "watch": "Independent confirmation of the incident and any change in commercial operators’ routing or port calls.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Enforcement of the blockade continued off Iran.",
+        "note": "The ship’s reported route, damage and crew status come from the US military’s account.",
+        "break": false
+      },
+      "sources": [
+        {
+          "label": "Associated Press · ship’s reported movements and US account",
+          "url": "https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375"
+        }
+      ]
+    },
+    {
+      "id": "france-gdp-investment-q3",
+      "number": "04",
+      "category": "Economy & markets",
+      "sourceNote": "Insee quarterly national accounts · Friday",
+      "title": "France’s economy shrank 0.2% as investment and exports fell",
+      "changed": "Insee’s detailed estimate put real GDP down 0.2% from the previous quarter. Exports fell 1.6% and fixed investment fell 0.9%, while household spending rose 0.3%.",
+      "matters": "Investment and exports were weak even as household spending picked up. That makes business demand worth watching alongside the headline GDP figure.",
+      "watch": "Whether exports rebound and investment stops falling in the fourth quarter.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "France’s contraction came with softer investment and exports.",
+        "note": "These are seasonally adjusted changes from the previous quarter. Fourth-quarter direction remains open.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Insee · detailed third-quarter national accounts",
+          "url": "https://www.insee.fr/en/statistiques/9167414"
+        }
+      ]
+    },
+    {
+      "id": "lusail-f1-event-transport",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "Lusail International Circuit, Formula 1 and Discover Qatar · Friday",
+      "title": "The Qatar Grand Prix opens with free Metro-to-circuit transport",
+      "changed": "Friday practice opened the Grand Prix weekend at Lusail. Race ticket holders can ride the Doha Metro and the circuit shuttle free, and qualifying is scheduled tonight.",
+      "matters": "The train and shuttle reduce the cost and uncertainty of getting to an out-of-town circuit for visitors arriving without a car.",
+      "watch": "How quickly the network clears the circuit after the evening sessions, when more people are likely to leave at once.",
+      "lead": false,
+      "group": {
+        "label": "Aviation, tourism & consumer",
+        "title": "A Grand Prix ticket can double as a ride to the circuit.",
+        "note": "The supported routes and schedules are public. The weekend’s travel and visitor-spending results are still ahead.",
+        "break": true
+      },
+      "background": {
+        "title": "The race ticket now solves part of the trip",
+        "text": "Qatar Airways distributes race tickets through Discover Qatar. On the ground, the circuit’s official guide directs fans to the Red Line and a complimentary shuttle from Qatar University station to the circuit. That handoff matters for a visitor choosing between a short Doha trip and watching at home. An event operator can check how easy it was to get in and out separately from how many people came. A smooth arrival can still be followed by a long queue when a session ends.",
+        "known": "Friday practice ran, and the circuit lists qualifying on Saturday at 9 p.m. and the Grand Prix on Sunday at 7 p.m. Qatar time.",
+        "new": "The race and its transport plan are now in operation after Friday’s opening sessions.",
+        "unknown": "How many travellers came specifically for the event, how much they spent and how much queueing they faced."
+      },
+      "sources": [
+        {
+          "label": "Lusail International Circuit · Metro and shuttle guide",
+          "url": "https://beta.lcsc.qa/formula1/2026/spectators-guide"
+        },
+        {
+          "label": "Lusail International Circuit · qualifying and race schedule",
+          "url": "https://www.lcsc.qa/formula1-2026-event-schedule"
+        },
+        {
+          "label": "Formula 1 · Friday practice report",
+          "url": "https://www.formula1.com/en/latest/article/fp2-antonelli-tops-extended-second-practice-from-russell-and-norris-in-qatar.6jAa2kcIAVqOPHW30oipfm.6jAa2kcIAVqOPHW30oipfm"
+        },
+        {
+          "label": "Discover Qatar · Grand Prix ticket programme",
+          "url": "https://www.discoverqatar.qa/main-grandstand-3-day-ticket-formula-1-qatar-airways-qatar-grand-prix-2026/overview"
+        }
+      ]
+    },
+    {
+      "id": "osteria-panzano-tuscan-opening",
+      "number": "06",
+      "category": "Restaurants, retail & entrepreneurship",
+      "sourceNote": "Hot Dinners and London x London · scheduled Friday opening",
+      "title": "A Zuma co-founder brings a Tuscan grill and a shop to one London address",
+      "changed": "Arjun Waney’s Osteria Panzano was scheduled to open in Belgravia on Friday, pairing a seasonal Tuscan menu with a cheese and charcuterie counter.",
+      "matters": "The open grill makes the cooking visible, while the shop lets a passer-by buy something without booking a table.",
+      "watch": "Whether the counter attracts repeat neighbourhood customers once opening interest settles.",
+      "lead": false,
+      "group": {
+        "label": "Aviation, tourism & consumer",
+        "title": "A restaurateur known for Zuma gives the neighbourhood two ways to buy from one room.",
+        "note": "Specialist outlets reported the opening date and format. Trading and repeat demand are unreported.",
+        "break": false
+      },
+      "background": {
+        "title": "A seat by the fire and a purchase to take home",
+        "text": "The grill and rotisserie are in view of diners, with a chef’s table close to the cooking. The ingredients give the restaurant and the counter a shared identity: a customer can eat at the table or leave with Tuscan salumi and cheese. Some produce is expected to come from Waney’s estate in Tuscany. The question for the operator is whether the counter earns its floor space in its own right or mainly extends the meal for diners who were already coming.",
+        "known": "The launch reporting describes the open fire, chef’s table and counter alongside Paolo Parlanti’s seasonal menu.",
+        "new": "Friday was the published opening date for the Belgravia restaurant.",
+        "unknown": "How much demand will come from walk-in retail, and what it contributes after ingredient, staff and floor-space costs."
+      },
+      "sources": [
+        {
+          "label": "Hot Dinners · opening date, seasonal menu and retail counter",
+          "url": "https://www.hot-dinners.com/2026102115462/Gastroblog/Latest-news/osteria-manzano-arjun-waney-tuscan-italian-restaurant-belgravia"
+        },
+        {
+          "label": "London x London · chef, layout and launch menu",
+          "url": "https://www.londonxlondon.com/osteria-panzano-belgravia-arjun-waney/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A volcanic blast left its trace six kilometres underwater",
+      "text": "In a study published this week, a team reported that a robotic dive near Challenger Deep recovered volcanic rock made of ash and fragments fused while hot. The texture points to an explosive eruption under more than 600 bars of water pressure. The team suspects a very hot, pressurised fluid released by the magma helped it fragment. Researchers reconstructed the eruption from its deposits and have yet to locate the vent.",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1929806/full"
+    },
+    {
+      "label": "New Zealand",
+      "title": "Final count gives a seven-seat party leverage",
+      "text": "New Zealand’s final results put Christopher Luxon’s incumbent bloc on 65 of 130 seats. Its path to a majority runs through the new Opportunity Party, which won seven seats. The official count is in and coalition negotiations are ahead.",
+      "url": "https://elections.nz/media-and-news/2026/2026-general-election-official-results"
+    }
+  ],
+  "attention": {
+    "title": "Look for the evidence in the rock",
+    "text": "Open the Challenger Deep paper and scroll to Figures 8 and 10. The team uses the texture of the recovered rock, down to flattened volcanic fragments, to reconstruct a blast nobody was there to see.",
+    "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1929806/full"
+  },
+  "ignore": {
+    "title": "The scorecard from one shortened US trading session",
+    "text": "Friday’s index moves followed the Thanksgiving break and came in a shortened session. Subsequent earnings, guidance and a full week’s trading will tell more about whether there has been a lasting change."
+  },
+  "history": {
+    "id": "history-metre-survey-and-convention",
+    "number": "07",
+    "readTime": "4 min",
+    "era": "1790s–1889",
+    "title": "How a French survey became the world’s metre",
+    "deck": "Revolutionary France asked two astronomers to help define a universal unit. It took decades of resistance over familiar measures and a treaty among governments to make the standard travel.",
+    "sections": [
+      {
+        "title": "A foot depended on where you stood",
+        "text": "In eighteenth-century France, towns and trades used a patchwork of measures. A familiar name could mean a different quantity in another place. For a merchant, a move between towns could mean learning a new set of conversions or trusting someone else’s scales. In 1791, the French Academy proposed setting the new metre at one ten-millionth of the distance from the equator to the North Pole along a meridian. A measurement drawn from the Earth could be explained abroad without asking anyone to adopt the length of a French ruler."
+      },
+      {
+        "title": "Two astronomers measured a fraction of the Earth",
+        "text": "Jean-Baptiste Delambre surveyed south from Dunkirk and Pierre Méchain worked north from Barcelona. By measuring angles between points they could see, the surveyors built a chain of triangles over part of the meridian. They combined ground measurements and astronomical observations to estimate the length of the much longer arc from equator to pole. France began legislating the system while the fieldwork was still underway. The resulting platinum metre and kilogram standards went into the French archives in 1799."
+      },
+      {
+        "title": "A law could change the measuring stick before it changed the sale",
+        "text": "People still had familiar measures, equipment and prices. An 1812 decree allowed customary names and sizes derived from metric units. A trader could use a new half-kilogram livre while keeping a familiar word for the transaction. The compromise bought continuity at the counter and delayed the disappearance of the old vocabulary. France eventually made the metric system compulsory for public commerce from 1840. That was more than four decades after the platinum standards had been deposited."
+      },
+      {
+        "title": "A standard needs a place where disagreements can be settled",
+        "text": "In 1875, seventeen governments signed the Metre Convention and set up the International Bureau of Weights and Measures. Copies of the international metre could be compared against a common prototype, approved in 1889, so that countries had a way to check whether they were still measuring the same length. Scientists later redefined the unit using light. The survey, the metal bar and the light-based definition are different ways of realising the same unit. The institution made it possible to change the method together."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1791",
+        "text": "The French Academy proposes a metre based on the Earth’s meridian."
+      },
+      {
+        "date": "1799",
+        "text": "Platinum metre and kilogram standards are deposited in the French archives."
+      },
+      {
+        "date": "1840",
+        "text": "The metric system becomes compulsory in French public commerce."
+      },
+      {
+        "date": "1875–1889",
+        "text": "Seventeen governments sign the Metre Convention. The first international metre prototype is approved in 1889."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST · French survey, early legislation and adoption",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/MP/nbsmiscellaneouspub286.pdf"
+      },
+      {
+        "label": "BIPM · the Metre Convention and its institution",
+        "url": "https://www.bipm.org/en/metre-convention/"
+      },
+      {
+        "label": "BIPM · the changing definition of the metre",
+        "url": "https://www.bipm.org/en/history-si/metre"
+      },
+      {
+        "label": "NIST · chronology of the international system",
+        "url": "https://www.nist.gov/pml/special-publication-330/sp-330-appendix-4"
+      }
+    ],
+    "thesis": "A universal measure becomes practical when people can use it in ordinary transactions and different institutions can check it against a shared reference."
+  },
+  "threads": [
+    {
+      "status": "Final Acts signed",
+      "title": "Shared standards for critical digital networks",
+      "text": "The Doha decisions set the ITU’s work on connectivity, resilience and lunar radio in motion. Follow technical proposals for the 2027 radio conference.",
+      "progress": 23
+    },
+    {
+      "status": "Blockade enforced",
+      "title": "Gulf security and de-escalation",
+      "text": "The US reported a new action against a merchant ship as diplomatic efforts continue. Keep reported claims distinct from confirmed changes in commercial traffic.",
+      "progress": 37
+    },
+    {
+      "status": "December talks ahead",
+      "title": "Ukraine’s 2027 financing",
+      "text": "The EU proposal is still under negotiation. The next sign of progress would be a settlement on how governments carry the loan’s interest costs.",
+      "progress": 32
+    }
+  ]
+}
