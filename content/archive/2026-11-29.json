@@ -1,0 +1,346 @@
+{
+  "date": {
+    "display": "Sunday, 29 November 2026",
+    "edition": "093",
+    "updated": "7:06 AM"
+  },
+  "worldSentence": "Qatar reported a pipeline of possible sales in Bahrain, US Black Friday spending rose, and Norse Atlantic’s grounding showed how quickly a cash shortage can erase a flight schedule.",
+  "standfirst": "Sunday’s edition follows a Gulf trade mission from introductions to the first test of repeat orders, and looks at what happens when AI assistants start asking for restaurant tables. There’s also a concise sweep through Ukraine, Quebec and US shopping. Curiosity Corner reads ancient proteins in fossil teeth, and the Long View explains how Kodak made taking a photograph the easy part.",
+  "listenTime": "13 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 2,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "AI, restaurants & retail"
+    }
+  ],
+  "connected": {
+    "title": "Three measures of business activity",
+    "signals": [
+      {
+        "label": "BAHRAIN TRADE MISSION",
+        "value": "QAR 172m",
+        "text": "Qatar Development Bank’s estimate of potential deals from the mission."
+      },
+      {
+        "label": "US BLACK FRIDAY",
+        "value": "+5.8%",
+        "text": "Mastercard’s preliminary estimate of sales growth, excluding petrol and vehicles."
+      },
+      {
+        "label": "US ONLINE SHOPPING",
+        "value": "$13.1bn",
+        "text": "Adobe’s estimate of Black Friday e-commerce spending, as reported by AP."
+      }
+    ],
+    "note": "The trade figure describes possible deals. Mastercard and Adobe measure different sets of purchases and their figures cannot be added."
+  },
+  "stories": [
+    {
+      "id": "qatar-exports-bahrain-pipeline",
+      "number": "01",
+      "category": "Qatar, Gulf trade & entrepreneurship",
+      "sourceNote": "Qatar Development Bank via Qatar News Agency and The Peninsula · Saturday",
+      "title": "Qatar’s Bahrain trade mission reports QAR 172m in potential deals",
+      "changed": "Qatar Development Bank reported on Saturday that more than 40 Qatari companies held over 350 meetings with Bahraini importers, distributors and wholesalers.",
+      "matters": "The meetings put local producers in front of the firms that can get their products onto shelves, into supply chains and in front of repeat buyers.",
+      "watch": "Which companies land first purchase orders, and which of those orders turn into repeat business.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "Qatari exporters have a new set of leads in Bahrain.",
+        "note": "The deal value is an estimate of opportunities identified during the mission. Signed orders and shipments have yet to be reported.",
+        "break": false
+      },
+      "background": {
+        "title": "A distributor has to be able to reorder",
+        "text": "A buyer can like a product at a trade meeting and still decline to stock it. For a smaller exporter, the next conversation is about the delivered price, the first order size and whether it can replenish quickly. These are different tests from attracting interest in a meeting. A first order proves a route to market exists for that supplier. A reorder starts to show that the product actually moved through it.",
+        "known": "Qatar Development Bank reports participation by more than 40 companies and more than 350 meetings.",
+        "new": "The bank estimates that the meetings generated QAR 172m in possible deals.",
+        "unknown": "The share that will become signed and fulfilled orders, and how much repeat business the mission will produce."
+      },
+      "evidence": {
+        "left": {
+          "label": "What the mission counted",
+          "text": "The participants met Bahraini importers, distributors and wholesalers across industrial and consumer sectors."
+        },
+        "right": {
+          "label": "What would show conversion",
+          "text": "A future update could distinguish signed contracts, shipments and repeat orders from potential deal values."
+        }
+      },
+      "sources": [
+        {
+          "label": "The Peninsula · Qatar Development Bank’s figures and the types of buyers",
+          "url": "https://thepeninsulaqatar.com/article/28/11/2026/qatar-exports-concludes-trade-mission-to-bahrain"
+        },
+        {
+          "label": "Qatar News Agency · Qatar Exports mission announcement",
+          "url": "https://qna.org.qa/en/news/news-details?date=28%2F11%2F2026&id=qatar-exports-concludes-trade-mission-to-bahrain"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-saturday-drone-deaths",
+      "number": "02",
+      "category": "World affairs",
+      "sourceNote": "Associated Press, citing Ukrainian and Russian officials · Saturday",
+      "title": "Ukrainian officials report at least 10 civilian deaths in Saturday’s drone attacks",
+      "changed": "Ukrainian officials reported civilian deaths in several regions on Saturday. Separately, Russia’s defence ministry said it had intercepted 1,246 Ukrainian drones overnight.",
+      "matters": "The attacks continued as diplomacy remained active. Russia’s claimed intercept total gives no measure of how many drones reached their targets.",
+      "watch": "Independent damage assessments and whether any diplomatic contact yields verifiable limits on strikes.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Saturday brought fresh civilian losses in Ukraine and a constitutional ruling in Canada.",
+        "note": "Ukraine’s death toll is an early official count. Russia’s interception figure comes from its defence ministry.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · Saturday’s attacks and the separate official accounts",
+          "url": "https://apnews.com/article/7b90073462b64e1936285ec6bcf62cd2"
+        }
+      ]
+    },
+    {
+      "id": "quebec-bill-21-supreme-court",
+      "number": "03",
+      "category": "World affairs & institutions",
+      "sourceNote": "Supreme Court of Canada · Friday judgment",
+      "title": "Canada’s top court upholds most of Quebec’s religious-symbols law",
+      "changed": "The Supreme Court upheld most of Bill 21, including its restrictions on religious symbols for certain public employees. It struck down the application of a separate face-covering rule to elected members of Quebec’s National Assembly.",
+      "matters": "The ruling affirms Quebec’s use of constitutional override clauses while confirming that courts can still consider whether an overridden law conflicts with protected rights.",
+      "watch": "How Quebec implements the narrow exception and how later cases use the court’s reasoning on declarations of inconsistency.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "The court distinguished between rules for public employees and the democratic rights of elected legislators.",
+        "note": "The judgment leaves the employment restrictions in place. Its narrow exception concerns the separate face-covering rule.",
+        "break": false
+      },
+      "sources": [
+        {
+          "label": "Supreme Court of Canada · judgment and case summary",
+          "url": "https://www.scc-csc.gc.ca/judgments-jugements/cb/2026/41231/"
+        }
+      ]
+    },
+    {
+      "id": "us-black-friday-spending-2026",
+      "number": "04",
+      "category": "Economy, markets & retail",
+      "sourceNote": "Mastercard SpendingPulse and Associated Press · Saturday",
+      "title": "US Black Friday spending rose 5.8%, according to preliminary Mastercard data",
+      "changed": "Mastercard’s preliminary estimate put nominal retail sales up 5.8% from a year earlier, excluding petrol and vehicles. AP reported that Adobe measured US online sales at $13.1bn, up 11%.",
+      "matters": "Shoppers spent more dollars on the day, while one early measure of store visits fell. The sales estimates alone cannot show how much more merchandise people bought or what retailers earned.",
+      "watch": "Whether sales stay strong after Cyber Monday, and what retailers say about price, volume and margins.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "Spending rose on Black Friday even as one measure showed fewer store visits.",
+        "note": "The figures use different samples and are preliminary. Mastercard’s sales estimate is before inflation adjustment.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Mastercard SpendingPulse · sales estimate and coverage",
+          "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-SpendingPulse-Tech-Takes-Center-Stage-This-Black-Friday-as-U-S--Retail-Sales-Rise-5-8-YOY/default.aspx"
+        },
+        {
+          "label": "Associated Press · Adobe online figures and RetailNext store visits",
+          "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
+        }
+      ]
+    },
+    {
+      "id": "norse-atlantic-bankruptcy-flights",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "Norse Atlantic, UK Civil Aviation Authority and Reuters · Friday",
+      "title": "Norse Atlantic cancels flights as its Norwegian operator files for bankruptcy",
+      "changed": "The Norwegian operating subsidiary filed for bankruptcy on Friday after failing to raise enough short-term funding. The UK Civil Aviation Authority said the separate UK airline had also cancelled all flights.",
+      "matters": "The loss of scheduled seats connects an airline’s financing problem directly to travellers’ options on routes such as Gatwick to Bangkok, Cape Town and Orlando.",
+      "watch": "Whether the UK operation finds financing, and which routes other airlines add seats to.",
+      "lead": false,
+      "group": {
+        "label": "Aviation, technology & consumer",
+        "title": "Norse Atlantic’s group cancelled passenger flights across multiple markets.",
+        "note": "The Norwegian subsidiary entered an insolvency process. The parent said it was seeking a way to continue the UK operation.",
+        "break": true
+      },
+      "background": {
+        "title": "An airline can run out of funding before it runs out of customers",
+        "text": "Norse built a low-fare long-haul network around leased Boeing 787s and later diversified into flying for other airlines. Reuters reported that higher jet fuel prices added pressure. The company said it could not secure near-term funding and disputed notices terminating its aircraft leases. The commercial question now is which routes, aircraft and contracts can still work without the Norwegian operator.",
+        "known": "The Norwegian unit’s board resolved to file for bankruptcy. Britain’s regulator confirmed that UK flights were cancelled.",
+        "new": "The crisis moved from funding talks to groundings and a formal filing.",
+        "unknown": "Whether the UK entity can operate again and how quickly capacity on affected routes is replaced."
+      },
+      "sources": [
+        {
+          "label": "Norse Atlantic · company disclosure on the filing",
+          "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--norwegian-operating-subsidiary-filing-for-bankruptcy%2Cc4430282"
+        },
+        {
+          "label": "UK Civil Aviation Authority · cancellations and affected routes",
+          "url": "https://www.caa.co.uk/newsroom/news/uk-civil-aviation-authority-statement-norse-atlantic-uk-limited-norse/"
+        },
+        {
+          "label": "Reuters via Euronext · fuel costs and the airline’s operating model",
+          "url": "https://live.euronext.com/en/financial-news/norse-atlantic-files-bankruptcy-halts-flights-iran-war-jolts-airlines"
+        },
+        {
+          "label": "Associated Press · filing and passenger disruption",
+          "url": "https://apnews.com/article/2f1a37f73da17c47aa38e48a8e381896"
+        }
+      ]
+    },
+    {
+      "id": "uk-restaurant-ai-reservations",
+      "number": "06",
+      "category": "AI, restaurants & consumer",
+      "sourceNote": "The Guardian, Meta and TrueLayer · Saturday reporting and company disclosures",
+      "title": "UK restaurateurs are fielding bookings from AI assistants",
+      "changed": "The Guardian reported on Saturday that some UK restaurants had received AI-generated booking requests and calls. Restaurateur Jeremy King said people could have better luck securing a prime table by calling his venues.",
+      "matters": "A restaurant has a finite number of tables and a short window to resell a cancelled reservation. The value of a new booking channel depends on who actually shows up.",
+      "watch": "Whether reservation platforms can authenticate the diner behind a request and whether restaurants see a measurable change in cancellations or no-shows.",
+      "lead": false,
+      "group": {
+        "label": "Aviation, technology & consumer",
+        "title": "AI assistants can ask for a table. Restaurants still have to decide whose booking to accept.",
+        "note": "Saturday’s reporting describes individual operators. It does not measure how widespread the practice or its effects are.",
+        "break": false
+      },
+      "background": {
+        "title": "The reservation is the promise to show up",
+        "text": "An assistant can save a diner time by checking several places. From the restaurant’s side, each accepted request holds inventory. If a diner’s assistant books backups, the operator may only discover the difference at service. That is a plausible mechanism, and the UK reporting does not establish how often it happens. A separate UK pilot from TrueLayer and Papa John’s showed an agent paying by bank in a controlled setting. Payment authorisation and a credible reservation are different problems.",
+        "known": "Operators described automated requests. The separate payments test took place through the UK financial regulator’s sandbox.",
+        "new": "The booking reports show what agents look like to the venues on the receiving end.",
+        "unknown": "The share of reservations made this way, their attendance rates and which safeguards will be adopted."
+      },
+      "sources": [
+        {
+          "label": "The Guardian · operators’ accounts of UK restaurant bookings",
+          "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+        },
+        {
+          "label": "Meta · UK availability and advertised agent controls",
+          "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
+        },
+        {
+          "label": "TrueLayer · the Papa John’s payment pilot and its scope",
+          "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Four teeth preserve clues to two human lineages",
+      "text": "A Nature paper published this week examined four fossil teeth from two caves in southern China. Tooth shape and surviving enamel proteins put the Longchuandong finds close to Denisovans. Teeth from Chuanshandong carry a different mix of traits, including one protein variant associated with East Asian Homo erectus. Enamel gives researchers a molecular clue where ancient DNA is hard to recover. The authors leave the second group’s identity unresolved.",
+      "url": "https://www.nature.com/articles/s41586-026-11341-6.pdf"
+    },
+    {
+      "label": "Energy",
+      "title": "OPEC+ meets today on 2027 output",
+      "text": "OPEC scheduled a ministerial meeting for Sunday. Three sources told Reuters that first-quarter output targets were likely to be held steady. Watch the official decision and any change to the production capacity estimates used to set future targets.",
+      "url": "https://www.brecorder.com/news/40451105"
+    }
+  ],
+  "attention": {
+    "title": "Start with the number of shoppers, then read the sales total",
+    "text": "AP puts three measurements side by side. Adobe estimates online spending, Mastercard estimates sales across channels, and RetailNext counts visits to a sample of stores. The differences show how spending can grow even when one measure of foot traffic falls.",
+    "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
+  },
+  "ignore": {
+    "title": "Which retailer claimed the biggest Black Friday discount",
+    "text": "Promotional percentages rely on different reference prices. They tell you little about how many units sold or how much margin the seller gave up."
+  },
+  "history": {
+    "id": "history-kodak-brownie-snapshot-system",
+    "number": "07",
+    "readTime": "4 min",
+    "era": "1888–1930s",
+    "title": "How Kodak made the snapshot an everyday habit",
+    "deck": "A one-dollar box camera helped make family photographs ordinary. Kodak had already built the system that let people take pictures without learning how to develop them.",
+    "sections": [
+      {
+        "title": "A photograph used to ask more of the photographer",
+        "text": "Earlier processes could demand a glass plate, chemicals and skill. Wet-plate work meant preparing a plate and developing it while it was still wet. Later dry plates made the timing less demanding, yet photography still had a steep learning curve. George Eastman saw room for a camera that arrived ready to use, with the delicate chemical work already done or handled somewhere else."
+      },
+      {
+        "title": "The first Kodak turned processing into a service",
+        "text": "The 1888 Kodak arrived loaded for a hundred exposures. It cost twenty-five dollars. When the roll was finished the owner sent the entire camera to Rochester. For ten dollars, Kodak developed and printed the pictures, loaded fresh film and sent the camera back. The owner could concentrate on what to photograph. Kodak took on the recurring job of handling film and returning usable prints."
+      },
+      {
+        "title": "A dollar bought the camera and fifteen cents bought the next roll",
+        "text": "The Brownie arrived in 1900 with a simple box, a one-dollar price and replaceable rolls that cost fifteen cents. Owners could change the roll without sending the whole camera back. The low price and marketing to children widened the audience. A holiday, a birthday or a moment in the garden could justify an exposure. Consumers had a reason to buy more film each time the camera became part of another occasion."
+      },
+      {
+        "title": "The product was bigger than the box",
+        "text": "Kodak could earn revenue from film and processing long after a camera sale. It kept working on the entry point, too. The Cooper Hewitt traces how the inexpensive Baby Brownie of the 1930s helped create a mass market for a particular film size. The camera, consumables and processing worked together. That arrangement changed what families could record, while privately owned albums made everyday life part of the photographic record."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1888",
+        "text": "The first Kodak camera comes preloaded, with processing and reloading available through Kodak."
+      },
+      {
+        "date": "1900",
+        "text": "The Brownie brings the entry price to one dollar and takes replaceable rolls."
+      },
+      {
+        "date": "1930s",
+        "text": "The Baby Brownie renews the low-cost camera approach and builds a market for No. 127 film."
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Chemical Society · the 1888 Kodak, Brownie pricing and roll-film chemistry",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/eastman-kodak.html"
+      },
+      {
+        "label": "Cooper Hewitt, Smithsonian Design Museum · Brownie design and the amateur snapshot",
+        "url": "https://www.cooperhewitt.org/2016/08/30/21213/"
+      }
+    ],
+    "thesis": "A mass market for snapshots grew when a cheap camera, replaceable film and processing services made each new photograph easy to take."
+  },
+  "threads": [
+    {
+      "status": "Output meeting today",
+      "title": "Gulf security and energy supply",
+      "text": "OPEC+ will discuss output as the Iran war continues. Track actual production and exports alongside the announced targets.",
+      "progress": 37
+    },
+    {
+      "status": "Attacks continue",
+      "title": "Ukraine’s security and financing",
+      "text": "Saturday’s reports record new civilian losses. European financing talks and any limits on strikes remain separate questions.",
+      "progress": 32
+    },
+    {
+      "status": "Operator reports emerge",
+      "title": "AI agents in consumer transactions",
+      "text": "Early restaurant reports and a bank-payment pilot highlight different tests for reservations and payments. Track larger deployments and measured outcomes.",
+      "progress": 20
+    }
+  ]
+}

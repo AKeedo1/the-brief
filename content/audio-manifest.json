@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "093",
-  "date": "Sunday, 29 November 2026",
-  "editionHash": "318fd8960f7bb3796338695d560325532f1df0bc8971b7a5a2592897739c9092",
-  "scriptHash": "704b9ddb8f305ebd0dec59a04fd3a10da97b7aa74cca5d7b01b04d12aeb28e45",
+  "edition": "094",
+  "date": "Monday, 30 November 2026",
+  "editionHash": "aa7d85e17fab336c405cfa462fe58777f3e542940d8e894fbdf85a2d495c4b08",
+  "scriptHash": "83354caa6af782cdc5057161075b021523d1d3195bc8f288348ec9d83eafd668",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/093/am_michael-sample-3181db91c164.mp3",
-        "duration": 9.96
+        "src": "audio/094/am_michael-sample-a18b73f24505.mp3",
+        "duration": 10.61
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Short Briefing · Sunday, 29 November 2026",
-      "text": "Good morning. It’s Sunday, the twenty-ninth of November. Let’s start with a question about a trade mission. You have a room full of buyers, you leave with a promising number, and then what?\n\nQatar Development Bank says more than forty Qatari companies held over three hundred and fifty meetings in Bahrain with importers, distributors and wholesalers. On Saturday it put the value of the potential deals at a hundred and seventy-two million riyals. Think of that as the value of leads. For a producer, the next test is concrete. Can you deliver the first order at a price that works for both sides? And will the buyer order again when that stock runs out? That second order would tell you more about the opportunity than a busy day of meetings.\n\nIn Ukraine, local officials said Russian drone attacks killed at least ten civilians on Saturday. Russia’s defence ministry separately claimed it had shot down more than twelve hundred Ukrainian drones overnight. It gave no total for how many were fired or how many got through. The two accounts describe different events. Alongside the diplomatic news, look for changes that can actually be verified on the ground.\n\nCanada’s Supreme Court upheld most of Quebec’s law restricting religious symbols for certain public employees. It made an exception for a separate face-covering requirement as applied to elected members of Quebec’s legislature. The broader ruling affirms Quebec’s use of constitutional override clauses and says courts can still examine whether an overridden law conflicts with protected rights.\n\nThe first American Black Friday numbers are out. Mastercard estimates sales rose nearly six percent from a year earlier, across stores and the web, excluding cars and petrol. Adobe puts online spending at just over thirteen billion dollars. Both measure money spent. A separate estimate shows fewer people went to stores. Once Cyber Monday passes, watch what retailers say about how much they sold and what margin they kept.\n\nIn aviation, the Norwegian operating company behind Norse Atlantic filed for bankruptcy after it failed to raise money to get through the short term. Flights have been cancelled and ticket sales stopped. The parent hopes to find a solution for its British operation. For now, Britain’s aviation regulator says all of that unit’s flights are cancelled too. We’ll see if other airlines put seats back on affected routes.\n\nAnd in Britain, some restaurants have a new voice on the line. The Guardian spoke to operators receiving booking requests from AI assistants. That can save the diner time. For the venue, an empty table is hard to sell once dinner service has started. There’s also been a controlled test where an AI agent paid for pizza directly from a bank account. Taking an order and trusting a reservation are two different jobs. It’ll be worth seeing what restaurants learn about who actually shows up.\n\nOil ministers are due to meet today. A rollover of output targets is an expectation reported by Reuters, and we’re waiting for the decision. Finally, if you open one science paper this morning, try the one about four fossil teeth from two caves in southern China. The enamel held proteins that helped place some of the teeth close to Denisovans. The others still have an unresolved identity. That’s all for this morning.",
+      "title": "Daymark briefing · Monday, 30 November",
+      "text": "Good morning. It’s Monday, the thirtieth of November. This is Daymark.\n\nStart with the oil producers. On Sunday, OPEC Plus endorsed a review of how much its members can sustainably pump. Some countries asked to keep talking to the consultants through the end of March. Reuters says Iraq challenged the findings. The next decision on production levels is set for June sixth, or earlier if conditions allow. Delegates told Reuters the current targets would carry through the first quarter. The public statement did not give a table of quotas. For the Gulf, there’s a more immediate number to watch as well. How many barrels are actually reaching customers? Shipping disruptions can change that figure even when the target on paper stays put.\n\nIn Spain, Sunday’s snap election gave the conservative People’s Party and far-right Vox enough seats between them for a majority. With almost all votes counted, the Spanish news agency EFE put the parties on one hundred and thirty-two and fifty-two seats respectively. Prime Minister Pedro Sánchez conceded. Watch what Vox asks for in return for its support, and whether its leaders take seats in the cabinet.\n\nChina’s factory survey this morning tells two stories at once. The main index nudged up to forty-nine point four, below the dividing line of fifty. Inside it, production picked up, while new orders stayed where they were, also below fifty. A busy production line can coexist with a quieter order book. The next release can help show whether demand is catching up.\n\nHere in Qatar, the circuit at Lusail reported about a hundred and twenty-four thousand six hundred spectators over the Grand Prix weekend. Last year’s figure was about a hundred and sixty-three thousand. For hotels and restaurants, what matters next is who came from out of town, where they stayed and how long they stayed. Think of a resident who goes to the circuit on all three days and a visitor who spends the weekend in a Doha hotel. The circuit’s weekend total leaves those patterns unresolved.\n\nThere’s a smaller but useful development in Gulf aviation. Flynas began flying between Jeddah and Sialkot on Sunday, with three weekly round trips planned. A second route to Faisalabad is due to start today with two a week. Both services can make family visits easier and give pilgrims another direct way into Jeddah.\n\nIn the United States, White House economic adviser Kevin Hassett said checks should tighten if investigators establish that advanced American chips reached unintended users. That was a conditional statement on Sunday. Nvidia chief Jensen Huang is due in a public Senate hearing on Thursday. Listen for who can verify the final user of a chip, and how. The company that makes the chip and the operator that sells access to computing power see different pieces of the transaction.\n\nOne last thing before you go. Curiosity Corner has a small Brazilian frog that can spring off the ground and tumble onto its back. Researchers found that its inner-ear canals are so narrow that fluid barely shifts during quick turns. The frog gets weak feedback just when it needs to know which way it’s rotating. You’ll find the study in the edition. There’s also a separate Long View on the Dutch growers who started a flower auction with a falling clock.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-briefing-985b5f8f786a.mp3",
-          "duration": 217.58
+          "src": "audio/094/am_michael-briefing-a5ac2989a2e3.mp3",
+          "duration": 216.82
         }
       }
     },
-    "qatar-exports-bahrain-pipeline": {
-      "title": "Qatar’s Bahrain trade mission reports QAR 172m in potential deals",
-      "text": "Qatar Development Bank says more than forty Qatari companies went on its Bahrain trade mission. They met importers, distributors and wholesalers more than three hundred and fifty times across the group. The bank puts the combined value of potential deals at a hundred and seventy-two million Qatari riyals.\n\nWhat does that mean if you make something in Doha and want someone in Bahrain to sell it? At the meeting, you can find out whether a buyer is interested. The next conversation has numbers you can both test. What’s the delivered price? How large is the first order? Can you deliver again quickly enough if the product sells well?\n\nThe bank’s estimate tells you the scale of the opportunities people identified. We don’t yet know what share will become signed orders or shipments. If there’s a follow-up, the number I’d look for is repeat orders. That starts to tell you whether the first batch reached real customers and whether the distributor wants more.",
+    "opec-2027-capacity-timetable": {
+      "title": "OPEC+ gives members until March to raise capacity questions",
+      "text": "Imagine two oil producers arguing over how much each can pump for months on end. The answer matters because it becomes an input to a second argument, about how much each should be allowed to pump. That is what made Sunday’s OPEC Plus meeting consequential. The alliance endorsed a capacity assessment as a reference. Reuters reported that Iraq challenged the findings, and some members will have until the end of March to discuss the numbers with the independent consultants. A decision on subsequent production levels is due on June sixth, with room to bring it forward. Delegates told Reuters the first quarter would stay at existing targets. The official statement did not list those quotas. A useful way to follow this is to keep three figures straight. Capacity is what producers can sustain. Quotas are what the group agrees to target. Exports are what buyers can actually receive. In a shipping disruption, those three numbers can move independently.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-qatar-exports-bahrain-pipeline-09ca4360c428.mp3",
-          "duration": 61.01
+          "src": "audio/094/am_michael-opec-2027-capacity-timetable-6fbcf70020a9.mp3",
+          "duration": 63.38
         }
       }
     },
-    "ukraine-saturday-drone-deaths": {
-      "title": "Ukrainian officials report at least 10 civilian deaths in Saturday’s drone attacks",
-      "text": "The Associated Press reported that Russian drone attacks killed at least ten civilians across Ukraine on Saturday, according to Ukrainian officials. Keep the words “at least” in mind. This is the toll authorities had reported when the story was published.\n\nThere was a separate claim from Russia’s defence ministry. It said its forces shot down one thousand two hundred and forty-six Ukrainian drones overnight. It didn’t say how many drones were launched, or how many reached where they were headed. That leaves an important gap. A count of claimed interceptions can sound like an account of the whole attack, even though it tells you little about what was hit.\n\nThe reports come as diplomatic contacts are still in play. One thing to watch is whether local authorities and independent reporting can pin down the damage. Another is whether any diplomatic development leads to limits on attacks that people can verify on the ground.",
+    "spain-snap-election-congress": {
+      "title": "Spain’s conservatives and Vox clear a majority in the snap election",
+      "text": "Spain’s snap election on Sunday gave voters a clear result and politicians a new negotiation. The conservative People’s Party came first. With ninety-nine and a half percent counted, Spain’s EFE news agency put it on a hundred and thirty-two seats. The far-right party Vox won fifty-two. Together they can clear the hundred and seventy-six seats needed for a majority in Congress. Pedro Sánchez conceded, giving People’s Party leader Alberto Núñez Feijóo a path to replace him. The next question is how that majority works. Vox could bargain to take ministries or offer parliamentary support from outside the cabinet. Those arrangements would give it different ways to influence policy and different responsibilities when the government has to make a hard choice. For now the reported seats tell us a government can be formed on the right. The talks will tell us who is prepared to govern together and on what terms.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-ukraine-saturday-drone-deaths-7a33faa6b3f9.mp3",
-          "duration": 59.47
+          "src": "audio/094/am_michael-spain-snap-election-congress-e9c7dc61183f.mp3",
+          "duration": 61.8
         }
       }
     },
-    "quebec-bill-21-supreme-court": {
-      "title": "Canada’s top court upholds most of Quebec’s religious-symbols law",
-      "text": "Canada’s Supreme Court has upheld most of Quebec’s secularism law. The law restricts certain public employees from wearing religious symbols at work. Quebec relied on clauses that allow lawmakers to override some protected rights. The court found that Quebec had validly used those clauses.\n\nThe justices drew a line at a separate rule about face coverings. Where that rule prevents an elected member of Quebec’s National Assembly from taking their seat and doing the job, the court found it violates democratic rights. The exception applies to those legislators. The employment restrictions remain in place.\n\nThere’s a point in the ruling that reaches beyond Quebec. The court says that even when lawmakers use an override, a court can still examine whether the law conflicts with a protected right. The court chose to make no such declaration in this case. Watch how that part of the ruling is used next time a different law with an override is challenged.",
+    "china-november-pmi-orders": {
+      "title": "China’s factories report higher output and subdued orders",
+      "text": "China’s official factory survey improved by a tenth of a point in November. It went from forty-nine point three to forty-nine point four. The survey asks purchasing managers about changes from the previous month, and a reading below fifty signals contraction. The more revealing bit this time is inside the release. Production rose to fifty point five. New orders stayed at forty-nine point four. So ask what explains the difference. One possibility is that factories are completing work that was already on the books. The release itself does not tell us how long the gap can last. These are directional survey indexes, so the readings do not translate into a percentage change in output or orders. Look at the order component again next month. If more managers start reporting new business, there will be a stronger reason to expect this month’s improvement in production to continue into the new year.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-quebec-bill-21-supreme-court-539e6d864860.mp3",
-          "duration": 61.66
+          "src": "audio/094/am_michael-china-november-pmi-orders-8d2887a65090.mp3",
+          "duration": 59.4
         }
       }
     },
-    "us-black-friday-spending-2026": {
-      "title": "US Black Friday spending rose 5.8%, according to preliminary Mastercard data",
-      "text": "The first American Black Friday readings look strong in dollars. Mastercard estimates sales were up five point eight percent from the same day last year. It counts spending online and in stores, across payment types, and excludes petrol and cars. Adobe tracks a different slice. The Associated Press puts Adobe’s online estimate at thirteen point one billion dollars, up eleven percent.\n\nBoth trackers can be right while physical stores draw fewer visitors. RetailNext’s early count showed store traffic fell. Shoppers could be buying online, spending more per trip or shifting where and when they shop. It’s too early to tell how much each of those effects contributed, and Mastercard’s number hasn’t been adjusted for inflation.\n\nThe next look comes after Cyber Monday. See whether spending holds up across the rest of the promotion window. And when retailers report results, listen for two details the spending totals can’t give you. How many items moved, and how much margin did they keep?",
+    "lusail-f1-weekend-attendance": {
+      "title": "Lusail reports about 124,600 attendances at Qatar’s Grand Prix",
+      "text": "There are two ways to read the end of Qatar’s Grand Prix weekend. At the track, Lusail International Circuit reported around a hundred and twenty-four thousand six hundred spectators over three days. Its figure last year was a little under a hundred and sixty-three thousand. That gives us a year-on-year comparison of reported attendance. To understand what it meant away from the track, imagine two people in the same grandstand. One is a local who comes for all three days. The other flies in, books a room for the weekend and spends part of the trip in Doha. They can look similar in an attendance report and generate quite different demand for rooms, transport and meals. The release does not give the breakdown or say whether the same reporting method was used both years. For the wider tourism picture, look for where the visitors came from and whether room nights and spending moved with the circuit figure.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-us-black-friday-spending-2026-6441f6ae5214.mp3",
-          "duration": 65.81
+          "src": "audio/094/am_michael-lusail-f1-weekend-attendance-4917c6a4eb1b.mp3",
+          "duration": 59.14
         }
       }
     },
-    "norse-atlantic-bankruptcy-flights": {
-      "title": "Norse Atlantic cancels flights as its Norwegian operator files for bankruptcy",
-      "text": "Norse Atlantic’s Norwegian operating subsidiary filed for bankruptcy on Friday. The company says it couldn’t secure enough money for its near-term needs. Britain’s aviation regulator says all flights from the separate UK operation are cancelled too. That affects routes including Gatwick to Bangkok, Cape Town and Orlando. The parent says it’s looking for a way to keep the British company operating.\n\nNorse built a budget long-haul service around leased Boeing seven eighty-sevens and also flew some aircraft on behalf of other airlines. Reuters says higher jet fuel costs added pressure. If an airline can’t cover short-term bills or obtain new financing, its ability to keep flying can disappear very quickly, including on routes where passengers have already paid.\n\nWatch for two developments. First, can the parent arrange something that lets the UK entity fly again? Second, how quickly do other airlines put seats back into the affected markets? The answers can differ route by route.",
+    "flynas-jeddah-pakistan-routes": {
+      "title": "Flynas starts Jeddah–Sialkot flights and schedules Faisalabad next",
+      "text": "Flynas has opened a nonstop route between Jeddah and Sialkot, in Pakistan’s Punjab province. The first service was reported Sunday. The airline plans to start another link to Faisalabad today, the thirtieth of November. Its announced schedule is three round trips a week for Sialkot and two for Faisalabad. The frequencies matter because an extra city on a route map is only the first part of an itinerary. A family taking a short trip may need a return flight on a particular day. For someone travelling onwards to Mecca, the arrival time in Jeddah is part of the journey too. A direct flight can make those plans easier to fit together. The launch announcement identifies family, business and pilgrimage travel as markets the carrier is looking to serve. The useful test over time is whether it keeps those frequencies and adds enough choice on the busy travel days.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-norse-atlantic-bankruptcy-flights-5933a04142ac.mp3",
-          "duration": 66.77
+          "src": "audio/094/am_michael-flynas-jeddah-pakistan-routes-9c67b5f8d5a7.mp3",
+          "duration": 60.02
         }
       }
     },
-    "uk-restaurant-ai-reservations": {
-      "title": "UK restaurateurs are fielding bookings from AI assistants",
-      "text": "Some British restaurants are hearing from AI assistants that call or book on behalf of diners, according to reporting by the Guardian. One operator said a person could have better luck with a prime table by phoning his restaurants directly.\n\nImagine a customer asking an assistant to find dinner for four. Checking quickly with several places is handy for the customer. If the assistant actually holds multiple tables, though, each restaurant has to keep its own table free. If the diner goes elsewhere and fails to cancel, the restaurant may only find out at service. The reporting gives us examples of automated requests. It doesn’t tell us how often bookings like these go unused.\n\nSeparately, TrueLayer and Papa John’s ran a controlled trial in which an agent paid directly from a bank account. Authorising a payment and turning up at seven are different commitments. The useful evidence will be what happens to real restaurants’ cancellation and attendance rates.",
+    "us-nvidia-chip-controls-oversight": {
+      "title": "White House adviser signals tighter chip checks if diversion is confirmed",
+      "text": "On Sunday, White House economic adviser Kevin Hassett said the United States should tighten checks if its most advanced chips had reached unintended users, including through data centres. That leaves a factual question for investigators and a practical one for companies. A chipmaker can check the name on a purchase order. A data centre may also know who rents computing capacity after the hardware is installed. Those two businesses see different parts of the chain. Any change in the rules could give them different obligations. Nvidia chief executive Jensen Huang is scheduled to testify publicly at the Senate Banking Committee on Thursday, the third of December. What would move the story forward is evidence about where the chips or access ended up, and which company was in a position to know. Sunday’s interview signalled what officials might do if that evidence emerges. Any actual change should appear in a formal rule or enforcement action.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-uk-restaurant-ai-reservations-a77a9a9f625a.mp3",
-          "duration": 63.24
+          "src": "audio/094/am_michael-us-nvidia-chip-controls-oversight-ff5a5f0a8e83.mp3",
+          "duration": 62.64
         }
       }
     },
-    "history-kodak-brownie-snapshot-system": {
-      "title": "How Kodak made the snapshot an everyday habit",
-      "text": "How Kodak made the snapshot an everyday habit\n\nA one-dollar box camera helped make family photographs ordinary. Kodak had already built the system that let people take pictures without learning how to develop them.\n\nA photograph used to ask more of the photographer. Earlier processes could demand a glass plate, chemicals and skill. Wet-plate work meant preparing a plate and developing it while it was still wet. Later dry plates made the timing less demanding, yet photography still had a steep learning curve. George Eastman saw room for a camera that arrived ready to use, with the delicate chemical work already done or handled somewhere else.\n\nThe first Kodak turned processing into a service. The 1888 Kodak arrived loaded for a hundred exposures. It cost twenty-five dollars. When the roll was finished the owner sent the entire camera to Rochester. For ten dollars, Kodak developed and printed the pictures, loaded fresh film and sent the camera back. The owner could concentrate on what to photograph. Kodak took on the recurring job of handling film and returning usable prints.\n\nA dollar bought the camera and fifteen cents bought the next roll. The Brownie arrived in 1900 with a simple box, a one-dollar price and replaceable rolls that cost fifteen cents. Owners could change the roll without sending the whole camera back. The low price and marketing to children widened the audience. A holiday, a birthday or a moment in the garden could justify an exposure. Consumers had a reason to buy more film each time the camera became part of another occasion.\n\nThe product was bigger than the box. Kodak could earn revenue from film and processing long after a camera sale. It kept working on the entry point, too. The Cooper Hewitt traces how the inexpensive Baby Brownie of the 1930s helped create a mass market for a particular film size. The camera, consumables and processing worked together. That arrangement changed what families could record, while privately owned albums made everyday life part of the photographic record.",
+    "history-aalsmeer-flower-auction": {
+      "title": "How a falling clock made Aalsmeer a flower hub",
+      "text": "How a falling clock made Aalsmeer a flower hub\n\nCut flowers lose value while sellers look for buyers. Two grower cooperatives in a small Dutch town used auctions to bring people together and agree on a price while the flowers were still fresh.\n\nGrowers wanted buyers to come to them. Aalsmeer’s growers had a problem common to sellers of perishable goods. A crop ready to cut leaves little time to negotiate, especially if each grower is looking for buyers on their own. In 1911 and 1912 two groups set up local auctions, Bloemenlust and the Central Aalsmeer Auction. Growers pooled their selling through cooperatives. Buyers could see flowers from several suppliers in one place, and a grower could sell a lot without locating a new buyer for every delivery.\n\nWaiting for a lower price came with a cost. The Dutch auction clock opened at a high price and counted down. The first buyer to stop it took the deal at the displayed price. Waiting a few more ticks could make the lot cheaper, or another buyer could claim it first. For the growers’ market this meant one lot could clear quickly and the next could go up for sale. The clock made each buyer decide how much the flowers were worth in the moment, given who else was bidding and what was coming up.\n\nA flower still needed a way out of town. A quicker sale mattered because the buyer also had to get flowers to shops in good condition. Aalsmeer’s proximity to Schiphol made air exports practical. Flowers from the town have been exported to London since 1922. Over time, more buyers made the auctions more attractive to growers, whose wider assortment gave buyers another reason to return. The two local auctions merged in 1972 as Verenigde Bloemenveilingen Aalsmeer, concentrating that activity in one cooperative.\n\nThe clock travelled beyond the auction hall. The physical clock gave way to computer bidding as buyers moved from the auction hall to offices. The cooperative still offers clock trading alongside direct transactions. Aalsmeer’s durable achievement was to give a product with a short selling window a market with many buyers, quick decisions and a route onwards. The countdown helped with the decision. The cooperative and its logistics gave buyers and sellers a reason to show up.",
       "recordings": {
         "am_michael": {
-          "src": "audio/093/am_michael-history-kodak-brownie-snapshot-system-61a188cd1447.mp3",
-          "duration": 137.33
+          "src": "audio/094/am_michael-history-aalsmeer-flower-auction-28648a4874ca.mp3",
+          "duration": 150.05
         }
       }
     }
