@@ -1,0 +1,356 @@
+{
+  "date": {
+    "display": "Monday, 30 November 2026",
+    "edition": "094",
+    "updated": "7:09 AM"
+  },
+  "worldSentence": "OPEC+ put off a decision on future oil targets, Spain’s right won a path to government, and Qatar’s Grand Prix drew fewer spectators than the circuit reported last year.",
+  "standfirst": "Monday’s edition follows the oil producers’ capacity dispute, Spain’s election and the split between output and orders in China. At home, Lusail’s race attendance gives Qatar’s hotels and restaurants one piece of the weekend’s picture. There are new Jeddah flights to Pakistan, a US hearing on chip exports, a tiny frog that tumbles in midair and the Dutch clock that helped sell flowers before they wilted.",
+  "listenTime": "13 min",
+  "coverage": [
+    {
+      "count": 2,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    }
+  ],
+  "connected": {
+    "title": "Three figures behind this morning’s headlines",
+    "signals": [
+      {
+        "label": "OPEC+ CONSULTATIONS",
+        "value": "End of March",
+        "text": "Deadline to discuss capacity estimates with the consultants."
+      },
+      {
+        "label": "LUSAIL WEEKEND",
+        "value": "~124,600",
+        "text": "The circuit’s reported attendance over three days."
+      },
+      {
+        "label": "CHINA FACTORY PMI",
+        "value": "49.4",
+        "text": "November’s manufacturing index, up from 49.3."
+      }
+    ],
+    "note": "OPEC+ gave a consultation deadline. Lusail’s figure measures circuit attendance. China’s index measures the direction of change reported in a survey."
+  },
+  "stories": [
+    {
+      "id": "opec-2027-capacity-timetable",
+      "number": "01",
+      "category": "Gulf energy & global markets",
+      "sourceNote": "OPEC ministerial statement and Reuters · Sunday",
+      "title": "OPEC+ gives members until March to raise capacity questions",
+      "changed": "OPEC+ endorsed a capacity assessment as a reference for 2027, gave members more time to discuss it with consultants and scheduled a production decision for June 6 or earlier.",
+      "matters": "The assessment helps determine how much each country is allowed to pump. Disagreement pushes the next set of targets further out.",
+      "watch": "A published first-quarter quota table and changes to capacity estimates after the March consultations.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "The oil alliance has a timetable for 2027.",
+        "note": "Sunday’s public statement gave the consultation deadline and meeting date. It did not publish country-by-country quotas for 2027.",
+        "break": false
+      },
+      "background": {
+        "title": "Capacity, quotas and exports measure different things.",
+        "text": "Maximum sustainable capacity estimates how much a producer can keep pumping. A quota is a negotiated target. Exports are the barrels reaching buyers. A higher assessment can strengthen a country’s case for a bigger share of production, which is why Iraq’s challenge, reported by Reuters, matters to every member at the table. Gulf shipping disruption can also limit deliveries while a quota stays unchanged.",
+        "known": "Members asked for follow-up discussions with the consultants by the end of March.",
+        "new": "Delegates told Reuters that current first-quarter targets would hold. The public communique gave no first-quarter quota table.",
+        "unknown": "Whether the review alters any capacity estimates, and how quickly exports respond to changing shipping conditions."
+      },
+      "evidence": {
+        "left": {
+          "label": "End of March",
+          "text": "OPEC says consultations with the independent capacity assessors should conclude by then."
+        },
+        "right": {
+          "label": "June 6 or earlier",
+          "text": "Ministers intend to use the assessment when setting subsequent production levels."
+        }
+      },
+      "sources": [
+        {
+          "label": "OPEC · official statement and 2027 timetable",
+          "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
+        },
+        {
+          "label": "Reuters · Iraq’s challenge and delegates’ account",
+          "url": "https://uk.marketscreener.com/news/opec-agrees-to-delay-oil-capacity-assessment-ce7851ded88dff23"
+        }
+      ]
+    },
+    {
+      "id": "spain-snap-election-congress",
+      "number": "02",
+      "category": "World affairs",
+      "sourceNote": "EFE · Sunday election, near-complete count",
+      "title": "Spain’s conservatives and Vox clear a majority in the snap election",
+      "changed": "Spain’s People’s Party led Sunday’s vote with 132 seats and far-right Vox won 52, according to EFE with 99.5% counted. Pedro Sánchez conceded.",
+      "matters": "The parties can clear the 176 votes needed for an absolute majority in Congress, giving them a path to end Sánchez’s tenure.",
+      "watch": "Whether Vox enters the government or backs Alberto Núñez Feijóo in parliament from outside it.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Spain voted for a change of government.",
+        "note": "The near-complete count gives the right a majority. Negotiations will determine the shape of the government.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "EFE · near-complete seat count and election night",
+          "url": "https://efe.com/espana/2026-11-30/pp-gana-elecciones-mayoria-vox/"
+        }
+      ]
+    },
+    {
+      "id": "china-november-pmi-orders",
+      "number": "03",
+      "category": "Economy & markets",
+      "sourceNote": "China’s National Bureau of Statistics · Monday",
+      "title": "China’s factories report higher output and subdued orders",
+      "changed": "China’s official manufacturing PMI edged up to 49.4 in November from 49.3 in October. The output component rose to 50.5, while new orders stayed at 49.4.",
+      "matters": "Factories reported a better month for production than for new business. The overall index remained below the 50 line for a second month.",
+      "watch": "Whether new orders pick up and confirm that stronger production can be sustained.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "China’s official factory survey improved slightly.",
+        "note": "The PMI tracks changes reported by purchasing managers from one month to the next.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "National Bureau of Statistics · November survey and components",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html"
+        }
+      ]
+    },
+    {
+      "id": "lusail-f1-weekend-attendance",
+      "number": "04",
+      "category": "Qatar, tourism & hospitality",
+      "sourceNote": "Lusail International Circuit · Sunday and 2025 comparison",
+      "title": "Lusail reports about 124,600 attendances at Qatar’s Grand Prix",
+      "changed": "Lusail International Circuit reported about 124,600 spectators over the three-day Formula 1 weekend, compared with its reported total of 162,972 in 2025.",
+      "matters": "The weekend drew a substantial crowd, with a smaller reported turnout than last year. Hotels and restaurants need visitor and spending data to gauge its commercial impact.",
+      "watch": "Tourism figures for the weekend, especially visitor origin, room nights and spending outside the circuit.",
+      "lead": false,
+      "group": {
+        "label": "Qatar, aviation & consumer",
+        "title": "Qatar’s Formula 1 weekend drew a six-figure crowd.",
+        "note": "The circuit reported a weekend figure. Its announcement gave no breakdown of unique visitors or hotel stays.",
+        "break": true
+      },
+      "background": {
+        "title": "The same weekend crowd can mean different things for Doha.",
+        "text": "A Doha resident with a three-day pass might attend repeatedly while spending mainly near the venue. A visitor who stays several nights can create demand for rooms, meals and transport well away from the circuit. The circuit’s total is a measure of attendance. A breakdown of who travelled, where they stayed and what they spent would tell hospitality businesses which parts of the event reached them.",
+        "known": "The circuit released weekend attendance for both years.",
+        "new": "This year’s headline figure is roughly a quarter below the circuit’s published 2025 figure.",
+        "unknown": "Whether the reporting methods were identical and how visitor spending and hotel demand changed."
+      },
+      "evidence": {
+        "left": {
+          "label": "The circuit’s figures",
+          "text": "The 2026 release gives about 124,600 for the weekend. In 2025 the circuit reported a total of 162,972."
+        },
+        "right": {
+          "label": "An impact measure",
+          "text": "Matched room-night and spending data would help distinguish travel demand from activity at the venue."
+        }
+      },
+      "sources": [
+        {
+          "label": "Lusail International Circuit · 2026 race and weekend attendance (Arabic)",
+          "url": "https://beta.lcsc.qa/ar/news/antonelli-leads-mercedes-one-two-win-formula-1r-qatar-airways-qatar-grand-prix-2026-lusail"
+        },
+        {
+          "label": "Lusail International Circuit · 2025 attendance",
+          "url": "https://www.lcsc.qa/news/lusail-international-circuit-draws-full-house-max-verstappen-wins-2025-formula-1r-qatar"
+        }
+      ]
+    },
+    {
+      "id": "flynas-jeddah-pakistan-routes",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "flynas schedule and Deep Arrival · Sunday launch",
+      "title": "Flynas starts Jeddah–Sialkot flights and schedules Faisalabad next",
+      "changed": "The Saudi low-cost carrier began nonstop service to Sialkot on Sunday. It scheduled the Faisalabad route to start Monday.",
+      "matters": "The two routes offer additional direct options for family visits and journeys to Mecca via Jeddah.",
+      "watch": "Whether the initial schedule of three Sialkot and two Faisalabad round trips a week holds.",
+      "lead": false,
+      "group": {
+        "label": "Qatar, aviation & consumer",
+        "title": "Two Pakistani cities gain new Jeddah links.",
+        "note": "Sialkot’s first service was reported Sunday. Faisalabad was still a scheduled launch at the morning cutoff.",
+        "break": false
+      },
+      "sources": [
+        {
+          "label": "flynas · launch dates and initial frequencies",
+          "url": "https://www.flynas.com/en/media-center/news-updates/flynas-launches-direct-flights-between-jeddah-sialkot-and-faisalabad-in-pakistan-starting-29-november"
+        },
+        {
+          "label": "Deep Arrival · reporting on the first Sialkot service and the schedule",
+          "url": "https://deeparrival.com/news/flynas-jeddah-sialkot-faisalabad-flights-november-2026/"
+        }
+      ]
+    },
+    {
+      "id": "us-nvidia-chip-controls-oversight",
+      "number": "06",
+      "category": "AI, technology & investing",
+      "sourceNote": "Associated Press and US Senate Banking Committee · Sunday and hearing calendar",
+      "title": "White House adviser signals tighter chip checks if diversion is confirmed",
+      "changed": "Kevin Hassett said on Sunday that checks should tighten if leading US chips reached unintended users. Nvidia chief Jensen Huang is due at a public Senate hearing Thursday.",
+      "matters": "A review of downstream buyers could affect how Nvidia and data-centre operators vet sales and where companies can access advanced computing.",
+      "watch": "What Congress learns about verification of end users, and whether the administration publishes a rule or takes an enforcement action.",
+      "lead": false,
+      "group": {
+        "label": "Technology & investing",
+        "title": "Congress will press Nvidia on export controls this week.",
+        "note": "Hassett’s remarks were conditional. They did not announce a new restriction or establish that the chips were diverted.",
+        "break": true
+      },
+      "background": {
+        "title": "Export controls depend on verifying the destination.",
+        "text": "A chip seller has a direct customer, and an operator may later resell equipment or allocate computing capacity to other customers. Different transactions leave different records. If investigators find weaknesses, the resulting checks could fall on more than one company in the chain. Thursday’s public hearing is a chance to see whether lawmakers and Nvidia can point to specific gaps and who could close them.",
+        "known": "Hassett addressed the issue on Sunday. The Senate has listed Huang as a witness.",
+        "new": "The White House adviser explicitly raised getting to advanced chips through data centres as a possibility.",
+        "unknown": "Whether diversion occurred, whether officials will change the rules and which firms would have to do more verification."
+      },
+      "evidence": {
+        "left": {
+          "label": "Public proceeding",
+          "text": "The Senate Banking Committee lists a December 3 session on export controls."
+        },
+        "right": {
+          "label": "Policy to watch",
+          "text": "A published Commerce Department rule or enforcement notice would indicate action beyond the public remarks."
+        }
+      },
+      "sources": [
+        {
+          "label": "Associated Press · Hassett’s remarks and congressional scrutiny",
+          "url": "https://apnews.com/article/770bcfe4050976939bccb297a14ebb4b"
+        },
+        {
+          "label": "US Senate Banking Committee · December 3 hearing and witnesses",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The tiny frogs that take off and tumble",
+      "text": "From the archives, a 2022 Science Advances study explains why Brazilian pumpkin toadlets can jump and still land on their backs. Their inner-ear canals are so narrow that the fluid moves too little during a fast turn to give a strong signal. The researchers combined high-speed footage and scans to connect the frogs’ loss of control in the air to a physical limit on shrinking a motion sensor.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9200278/"
+    }
+  ],
+  "attention": {
+    "title": "China’s November factory survey, component by component",
+    "text": "Open the statistics bureau’s release and compare production at 50.5 with new orders at 49.4. One pair of measures tells you more about manufacturers’ month than the tiny change in the overall index.",
+    "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html"
+  },
+  "ignore": {
+    "title": "Cyber Monday’s live deal feeds",
+    "text": "A feed can refresh all day without telling you whether a price is good. For an item already on your list, compare the delivered price and return terms across sellers."
+  },
+  "history": {
+    "id": "history-aalsmeer-flower-auction",
+    "number": "07",
+    "readTime": "4 min",
+    "era": "1911–1972",
+    "title": "How a falling clock made Aalsmeer a flower hub",
+    "deck": "Cut flowers lose value while sellers look for buyers. Two grower cooperatives in a small Dutch town used auctions to bring people together and agree on a price while the flowers were still fresh.",
+    "sections": [
+      {
+        "title": "Growers wanted buyers to come to them",
+        "text": "Aalsmeer’s growers had a problem common to sellers of perishable goods. A crop ready to cut leaves little time to negotiate, especially if each grower is looking for buyers on their own. In 1911 and 1912 two groups set up local auctions, Bloemenlust and the Central Aalsmeer Auction. Growers pooled their selling through cooperatives. Buyers could see flowers from several suppliers in one place, and a grower could sell a lot without locating a new buyer for every delivery."
+      },
+      {
+        "title": "Waiting for a lower price came with a cost",
+        "text": "The Dutch auction clock opened at a high price and counted down. The first buyer to stop it took the deal at the displayed price. Waiting a few more ticks could make the lot cheaper, or another buyer could claim it first. For the growers’ market this meant one lot could clear quickly and the next could go up for sale. The clock made each buyer decide how much the flowers were worth in the moment, given who else was bidding and what was coming up."
+      },
+      {
+        "title": "A flower still needed a way out of town",
+        "text": "A quicker sale mattered because the buyer also had to get flowers to shops in good condition. Aalsmeer’s proximity to Schiphol made air exports practical. Flowers from the town have been exported to London since 1922. Over time, more buyers made the auctions more attractive to growers, whose wider assortment gave buyers another reason to return. The two local auctions merged in 1972 as Verenigde Bloemenveilingen Aalsmeer, concentrating that activity in one cooperative."
+      },
+      {
+        "title": "The clock travelled beyond the auction hall",
+        "text": "The physical clock gave way to computer bidding as buyers moved from the auction hall to offices. The cooperative still offers clock trading alongside direct transactions. Aalsmeer’s durable achievement was to give a product with a short selling window a market with many buyers, quick decisions and a route onwards. The countdown helped with the decision. The cooperative and its logistics gave buyers and sellers a reason to show up."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1911–1912",
+        "text": "Bloemenlust and the Central Aalsmeer Auction begin trading locally."
+      },
+      {
+        "date": "1922",
+        "text": "Cut flowers from Aalsmeer begin reaching London."
+      },
+      {
+        "date": "1972",
+        "text": "The two Aalsmeer auctions merge into one cooperative."
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of Amsterdam · Aalsmeer’s grower networks and auction history",
+        "url": "https://dare.uva.nl/id/e12b697c-f8af-437a-8761-13ec688e1495"
+      },
+      {
+        "label": "Springer · the auctions’ origins, growth and 1972 merger",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-658-52437-1_5"
+      },
+      {
+        "label": "Springer · archival history of Dutch flower transport and export",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-658-52437-1_6"
+      },
+      {
+        "label": "Journal of Applied Horticulture · the auctions’ origins and how the clock works",
+        "url": "https://horticultureresearch.net/jah/2010_12_2_113_121.PDF"
+      }
+    ],
+    "thesis": "Aalsmeer built a large market for perishable flowers by bringing many buyers together, clearing trades quickly and getting the flowers onward."
+  },
+  "threads": [
+    {
+      "status": "Production decision deferred",
+      "title": "Gulf security and energy supply",
+      "text": "Sunday’s OPEC+ statement sets a capacity consultation deadline and a decision date. Track quota tables and actual cargo flows separately.",
+      "progress": 40
+    },
+    {
+      "status": "Coalition talks next",
+      "title": "Spain’s shift in government",
+      "text": "The right has enough seats in the near-complete count. Watch how the People’s Party and Vox turn votes into a governing arrangement.",
+      "progress": 24
+    },
+    {
+      "status": "Public hearing Thursday",
+      "title": "US controls on advanced AI chips",
+      "text": "Hassett raised the prospect of stronger checks. Huang’s hearing could show which parts of the distribution chain lawmakers want to scrutinise.",
+      "progress": 35
+    }
+  ]
+}

@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "094",
-  "date": "Monday, 30 November 2026",
-  "editionHash": "aa7d85e17fab336c405cfa462fe58777f3e542940d8e894fbdf85a2d495c4b08",
-  "scriptHash": "83354caa6af782cdc5057161075b021523d1d3195bc8f288348ec9d83eafd668",
+  "edition": "095",
+  "date": "Tuesday, 1 December 2026",
+  "editionHash": "fd4690af17881b2e4a386bac194fe5e9001c4f3992ab38fe321f6664f7569589",
+  "scriptHash": "3837d72523f880a60307691b38fc6d525177cf24790480e23eae8f42f21cfdd1",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/094/am_michael-sample-a18b73f24505.mp3",
-        "duration": 10.61
+        "src": "audio/095/am_michael-sample-b465dcba4929.mp3",
+        "duration": 10.25
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark briefing · Monday, 30 November",
-      "text": "Good morning. It’s Monday, the thirtieth of November. This is Daymark.\n\nStart with the oil producers. On Sunday, OPEC Plus endorsed a review of how much its members can sustainably pump. Some countries asked to keep talking to the consultants through the end of March. Reuters says Iraq challenged the findings. The next decision on production levels is set for June sixth, or earlier if conditions allow. Delegates told Reuters the current targets would carry through the first quarter. The public statement did not give a table of quotas. For the Gulf, there’s a more immediate number to watch as well. How many barrels are actually reaching customers? Shipping disruptions can change that figure even when the target on paper stays put.\n\nIn Spain, Sunday’s snap election gave the conservative People’s Party and far-right Vox enough seats between them for a majority. With almost all votes counted, the Spanish news agency EFE put the parties on one hundred and thirty-two and fifty-two seats respectively. Prime Minister Pedro Sánchez conceded. Watch what Vox asks for in return for its support, and whether its leaders take seats in the cabinet.\n\nChina’s factory survey this morning tells two stories at once. The main index nudged up to forty-nine point four, below the dividing line of fifty. Inside it, production picked up, while new orders stayed where they were, also below fifty. A busy production line can coexist with a quieter order book. The next release can help show whether demand is catching up.\n\nHere in Qatar, the circuit at Lusail reported about a hundred and twenty-four thousand six hundred spectators over the Grand Prix weekend. Last year’s figure was about a hundred and sixty-three thousand. For hotels and restaurants, what matters next is who came from out of town, where they stayed and how long they stayed. Think of a resident who goes to the circuit on all three days and a visitor who spends the weekend in a Doha hotel. The circuit’s weekend total leaves those patterns unresolved.\n\nThere’s a smaller but useful development in Gulf aviation. Flynas began flying between Jeddah and Sialkot on Sunday, with three weekly round trips planned. A second route to Faisalabad is due to start today with two a week. Both services can make family visits easier and give pilgrims another direct way into Jeddah.\n\nIn the United States, White House economic adviser Kevin Hassett said checks should tighten if investigators establish that advanced American chips reached unintended users. That was a conditional statement on Sunday. Nvidia chief Jensen Huang is due in a public Senate hearing on Thursday. Listen for who can verify the final user of a chip, and how. The company that makes the chip and the operator that sells access to computing power see different pieces of the transaction.\n\nOne last thing before you go. Curiosity Corner has a small Brazilian frog that can spring off the ground and tumble onto its back. Researchers found that its inner-ear canals are so narrow that fluid barely shifts during quick turns. The frog gets weak feedback just when it needs to know which way it’s rotating. You’ll find the study in the edition. There’s also a separate Long View on the Dutch growers who started a flower auction with a falling clock.",
+      "title": "Daymark briefing · Tuesday, 1 December",
+      "text": "Good morning. It’s Tuesday, the first of December. This is Daymark.\n\nStart in Qatar, where the Labour Ministry has set out how it will roll out committees made up of workers and managers. The law already calls for a committee in establishments with a hundred workers or more. The strategy launched yesterday starts with larger workplaces and aims to reach almost nine hundred thousand workers over six years. Workers elect their own representatives. Management appoints an equal number. Imagine a safety problem that several people have noticed on different shifts. The committee gives them a place to raise it, discuss what could change, and ask what happened afterwards. Watch for the first group of elections, and whether the proposed protections against retaliation are approved.\n\nIn the Democratic Republic of the Congo, a previously announced halt to cobalt exports took effect on Monday. The regulator says it wants to revisit quotas after prices weakened and inventories rose. The Associated Press puts Congo at about three quarters of world cobalt supply. That gives the decision weight in the battery business. Buyers may still have stock outside Congo, and some kinds of batteries need less of the metal than others. The next consequential number is how much the regulator allows out when exports resume. It gave no date for the restart.\n\nBank of Japan governor Kazuo Ueda spoke to business leaders in Nagoya on Monday. He emphasised the risk of inflation running too high and kept the December meeting open for action. Reuters reported that the remarks reinforced expectations of a rate increase. The board meets on December seventeenth and eighteenth. Its assessment of wages and prices will help determine how far it thinks borrowing costs need to rise.\n\nAt Anthropic, chief executive Dario Amodei says the company moved the start of its next big training run from November to January at the earliest. He says the extra time is for protecting the model’s weights and making its behaviour more reliable. There is a second change to keep distinct. Once a frontier model is trained, the company plans to wait fourteen days before using it for research specifically aimed at making the next generation more capable. That experiment can still allow earlier safety work with a model deemed safe for that use.\n\nAir New Zealand has flown its first Christchurch to Perth service of the season. A flight to Tokyo Narita went out on Saturday. Each route is scheduled three times a week. For a South Island exporter, an extra widebody flight can mean another chance to get fresh seafood to its market. That capacity comes in the hold of a passenger plane.\n\nIn American retail, Adobe tracked eight point seven billion dollars of online Cyber Monday spending by five in the afternoon Eastern time. That’s an increase of eight point seven percent at the same stage. Adobe now expects more than fifteen billion dollars for the whole day. That figure is still a projection. What shoppers paid and how many items they bought can move differently during a sale.\n\nCuriosity Corner has a cut and creased sheet that rises when you pull its edges and stays up when you let go. There’s a video in the paper. And the separate Long View tells the story of the New Zealand preschools that put fluent Māori elders and young children together and made Māori the language of preschool.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-briefing-a5ac2989a2e3.mp3",
-          "duration": 216.82
+          "src": "audio/095/am_michael-briefing-a48422043675.mp3",
+          "duration": 219.55
         }
       }
     },
-    "opec-2027-capacity-timetable": {
-      "title": "OPEC+ gives members until March to raise capacity questions",
-      "text": "Imagine two oil producers arguing over how much each can pump for months on end. The answer matters because it becomes an input to a second argument, about how much each should be allowed to pump. That is what made Sunday’s OPEC Plus meeting consequential. The alliance endorsed a capacity assessment as a reference. Reuters reported that Iraq challenged the findings, and some members will have until the end of March to discuss the numbers with the independent consultants. A decision on subsequent production levels is due on June sixth, with room to bring it forward. Delegates told Reuters the first quarter would stay at existing targets. The official statement did not list those quotas. A useful way to follow this is to keep three figures straight. Capacity is what producers can sustain. Quotas are what the group agrees to target. Exports are what buyers can actually receive. In a shipping disruption, those three numbers can move independently.",
+    "qatar-worker-employer-committees": {
+      "title": "Qatar sets out a rollout for elected worker representatives at larger workplaces",
+      "text": "Qatar’s Labour Ministry wants larger workplaces to have a regular place for workers and managers to discuss what is happening on the floor. On Monday it launched a six-year strategy developed with the International Labour Organization. The legal threshold is a hundred workers at an establishment. The strategy starts with larger firms and aims to reach more than two thousand establishments over time. Employees elect their own representatives. Management appoints the same number from its side. The plan calls for monthly meetings, follow-up on recommendations and sharing outcomes in a language people at the workplace can understand. That last point matters if an issue was raised by employees on several different shifts and only a few were in the room. The proposed protections for worker representatives against retaliation are still awaiting approval. The first group of elections and what those committees can get done will show how the setup works in practice.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-opec-2027-capacity-timetable-6fbcf70020a9.mp3",
-          "duration": 63.38
+          "src": "audio/095/am_michael-qatar-worker-employer-committees-cc0e8d9d8296.mp3",
+          "duration": 64.99
         }
       }
     },
-    "spain-snap-election-congress": {
-      "title": "Spain’s conservatives and Vox clear a majority in the snap election",
-      "text": "Spain’s snap election on Sunday gave voters a clear result and politicians a new negotiation. The conservative People’s Party came first. With ninety-nine and a half percent counted, Spain’s EFE news agency put it on a hundred and thirty-two seats. The far-right party Vox won fifty-two. Together they can clear the hundred and seventy-six seats needed for a majority in Congress. Pedro Sánchez conceded, giving People’s Party leader Alberto Núñez Feijóo a path to replace him. The next question is how that majority works. Vox could bargain to take ministries or offer parliamentary support from outside the cabinet. Those arrangements would give it different ways to influence policy and different responsibilities when the government has to make a hard choice. For now the reported seats tell us a government can be formed on the right. The talks will tell us who is prepared to govern together and on what terms.",
+    "dr-congo-cobalt-export-suspension": {
+      "title": "The Democratic Republic of the Congo stops cobalt exports",
+      "text": "On Monday, the Democratic Republic of the Congo stopped cobalt exports under a decision announced last week. The mining regulator says prices had been weakening and inventories were growing. It wants to rethink how it allocates export quotas. According to the Associated Press, roughly three quarters of world cobalt supply comes from Congo. The metal goes into many rechargeable batteries, but even a decision of this scale takes time to reach particular factories. Think about material that has already left the country, what a customer holds in inventory, and what battery chemistry the customer uses. Those are three reasons a shipment pause and a shortage on a production line can happen on different schedules. S and P Global reports that export quotas left unused before the suspension will not automatically carry over. When exports reopen, the volumes newly authorised and the firms allowed to ship will be more revealing than the announcement alone.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-spain-snap-election-congress-e9c7dc61183f.mp3",
-          "duration": 61.8
+          "src": "audio/095/am_michael-dr-congo-cobalt-export-suspension-a1c4242f32d4.mp3",
+          "duration": 64.2
         }
       }
     },
-    "china-november-pmi-orders": {
-      "title": "China’s factories report higher output and subdued orders",
-      "text": "China’s official factory survey improved by a tenth of a point in November. It went from forty-nine point three to forty-nine point four. The survey asks purchasing managers about changes from the previous month, and a reading below fifty signals contraction. The more revealing bit this time is inside the release. Production rose to fifty point five. New orders stayed at forty-nine point four. So ask what explains the difference. One possibility is that factories are completing work that was already on the books. The release itself does not tell us how long the gap can last. These are directional survey indexes, so the readings do not translate into a percentage change in output or orders. Look at the order component again next month. If more managers start reporting new business, there will be a stronger reason to expect this month’s improvement in production to continue into the new year.",
+    "boj-ueda-nagoya-december-decision": {
+      "title": "Bank of Japan governor keeps December in play for a rate increase",
+      "text": "What the Bank of Japan governor says in Nagoya matters because Japan’s next rate decision comes just over two weeks later. On Monday, Kazuo Ueda spoke about companies becoming more inclined to raise wages and prices. He described conditions as still supportive of borrowing and said policymakers would weigh the data at their next meeting. Reuters reported that the speech strengthened market expectations of a rate increase. Changes to those expectations can affect bonds, the yen and the cost of financing even before the board votes. For example, a firm deciding whether to borrow in yen cares about the interest it will pay and the value of the yen when it has to repay. The decision comes at the meeting on December seventeenth and eighteenth. Look for what Ueda says about how persistent price growth is, alongside whatever he announces about the rate itself. Those can tell you different things about the next meeting.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-china-november-pmi-orders-8d2887a65090.mp3",
-          "duration": 59.4
+          "src": "audio/095/am_michael-boj-ueda-nagoya-december-decision-d9612383c6d3.mp3",
+          "duration": 61.03
         }
       }
     },
-    "lusail-f1-weekend-attendance": {
-      "title": "Lusail reports about 124,600 attendances at Qatar’s Grand Prix",
-      "text": "There are two ways to read the end of Qatar’s Grand Prix weekend. At the track, Lusail International Circuit reported around a hundred and twenty-four thousand six hundred spectators over three days. Its figure last year was a little under a hundred and sixty-three thousand. That gives us a year-on-year comparison of reported attendance. To understand what it meant away from the track, imagine two people in the same grandstand. One is a local who comes for all three days. The other flies in, books a room for the weekend and spends part of the trip in Doha. They can look similar in an attendance report and generate quite different demand for rooms, transport and meals. The release does not give the breakdown or say whether the same reporting method was used both years. For the wider tourism picture, look for where the visitors came from and whether room nights and spending moved with the circuit figure.",
+    "anthropic-frontier-training-delay": {
+      "title": "Anthropic puts off its biggest training run until at least January",
+      "text": "Anthropic has put off the start of a major training run. Chief executive Dario Amodei said on Monday that the company moved it from November to January at the earliest. He says the aim is to raise its standards before training, including better protection for the model’s weights. Those are the large set of numbers in which training leaves what the model has learned. Smaller research work is continuing. Anthropic also described a second experiment for what comes after a frontier model has been trained. It plans to wait fourteen days before putting that model to work on research aimed specifically at making its successors more capable. Amodei says safety work may go ahead earlier once Anthropic considers the model safe for internal use. As January approaches, watch whether the company says it has reached the standard needed to start. Over a longer period, its updates on the fourteen-day experiment could show what difference the waiting period makes.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-lusail-f1-weekend-attendance-4917c6a4eb1b.mp3",
-          "duration": 59.14
+          "src": "audio/095/am_michael-anthropic-frontier-training-delay-e30e69d0cfaf.mp3",
+          "duration": 62.59
         }
       }
     },
-    "flynas-jeddah-pakistan-routes": {
-      "title": "Flynas starts Jeddah–Sialkot flights and schedules Faisalabad next",
-      "text": "Flynas has opened a nonstop route between Jeddah and Sialkot, in Pakistan’s Punjab province. The first service was reported Sunday. The airline plans to start another link to Faisalabad today, the thirtieth of November. Its announced schedule is three round trips a week for Sialkot and two for Faisalabad. The frequencies matter because an extra city on a route map is only the first part of an itinerary. A family taking a short trip may need a return flight on a particular day. For someone travelling onwards to Mecca, the arrival time in Jeddah is part of the journey too. A direct flight can make those plans easier to fit together. The launch announcement identifies family, business and pilgrimage travel as markets the carrier is looking to serve. The useful test over time is whether it keeps those frequencies and adds enough choice on the busy travel days.",
+    "air-new-zealand-christchurch-perth": {
+      "title": "Air New Zealand restores Christchurch–Perth flights",
+      "text": "Air New Zealand flew from Christchurch to Perth on Monday to open its seasonal service. Its first Tokyo Narita flight of the season left Christchurch on Saturday. Both routes are scheduled three times a week through early May. The airline says more Boeing Dreamliners gave it room to expand as some grounded aircraft came back from engine work and new aircraft joined the fleet. The airport says the two routes together add almost seventy-three thousand seats over the season. There is another side of a widebody aircraft worth looking at. Some of its business is below the passenger cabin. Christchurch Airport points to lobsters, oysters and chilled salmon that can now go straight to Tokyo. The next thing to watch is how both routes do across a whole season. A strong launch can reflect pent-up demand. Good performance into the quieter weeks would tell the partners more about whether to grow the service.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-flynas-jeddah-pakistan-routes-9c67b5f8d5a7.mp3",
-          "duration": 60.02
+          "src": "audio/095/am_michael-air-new-zealand-christchurch-perth-589a7be39c79.mp3",
+          "duration": 59.09
         }
       }
     },
-    "us-nvidia-chip-controls-oversight": {
-      "title": "White House adviser signals tighter chip checks if diversion is confirmed",
-      "text": "On Sunday, White House economic adviser Kevin Hassett said the United States should tighten checks if its most advanced chips had reached unintended users, including through data centres. That leaves a factual question for investigators and a practical one for companies. A chipmaker can check the name on a purchase order. A data centre may also know who rents computing capacity after the hardware is installed. Those two businesses see different parts of the chain. Any change in the rules could give them different obligations. Nvidia chief executive Jensen Huang is scheduled to testify publicly at the Senate Banking Committee on Thursday, the third of December. What would move the story forward is evidence about where the chips or access ended up, and which company was in a position to know. Sunday’s interview signalled what officials might do if that evidence emerges. Any actual change should appear in a formal rule or enforcement action.",
+    "us-cyber-monday-early-spending": {
+      "title": "Adobe lifts its Cyber Monday online sales projection",
+      "text": "On Cyber Monday, Adobe Analytics put online spending in the United States at eight point seven billion dollars by five in the afternoon Eastern time. Its count was eight point seven percent ahead of the same point a year earlier. The Associated Press reported that Adobe revised its full-day projection to a range of fifteen point two billion to fifteen point six billion dollars. That is an estimate of the eventual total based on a partial day. There’s a reason to be careful when reading even the final number. Two stores can take in the same dollars while selling different numbers of things. One may have discounted much more heavily, or sold a higher share of expensive items. The spending tally leaves those details open. It also covers online shopping in the United States, so it can’t on its own explain what happened in stores. Look for the completed count and what the weeks after the discounts say about demand.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-us-nvidia-chip-controls-oversight-ff5a5f0a8e83.mp3",
-          "duration": 62.64
+          "src": "audio/095/am_michael-us-cyber-monday-early-spending-f8ee9b9a525a.mp3",
+          "duration": 61.32
         }
       }
     },
-    "history-aalsmeer-flower-auction": {
-      "title": "How a falling clock made Aalsmeer a flower hub",
-      "text": "How a falling clock made Aalsmeer a flower hub\n\nCut flowers lose value while sellers look for buyers. Two grower cooperatives in a small Dutch town used auctions to bring people together and agree on a price while the flowers were still fresh.\n\nGrowers wanted buyers to come to them. Aalsmeer’s growers had a problem common to sellers of perishable goods. A crop ready to cut leaves little time to negotiate, especially if each grower is looking for buyers on their own. In 1911 and 1912 two groups set up local auctions, Bloemenlust and the Central Aalsmeer Auction. Growers pooled their selling through cooperatives. Buyers could see flowers from several suppliers in one place, and a grower could sell a lot without locating a new buyer for every delivery.\n\nWaiting for a lower price came with a cost. The Dutch auction clock opened at a high price and counted down. The first buyer to stop it took the deal at the displayed price. Waiting a few more ticks could make the lot cheaper, or another buyer could claim it first. For the growers’ market this meant one lot could clear quickly and the next could go up for sale. The clock made each buyer decide how much the flowers were worth in the moment, given who else was bidding and what was coming up.\n\nA flower still needed a way out of town. A quicker sale mattered because the buyer also had to get flowers to shops in good condition. Aalsmeer’s proximity to Schiphol made air exports practical. Flowers from the town have been exported to London since 1922. Over time, more buyers made the auctions more attractive to growers, whose wider assortment gave buyers another reason to return. The two local auctions merged in 1972 as Verenigde Bloemenveilingen Aalsmeer, concentrating that activity in one cooperative.\n\nThe clock travelled beyond the auction hall. The physical clock gave way to computer bidding as buyers moved from the auction hall to offices. The cooperative still offers clock trading alongside direct transactions. Aalsmeer’s durable achievement was to give a product with a short selling window a market with many buyers, quick decisions and a route onwards. The countdown helped with the decision. The cooperative and its logistics gave buyers and sellers a reason to show up.",
+    "history-maori-language-nests": {
+      "title": "How Māori language nests brought fluency back into childhood",
+      "text": "How Māori language nests brought fluency back into childhood\n\nIn 1982, a preschool near Wellington made te reo Māori the language fluent elders and young children used together at preschool. Families across New Zealand took up the idea, then faced a harder question about what happened when the children went to school.\n\nThe gap was between generations. By the 1970s, Māori campaigners were worried about how few children were growing up speaking te reo Māori. English had long dominated formal schooling, and older speakers had fewer chances to pass on the language to children. In 1972, Māori groups took a petition to Parliament calling for the language to be promoted. Later gatherings of elders and community leaders helped turn that wider campaign into a proposal for the years before school.\n\nA preschool could make Māori the language of the whole day. The first kōhanga reo, or language nest, opened at Pukeatua in Wainuiomata in April 1982. Fluent elders spent time with their grandchildren’s generation, with parents also taking part. The children heard and used te reo throughout the day. Everyday exchanges were part of the teaching. The extended family, or whānau, took responsibility for how the nest ran. The government supplied seed funding and the Department of Māori Affairs supported the pilots.\n\nSuccess in preschool exposed the next gap. Other communities visited the first nest and set up their own. By 1991, 630 were operating, according to the history published by New Zealand’s Ministry for Culture and Heritage. Expansion depended on a great deal of unpaid work, much of it by women, and on training adults in both language and administration. Children who moved into English-medium schools could rapidly lose the Māori they had acquired. Immersion schools offered a place to keep using it after preschool.\n\nOfficial recognition and daily use grew along different paths. A separate language claim led to a Waitangi Tribunal report in 1986. In 1987 Parliament made Māori an official language. That changed its public standing, while families and schools still had to create environments in which children could speak it every day. The nests made one of those environments possible. Their history also shows why a programme that teaches young children needs a place for them to carry on using what they learned.",
       "recordings": {
         "am_michael": {
-          "src": "audio/094/am_michael-history-aalsmeer-flower-auction-28648a4874ca.mp3",
-          "duration": 150.05
+          "src": "audio/095/am_michael-history-maori-language-nests-d9c251e62fae.mp3",
+          "duration": 160.54
         }
       }
     }
