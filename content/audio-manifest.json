@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "095",
-  "date": "Tuesday, 1 December 2026",
-  "editionHash": "fd4690af17881b2e4a386bac194fe5e9001c4f3992ab38fe321f6664f7569589",
-  "scriptHash": "3837d72523f880a60307691b38fc6d525177cf24790480e23eae8f42f21cfdd1",
+  "edition": "096",
+  "date": "Wednesday, 2 December 2026",
+  "editionHash": "5bd8d063d526ecbe9fa494fa790a2f36dfde5c6e07a335311c1656aad2e3bf60",
+  "scriptHash": "6380e6592655de3f4c42ea4c6b6f5cb27326f26bae921921079be6dd93002a9f",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/095/am_michael-sample-b465dcba4929.mp3",
-        "duration": 10.25
+        "src": "audio/096/am_michael-sample-8e4e2c672c70.mp3",
+        "duration": 10.54
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark briefing · Tuesday, 1 December",
-      "text": "Good morning. It’s Tuesday, the first of December. This is Daymark.\n\nStart in Qatar, where the Labour Ministry has set out how it will roll out committees made up of workers and managers. The law already calls for a committee in establishments with a hundred workers or more. The strategy launched yesterday starts with larger workplaces and aims to reach almost nine hundred thousand workers over six years. Workers elect their own representatives. Management appoints an equal number. Imagine a safety problem that several people have noticed on different shifts. The committee gives them a place to raise it, discuss what could change, and ask what happened afterwards. Watch for the first group of elections, and whether the proposed protections against retaliation are approved.\n\nIn the Democratic Republic of the Congo, a previously announced halt to cobalt exports took effect on Monday. The regulator says it wants to revisit quotas after prices weakened and inventories rose. The Associated Press puts Congo at about three quarters of world cobalt supply. That gives the decision weight in the battery business. Buyers may still have stock outside Congo, and some kinds of batteries need less of the metal than others. The next consequential number is how much the regulator allows out when exports resume. It gave no date for the restart.\n\nBank of Japan governor Kazuo Ueda spoke to business leaders in Nagoya on Monday. He emphasised the risk of inflation running too high and kept the December meeting open for action. Reuters reported that the remarks reinforced expectations of a rate increase. The board meets on December seventeenth and eighteenth. Its assessment of wages and prices will help determine how far it thinks borrowing costs need to rise.\n\nAt Anthropic, chief executive Dario Amodei says the company moved the start of its next big training run from November to January at the earliest. He says the extra time is for protecting the model’s weights and making its behaviour more reliable. There is a second change to keep distinct. Once a frontier model is trained, the company plans to wait fourteen days before using it for research specifically aimed at making the next generation more capable. That experiment can still allow earlier safety work with a model deemed safe for that use.\n\nAir New Zealand has flown its first Christchurch to Perth service of the season. A flight to Tokyo Narita went out on Saturday. Each route is scheduled three times a week. For a South Island exporter, an extra widebody flight can mean another chance to get fresh seafood to its market. That capacity comes in the hold of a passenger plane.\n\nIn American retail, Adobe tracked eight point seven billion dollars of online Cyber Monday spending by five in the afternoon Eastern time. That’s an increase of eight point seven percent at the same stage. Adobe now expects more than fifteen billion dollars for the whole day. That figure is still a projection. What shoppers paid and how many items they bought can move differently during a sale.\n\nCuriosity Corner has a cut and creased sheet that rises when you pull its edges and stays up when you let go. There’s a video in the paper. And the separate Long View tells the story of the New Zealand preschools that put fluent Māori elders and young children together and made Māori the language of preschool.",
+      "title": "Daymark Briefing · Wednesday, 2 December 2026",
+      "text": "Good morning. It’s Wednesday, December second. A gas deal signed on Tuesday connects a buyer in western India to a price set in the United States. Gujarat Energy will buy four hundred thousand tonnes of liquefied natural gas a year from QatarEnergy Trading for ten years, starting in twenty twenty-eight. Gujarat’s filing gives us a detail worth pausing on. It says the price is linked to Henry Hub, a benchmark for American natural gas. The seller can supply the cargoes from its global portfolio. So the place the ship loads and the market that helps set the bill are two different parts of the same deal. The filing gives the benchmark and annual volume. It leaves the full price formula open.\n\nIn Beijing, Kim Jong Un met Xi Jinping on Tuesday. North Korean state media says Kim made strengthening ties with China a strategic priority. Xi visited Pyongyang in June, and Tuesday’s meeting publicly reaffirmed those ties. The next thing to look for is an agreement you can point to or a change in the flow of people and goods across the border.\n\nEurostat’s early estimate puts euro area inflation at three point seven percent in November, down from four percent in October. Energy was still the fastest rising category, even as its annual rate came down. Services inflation eased as well. Food, alcohol and tobacco went the other way. We’ll get the final November numbers later this month.\n\nAmazon has a new piece of hardware aimed at the wait between asking an AI a question and getting the whole answer back. The system uses one chip to process the prompt and a second to write the reply, piece by piece. Amazon reports up to twenty-two hundred output tokens a second on its own coding model. The preview is limited. For a company paying for the model to do work, the next number that matters is the cost of completing a task at that speed and quality.\n\nIn Vietnam, Thai Airways has started flying twice a day between Bangkok and Da Nang. There’s a morning flight and a later one. That gives travellers arriving from different long haul flights a chance to continue to central Vietnam on the same airline. The tourism authority is interested in Europe and Australia as well as travellers from Thailand. It will take time to see who actually fills those seats.\n\nAnd in restaurants, The Food Institute asked operators what they get in return for giving a delivery app part of their margin. An order from someone who only shops on the app may be a genuine addition. An order from someone who used to buy direct has a different effect. One thing to watch is what happens after the first discount. Does that person order again at full price, and what does the restaurant earn on the second order?\n\nFinally, Curiosity Corner opens a museum drawer. A fish caught near Japan in nineteen eighty-four had swallowed a smaller fish. That single specimen turned out to represent a species new to science. The separate Long View visits medieval Korea, where two monasteries printed the same book with different tools. One used movable metal characters. The other carved the complete pages in wood.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-briefing-a48422043675.mp3",
-          "duration": 219.55
+          "src": "audio/096/am_michael-briefing-982faff3962f.mp3",
+          "duration": 207.36
         }
       }
     },
-    "qatar-worker-employer-committees": {
-      "title": "Qatar sets out a rollout for elected worker representatives at larger workplaces",
-      "text": "Qatar’s Labour Ministry wants larger workplaces to have a regular place for workers and managers to discuss what is happening on the floor. On Monday it launched a six-year strategy developed with the International Labour Organization. The legal threshold is a hundred workers at an establishment. The strategy starts with larger firms and aims to reach more than two thousand establishments over time. Employees elect their own representatives. Management appoints the same number from its side. The plan calls for monthly meetings, follow-up on recommendations and sharing outcomes in a language people at the workplace can understand. That last point matters if an issue was raised by employees on several different shifts and only a few were in the room. The proposed protections for worker representatives against retaliation are still awaiting approval. The first group of elections and what those committees can get done will show how the setup works in practice.",
+    "qatarenergy-gujarat-lng-henry-hub": {
+      "title": "QatarEnergy Trading signs a decade of LNG deliveries to Gujarat",
+      "text": "Gujarat Energy has signed a ten-year supply deal with QatarEnergy Trading. The company says four hundred thousand tonnes of liquefied natural gas a year will start arriving in twenty twenty-eight. That works out to six cargoes a year, headed for terminals on India’s west coast. The stock exchange filing tells us the price is linked to Henry Hub, a benchmark for gas in the United States. That is a clue to what moves the bill from one period to another. It tells you very little about where an individual vessel will load. QatarEnergy Trading says the cargoes will come from its global portfolio, which gives it flexibility over which shipment it allocates to this customer. The agreement itself gives Gujarat Energy a commitment on volume over ten years. We still do not know the full price formula. Watch how this purchase sits alongside the buyer’s other supply agreements and when the first cargoes arrive.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-qatar-worker-employer-committees-cc0e8d9d8296.mp3",
-          "duration": 64.99
+          "src": "audio/096/am_michael-qatarenergy-gujarat-lng-henry-hub-a3762a31f91b.mp3",
+          "duration": 59.83
         }
       }
     },
-    "dr-congo-cobalt-export-suspension": {
-      "title": "The Democratic Republic of the Congo stops cobalt exports",
-      "text": "On Monday, the Democratic Republic of the Congo stopped cobalt exports under a decision announced last week. The mining regulator says prices had been weakening and inventories were growing. It wants to rethink how it allocates export quotas. According to the Associated Press, roughly three quarters of world cobalt supply comes from Congo. The metal goes into many rechargeable batteries, but even a decision of this scale takes time to reach particular factories. Think about material that has already left the country, what a customer holds in inventory, and what battery chemistry the customer uses. Those are three reasons a shipment pause and a shortage on a production line can happen on different schedules. S and P Global reports that export quotas left unused before the suspension will not automatically carry over. When exports reopen, the volumes newly authorised and the firms allowed to ship will be more revealing than the announcement alone.",
+    "kim-xi-beijing-december-visit": {
+      "title": "Kim Jong Un puts ties with China first in Beijing talks",
+      "text": "Kim Jong Un arrived in Beijing on Tuesday and met Chinese President Xi Jinping. Reuters, citing North Korea’s state news agency, reports that Kim described closer ties with China as a strategic priority. Xi went to Pyongyang in June, where the two governments said they wanted to expand cooperation. The Beijing meeting follows that visit with a visible show of continuity. There is a distinction between a government saying what it values and setting out a commitment another country can plan around. In the days after the meeting, the strongest evidence of movement would be practical announcements such as a signed commercial agreement or a published change to how people or goods move across the border. Those are ways to see who will do what, and when. For now the meeting and the public account of Kim’s remarks are the developments we can verify. The substance of any follow-up is still open.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-dr-congo-cobalt-export-suspension-a1c4242f32d4.mp3",
-          "duration": 64.2
+          "src": "audio/096/am_michael-kim-xi-beijing-december-visit-a15ec1a4b79a.mp3",
+          "duration": 58.97
         }
       }
     },
-    "boj-ueda-nagoya-december-decision": {
-      "title": "Bank of Japan governor keeps December in play for a rate increase",
-      "text": "What the Bank of Japan governor says in Nagoya matters because Japan’s next rate decision comes just over two weeks later. On Monday, Kazuo Ueda spoke about companies becoming more inclined to raise wages and prices. He described conditions as still supportive of borrowing and said policymakers would weigh the data at their next meeting. Reuters reported that the speech strengthened market expectations of a rate increase. Changes to those expectations can affect bonds, the yen and the cost of financing even before the board votes. For example, a firm deciding whether to borrow in yen cares about the interest it will pay and the value of the yen when it has to repay. The decision comes at the meeting on December seventeenth and eighteenth. Look for what Ueda says about how persistent price growth is, alongside whatever he announces about the rate itself. Those can tell you different things about the next meeting.",
+    "euro-area-november-inflation-flash": {
+      "title": "Euro-area inflation eases to an estimated 3.7%",
+      "text": "Eurostat has published its first estimate of euro area inflation for November. It puts the annual rate at three point seven percent, down from four percent in October. Energy prices were estimated to be eighteen point one percent higher than a year before. That is a slower increase than October’s twenty-one percent and still the highest among the main categories. The annual rate for services edged down to three point one percent. For food, alcohol and tobacco it rose to one point seven percent. Together these changes explain why an economy can report a lower rate of inflation while a household still feels some bills rising sharply. An aggregate assigns weights across a whole basket. Each household spends a different share on fuel, groceries and services. Eurostat will release the final November reading on December seventeenth. After that, watch whether services continue to cool through subsequent months as the energy figures change.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-boj-ueda-nagoya-december-decision-d9612383c6d3.mp3",
-          "duration": 61.03
+          "src": "audio/096/am_michael-euro-area-november-inflation-flash-0d13334d7b7a.mp3",
+          "duration": 64.82
         }
       }
     },
-    "anthropic-frontier-training-delay": {
-      "title": "Anthropic puts off its biggest training run until at least January",
-      "text": "Anthropic has put off the start of a major training run. Chief executive Dario Amodei said on Monday that the company moved it from November to January at the earliest. He says the aim is to raise its standards before training, including better protection for the model’s weights. Those are the large set of numbers in which training leaves what the model has learned. Smaller research work is continuing. Anthropic also described a second experiment for what comes after a frontier model has been trained. It plans to wait fourteen days before putting that model to work on research aimed specifically at making its successors more capable. Amodei says safety work may go ahead earlier once Anthropic considers the model safe for internal use. As January approaches, watch whether the company says it has reached the standard needed to start. Over a longer period, its updates on the fourteen-day experiment could show what difference the waiting period makes.",
+    "aws-trainium-decode-chip": {
+      "title": "Amazon gives the stage that writes an AI answer its own chip",
+      "text": "Amazon’s new AI hardware divides an answer into two jobs. First, a model reads the prompt and builds a working representation of it. Then it generates the answer piece by piece, which involves reading its own parameters over and over. Amazon says it uses its existing Trainium Three processor for the first job and a separate chip with fast memory for the second. It reports that its Ergo coding model can produce up to twenty-two hundred output tokens a second on the combined system. That figure is for one model on Amazon’s own stack. If you are paying for an AI tool to check a long document, you care about the total time to get a correct result and what you paid to get it. Some of that time may be spent searching or waiting for other software. The system is in limited preview. Broader model support and customer tests will show where the speed makes an economic difference.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-anthropic-frontier-training-delay-e30e69d0cfaf.mp3",
-          "duration": 62.59
+          "src": "audio/096/am_michael-aws-trainium-decode-chip-3bad6e197627.mp3",
+          "duration": 60.53
         }
       }
     },
-    "air-new-zealand-christchurch-perth": {
-      "title": "Air New Zealand restores Christchurch–Perth flights",
-      "text": "Air New Zealand flew from Christchurch to Perth on Monday to open its seasonal service. Its first Tokyo Narita flight of the season left Christchurch on Saturday. Both routes are scheduled three times a week through early May. The airline says more Boeing Dreamliners gave it room to expand as some grounded aircraft came back from engine work and new aircraft joined the fleet. The airport says the two routes together add almost seventy-three thousand seats over the season. There is another side of a widebody aircraft worth looking at. Some of its business is below the passenger cabin. Christchurch Airport points to lobsters, oysters and chilled salmon that can now go straight to Tokyo. The next thing to watch is how both routes do across a whole season. A strong launch can reflect pent-up demand. Good performance into the quieter weeks would tell the partners more about whether to grow the service.",
+    "thai-airways-bangkok-da-nang-launch": {
+      "title": "Thai Airways starts two daily Bangkok–Da Nang round trips",
+      "text": "Thai Airways has started flying from Bangkok to Da Nang, with two round trips a day. Da Nang’s tourism authority says the first flight landed on Tuesday morning with more than a hundred and sixty passengers. The airline has an early departure from Bangkok and another later in the day. Think of somebody coming into Bangkok from Europe or Australia. A second flight can make the onward connection feasible when the first one has already left, or when the traveller needs more time to transfer. That is part of why the city is pitching the route to visitors beyond Thailand. It already counts Thailand as one of its ten largest overseas visitor markets. The inaugural passenger count tells us people were on the first plane. The business question is how often the seats fill after the opening, which flights they connect from, and whether the schedule is useful in both directions.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-air-new-zealand-christchurch-perth-589a7be39c79.mp3",
-          "duration": 59.09
+          "src": "audio/096/am_michael-thai-airways-bangkok-da-nang-launch-2167ba857157.mp3",
+          "duration": 56.4
         }
       }
     },
-    "us-cyber-monday-early-spending": {
-      "title": "Adobe lifts its Cyber Monday online sales projection",
-      "text": "On Cyber Monday, Adobe Analytics put online spending in the United States at eight point seven billion dollars by five in the afternoon Eastern time. Its count was eight point seven percent ahead of the same point a year earlier. The Associated Press reported that Adobe revised its full-day projection to a range of fifteen point two billion to fifteen point six billion dollars. That is an estimate of the eventual total based on a partial day. There’s a reason to be careful when reading even the final number. Two stores can take in the same dollars while selling different numbers of things. One may have discounted much more heavily, or sold a higher share of expensive items. The spending tally leaves those details open. It also covers online shopping in the United States, so it can’t on its own explain what happened in stores. Look for the completed count and what the weeks after the discounts say about demand.",
+    "restaurant-delivery-incremental-orders": {
+      "title": "US restaurant operators ask how many app orders are truly additional",
+      "text": "The Food Institute asked US foodservice operators about the economics of third-party delivery. A co-owner of Yeastie Boys Bagels described the trade-off. A restaurant pays for access to customers who habitually order in the marketplace, and that order brings in less after fees than a comparable direct sale. Think about two people placing the exact same order. One saw the restaurant for the first time because the app surfaced it. The other already orders from the restaurant and switched to the app for a discount. Those orders have the same sales value and very different effects on the business. The first might be a sale the restaurant would never have reached. The second may mean paying more to serve the same person. The article offers operator experience. To judge the economics at a particular business, watch how many promotional orders turn into repeat orders at full price, and how much each sale leaves after food, commission and the promotion.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-us-cyber-monday-early-spending-f8ee9b9a525a.mp3",
-          "duration": 61.32
+          "src": "audio/096/am_michael-restaurant-delivery-incremental-orders-2a126e832066.mp3",
+          "duration": 62.04
         }
       }
     },
-    "history-maori-language-nests": {
-      "title": "How Māori language nests brought fluency back into childhood",
-      "text": "How Māori language nests brought fluency back into childhood\n\nIn 1982, a preschool near Wellington made te reo Māori the language fluent elders and young children used together at preschool. Families across New Zealand took up the idea, then faced a harder question about what happened when the children went to school.\n\nThe gap was between generations. By the 1970s, Māori campaigners were worried about how few children were growing up speaking te reo Māori. English had long dominated formal schooling, and older speakers had fewer chances to pass on the language to children. In 1972, Māori groups took a petition to Parliament calling for the language to be promoted. Later gatherings of elders and community leaders helped turn that wider campaign into a proposal for the years before school.\n\nA preschool could make Māori the language of the whole day. The first kōhanga reo, or language nest, opened at Pukeatua in Wainuiomata in April 1982. Fluent elders spent time with their grandchildren’s generation, with parents also taking part. The children heard and used te reo throughout the day. Everyday exchanges were part of the teaching. The extended family, or whānau, took responsibility for how the nest ran. The government supplied seed funding and the Department of Māori Affairs supported the pilots.\n\nSuccess in preschool exposed the next gap. Other communities visited the first nest and set up their own. By 1991, 630 were operating, according to the history published by New Zealand’s Ministry for Culture and Heritage. Expansion depended on a great deal of unpaid work, much of it by women, and on training adults in both language and administration. Children who moved into English-medium schools could rapidly lose the Māori they had acquired. Immersion schools offered a place to keep using it after preschool.\n\nOfficial recognition and daily use grew along different paths. A separate language claim led to a Waitangi Tribunal report in 1986. In 1987 Parliament made Māori an official language. That changed its public standing, while families and schools still had to create environments in which children could speak it every day. The nests made one of those environments possible. Their history also shows why a programme that teaches young children needs a place for them to carry on using what they learned.",
+    "history-jikji-korean-movable-type": {
+      "title": "Why medieval Korean printers kept woodblocks after casting metal type",
+      "text": "Why medieval Korean printers kept woodblocks after casting metal type\n\nA monastery printed the Jikji with movable metal characters in 1377. One year later, a monastery printed the same Buddhist text from carved woodblocks. Both choices made sense.\n\nA block held a whole page. Korean printers had long carved complete pages into wooden blocks. An edition took repeated carving, and every new page needed its own surface. Once a block existed, printers could store it and take further impressions later. The Buddhist Tripitaka shows the commitment that approach required. After an earlier set was lost during the Mongol invasions, Korea carved a second collection in the thirteenth century. Haeinsa Temple still houses about 80,000 blocks.\n\nMetal made the character reusable. With movable type, printers arrange individual cast characters to make a page and can put them back into the stock of type when the run is over. The printer has to make and organise enough individual pieces, including enough copies of common characters to set the page. In 1377, printers at Heungdeok Temple in Cheongju used cast metal type for the Jikji, a collection of Buddhist teachers’ words compiled by the monk Baegun. The Bibliothèque nationale de France holds the second volume, the oldest surviving book known to have been printed with movable metal type.\n\nA later printer could choose wood again. A complete woodblock edition followed in 1378 and survives in Korea. A set of woodblocks keeps the pages of one title ready to print again. A set of movable characters preserves the ability to compose many titles, while printing the same edition again can mean setting each page again. What matters is the expected work after the first impression. A printer who expects to reissue a text can give its pages a permanent form. A printer moving across texts can keep the characters available for a different book.\n\nThe surviving book tells part of a larger story. Korean records describe metal type well before the Jikji. The volume in France survives alongside evidence for other printing traditions and alongside Korea’s 1378 edition of the text. You can read the two editions as evidence of a printing culture that had several workable ways of getting a text onto paper. The survival of a single early volume makes the craft visible, while the woodblocks at Haeinsa show how large an operation the other method could support.",
       "recordings": {
         "am_michael": {
-          "src": "audio/095/am_michael-history-maori-language-nests-d9c251e62fae.mp3",
-          "duration": 160.54
+          "src": "audio/096/am_michael-history-jikji-korean-movable-type-7ff6cb2225b5.mp3",
+          "duration": 171.43
         }
       }
     }

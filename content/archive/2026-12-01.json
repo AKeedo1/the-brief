@@ -1,0 +1,378 @@
+{
+  "date": {
+    "display": "Tuesday, 1 December 2026",
+    "edition": "095",
+    "updated": "7:03 AM"
+  },
+  "worldSentence": "Qatar set out a plan for worker representation, Congo’s cobalt export halt took effect, and Anthropic said it would wait until at least January to begin its next big training run.",
+  "standfirst": "Today’s edition starts with how Qatar plans to put elected worker representatives in the room with management. It also follows cobalt shipments, Japan’s next rate decision, a change to Anthropic’s training calendar, a new flight out of Christchurch and early Cyber Monday spending. Curiosity Corner stretches a flat sheet into a shape that stays upright. The Long View visits the New Zealand preschools that brought fluent elders and young children together.",
+  "listenTime": "13 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "Consumer & retail"
+    }
+  ],
+  "connected": {
+    "title": "Three figures behind this morning’s headlines",
+    "signals": [
+      {
+        "label": "QATAR WORKPLACES",
+        "value": "2,355",
+        "text": "Establishments the joint-committee strategy aims to reach over six years."
+      },
+      {
+        "label": "CONGO COBALT",
+        "value": "~75%",
+        "text": "Congo’s approximate share of global supply, according to AP."
+      },
+      {
+        "label": "AI TRAINING",
+        "value": "At least 6 weeks",
+        "text": "Anthropic’s delay before starting its next frontier pretraining run."
+      }
+    ],
+    "note": "The Qatar figure is a rollout target. The cobalt share is an estimate. The AI delay describes the timing of training."
+  },
+  "stories": [
+    {
+      "id": "qatar-worker-employer-committees",
+      "number": "01",
+      "category": "Qatar & workplace policy",
+      "sourceNote": "QNA via The Peninsula and Gulf Times · Monday launch",
+      "title": "Qatar sets out a rollout for elected worker representatives at larger workplaces",
+      "changed": "Qatar’s Labour Ministry launched a six-year plan for joint worker and employer committees, starting with larger establishments.",
+      "matters": "The committees give workers an elected channel to raise safety, training and grievances with management.",
+      "watch": "Which establishments join the first wave and whether the proposed protections against retaliation receive approval.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "A workplace rule gets a rollout plan.",
+        "note": "The requirement for establishments with at least 100 workers comes from the existing labour law amendment. Monday’s launch sets out how the ministry will implement it.",
+        "break": false
+      },
+      "background": {
+        "title": "What will happen inside an establishment?",
+        "text": "Under the plan, staff elect their own representatives and management appoints an equal number. The ministry envisages monthly meetings, with outcomes communicated in a language workers understand. The first year prioritises larger establishments, training and launching the first group of committees. The test is whether an issue raised in a meeting results in action staff can see.",
+        "known": "Establishments with at least 100 workers are required to form committees under the amended labour law.",
+        "new": "The ministry laid out a six-year strategy targeting 2,355 establishments and about 895,800 workers.",
+        "unknown": "The first group’s timetable is still to be seen. Proposed safeguards against retaliation are awaiting approval."
+      },
+      "evidence": {
+        "left": {
+          "label": "2,355 establishments",
+          "text": "The ministry’s target over the six-year rollout."
+        },
+        "right": {
+          "label": "Equal representation",
+          "text": "Worker representatives are elected. Employers appoint an equal number of management representatives."
+        }
+      },
+      "sources": [
+        {
+          "label": "The Peninsula / QNA · the rollout and measures awaiting approval",
+          "url": "https://thepeninsulaqatar.com/article/30/11/2026/labour-ministry-launches-strategy-for-joint-committees-between-workers-employers"
+        },
+        {
+          "label": "Gulf Times · coverage target and first-year plans",
+          "url": "https://www.gulf-times.com/article/739298/qatar/qatar-charts-new-course-with-6-year-labour-strategy"
+        }
+      ]
+    },
+    {
+      "id": "dr-congo-cobalt-export-suspension",
+      "number": "02",
+      "category": "World affairs & commodities",
+      "sourceNote": "Associated Press and S&P Global · Monday effective date",
+      "title": "The Democratic Republic of the Congo stops cobalt exports",
+      "changed": "A previously announced suspension of cobalt exports from the world’s biggest producer took effect Monday, with no restart date.",
+      "matters": "The regulator wants to curb oversupply. Battery makers’ exposure depends on inventories, alternative suppliers and battery chemistry.",
+      "watch": "The rules and volumes the regulator sets when it reopens exports.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "A major supplier turns off outbound shipments.",
+        "note": "The regulator announced the decision last week. The change on Monday was that the suspension took effect.",
+        "break": true
+      },
+      "background": {
+        "title": "A halt in exports leaves several ways for batteries to keep moving.",
+        "text": "The regulator controls shipments out of the country. Buyers can still draw down stock already abroad, and different battery chemistries need different amounts of cobalt. The policy can move prices before it creates a shortage at a particular factory. Its longer-term effect depends on how the regulator assigns fresh quotas and whether suppliers and buyers can adapt.",
+        "known": "The regulator gave no restart date. AP puts Congo’s share of world cobalt supply at roughly three quarters.",
+        "new": "S&P Global reports that previously assigned quota volumes left unshipped will have no automatic carryover.",
+        "unknown": "How long inventories can cushion buyers and how the regulator will allocate the next export quotas."
+      },
+      "evidence": {
+        "left": {
+          "label": "From 30 November",
+          "text": "The suspension covers cobalt exports from all mining operations."
+        },
+        "right": {
+          "label": "On reopening",
+          "text": "The regulator intends to review quotas to bring export volumes closer to demand."
+        }
+      },
+      "sources": [
+        {
+          "label": "Associated Press · the suspension and Congo’s share of supply",
+          "url": "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5"
+        },
+        {
+          "label": "S&P Global · the regulator’s export instructions and quota review",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112326-drc-temporarily-suspends-cobalt-exports"
+        }
+      ]
+    },
+    {
+      "id": "boj-ueda-nagoya-december-decision",
+      "number": "03",
+      "category": "Economy & markets",
+      "sourceNote": "Bank of Japan and Reuters · Monday speech",
+      "title": "Bank of Japan governor keeps December in play for a rate increase",
+      "changed": "In Nagoya on Monday, Governor Kazuo Ueda emphasised upside inflation risks and said the Bank of Japan would review conditions at its next meeting.",
+      "matters": "Further tightening could change the cost of borrowing in yen and the returns available on Japanese bonds.",
+      "watch": "The December 17–18 decision and the bank’s assessment of wages and prices.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "Japan revisits borrowing costs in December.",
+        "note": "The speech prompted stronger expectations of a hike. The policy decision still belongs to the board.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Bank of Japan · Ueda’s Nagoya speech",
+          "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
+        },
+        {
+          "label": "Reuters · interpretation and December meeting dates",
+          "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-frontier-training-delay",
+      "number": "04",
+      "category": "AI & technology",
+      "sourceNote": "Dario Amodei and Reuters · Monday essay",
+      "title": "Anthropic puts off its biggest training run until at least January",
+      "changed": "CEO Dario Amodei said Anthropic delayed pretraining its next frontier model by at least six weeks to improve security and how reliably the model follows intended behaviour.",
+      "matters": "The company is moving a safety decision earlier, to before the costly training run starts.",
+      "watch": "Whether training starts in January and whether Anthropic publishes results from its separate waiting-period trial.",
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "The decision comes before the next model is trained.",
+        "note": "Amodei says smaller research projects are continuing. He gave no public release date for the model.",
+        "break": true
+      },
+      "background": {
+        "title": "Two decisions at different points in development.",
+        "text": "Pretraining is the large initial run that builds the base model. Anthropic delayed that run from November to January or later while it works on safeguards, including protecting model weights, the numerical parameters that encode what a model learned. The other decision applies after a frontier model is trained. Anthropic plans to wait 14 days before using that model for research intended to make its successors more capable.",
+        "known": "Amodei describes the pretraining delay as precautionary. The company says it will extend it if January comes too soon.",
+        "new": "The 14-day experiment concerns research aimed at improving future models’ capabilities. The essay allows earlier safety work once the model is deemed safe for internal use.",
+        "unknown": "How Anthropic will show its safeguards have improved and whether similar practices spread to other labs."
+      },
+      "evidence": {
+        "left": {
+          "label": "At least six weeks",
+          "text": "The shift in the start of pretraining, from November to January or later."
+        },
+        "right": {
+          "label": "14 days",
+          "text": "Experimental waiting period after training for a specific kind of capabilities research."
+        }
+      },
+      "sources": [
+        {
+          "label": "Dario Amodei · decisions, scope and the rationale in his own words",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "label": "Reuters · the delay and Anthropic’s planned waiting-period trial",
+          "url": "https://new.streetinsider.com/Reuters/Anthropic%2Bto%2Badopt%2Bwaiting%2Bperiod%2Bbefore%2Busing%2Bfrontier%2BAI%2Bto%2Bimprove%2Bfuture%2BAI%2Bmodels/27411600.html"
+        }
+      ]
+    },
+    {
+      "id": "air-new-zealand-christchurch-perth",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "Christchurch Airport and Air New Zealand · Monday departure",
+      "title": "Air New Zealand restores Christchurch–Perth flights",
+      "changed": "Air New Zealand’s first seasonal Christchurch–Perth flight departed Monday, following Saturday’s launch of its seasonal Tokyo Narita service.",
+      "matters": "The routes give South Island visitors another direct entry point and create more room for exporters to send cargo on passenger flights.",
+      "watch": "How the two three-times-weekly services perform through early May.",
+      "lead": false,
+      "group": {
+        "label": "Aviation, tourism & retail",
+        "title": "Christchurch grows its direct network.",
+        "note": "The Perth launch completes three international additions since October, including the year-round Singapore service.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Christchurch Airport · both launches, service dates and frequencies",
+          "url": "https://www.christchurchairport.co.nz/about-us/who-we-are/media/2026/tokto-and-perth/"
+        },
+        {
+          "label": "Air New Zealand · returning aircraft and network plans",
+          "url": "https://www.airnewzealandnewsroom.com/press-release-2026-major-international-expansion-set-to-boost-christchurch-and-south-island-growth"
+        }
+      ]
+    },
+    {
+      "id": "us-cyber-monday-early-spending",
+      "number": "06",
+      "category": "Consumer & retail",
+      "sourceNote": "Adobe Analytics via Associated Press · Monday evening snapshot",
+      "title": "Adobe lifts its Cyber Monday online sales projection",
+      "changed": "Adobe tracked $8.7 billion in US online spending by 5 p.m. Eastern, up 8.7% from a year earlier, and projected $15.2–15.6 billion for the full day.",
+      "matters": "The early figures suggest strong online spending during discounts. They measure dollars spent, leaving sales volume and retailer margins open.",
+      "watch": "The final full-day total and how spending held up as promotions ended.",
+      "lead": false,
+      "group": {
+        "label": "Aviation, tourism & retail",
+        "title": "US shoppers spent more online by Monday evening.",
+        "note": "The comparison is Adobe’s partial-day US online tally. The full-day range is a forecast.",
+        "break": false
+      },
+      "sources": [
+        {
+          "label": "Associated Press · Adobe’s partial-day tally and revised projection",
+          "url": "https://apnews.com/article/cybermonday-online-shopping-deals-holiday-gifts-6178b8387c827d72244cf754093a5424"
+        },
+        {
+          "label": "Adobe Analytics · September forecast and how it tracks online spending",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Pull a flat sheet and it pops up into a shape that stays put",
+      "text": "In a 2024 experiment, researchers cut and creased a sheet of synthetic paper, then stretched it along its surface. The middle rose and twisted. When they released the pull, the centre stayed raised. Pressing it down and letting go brought it back to the raised state. The cuts and folds give the sheet a shape it can hold on its own. Figure 2 and the supplementary video show the change.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955878/"
+    },
+    {
+      "label": "Qatar business",
+      "title": "One point of entry for private wealth structures",
+      "text": "The Qatar Financial Centre launched its Wealth Hub on Sunday. The overview describes setup support for structures including family offices, foundations and trusts, and connections to local providers.",
+      "url": "https://www.qfc.qa/en/wealth/"
+    }
+  ],
+  "attention": {
+    "title": "What Qatar’s workplace strategy asks companies to do",
+    "text": "Read the rollout and the list of measures still awaiting approval. The description goes from choosing worker representatives to sharing what a committee decided.",
+    "url": "https://thepeninsulaqatar.com/article/30/11/2026/labour-ministry-launches-strategy-for-joint-committees-between-workers-employers"
+  },
+  "ignore": {
+    "title": "The hour-by-hour Cyber Monday leaderboard",
+    "text": "A forecast or partial-day ranking can tell you when spending arrived. Holiday demand is easier to judge from the full period."
+  },
+  "history": {
+    "id": "history-maori-language-nests",
+    "number": "07",
+    "readTime": "4 min",
+    "era": "1972–1991",
+    "title": "How Māori language nests brought fluency back into childhood",
+    "deck": "In 1982, a preschool near Wellington made te reo Māori the language fluent elders and young children used together at preschool. Families across New Zealand took up the idea, then faced a harder question about what happened when the children went to school.",
+    "sections": [
+      {
+        "title": "The gap was between generations",
+        "text": "By the 1970s, Māori campaigners were worried about how few children were growing up speaking te reo Māori. English had long dominated formal schooling, and older speakers had fewer chances to pass on the language to children. In 1972, Māori groups took a petition to Parliament calling for the language to be promoted. Later gatherings of elders and community leaders helped turn that wider campaign into a proposal for the years before school."
+      },
+      {
+        "title": "A preschool could make Māori the language of the whole day",
+        "text": "The first kōhanga reo, or language nest, opened at Pukeatua in Wainuiomata in April 1982. Fluent elders spent time with their grandchildren’s generation, with parents also taking part. The children heard and used te reo throughout the day. Everyday exchanges were part of the teaching. The extended family, or whānau, took responsibility for how the nest ran. The government supplied seed funding and the Department of Māori Affairs supported the pilots."
+      },
+      {
+        "title": "Success in preschool exposed the next gap",
+        "text": "Other communities visited the first nest and set up their own. By 1991, 630 were operating, according to the history published by New Zealand’s Ministry for Culture and Heritage. Expansion depended on a great deal of unpaid work, much of it by women, and on training adults in both language and administration. Children who moved into English-medium schools could rapidly lose the Māori they had acquired. Immersion schools offered a place to keep using it after preschool."
+      },
+      {
+        "title": "Official recognition and daily use grew along different paths",
+        "text": "A separate language claim led to a Waitangi Tribunal report in 1986. In 1987 Parliament made Māori an official language. That changed its public standing, while families and schools still had to create environments in which children could speak it every day. The nests made one of those environments possible. Their history also shows why a programme that teaches young children needs a place for them to carry on using what they learned."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1972",
+        "text": "Māori campaigners present a petition to Parliament calling for more support for the language."
+      },
+      {
+        "date": "April 1982",
+        "text": "The first kōhanga reo opens at Pukeatua in Wainuiomata."
+      },
+      {
+        "date": "1987",
+        "text": "New Zealand’s Māori Language Act makes te reo Māori an official language."
+      },
+      {
+        "date": "1991",
+        "text": "The Ministry for Culture and Heritage’s movement history records 630 operating language nests."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NZ History · the movement, its volunteers and the gap after preschool",
+        "url": "https://nzhistory.govt.nz/women-together/te-kohanga-reo"
+      },
+      {
+        "label": "Te Kōhanga Reo National Trust · the movement’s own history",
+        "url": "https://www.kohanga.ac.nz/kaupapa/te-oorokohanganga"
+      },
+      {
+        "label": "New Zealand Parliament · Māori language milestones and the 1987 Act",
+        "url": "https://www3.parliament.nz/en/pb/research-papers/document/00PLSocRP09071/the-m%C4%81ori-language-selected-events-1800-2010/"
+      },
+      {
+        "label": "NZ History · the 1972 petition and the decline in intergenerational transmission",
+        "url": "https://nzhistory.govt.nz/culture/maori-language-week/history-of-the-maori-language"
+      }
+    ],
+    "thesis": "The language nests gave young children an ordinary place to speak Māori every day. Keeping the language in use meant creating that opportunity again as they grew up."
+  },
+  "threads": [
+    {
+      "status": "Strategy launched",
+      "title": "Workplace representation in Qatar",
+      "text": "Track the first wave of committee elections, the proposed safeguards for worker representatives and how workplaces act on issues raised.",
+      "progress": 22
+    },
+    {
+      "status": "Exports suspended",
+      "title": "Congo’s control of cobalt supply",
+      "text": "The export pause is in force. The next decision is how much cobalt can be shipped and which exporters receive quotas on reopening.",
+      "progress": 37
+    },
+    {
+      "status": "Pretraining pushed to January or later",
+      "title": "Safety checks in frontier AI development",
+      "text": "Watch what Anthropic discloses about the training decision, and what it learns from separating safety work and capabilities research in its 14-day trial.",
+      "progress": 28
+    }
+  ]
+}
