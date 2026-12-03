@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Wednesday, 2 December 2026",
-    "edition": "096",
+    "display": "Thursday, 3 December 2026",
+    "edition": "097",
     "updated": "7:03 AM"
   },
-  "worldSentence": "QatarEnergy Trading locked in another decade of sales to Gujarat, Kim Jong Un met Xi Jinping in Beijing, and Amazon put the work of writing an AI response on a separate chip.",
-  "standfirst": "A gas deal for India is priced against US gas. Also today, euro-area inflation eases, a short flight gives central Vietnam another long-haul connection, and restaurant operators ask what a delivery app order is worth. Curiosity Corner opens a museum drawer. The Long View looks at two ways Korean printers put the same book on paper.",
+  "worldSentence": "Qatar’s Cabinet advanced a bankruptcy bill, the UAE left the Sudan mediation group, and Amazon began offering Claude on equipment inside customers’ data centres.",
+  "standfirst": "What Qatar’s proposed bankruptcy framework could mean for viable businesses in trouble. Also today, an early count of US hiring, a single-aisle flight across the Atlantic and a Greek deli brand’s hotel in London.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -34,225 +34,237 @@
     }
   ],
   "connected": {
-    "title": "Three figures to keep in view",
+    "title": "Three numbers from today’s edition",
     "signals": [
       {
-        "label": "GUJARAT LNG",
-        "value": "400,000 tonnes",
-        "text": "The contracted annual volume from 2028."
+        "label": "QATAR BANKRUPTCY DRAFT",
+        "value": "Chapter Six",
+        "text": "The draft would replace provisions in this chapter of the 2006 Commercial Law."
       },
       {
-        "label": "EURO AREA",
-        "value": "3.7%",
-        "text": "Eurostat’s provisional estimate of annual inflation in November."
+        "label": "US PRIVATE HIRING",
+        "value": "76,000 jobs",
+        "text": "ADP’s estimate for November."
       },
       {
-        "label": "CENTRAL VIETNAM",
-        "value": "2 round trips",
-        "text": "Thai Airways’ daily schedule between Bangkok and Da Nang."
+        "label": "ERGON HOUSE LONDON",
+        "value": "25 rooms",
+        "text": "The hotel shares its building with a restaurant, deli and shop."
       }
     ],
-    "note": "The gas number is a contracted quantity. The inflation number is a flash estimate. The flight number describes the schedule."
+    "note": "The first is a legal reference, the second an estimate and the third a count of rooms."
   },
   "stories": [
     {
-      "id": "qatarenergy-gujarat-lng-henry-hub",
+      "id": "qatar-cabinet-draft-bankruptcy-law",
       "number": "01",
-      "category": "Qatar & energy",
-      "sourceNote": "Gujarat Energy exchange filing and Business Standard · Tuesday signing",
-      "title": "QatarEnergy Trading signs a decade of LNG deliveries to Gujarat",
-      "changed": "Gujarat Energy agreed to buy 400,000 tonnes of liquefied natural gas a year for ten years starting in 2028.",
-      "matters": "The buyer says the price is linked to Henry Hub, a US natural gas benchmark, while QatarEnergy Trading can supply the cargoes from its global portfolio.",
-      "watch": "How Gujarat Energy balances this gas-price exposure with its other purchases and what import volumes begin arriving in 2028.",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "The Peninsula · Gulf Times",
+      "title": "Qatar’s Cabinet advances a draft bankruptcy law",
+      "changed": "The Cabinet approved the draft on Wednesday for referral to the Shura Council. It would replace the bankruptcy and preventive composition provisions of the 2006 Commercial Law.",
+      "matters": "The stated aim is to give viable businesses a path to restructure before liquidation while protecting creditors’ rights.",
+      "watch": "The Shura Council’s review and the published text, especially who can seek protection and what creditors can do while a plan is negotiated.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "The cargo and the price have different origins.",
-        "note": "Gujarat Energy disclosed the signed agreement on Tuesday.",
+        "title": "What happens when a business can trade but cannot pay on time?",
+        "note": "The Cabinet approved a proposal. The Shura Council is the next step.",
         "break": false
       },
       "background": {
-        "title": "One contract answers three different questions",
-        "text": "The customer is in western India, the supplier manages cargoes across its global portfolio, and the price moves with a benchmark for US gas. Those are three distinct parts of the deal. A global portfolio gives the seller the option to choose which cargo to send. A Henry Hub link gives the buyer exposure to a gas market whose prices can move differently from oil or Asian spot LNG.",
-        "known": "The buyer has a ten-year contract for six cargoes a year from 2028.",
-        "new": "Gujarat Energy’s filing identifies Henry Hub as the reference for pricing.",
-        "unknown": "The filing gives no full price formula or origin for any individual cargo."
+        "title": "An operating business can be worth more intact",
+        "text": "A restaurant can still have customers, trained staff and a workable menu while falling behind on suppliers or rent. Liquidation can break up the parts that make it worth keeping open. A restructuring can preserve those parts while creditors consider a repayment plan. Both outcomes turn on how much the business can realistically repay. The Cabinet announcement sets out the aim of the proposal and leaves the procedure for the published text.",
+        "known": "Qatar already has bankruptcy and preventive composition provisions in Chapter Six of its Commercial Law.",
+        "new": "The Cabinet approved a draft intended to replace those provisions with a framework covering financial distress, restructuring and bankruptcy.",
+        "unknown": "The announcement gives no eligibility thresholds, creditor voting rules or timetable for the law to take effect."
       },
       "evidence": {
         "left": {
-          "label": "400,000 tonnes a year",
-          "text": "The contract volume, to be delivered to terminals on India’s west coast."
+          "label": "Chapter Six",
+          "text": "The proposal targets the bankruptcy and preventive composition provisions of Law No. 27 of 2006."
         },
         "right": {
-          "label": "Henry Hub",
-          "text": "The reference named in the filing. It describes pricing rather than the physical source."
+          "label": "Creditors’ rights",
+          "text": "The draft’s stated goals include protecting creditors while giving economically viable firms a chance to recover."
         }
       },
       "sources": [
         {
-          "label": "Gujarat Energy · stock exchange filing and pricing benchmark",
-          "url": "https://nsearchives.nseindia.com/corporate/GUJGASLTD_01122026175705_1644SECReg30QatarAgreement.pdf"
+          "label": "The Peninsula · Cabinet decision and proposed scope",
+          "url": "https://thepeninsulaqatar.com/pdf/20261202_1796244439-516.pdf#page=2"
         },
         {
-          "label": "Business Standard · delivery timing, volumes and customers",
-          "url": "https://www.business-standard.com/industry/news/gujarat-energy-signs-10-year-lng-supply-agreement-with-qatarenergy-trading-126120100998_1.html"
+          "label": "Gulf Times · the Commercial Law provisions targeted by the draft",
+          "url": "https://www.gulf-times.com/article/739416/qatar/cabinet-clears-bankruptcy-law-to-boost-business-confidence"
         }
       ]
     },
     {
-      "id": "kim-xi-beijing-december-visit",
+      "id": "uae-leaves-sudan-quad",
       "number": "02",
       "category": "World affairs",
-      "sourceNote": "Reuters · Tuesday summit and Wednesday KCNA account",
-      "title": "Kim Jong Un puts ties with China first in Beijing talks",
-      "changed": "Kim met Xi Jinping in Beijing on Tuesday. North Korean state media said on Wednesday that Kim called stronger ties with China a strategic priority.",
-      "matters": "It gives both governments a public way to reaffirm a relationship Xi had already moved to strengthen on his June visit to Pyongyang.",
-      "watch": "Whether the visit produces announced agreements or changes to cross-border activity.",
+      "sourceNote": "Associated Press · Reuters",
+      "title": "The UAE leaves the US-led Sudan mediation group",
+      "changed": "The United Arab Emirates withdrew immediately from the Quad on Wednesday, citing a lack of agreement among its members. The United States, Saudi Arabia and Egypt were the other participants.",
+      "matters": "The withdrawal complicates a joint diplomatic effort to secure a ceasefire and a civilian transition.",
+      "watch": "Whether the remaining governments put forward a joint truce proposal, and whether Sudan’s warring parties agree to any aid access.",
       "lead": false,
       "group": {
         "label": "The world beyond the lead",
-        "title": "Beijing and Pyongyang reaffirm ties.",
-        "note": "The public accounts establish what the leaders signalled. Practical commitments are still to be seen.",
+        "title": "The foreign governments still need a workable truce proposal.",
+        "note": "The UAE says it continues to support a ceasefire and civilian transition.",
         "break": true
       },
       "sources": [
         {
-          "label": "Reuters · the meeting and the North Korean account",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/kim-tells-china-s-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna-says"
+          "label": "Associated Press · the withdrawal and mediation context",
+          "url": "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4"
+        },
+        {
+          "label": "Reuters · the UAE’s explanation and the group’s membership",
+          "url": "https://www.streetinsider.com/Reuters/UAE%2Bwithdraws%2Bfrom%2BQuad%2Bgrouping%2Bset%2Bup%2Bto%2Bend%2Bwar%2Bin%2BSudan/27423588.html"
         }
       ]
     },
     {
-      "id": "euro-area-november-inflation-flash",
+      "id": "adp-november-private-payrolls",
       "number": "03",
       "category": "Economy & markets",
-      "sourceNote": "Eurostat · Tuesday flash estimate",
-      "title": "Euro-area inflation eases to an estimated 3.7%",
-      "changed": "Eurostat’s November flash estimate put annual inflation at 3.7%, down from 4.0% in October. Energy inflation eased from 21.0% to 18.1%.",
-      "matters": "Services inflation eased too, while the food, alcohol and tobacco category picked up. Households may feel a different mix from the headline.",
-      "watch": "The final November figures on 17 December and whether the slowdown in services persists.",
+      "sourceNote": "ADP Research · Bureau of Labor Statistics",
+      "title": "ADP estimates US private employers added 76,000 jobs in November",
+      "changed": "ADP’s Wednesday report estimated that private payrolls rose by 76,000 in November.",
+      "matters": "It gives an early read on private hiring ahead of the official jobs report and next week’s Federal Reserve meeting.",
+      "watch": "Friday’s Bureau of Labor Statistics release for the broader payroll count and the unemployment rate.",
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "Energy is still the fastest-rising category.",
-        "note": "The headline measures prices relative to a year earlier.",
+        "title": "A payroll estimate ahead of Friday’s official count.",
+        "note": "ADP and the official government survey use different data and methods.",
         "break": true
       },
       "sources": [
         {
-          "label": "Eurostat · full flash estimate and category breakdown",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+          "label": "ADP Research · November payroll estimate and methodology",
+          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
         },
         {
-          "label": "Eurostat · December release calendar",
-          "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar?start=1796079600000&theme=2&type=listMonth"
+          "label": "Bureau of Labor Statistics · official release schedule",
+          "url": "https://www.bls.gov/ces/"
         }
       ]
     },
     {
-      "id": "aws-trainium-decode-chip",
+      "id": "aws-claude-on-premises-ai-factories",
       "number": "04",
       "category": "AI & technology",
-      "sourceNote": "Amazon · Tuesday limited preview",
-      "title": "Amazon gives the stage that writes an AI answer its own chip",
-      "changed": "AWS introduced Trainium3SR, a system that runs prompt processing on Trainium3 and shifts answer generation to a second, specialised chip.",
-      "matters": "A faster rate of generating text could shorten the wait on long answers and workflows that ask a model to do several things in sequence.",
-      "watch": "Customer results for complete tasks, what those tasks cost and which models gain support.",
+      "sourceNote": "Amazon · Anthropic",
+      "title": "AWS brings Claude into customers’ own data centres",
+      "changed": "Amazon and Anthropic announced that customers can access Claude through Amazon Bedrock on dedicated AWS-managed hardware inside their own facilities.",
+      "matters": "The arrangement could let institutions that must keep sensitive workloads in their own facilities use the same Bedrock interface their developers already know.",
+      "watch": "Which Claude models and features organisations can deploy on site, and what the dedicated environment costs to run.",
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "A hardware change aimed at the time you spend waiting.",
-        "note": "AWS opened a limited preview. The speed figure comes from Amazon’s own coding model.",
+        "title": "Where the model runs and who runs it are separate decisions.",
+        "note": "The customer provides the site and power. AWS operates the dedicated equipment.",
         "break": true
       },
       "background": {
-        "title": "Reading the prompt and writing the reply put different stresses on a chip",
-        "text": "First the system ingests the request and builds a working representation of it. Then it generates the reply piece by piece, repeatedly reading the model’s parameters. Amazon’s design uses a second chip with fast on-chip memory for the latter job. The practical comparison is useful work completed per dollar at a response time you can live with. A faster stream of tokens may help considerably on long outputs while making little difference if the system is waiting on an external data source.",
-        "known": "Amazon opened a limited preview and plans to add capacity.",
-        "new": "Amazon reports up to 2,200 output tokens per second on its Ergo model with the combined system.",
-        "unknown": "Comparable customer workloads, end-to-end cost and broader model availability remain open."
+        "title": "A cloud service inside a customer facility",
+        "text": "A department can require its computing to happen on servers inside a particular building while still using software and equipment managed by an outside provider. AWS AI Factories packages that arrangement. Teams access Claude through Amazon Bedrock, AWS’s service for using AI models. That may ease location constraints for organisations that already rely on AWS, while procurement and oversight still have to cover the vendor’s role.",
+        "known": "AWS supplies and manages dedicated compute, networking and storage. The customer provides the site and power.",
+        "new": "Claude becomes available through Bedrock on that dedicated infrastructure. The separately announced Claude Managed Agents integration is in preview.",
+        "unknown": "The public announcements leave pricing and the exact deployment terms for individual customers open."
       },
       "evidence": {
         "left": {
-          "label": "Prompt processing",
-          "text": "Trainium3 handles the input phase."
+          "label": "Physical boundary",
+          "text": "The installation sits inside the customer’s data centre."
         },
         "right": {
-          "label": "Output generation",
-          "text": "The second chip handles the sequential work of writing the reply."
+          "label": "Operating boundary",
+          "text": "AWS runs the equipment, and developers access Claude through Bedrock."
         }
       },
       "sources": [
         {
-          "label": "Amazon · hardware design, Ergo benchmark and preview limits",
-          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+          "label": "Amazon · where AWS installs the hardware and who operates it",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+        },
+        {
+          "label": "Anthropic · on-site Claude and the separate managed-agent preview",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
         }
       ]
     },
     {
-      "id": "thai-airways-bangkok-da-nang-launch",
+      "id": "united-dublin-dulles-a321xlr",
       "number": "05",
       "category": "Aviation & tourism",
-      "sourceNote": "Da Nang tourism authority and Thai Airways · Tuesday inaugural",
-      "title": "Thai Airways starts two daily Bangkok–Da Nang round trips",
-      "changed": "The first Thai Airways flight landed in Da Nang on Tuesday, opening a morning and late-afternoon service from Bangkok.",
-      "matters": "Da Nang gets another way into Bangkok and onward connections on the same airline to long-haul markets.",
-      "watch": "How many seats go to local Bangkok traffic and how many are filled by travellers making longer connections.",
+      "sourceNote": "Dublin Airport · FlightStats",
+      "title": "United puts its long-range Airbus A321 on Dublin–Washington",
+      "changed": "United scheduled its single-aisle A321XLR on the Dublin–Dulles service from Wednesday. FlightStats recorded the 2 December flight operating with an Airbus A321neo-family aircraft.",
+      "matters": "The long-range narrowbody gives airlines another way to serve transatlantic routes with a smaller aircraft than a typical widebody.",
+      "watch": "Where United deploys the aircraft next and whether smaller aircraft allow new routes or more frequent service.",
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "Da Nang gets two paths through Bangkok each day.",
-        "note": "The city is looking beyond the Thai market to visitors from Europe and Australia.",
+        "title": "A single aisle between Dublin and Washington.",
+        "note": "The airport identifies the A321XLR. The flight tracker uses the broader A321neo family label.",
         "break": true
-      },
-      "background": {
-        "title": "A short flight can widen a destination’s reach",
-        "text": "The morning and later departures create two chances for passengers arriving in Bangkok to make a useful connection to central Vietnam. The city’s tourism authority points to Europe and Australia as markets it wants to reach. A holiday operator can package a route more easily when the itinerary lines up in both directions. That depends on what else is in the schedule as well as the fare and total travel time.",
-        "known": "The route operates round trips twice daily on Airbus A320s.",
-        "new": "The first flight carried more than 160 people, according to the city’s tourism authority.",
-        "unknown": "The launch figures give no breakdown of local and connecting travellers."
-      },
-      "evidence": {
-        "left": {
-          "label": "08:00 from Bangkok",
-          "text": "The first scheduled departure reaches Da Nang at 09:45 local time."
-        },
-        "right": {
-          "label": "16:15 from Bangkok",
-          "text": "The later flight reaches Da Nang at 18:00 local time."
-        }
       },
       "sources": [
         {
-          "label": "Da Nang tourism authority · inaugural flight, schedule and visitor mix",
-          "url": "https://danangfantasticity.com/en/news/da-nang-welcomes-thai-airways-direct-flight-expanding-connectivity-to-long-haul-markets-via-bangkok"
+          "label": "Dublin Airport · A321XLR launch date, flight number and cabins",
+          "url": "https://www.routesonline.com/airports/2412/dublin-airport/news/299666840/united-airlines-to-debut-airbus-a321xlr-internationally-on-flights-to-dublin-this-december/"
         },
         {
-          "label": "Thai Airways · winter schedule and 14 weekly flights",
-          "url": "https://www.thaiairways.com/en-th/content/news-and-announcements/thai-hosts-thai-talk/"
+          "label": "FlightStats · 2 December operation for UA229",
+          "url": "https://www.flightstats.com/v2/flight-details/UA/229?date=2&flightId=1422931439&month=12&year=2026"
         }
       ]
     },
     {
-      "id": "restaurant-delivery-incremental-orders",
+      "id": "ergon-house-london-food-hotel-retail",
       "number": "06",
       "category": "Restaurants & consumer",
-      "sourceNote": "The Food Institute · Tuesday operator interviews",
-      "title": "US restaurant operators ask how many app orders are truly additional",
-      "changed": "The Food Institute published interviews on what operators give up in margin to reach people who order through delivery marketplaces.",
-      "matters": "A commission can be worth paying for a customer the restaurant would otherwise miss. The same fee has a different effect when it shifts an existing order away from a direct channel.",
-      "watch": "Whether discounted first-time marketplace customers place a second order at full price and how much each order contributes.",
+      "sourceNote": "Shaftesbury Capital · Ergon",
+      "title": "A Greek food retailer opens a 25-room hotel in Covent Garden",
+      "changed": "Ergon and landlord Shaftesbury Capital confirmed the opening of Ergon House London, the Greek hospitality group’s first hotel outside Greece.",
+      "matters": "The building brings together a restaurant, deli, grocery shop and guest rooms, giving the same food brand several ways to earn from local customers and visitors.",
+      "watch": "Whether Ergon can build repeat trade in the restaurant and shop alongside demand for the rooms.",
       "lead": false,
       "group": {
         "label": "Restaurants & consumer",
-        "title": "A new order can mean two different things.",
-        "note": "The reporting gives operator examples. It offers no market-wide estimate.",
+        "title": "A food brand builds a hotel around a restaurant and deli.",
+        "note": "The landlord announced the opening on Wednesday. The rooftop bar is due later in December.",
         "break": true
+      },
+      "background": {
+        "title": "One building, several reasons to return",
+        "text": "Ergon started by selling Greek produce before combining a market, deli and restaurant. The London hotel adds an overnight stay to that mix. Someone can buy pantry items after lunch, and a neighbour can come back for coffee without booking a room. Those are plausible advantages of sharing a building. Each part still has its own costs and has to earn the space it occupies.",
+        "known": "The Covent Garden property has 25 guest rooms, a restaurant, a deli and café, and a shop for Greek produce.",
+        "new": "This is Ergon’s first hotel outside Greece, extending a brand that began in food retail.",
+        "unknown": "The opening announcement gives no breakdown of revenue or profitability across rooms, food and retail."
+      },
+      "evidence": {
+        "left": {
+          "label": "Local trade",
+          "text": "The restaurant, café and store give neighbours reasons to visit between hotel stays."
+        },
+        "right": {
+          "label": "Hospitality",
+          "text": "The 25 rooms give visitors another way to buy into the same food-led experience."
+        }
       },
       "sources": [
         {
-          "label": "The Food Institute · operators on fees, price gaps and promotions",
-          "url": "https://foodinstitute.com/focus/third-party-delivery-apps-are-eating-restaurant-profits/"
+          "label": "Shaftesbury Capital · opening, format and Ergon’s early retail business",
+          "url": "https://www.shaftesburycapital.com/news-insights/2026/ergon-house-opens-its-first-hotel-outside-greece-in-shaftesbury-capital-s-covent-garden"
+        },
+        {
+          "label": "Ergon · London restaurants, rooms and retail offer",
+          "url": "https://houses.ergonfoods.com/ergon-house-london"
         }
       ]
     }
@@ -260,109 +272,105 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A predator’s last meal turned out to contain a new fish species",
-      "text": "A beardfish caught near Japan’s Ogasawara Islands in 1984 had swallowed an eight-centimetre cardinalfish. The smaller fish was kept in a museum. In November, taxonomist Makoto Okamoto described it as a species new to science. Two unusually long fin spines helped distinguish it from known relatives. The description rests on that single specimen.",
-      "url": "https://phys.org/news/2026-11-deep-sea-fish-species-stomach.html"
+      "title": "A UV lamp reveals a porcupine in blue, green and yellow",
+      "text": "Researchers in Chetumal documented photoluminescence in Mexican hairy dwarf porcupines in a November study. Under ultraviolet light, different parts of the animals gave off visible blue, green and yellow hues. Tissue absorbs the ultraviolet light and re-emits it as visible light. The glow helped the team spot these nocturnal porcupines high in trees.",
+      "url": "https://www.ecosur.mx/descubren-que-puercoespin-mexicano-brilla-bajo-luz-ultravioleta/"
     },
     {
-      "label": "Qatar business",
-      "title": "Commercial Bank is set to join Qatar’s company-formation platform",
-      "text": "The commerce ministry signed an agreement to let eligible investors open a Commercial Bank account through Single Window. Look for the customer steps and timing when the integration goes live.",
-      "url": "https://www.gulf-times.com/article/739343/business/moci-commercial-bank-sign-cooperation-agreement-to-simplify-company-formation-procedures"
+      "label": "Qatar aviation",
+      "title": "Qatar Airways and Xiamen Airlines add six codeshare routes",
+      "text": "AeroRoutes reported on Wednesday that the changes took effect in late November. Qatar Airways adds its code to Xiamen-operated flights from Xiamen to Bangkok and Kuala Lumpur. Xiamen Airlines adds its code to Qatar-operated flights from Doha to four Chinese cities.",
+      "url": "https://www.aeroroutes.com/eng/261202-qrmfcodeshare"
     },
     {
-      "label": "Aviation data",
-      "title": "Global traffic fell while international traffic grew",
-      "text": "For context, IATA’s November 30 release put October passenger traffic 0.3% below a year earlier. International traffic rose 1.6%, while domestic traffic fell 3.5%. The data measure paying passenger distance.",
-      "url": "https://www.iata.org/en/pressroom/2026-releases/11-30-air-passenger-falls-october/"
+      "label": "Qatar capital markets",
+      "title": "Qatar updates its rules for sovereign green financing",
+      "text": "Qatar’s finance ministry updated its green financing framework. Moody’s gave the framework a second-party sustainability score of SQS2, or Very Good. Qatar previously issued $2.5 billion in sovereign green bonds in 2024.",
+      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/03/business-20261203-1-1796247818.pdf?ts=1796247818#page=1"
     }
   ],
   "attention": {
-    "title": "Open the original Gujarat Energy filing",
-    "text": "Page one puts the annual tonnage and the US gas benchmark in the same sentence. It is a compact example of how a buyer’s price exposure can differ from the route a cargo takes.",
-    "url": "https://nsearchives.nseindia.com/corporate/GUJGASLTD_01122026175705_1644SECReg30QatarAgreement.pdf"
+    "title": "Read who runs Claude inside the customer’s data centre",
+    "text": "Amazon’s announcement spells out what the customer provides and what AWS operates. It also explains how developers access Claude once the equipment is in place.",
+    "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
   },
   "ignore": {
-    "title": "One session of rising AI shares",
-    "text": "Tuesday’s rebound gives little evidence about which suppliers can make money running AI models. Customer costs and sustained demand are more revealing."
+    "title": "A morning swing in AI shares",
+    "text": "Wednesday’s early moves in AI stocks tell you little about what customers will pay for the technology. Customer commitments and operating margins give you more to work with."
   },
   "history": {
-    "id": "history-jikji-korean-movable-type",
+    "id": "history-sher-shah-road-rest-houses",
     "number": "07",
     "readTime": "4 min",
-    "era": "13th–14th century Korea",
-    "title": "Why medieval Korean printers kept woodblocks after casting metal type",
-    "deck": "A monastery printed the Jikji with movable metal characters in 1377. One year later, a monastery printed the same Buddhist text from carved woodblocks. Both choices made sense.",
+    "era": "16th-century South Asia",
+    "title": "The rest houses that made Sher Shah’s road worth travelling",
+    "deck": "Sher Shah Suri rebuilt a route across northern India and Bengal. At intervals, he added places to sleep, trade and find water. The Mughal emperors inherited a road they could build on.",
     "sections": [
       {
-        "title": "A block held a whole page",
-        "text": "Korean printers had long carved complete pages into wooden blocks. An edition took repeated carving, and every new page needed its own surface. Once a block existed, printers could store it and take further impressions later. The Buddhist Tripitaka shows the commitment that approach required. After an earlier set was lost during the Mongol invasions, Korea carved a second collection in the thirteenth century. Haeinsa Temple still houses about 80,000 blocks."
+        "title": "An old route was waiting to be made more useful",
+        "text": "Trade routes crossed the north of the subcontinent long before Sher Shah Suri took power in 1540. He made an older alignment the main road of his territory. It linked Lahore, Delhi and Agra to Sonargaon in Bengal, with branches linking Agra to western and central India and Lahore to Multan. Those links gave rulers a way to move across a large domain and offered merchants more ways to reach its towns and markets."
       },
       {
-        "title": "Metal made the character reusable",
-        "text": "With movable type, printers arrange individual cast characters to make a page and can put them back into the stock of type when the run is over. The printer has to make and organise enough individual pieces, including enough copies of common characters to set the page. In 1377, printers at Heungdeok Temple in Cheongju used cast metal type for the Jikji, a collection of Buddhist teachers’ words compiled by the monk Baegun. The Bibliothèque nationale de France holds the second volume, the oldest surviving book known to have been printed with movable metal type."
+        "title": "A traveller needed a place to stop",
+        "text": "Sher Shah put sarais, or rest houses, at intervals along the road. The historian Abbas Khan Sarwani describes facilities for Hindu and Muslim travellers and markets at the rest houses. Wells and other water structures supported journeys along the route over successive periods. Together, they made the next part of a journey easier to plan. Someone carrying goods could choose a stopping place where there was also a chance to buy supplies or meet buyers."
       },
       {
-        "title": "A later printer could choose wood again",
-        "text": "A complete woodblock edition followed in 1378 and survives in Korea. A set of woodblocks keeps the pages of one title ready to print again. A set of movable characters preserves the ability to compose many titles, while printing the same edition again can mean setting each page again. What matters is the expected work after the first impression. A printer who expects to reissue a text can give its pages a permanent form. A printer moving across texts can keep the characters available for a different book."
+        "title": "The Mughals had reasons to keep building",
+        "text": "The Sur dynasty lost power in the mid-sixteenth century. Its road still connected towns, trading routes and the rulers’ centres of power. Later Mughal patrons added infrastructure along the route. India’s UNESCO tentative-list submission records Mughal-era bridges, distance markers, rest houses and water structures. It also describes Emperor Jahangir ordering landholders in remote areas to build rest houses to encourage settlement."
       },
       {
-        "title": "The surviving book tells part of a larger story",
-        "text": "Korean records describe metal type well before the Jikji. The volume in France survives alongside evidence for other printing traditions and alongside Korea’s 1378 edition of the text. You can read the two editions as evidence of a printing culture that had several workable ways of getting a text onto paper. The survival of a single early volume makes the craft visible, while the woodblocks at Haeinsa show how large an operation the other method could support."
+        "title": "The stops changed what the road could do",
+        "text": "The road helped rulers move people and supplies. The markets and rest houses made the same route useful for traders making their own decisions. That shared usefulness gave later governments and local patrons practical reasons to keep investing in it. The road’s alignment had value, and the services at intervals made more of it available to travellers."
       }
     ],
     "timeline": [
       {
-        "date": "13th century",
-        "text": "Korean records document printing with cast metal type. The second Tripitaka Koreana is carved in this century."
+        "date": "Before the 1500s",
+        "text": "Older routes connect settlements and trading centres across northern South Asia."
       },
       {
-        "date": "1377",
-        "text": "Heungdeok Temple prints the Jikji using cast metal characters."
+        "date": "1540–1545",
+        "text": "Sher Shah Suri rules and improves an arterial route with rest houses and branches."
       },
       {
-        "date": "1378",
-        "text": "A version of the complete text is printed from woodblocks at Ch’wi’am monastery."
+        "date": "From 1555",
+        "text": "Mughal rule returns, and later patrons develop the road and its services."
       },
       {
-        "date": "2001",
-        "text": "UNESCO adds the surviving metal-type Jikji to the Memory of the World register."
+        "date": "2015",
+        "text": "India adds sites along the road to its tentative list for World Heritage nomination."
       }
     ],
     "sources": [
       {
-        "label": "Bibliothèque nationale de France · 1377 book, surviving volume and 1378 woodblock edition",
-        "url": "https://www.bnf.fr/en/jikji-treasure-world-printing"
+        "label": "UNESCO World Heritage Centre · India’s account of the route and surviving infrastructure",
+        "url": "https://whc.unesco.org/en/tentativelists/6056"
       },
       {
-        "label": "UNESCO · Korean woodblock printing and early cast metal type",
-        "url": "https://www.unesco.org/en/articles/200-years-gutenberg-master-printers-koryo-0"
-      },
-      {
-        "label": "UNESCO World Heritage Centre · the Haeinsa collection",
-        "url": "https://whc.unesco.org/en/list/737/"
+        "label": "Rajdhani College reading · Sarwani’s account and the commercial role of the road",
+        "url": "https://rajdhanicollege.ac.in/admin/ckeditor/ckfinder/userfiles/files/CamScanner%2005-07-2020%2010.25.25.pdf#page=11"
       }
     ],
-    "thesis": "Woodblocks let a printer keep whole pages ready to print. Movable type let a printer use the same characters to make new pages. Medieval Korea made use of both."
+    "thesis": "A long road becomes more useful when travellers can plan where to rest, get water and trade along it."
   },
   "threads": [
     {
-      "status": "Second Gujarat contract",
-      "title": "Qatar’s long-term LNG sales",
-      "text": "Follow contracted volumes, delivery dates and price benchmarks as QatarEnergy signs buyers across markets.",
+      "status": "Cabinet approved a draft",
+      "title": "Qatar’s bankruptcy framework",
+      "text": "Follow Shura Council review, the published text and any commencement date. The terms for restructuring and the protections creditors retain are still open.",
+      "progress": 24
+    },
+    {
+      "status": "Dedicated deployment announced",
+      "title": "Where companies run AI",
+      "text": "Track which services are available on site, what the vendor still manages and which organisations take up the offer.",
       "progress": 35
     },
     {
-      "status": "Specialised inference system in preview",
-      "title": "Competition in AI computing",
-      "text": "Track which models move to specialised chips and what buyers pay to complete real work.",
-      "progress": 32
-    },
-    {
-      "status": "Exports suspended",
-      "title": "Congo’s control of cobalt supply",
-      "text": "The export pause took effect on Monday. When the regulator reopens shipments, look for the volumes and the qualifying exporters.",
-      "progress": 37
+      "status": "UAE withdrew",
+      "title": "Sudan ceasefire diplomacy",
+      "text": "Follow changes in mediation, any proposal accepted by both sides and practical measures to improve aid access.",
+      "progress": 25
     }
   ]
 }

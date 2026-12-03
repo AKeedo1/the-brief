@@ -1,0 +1,368 @@
+{
+  "date": {
+    "display": "Wednesday, 2 December 2026",
+    "edition": "096",
+    "updated": "7:03 AM"
+  },
+  "worldSentence": "QatarEnergy Trading locked in another decade of sales to Gujarat, Kim Jong Un met Xi Jinping in Beijing, and Amazon put the work of writing an AI response on a separate chip.",
+  "standfirst": "A gas deal for India is priced against US gas. Also today, euro-area inflation eases, a short flight gives central Vietnam another long-haul connection, and restaurant operators ask what a delivery app order is worth. Curiosity Corner opens a museum drawer. The Long View looks at two ways Korean printers put the same book on paper.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "Restaurants & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three figures to keep in view",
+    "signals": [
+      {
+        "label": "GUJARAT LNG",
+        "value": "400,000 tonnes",
+        "text": "The contracted annual volume from 2028."
+      },
+      {
+        "label": "EURO AREA",
+        "value": "3.7%",
+        "text": "Eurostat’s provisional estimate of annual inflation in November."
+      },
+      {
+        "label": "CENTRAL VIETNAM",
+        "value": "2 round trips",
+        "text": "Thai Airways’ daily schedule between Bangkok and Da Nang."
+      }
+    ],
+    "note": "The gas number is a contracted quantity. The inflation number is a flash estimate. The flight number describes the schedule."
+  },
+  "stories": [
+    {
+      "id": "qatarenergy-gujarat-lng-henry-hub",
+      "number": "01",
+      "category": "Qatar & energy",
+      "sourceNote": "Gujarat Energy exchange filing and Business Standard · Tuesday signing",
+      "title": "QatarEnergy Trading signs a decade of LNG deliveries to Gujarat",
+      "changed": "Gujarat Energy agreed to buy 400,000 tonnes of liquefied natural gas a year for ten years starting in 2028.",
+      "matters": "The buyer says the price is linked to Henry Hub, a US natural gas benchmark, while QatarEnergy Trading can supply the cargoes from its global portfolio.",
+      "watch": "How Gujarat Energy balances this gas-price exposure with its other purchases and what import volumes begin arriving in 2028.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "The cargo and the price have different origins.",
+        "note": "Gujarat Energy disclosed the signed agreement on Tuesday.",
+        "break": false
+      },
+      "background": {
+        "title": "One contract answers three different questions",
+        "text": "The customer is in western India, the supplier manages cargoes across its global portfolio, and the price moves with a benchmark for US gas. Those are three distinct parts of the deal. A global portfolio gives the seller the option to choose which cargo to send. A Henry Hub link gives the buyer exposure to a gas market whose prices can move differently from oil or Asian spot LNG.",
+        "known": "The buyer has a ten-year contract for six cargoes a year from 2028.",
+        "new": "Gujarat Energy’s filing identifies Henry Hub as the reference for pricing.",
+        "unknown": "The filing gives no full price formula or origin for any individual cargo."
+      },
+      "evidence": {
+        "left": {
+          "label": "400,000 tonnes a year",
+          "text": "The contract volume, to be delivered to terminals on India’s west coast."
+        },
+        "right": {
+          "label": "Henry Hub",
+          "text": "The reference named in the filing. It describes pricing rather than the physical source."
+        }
+      },
+      "sources": [
+        {
+          "label": "Gujarat Energy · stock exchange filing and pricing benchmark",
+          "url": "https://nsearchives.nseindia.com/corporate/GUJGASLTD_01122026175705_1644SECReg30QatarAgreement.pdf"
+        },
+        {
+          "label": "Business Standard · delivery timing, volumes and customers",
+          "url": "https://www.business-standard.com/industry/news/gujarat-energy-signs-10-year-lng-supply-agreement-with-qatarenergy-trading-126120100998_1.html"
+        }
+      ]
+    },
+    {
+      "id": "kim-xi-beijing-december-visit",
+      "number": "02",
+      "category": "World affairs",
+      "sourceNote": "Reuters · Tuesday summit and Wednesday KCNA account",
+      "title": "Kim Jong Un puts ties with China first in Beijing talks",
+      "changed": "Kim met Xi Jinping in Beijing on Tuesday. North Korean state media said on Wednesday that Kim called stronger ties with China a strategic priority.",
+      "matters": "It gives both governments a public way to reaffirm a relationship Xi had already moved to strengthen on his June visit to Pyongyang.",
+      "watch": "Whether the visit produces announced agreements or changes to cross-border activity.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Beijing and Pyongyang reaffirm ties.",
+        "note": "The public accounts establish what the leaders signalled. Practical commitments are still to be seen.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Reuters · the meeting and the North Korean account",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/kim-tells-china-s-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna-says"
+        }
+      ]
+    },
+    {
+      "id": "euro-area-november-inflation-flash",
+      "number": "03",
+      "category": "Economy & markets",
+      "sourceNote": "Eurostat · Tuesday flash estimate",
+      "title": "Euro-area inflation eases to an estimated 3.7%",
+      "changed": "Eurostat’s November flash estimate put annual inflation at 3.7%, down from 4.0% in October. Energy inflation eased from 21.0% to 18.1%.",
+      "matters": "Services inflation eased too, while the food, alcohol and tobacco category picked up. Households may feel a different mix from the headline.",
+      "watch": "The final November figures on 17 December and whether the slowdown in services persists.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "Energy is still the fastest-rising category.",
+        "note": "The headline measures prices relative to a year earlier.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Eurostat · full flash estimate and category breakdown",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        },
+        {
+          "label": "Eurostat · December release calendar",
+          "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar?start=1796079600000&theme=2&type=listMonth"
+        }
+      ]
+    },
+    {
+      "id": "aws-trainium-decode-chip",
+      "number": "04",
+      "category": "AI & technology",
+      "sourceNote": "Amazon · Tuesday limited preview",
+      "title": "Amazon gives the stage that writes an AI answer its own chip",
+      "changed": "AWS introduced Trainium3SR, a system that runs prompt processing on Trainium3 and shifts answer generation to a second, specialised chip.",
+      "matters": "A faster rate of generating text could shorten the wait on long answers and workflows that ask a model to do several things in sequence.",
+      "watch": "Customer results for complete tasks, what those tasks cost and which models gain support.",
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "A hardware change aimed at the time you spend waiting.",
+        "note": "AWS opened a limited preview. The speed figure comes from Amazon’s own coding model.",
+        "break": true
+      },
+      "background": {
+        "title": "Reading the prompt and writing the reply put different stresses on a chip",
+        "text": "First the system ingests the request and builds a working representation of it. Then it generates the reply piece by piece, repeatedly reading the model’s parameters. Amazon’s design uses a second chip with fast on-chip memory for the latter job. The practical comparison is useful work completed per dollar at a response time you can live with. A faster stream of tokens may help considerably on long outputs while making little difference if the system is waiting on an external data source.",
+        "known": "Amazon opened a limited preview and plans to add capacity.",
+        "new": "Amazon reports up to 2,200 output tokens per second on its Ergo model with the combined system.",
+        "unknown": "Comparable customer workloads, end-to-end cost and broader model availability remain open."
+      },
+      "evidence": {
+        "left": {
+          "label": "Prompt processing",
+          "text": "Trainium3 handles the input phase."
+        },
+        "right": {
+          "label": "Output generation",
+          "text": "The second chip handles the sequential work of writing the reply."
+        }
+      },
+      "sources": [
+        {
+          "label": "Amazon · hardware design, Ergo benchmark and preview limits",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+        }
+      ]
+    },
+    {
+      "id": "thai-airways-bangkok-da-nang-launch",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "Da Nang tourism authority and Thai Airways · Tuesday inaugural",
+      "title": "Thai Airways starts two daily Bangkok–Da Nang round trips",
+      "changed": "The first Thai Airways flight landed in Da Nang on Tuesday, opening a morning and late-afternoon service from Bangkok.",
+      "matters": "Da Nang gets another way into Bangkok and onward connections on the same airline to long-haul markets.",
+      "watch": "How many seats go to local Bangkok traffic and how many are filled by travellers making longer connections.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "Da Nang gets two paths through Bangkok each day.",
+        "note": "The city is looking beyond the Thai market to visitors from Europe and Australia.",
+        "break": true
+      },
+      "background": {
+        "title": "A short flight can widen a destination’s reach",
+        "text": "The morning and later departures create two chances for passengers arriving in Bangkok to make a useful connection to central Vietnam. The city’s tourism authority points to Europe and Australia as markets it wants to reach. A holiday operator can package a route more easily when the itinerary lines up in both directions. That depends on what else is in the schedule as well as the fare and total travel time.",
+        "known": "The route operates round trips twice daily on Airbus A320s.",
+        "new": "The first flight carried more than 160 people, according to the city’s tourism authority.",
+        "unknown": "The launch figures give no breakdown of local and connecting travellers."
+      },
+      "evidence": {
+        "left": {
+          "label": "08:00 from Bangkok",
+          "text": "The first scheduled departure reaches Da Nang at 09:45 local time."
+        },
+        "right": {
+          "label": "16:15 from Bangkok",
+          "text": "The later flight reaches Da Nang at 18:00 local time."
+        }
+      },
+      "sources": [
+        {
+          "label": "Da Nang tourism authority · inaugural flight, schedule and visitor mix",
+          "url": "https://danangfantasticity.com/en/news/da-nang-welcomes-thai-airways-direct-flight-expanding-connectivity-to-long-haul-markets-via-bangkok"
+        },
+        {
+          "label": "Thai Airways · winter schedule and 14 weekly flights",
+          "url": "https://www.thaiairways.com/en-th/content/news-and-announcements/thai-hosts-thai-talk/"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-delivery-incremental-orders",
+      "number": "06",
+      "category": "Restaurants & consumer",
+      "sourceNote": "The Food Institute · Tuesday operator interviews",
+      "title": "US restaurant operators ask how many app orders are truly additional",
+      "changed": "The Food Institute published interviews on what operators give up in margin to reach people who order through delivery marketplaces.",
+      "matters": "A commission can be worth paying for a customer the restaurant would otherwise miss. The same fee has a different effect when it shifts an existing order away from a direct channel.",
+      "watch": "Whether discounted first-time marketplace customers place a second order at full price and how much each order contributes.",
+      "lead": false,
+      "group": {
+        "label": "Restaurants & consumer",
+        "title": "A new order can mean two different things.",
+        "note": "The reporting gives operator examples. It offers no market-wide estimate.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "The Food Institute · operators on fees, price gaps and promotions",
+          "url": "https://foodinstitute.com/focus/third-party-delivery-apps-are-eating-restaurant-profits/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A predator’s last meal turned out to contain a new fish species",
+      "text": "A beardfish caught near Japan’s Ogasawara Islands in 1984 had swallowed an eight-centimetre cardinalfish. The smaller fish was kept in a museum. In November, taxonomist Makoto Okamoto described it as a species new to science. Two unusually long fin spines helped distinguish it from known relatives. The description rests on that single specimen.",
+      "url": "https://phys.org/news/2026-11-deep-sea-fish-species-stomach.html"
+    },
+    {
+      "label": "Qatar business",
+      "title": "Commercial Bank is set to join Qatar’s company-formation platform",
+      "text": "The commerce ministry signed an agreement to let eligible investors open a Commercial Bank account through Single Window. Look for the customer steps and timing when the integration goes live.",
+      "url": "https://www.gulf-times.com/article/739343/business/moci-commercial-bank-sign-cooperation-agreement-to-simplify-company-formation-procedures"
+    },
+    {
+      "label": "Aviation data",
+      "title": "Global traffic fell while international traffic grew",
+      "text": "For context, IATA’s November 30 release put October passenger traffic 0.3% below a year earlier. International traffic rose 1.6%, while domestic traffic fell 3.5%. The data measure paying passenger distance.",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/11-30-air-passenger-falls-october/"
+    }
+  ],
+  "attention": {
+    "title": "Open the original Gujarat Energy filing",
+    "text": "Page one puts the annual tonnage and the US gas benchmark in the same sentence. It is a compact example of how a buyer’s price exposure can differ from the route a cargo takes.",
+    "url": "https://nsearchives.nseindia.com/corporate/GUJGASLTD_01122026175705_1644SECReg30QatarAgreement.pdf"
+  },
+  "ignore": {
+    "title": "One session of rising AI shares",
+    "text": "Tuesday’s rebound gives little evidence about which suppliers can make money running AI models. Customer costs and sustained demand are more revealing."
+  },
+  "history": {
+    "id": "history-jikji-korean-movable-type",
+    "number": "07",
+    "readTime": "4 min",
+    "era": "13th–14th century Korea",
+    "title": "Why medieval Korean printers kept woodblocks after casting metal type",
+    "deck": "A monastery printed the Jikji with movable metal characters in 1377. One year later, a monastery printed the same Buddhist text from carved woodblocks. Both choices made sense.",
+    "sections": [
+      {
+        "title": "A block held a whole page",
+        "text": "Korean printers had long carved complete pages into wooden blocks. An edition took repeated carving, and every new page needed its own surface. Once a block existed, printers could store it and take further impressions later. The Buddhist Tripitaka shows the commitment that approach required. After an earlier set was lost during the Mongol invasions, Korea carved a second collection in the thirteenth century. Haeinsa Temple still houses about 80,000 blocks."
+      },
+      {
+        "title": "Metal made the character reusable",
+        "text": "With movable type, printers arrange individual cast characters to make a page and can put them back into the stock of type when the run is over. The printer has to make and organise enough individual pieces, including enough copies of common characters to set the page. In 1377, printers at Heungdeok Temple in Cheongju used cast metal type for the Jikji, a collection of Buddhist teachers’ words compiled by the monk Baegun. The Bibliothèque nationale de France holds the second volume, the oldest surviving book known to have been printed with movable metal type."
+      },
+      {
+        "title": "A later printer could choose wood again",
+        "text": "A complete woodblock edition followed in 1378 and survives in Korea. A set of woodblocks keeps the pages of one title ready to print again. A set of movable characters preserves the ability to compose many titles, while printing the same edition again can mean setting each page again. What matters is the expected work after the first impression. A printer who expects to reissue a text can give its pages a permanent form. A printer moving across texts can keep the characters available for a different book."
+      },
+      {
+        "title": "The surviving book tells part of a larger story",
+        "text": "Korean records describe metal type well before the Jikji. The volume in France survives alongside evidence for other printing traditions and alongside Korea’s 1378 edition of the text. You can read the two editions as evidence of a printing culture that had several workable ways of getting a text onto paper. The survival of a single early volume makes the craft visible, while the woodblocks at Haeinsa show how large an operation the other method could support."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "13th century",
+        "text": "Korean records document printing with cast metal type. The second Tripitaka Koreana is carved in this century."
+      },
+      {
+        "date": "1377",
+        "text": "Heungdeok Temple prints the Jikji using cast metal characters."
+      },
+      {
+        "date": "1378",
+        "text": "A version of the complete text is printed from woodblocks at Ch’wi’am monastery."
+      },
+      {
+        "date": "2001",
+        "text": "UNESCO adds the surviving metal-type Jikji to the Memory of the World register."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bibliothèque nationale de France · 1377 book, surviving volume and 1378 woodblock edition",
+        "url": "https://www.bnf.fr/en/jikji-treasure-world-printing"
+      },
+      {
+        "label": "UNESCO · Korean woodblock printing and early cast metal type",
+        "url": "https://www.unesco.org/en/articles/200-years-gutenberg-master-printers-koryo-0"
+      },
+      {
+        "label": "UNESCO World Heritage Centre · the Haeinsa collection",
+        "url": "https://whc.unesco.org/en/list/737/"
+      }
+    ],
+    "thesis": "Woodblocks let a printer keep whole pages ready to print. Movable type let a printer use the same characters to make new pages. Medieval Korea made use of both."
+  },
+  "threads": [
+    {
+      "status": "Second Gujarat contract",
+      "title": "Qatar’s long-term LNG sales",
+      "text": "Follow contracted volumes, delivery dates and price benchmarks as QatarEnergy signs buyers across markets.",
+      "progress": 35
+    },
+    {
+      "status": "Specialised inference system in preview",
+      "title": "Competition in AI computing",
+      "text": "Track which models move to specialised chips and what buyers pay to complete real work.",
+      "progress": 32
+    },
+    {
+      "status": "Exports suspended",
+      "title": "Congo’s control of cobalt supply",
+      "text": "The export pause took effect on Monday. When the regulator reopens shipments, look for the volumes and the qualifying exporters.",
+      "progress": 37
+    }
+  ]
+}
