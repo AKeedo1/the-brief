@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Thursday, 3 December 2026",
-    "edition": "097",
-    "updated": "7:03 AM"
+    "display": "Friday, 4 December 2026",
+    "edition": "098",
+    "updated": "7:05 AM"
   },
-  "worldSentence": "Qatar’s Cabinet advanced a bankruptcy bill, the UAE left the Sudan mediation group, and Amazon began offering Claude on equipment inside customers’ data centres.",
-  "standfirst": "What Qatar’s proposed bankruptcy framework could mean for viable businesses in trouble. Also today, an early count of US hiring, a single-aisle flight across the Atlantic and a Greek deli brand’s hotel in London.",
+  "worldSentence": "Qatar took the chair of an Islamic tourism conference, US service businesses reported stronger orders and weaker employment, and EU regulators issued a preliminary finding against Meta over scam ads.",
+  "standfirst": "What Qatar’s tourism agreement could change for travellers and operators. Also today, civilian losses in Kyiv, a trial for US flights from a second Mexico City airport and a spacecraft that borrowed speed from Earth.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -34,237 +34,225 @@
     }
   ],
   "connected": {
-    "title": "Three numbers from today’s edition",
+    "title": "Three figures worth keeping",
     "signals": [
       {
-        "label": "QATAR BANKRUPTCY DRAFT",
-        "value": "Chapter Six",
-        "text": "The draft would replace provisions in this chapter of the 2006 Commercial Law."
+        "label": "US SERVICES NEW ORDERS",
+        "value": "61.9",
+        "text": "November’s ISM index, the highest reading since December 2021."
       },
       {
-        "label": "US PRIVATE HIRING",
-        "value": "76,000 jobs",
-        "text": "ADP’s estimate for November."
+        "label": "FELIPE ÁNGELES TO THE US",
+        "value": "11 routes",
+        "text": "Viva applications disclosed by Mexico’s transport secretary."
       },
       {
-        "label": "ERGON HOUSE LONDON",
-        "value": "25 rooms",
-        "text": "The hotel shares its building with a restaurant, deli and shop."
+        "label": "DOLLAR GENERAL TRAFFIC",
+        "value": "+1.4%",
+        "text": "Year-on-year increase at comparable stores in the third quarter."
       }
     ],
-    "note": "The first is a legal reference, the second an estimate and the third a count of rooms."
+    "note": "An index, an application count and a reported change in traffic."
   },
   "stories": [
     {
-      "id": "qatar-cabinet-draft-bankruptcy-law",
+      "id": "qatar-oic-doha-tourism-resolution",
       "number": "01",
       "category": "Qatar & the Gulf",
-      "sourceNote": "The Peninsula · Gulf Times",
-      "title": "Qatar’s Cabinet advances a draft bankruptcy law",
-      "changed": "The Cabinet approved the draft on Wednesday for referral to the Shura Council. It would replace the bankruptcy and preventive composition provisions of the 2006 Commercial Law.",
-      "matters": "The stated aim is to give viable businesses a path to restructure before liquidation while protecting creditors’ rights.",
-      "watch": "The Shura Council’s review and the published text, especially who can seek protection and what creditors can do while a plan is negotiated.",
+      "sourceNote": "Gulf Times · Qatar News Agency",
+      "title": "Qatar takes the chair as Islamic tourism ministers agree on visas and halal standards",
+      "changed": "Qatar took over from Uzbekistan on Thursday as ministers adopted the Doha Resolution, calling for easier visa procedures and mutual recognition of relevant halal certifications.",
+      "matters": "If countries follow through, travellers could face fewer visa steps and hospitality operators could have fewer certification systems to navigate.",
+      "watch": "The first country pairs to publish an agreement or pilot scheme, and which certificates or visa procedures it covers.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "What happens when a business can trade but cannot pay on time?",
-        "note": "The Cabinet approved a proposal. The Shura Council is the next step.",
+        "title": "Where a regional tourism agreement could change a traveller’s booking",
+        "note": "Member countries still set their own visa rules.",
         "break": false
       },
       "background": {
-        "title": "An operating business can be worth more intact",
-        "text": "A restaurant can still have customers, trained staff and a workable menu while falling behind on suppliers or rent. Liquidation can break up the parts that make it worth keeping open. A restructuring can preserve those parts while creditors consider a repayment plan. Both outcomes turn on how much the business can realistically repay. The Cabinet announcement sets out the aim of the proposal and leaves the procedure for the published text.",
-        "known": "Qatar already has bankruptcy and preventive composition provisions in Chapter Six of its Commercial Law.",
-        "new": "The Cabinet approved a draft intended to replace those provisions with a framework covering financial distress, restructuring and bankruptcy.",
-        "unknown": "The announcement gives no eligibility thresholds, creditor voting rules or timetable for the law to take effect."
+        "title": "Two ways to make a trip easier to book",
+        "text": "A traveller weighs how difficult it is to get in and whether the destination has services they trust. A visa that asks for fewer documents can help with the first. If another country recognises a hotel supplier’s halal certificate, the operator may face less paperwork and visitors have a clearer basis for judging what is offered. Both gains depend on what governments or certifying bodies implement.",
+        "known": "The conference adopted a resolution that encourages cooperation and respects national law.",
+        "new": "Qatar now chairs the conference and can bring members together to develop specific projects.",
+        "unknown": "The announcement gives no countries, start dates or certificates for any reciprocal recognition scheme."
       },
       "evidence": {
         "left": {
-          "label": "Chapter Six",
-          "text": "The proposal targets the bankruptcy and preventive composition provisions of Law No. 27 of 2006."
+          "label": "Visa procedures",
+          "text": "The resolution calls for members to share ways to simplify travel procedures under their own laws."
         },
         "right": {
-          "label": "Creditors’ rights",
-          "text": "The draft’s stated goals include protecting creditors while giving economically viable firms a chance to recover."
+          "label": "Certification",
+          "text": "Mutual recognition would require agreement over which standards and certifying bodies qualify."
         }
       },
       "sources": [
         {
-          "label": "The Peninsula · Cabinet decision and proposed scope",
-          "url": "https://thepeninsulaqatar.com/pdf/20261202_1796244439-516.pdf#page=2"
+          "label": "Gulf Times · the Doha Resolution and Qatar’s chairmanship",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/04/main-20261204-1-1796334392.pdf?ts=1796334392#page=1"
         },
         {
-          "label": "Gulf Times · the Commercial Law provisions targeted by the draft",
-          "url": "https://www.gulf-times.com/article/739416/qatar/cabinet-clears-bankruptcy-law-to-boost-business-confidence"
+          "label": "Qatar News Agency · the ministerial meeting and 2028–30 hosts",
+          "url": "https://qna.org.qa/en/news/news-details?date=3%2F12%2F2026&id=qatar-takes-over-presidency-of-oic-tourism-conference-as-members-adopt-doha-resolution"
         }
       ]
     },
     {
-      "id": "uae-leaves-sudan-quad",
+      "id": "kyiv-mall-strike-december-3",
       "number": "02",
       "category": "World affairs",
-      "sourceNote": "Associated Press · Reuters",
-      "title": "The UAE leaves the US-led Sudan mediation group",
-      "changed": "The United Arab Emirates withdrew immediately from the Quad on Wednesday, citing a lack of agreement among its members. The United States, Saudi Arabia and Egypt were the other participants.",
-      "matters": "The withdrawal complicates a joint diplomatic effort to secure a ceasefire and a civilian transition.",
-      "watch": "Whether the remaining governments put forward a joint truce proposal, and whether Sudan’s warring parties agree to any aid access.",
+      "sourceNote": "Associated Press",
+      "title": "Russian strikes kill five in Kyiv, four at a shopping mall",
+      "changed": "Kyiv’s military administration said four civilians died at a shopping mall and one elsewhere in the capital on Thursday.",
+      "matters": "The strikes add to civilian casualties as Ukraine faces sustained attacks on cities and its power grid heading into winter.",
+      "watch": "Updated casualty reports and the extent of power disruption from the week’s wider attacks.",
       "lead": false,
       "group": {
         "label": "The world beyond the lead",
-        "title": "The foreign governments still need a workable truce proposal.",
-        "note": "The UAE says it continues to support a ceasefire and civilian transition.",
+        "title": "Civilian losses mount as winter approaches",
+        "note": "The casualty count comes from Kyiv’s military administration.",
         "break": true
       },
       "sources": [
         {
-          "label": "Associated Press · the withdrawal and mediation context",
-          "url": "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4"
-        },
-        {
-          "label": "Reuters · the UAE’s explanation and the group’s membership",
-          "url": "https://www.streetinsider.com/Reuters/UAE%2Bwithdraws%2Bfrom%2BQuad%2Bgrouping%2Bset%2Bup%2Bto%2Bend%2Bwar%2Bin%2BSudan/27423588.html"
+          "label": "Associated Press · Kyiv casualty reports and the week’s strikes",
+          "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
         }
       ]
     },
     {
-      "id": "adp-november-private-payrolls",
+      "id": "us-ism-november-services-orders-employment",
       "number": "03",
       "category": "Economy & markets",
-      "sourceNote": "ADP Research · Bureau of Labor Statistics",
-      "title": "ADP estimates US private employers added 76,000 jobs in November",
-      "changed": "ADP’s Wednesday report estimated that private payrolls rose by 76,000 in November.",
-      "matters": "It gives an early read on private hiring ahead of the official jobs report and next week’s Federal Reserve meeting.",
-      "watch": "Friday’s Bureau of Labor Statistics release for the broader payroll count and the unemployment rate.",
+      "sourceNote": "Institute for Supply Management · US Bureau of Labor Statistics",
+      "title": "US services orders climb as the survey’s employment index falls",
+      "changed": "Thursday’s ISM survey put November’s new-orders index at 61.9, its highest since December 2021. The employment index fell below 50 to 48.9.",
+      "matters": "More survey respondents reported stronger orders while the employment reading pointed to contraction. The two measures track different things.",
+      "watch": "The official US jobs release at 4:30 p.m. Doha time today, especially payroll growth and unemployment.",
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "A payroll estimate ahead of Friday’s official count.",
-        "note": "ADP and the official government survey use different data and methods.",
+        "title": "New orders rose more broadly than staffing",
+        "note": "The ISM figures are survey indexes. Payroll counts come from a separate release.",
         "break": true
       },
       "sources": [
         {
-          "label": "ADP Research · November payroll estimate and methodology",
-          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+          "label": "Institute for Supply Management · November services report",
+          "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/nmi/wong202611svcs.pdf#page=1"
         },
         {
-          "label": "Bureau of Labor Statistics · official release schedule",
-          "url": "https://www.bls.gov/ces/"
+          "label": "Bureau of Labor Statistics · jobs release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
         }
       ]
     },
     {
-      "id": "aws-claude-on-premises-ai-factories",
+      "id": "european-commission-meta-scam-ad-preliminary-findings",
       "number": "04",
       "category": "AI & technology",
-      "sourceNote": "Amazon · Anthropic",
-      "title": "AWS brings Claude into customers’ own data centres",
-      "changed": "Amazon and Anthropic announced that customers can access Claude through Amazon Bedrock on dedicated AWS-managed hardware inside their own facilities.",
-      "matters": "The arrangement could let institutions that must keep sensitive workloads in their own facilities use the same Bedrock interface their developers already know.",
-      "watch": "Which Claude models and features organisations can deploy on site, and what the dedicated environment costs to run.",
+      "sourceNote": "European Commission",
+      "title": "EU regulators issue preliminary findings against Meta over scam ads",
+      "changed": "The European Commission said it had preliminarily found Meta in breach of the Digital Services Act for failing to protect Facebook and Instagram users from scam advertising.",
+      "matters": "The Commission says millions of deceptive ads generated billions of impressions in the EU. The case tests how platforms assess and reduce risks from paid ads.",
+      "watch": "Meta’s response, any proposed changes to ad screening and the Commission’s eventual decision.",
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "Where the model runs and who runs it are separate decisions.",
-        "note": "The customer provides the site and power. AWS operates the dedicated equipment.",
+        "title": "What platforms are expected to do about paid scams",
+        "note": "The finding is preliminary.",
         "break": true
-      },
-      "background": {
-        "title": "A cloud service inside a customer facility",
-        "text": "A department can require its computing to happen on servers inside a particular building while still using software and equipment managed by an outside provider. AWS AI Factories packages that arrangement. Teams access Claude through Amazon Bedrock, AWS’s service for using AI models. That may ease location constraints for organisations that already rely on AWS, while procurement and oversight still have to cover the vendor’s role.",
-        "known": "AWS supplies and manages dedicated compute, networking and storage. The customer provides the site and power.",
-        "new": "Claude becomes available through Bedrock on that dedicated infrastructure. The separately announced Claude Managed Agents integration is in preview.",
-        "unknown": "The public announcements leave pricing and the exact deployment terms for individual customers open."
-      },
-      "evidence": {
-        "left": {
-          "label": "Physical boundary",
-          "text": "The installation sits inside the customer’s data centre."
-        },
-        "right": {
-          "label": "Operating boundary",
-          "text": "AWS runs the equipment, and developers access Claude through Bedrock."
-        }
       },
       "sources": [
         {
-          "label": "Amazon · where AWS installs the hardware and who operates it",
-          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
-        },
-        {
-          "label": "Anthropic · on-site Claude and the separate managed-agent preview",
-          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+          "label": "European Commission · preliminary findings on Meta’s scam ads",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
         }
       ]
     },
     {
-      "id": "united-dublin-dulles-a321xlr",
+      "id": "viva-aifa-us-route-applications",
       "number": "05",
       "category": "Aviation & tourism",
-      "sourceNote": "Dublin Airport · FlightStats",
-      "title": "United puts its long-range Airbus A321 on Dublin–Washington",
-      "changed": "United scheduled its single-aisle A321XLR on the Dublin–Dulles service from Wednesday. FlightStats recorded the 2 December flight operating with an Airbus A321neo-family aircraft.",
-      "matters": "The long-range narrowbody gives airlines another way to serve transatlantic routes with a smaller aircraft than a typical widebody.",
-      "watch": "Where United deploys the aircraft next and whether smaller aircraft allow new routes or more frequent service.",
+      "sourceNote": "El Financiero · Expansión",
+      "title": "Viva seeks 11 US routes from Mexico City’s Felipe Ángeles airport",
+      "changed": "Mexico’s transport secretary disclosed 11 Viva Aerobus applications after the US lifted restrictions on new routes. The airport director has described a first-quarter trial.",
+      "matters": "Sustained US service would give the newer Mexico City airport a stronger international role and travellers another departure point.",
+      "watch": "The services Viva actually puts on sale and which frequencies it keeps after the trial.",
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "A single aisle between Dublin and Washington.",
-        "note": "The airport identifies the A321XLR. The flight tracker uses the broader A321neo family label.",
+        "title": "The next test is a flight people will book",
+        "note": "The airline told El Financiero it was still working out routes, frequencies and schedules.",
         "break": true
+      },
+      "background": {
+        "title": "The value of a second airport depends on the whole journey",
+        "text": "A new nonstop looks good on a route map. A passenger choosing between two airports also weighs how long it takes to get there, when the flight leaves and how easily they can change plans. A trial gives Viva a chance to see how passengers make that trade-off before committing to a longer schedule.",
+        "known": "The transport secretary put Viva’s US applications from Felipe Ángeles at 11.",
+        "new": "The airport director described a trial in the first quarter of 2027, with continuation dependent on performance.",
+        "unknown": "Which routes, schedules and frequencies the airline will actually publish."
+      },
+      "evidence": {
+        "left": {
+          "label": "11 US applications",
+          "text": "The figure is the transport secretary’s count of Viva applications from Felipe Ángeles."
+        },
+        "right": {
+          "label": "First quarter of 2027",
+          "text": "The airport director’s trial window. The airline was still deciding schedules."
+        }
       },
       "sources": [
         {
-          "label": "Dublin Airport · A321XLR launch date, flight number and cabins",
-          "url": "https://www.routesonline.com/airports/2412/dublin-airport/news/299666840/united-airlines-to-debut-airbus-a321xlr-internationally-on-flights-to-dublin-this-december/"
+          "label": "El Financiero · the Mexican transport secretary’s count and Viva’s response",
+          "url": "https://www.elfinanciero.com.mx/empresas/2026/12/02/viva-aerobus-tendra-11-vuelos-a-eu-a-partir-de-2027/"
         },
         {
-          "label": "FlightStats · 2 December operation for UA229",
-          "url": "https://www.flightstats.com/v2/flight-details/UA/229?date=2&flightId=1422931439&month=12&year=2026"
+          "label": "Expansión · airport director’s trial plan and remaining requirements",
+          "url": "https://expansion.mx/empresas/2026/12/03/aifa-suma-8-nuevas-rutas-internacionales-a-partir-de-2027?_amp=true"
         }
       ]
     },
     {
-      "id": "ergon-house-london-food-hotel-retail",
+      "id": "dollar-general-traffic-fiscal-q3-2026",
       "number": "06",
       "category": "Restaurants & consumer",
-      "sourceNote": "Shaftesbury Capital · Ergon",
-      "title": "A Greek food retailer opens a 25-room hotel in Covent Garden",
-      "changed": "Ergon and landlord Shaftesbury Capital confirmed the opening of Ergon House London, the Greek hospitality group’s first hotel outside Greece.",
-      "matters": "The building brings together a restaurant, deli, grocery shop and guest rooms, giving the same food brand several ways to earn from local customers and visitors.",
-      "watch": "Whether Ergon can build repeat trade in the restaurant and shop alongside demand for the rooms.",
+      "sourceNote": "Dollar General",
+      "title": "Dollar General reports more visits and bigger bills at existing stores",
+      "changed": "The US discount retailer said Thursday that third-quarter same-store sales rose 3.1%, with traffic up 1.4% and the average transaction up 1.6%.",
+      "matters": "The sales gain included more customer traffic, and operating profit also rose. One chain’s quarter gives a narrower signal than market-wide spending data.",
+      "watch": "Holiday-quarter traffic and whether the retailer can keep growing sales while holding margins.",
       "lead": false,
       "group": {
         "label": "Restaurants & consumer",
-        "title": "A food brand builds a hotel around a restaurant and deli.",
-        "note": "The landlord announced the opening on Wednesday. The rooftop bar is due later in December.",
+        "title": "Store traffic explains part of the sales gain",
+        "note": "The quarter ended 30 October, ahead of the busiest holiday weeks.",
         "break": true
       },
       "background": {
-        "title": "One building, several reasons to return",
-        "text": "Ergon started by selling Greek produce before combining a market, deli and restaurant. The London hotel adds an overnight stay to that mix. Someone can buy pantry items after lunch, and a neighbour can come back for coffee without booking a room. Those are plausible advantages of sharing a building. Each part still has its own costs and has to earn the space it occupies.",
-        "known": "The Covent Garden property has 25 guest rooms, a restaurant, a deli and café, and a shop for Greek produce.",
-        "new": "This is Ergon’s first hotel outside Greece, extending a brand that began in food retail.",
-        "unknown": "The opening announcement gives no breakdown of revenue or profitability across rooms, food and retail."
+        "title": "Break a sales gain into visits and spending",
+        "text": "A retailer can book higher sales because more people check out, because each transaction is larger, or because both move up. Dollar General reported both across comparable stores. Operating profit rose 11.9%, while the company reported spending more than $650 million on improvements, upgrades, remodels and relocations of existing stores in the first 39 weeks of the year.",
+        "known": "Same-store sales, traffic and average transaction value all rose year on year.",
+        "new": "The company reported its quarter through 30 October and gave a fiscal 2027 real estate plan.",
+        "unknown": "How much of the traffic gain persists through the holidays, and what role price and product mix played in the bigger transactions."
       },
       "evidence": {
         "left": {
-          "label": "Local trade",
-          "text": "The restaurant, café and store give neighbours reasons to visit between hotel stays."
+          "label": "1.4% more traffic",
+          "text": "Dollar General’s reported increase in visits at comparable stores."
         },
         "right": {
-          "label": "Hospitality",
-          "text": "The 25 rooms give visitors another way to buy into the same food-led experience."
+          "label": "1.6% bigger transaction",
+          "text": "Dollar General’s reported increase in average transaction amount at comparable stores."
         }
       },
       "sources": [
         {
-          "label": "Shaftesbury Capital · opening, format and Ergon’s early retail business",
-          "url": "https://www.shaftesburycapital.com/news-insights/2026/ergon-house-opens-its-first-hotel-outside-greece-in-shaftesbury-capital-s-covent-garden"
-        },
-        {
-          "label": "Ergon · London restaurants, rooms and retail offer",
-          "url": "https://houses.ergonfoods.com/ergon-house-london"
+          "label": "Dollar General · reported results and store investment",
+          "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-reports-third-quarter-2026-results/7c1a8c7e-01ff-48d3-ad86-95c0b7c1198c"
         }
       ]
     }
@@ -272,105 +260,101 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A UV lamp reveals a porcupine in blue, green and yellow",
-      "text": "Researchers in Chetumal documented photoluminescence in Mexican hairy dwarf porcupines in a November study. Under ultraviolet light, different parts of the animals gave off visible blue, green and yellow hues. Tissue absorbs the ultraviolet light and re-emits it as visible light. The glow helped the team spot these nocturnal porcupines high in trees.",
-      "url": "https://www.ecosur.mx/descubren-que-puercoespin-mexicano-brilla-bajo-luz-ultravioleta/"
+      "title": "A spacecraft borrowed speed from Earth",
+      "text": "NASA’s Europa Clipper swung about 3,200 km above Earth on Thursday on its way to Jupiter. As Earth’s gravity bent the spacecraft’s path, the encounter changed its speed around the Sun. The planet loses a minuscule amount of orbital energy in the exchange. NASA also used the flyby to test instruments for studying what lies beneath Europa’s ice.",
+      "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
     },
     {
-      "label": "Qatar aviation",
-      "title": "Qatar Airways and Xiamen Airlines add six codeshare routes",
-      "text": "AeroRoutes reported on Wednesday that the changes took effect in late November. Qatar Airways adds its code to Xiamen-operated flights from Xiamen to Bangkok and Kuala Lumpur. Xiamen Airlines adds its code to Qatar-operated flights from Doha to four Chinese cities.",
-      "url": "https://www.aeroroutes.com/eng/261202-qrmfcodeshare"
+      "label": "On the calendar",
+      "title": "Doha Forum opens on Saturday",
+      "text": "The 5–6 December programme includes sessions on global energy markets and regional mediation. A panel on the Iran crisis lists speakers from Qatar, Oman, Pakistan and Türkiye.",
+      "url": "https://dohaforum.org/program"
     },
     {
-      "label": "Qatar capital markets",
-      "title": "Qatar updates its rules for sovereign green financing",
-      "text": "Qatar’s finance ministry updated its green financing framework. Moody’s gave the framework a second-party sustainability score of SQS2, or Very Good. Qatar previously issued $2.5 billion in sovereign green bonds in 2024.",
-      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/03/business-20261203-1-1796247818.pdf?ts=1796247818#page=1"
+      "label": "Conservation",
+      "title": "The sei whale moves from Endangered to Vulnerable",
+      "text": "The IUCN estimates about 45,000 mature sei whales worldwide, up from an estimated low of around 15,000 in the mid-1970s. The figures are projections for a whale that is hard to observe offshore.",
+      "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
     }
   ],
   "attention": {
-    "title": "Read who runs Claude inside the customer’s data centre",
-    "text": "Amazon’s announcement spells out what the customer provides and what AWS operates. It also explains how developers access Claude once the equipment is in place.",
-    "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+    "title": "Follow Europa Clipper’s path past Earth",
+    "text": "NASA’s Jet Propulsion Laboratory shows what the flyby did for the spacecraft’s route and how measuring Earth’s magnetic field helps prepare an instrument for Europa.",
+    "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
   },
   "ignore": {
-    "title": "A morning swing in AI shares",
-    "text": "Wednesday’s early moves in AI stocks tell you little about what customers will pay for the technology. Customer commitments and operating margins give you more to work with."
+    "title": "Bitcoin’s one-day price move as a measure of encryption risk",
+    "text": "Thursday’s selloff shows how investors reacted to warnings. For the underlying security question, follow what researchers can demonstrate and whether services publish plans to update their systems."
   },
   "history": {
-    "id": "history-sher-shah-road-rest-houses",
+    "id": "history-antarctic-treaty-claims-science",
     "number": "07",
     "readTime": "4 min",
-    "era": "16th-century South Asia",
-    "title": "The rest houses that made Sher Shah’s road worth travelling",
-    "deck": "Sher Shah Suri rebuilt a route across northern India and Bengal. At intervals, he added places to sleep, trade and find water. The Mughal emperors inherited a road they could build on.",
+    "era": "1957–1961 · Antarctica",
+    "title": "How twelve countries agreed to leave Antarctica’s borders unresolved",
+    "deck": "Seven countries had territorial claims, some on the same ground. The Antarctic Treaty preserved their positions and gave signatories rules for doing science and inspecting one another’s stations.",
     "sections": [
       {
-        "title": "An old route was waiting to be made more useful",
-        "text": "Trade routes crossed the north of the subcontinent long before Sher Shah Suri took power in 1540. He made an older alignment the main road of his territory. It linked Lahore, Delhi and Agra to Sonargaon in Bengal, with branches linking Agra to western and central India and Lahore to Multan. Those links gave rulers a way to move across a large domain and offered merchants more ways to reach its towns and markets."
+        "title": "The scientists were already there",
+        "text": "During the International Geophysical Year of 1957–58, twelve countries established fifty Antarctic research stations, according to the US National Science Foundation. The effort showed what governments could do alongside one another on the continent. It also left a question for diplomacy. What would happen to those stations and the freedoms that made the research possible once the programme ended?"
       },
       {
-        "title": "A traveller needed a place to stop",
-        "text": "Sher Shah put sarais, or rest houses, at intervals along the road. The historian Abbas Khan Sarwani describes facilities for Hindu and Muslim travellers and markets at the rest houses. Wells and other water structures supported journeys along the route over successive periods. Together, they made the next part of a journey easier to plan. Someone carrying goods could choose a stopping place where there was also a chance to buy supplies or meet buyers."
+        "title": "Seven claims went into the negotiations",
+        "text": "Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom had territorial claims. Some overlapped. Other countries declined to recognise any of them. Article IV let governments preserve those positions. It also ruled out new claims and extensions while the treaty is in force. Operating a station or conducting an expedition during that period could neither strengthen nor weaken a claim. Governments could therefore accept a rival’s presence without conceding territory."
       },
       {
-        "title": "The Mughals had reasons to keep building",
-        "text": "The Sur dynasty lost power in the mid-sixteenth century. Its road still connected towns, trading routes and the rulers’ centres of power. Later Mughal patrons added infrastructure along the route. India’s UNESCO tentative-list submission records Mughal-era bridges, distance markers, rest houses and water structures. It also describes Emperor Jahangir ordering landholders in remote areas to build rest houses to encourage settlement."
+        "title": "A station could be inspected",
+        "text": "The treaty reserved Antarctica for peaceful purposes, preserved freedom of scientific investigation and called for the free exchange of research results. Its inspection provisions let parties entitled to appoint observers send them to stations, installations and equipment. A government assessing a rival’s presence had a way to see what was there. The treaty allowed use of military personnel or equipment for scientific research or another peaceful purpose, so an inspection could help distinguish the role of an installation from the uniforms of people operating it."
       },
       {
-        "title": "The stops changed what the road could do",
-        "text": "The road helped rulers move people and supplies. The markets and rest houses made the same route useful for traders making their own decisions. That shared usefulness gave later governments and local patrons practical reasons to keep investing in it. The road’s alignment had value, and the services at intervals made more of it available to travellers."
+        "title": "The agreement separated ownership from day-to-day conduct",
+        "text": "The twelve participants signed in Washington in 1959, and the treaty came into force in 1961. The territorial positions stayed on the record. What changed was the set of actions governments could take together while those positions remained unresolved. They could continue research, share what they learned and inspect one another’s facilities under a common set of rules."
       }
     ],
     "timeline": [
       {
-        "date": "Before the 1500s",
-        "text": "Older routes connect settlements and trading centres across northern South Asia."
+        "date": "1957–1958",
+        "text": "The International Geophysical Year brings twelve countries into Antarctic research."
       },
       {
-        "date": "1540–1545",
-        "text": "Sher Shah Suri rules and improves an arterial route with rest houses and branches."
+        "date": "1 December 1959",
+        "text": "The twelve sign the Antarctic Treaty in Washington."
       },
       {
-        "date": "From 1555",
-        "text": "Mughal rule returns, and later patrons develop the road and its services."
-      },
-      {
-        "date": "2015",
-        "text": "India adds sites along the road to its tentative list for World Heritage nomination."
+        "date": "1961",
+        "text": "The treaty enters into force."
       }
     ],
     "sources": [
       {
-        "label": "UNESCO World Heritage Centre · India’s account of the route and surviving infrastructure",
-        "url": "https://whc.unesco.org/en/tentativelists/6056"
+        "label": "Antarctic Treaty Secretariat · the agreement, territorial claims and inspections",
+        "url": "https://www.ats.aq/e/antarctictreaty.html"
       },
       {
-        "label": "Rajdhani College reading · Sarwani’s account and the commercial role of the road",
-        "url": "https://rajdhanicollege.ac.in/admin/ckeditor/ckfinder/userfiles/files/CamScanner%2005-07-2020%2010.25.25.pdf#page=11"
+        "label": "US National Science Foundation · International Geophysical Year stations and signatories",
+        "url": "https://www.nsf.gov/od/opp/us-antarctic-program"
       }
     ],
-    "thesis": "A long road becomes more useful when travellers can plan where to rest, get water and trade along it."
+    "thesis": "By preserving each party’s position on ownership, the treaty made it possible to agree on what countries could do on the continent."
   },
   "threads": [
     {
-      "status": "Cabinet approved a draft",
-      "title": "Qatar’s bankruptcy framework",
-      "text": "Follow Shura Council review, the published text and any commencement date. The terms for restructuring and the protections creditors retain are still open.",
+      "status": "Resolution adopted",
+      "title": "Travel and tourism rules across OIC countries",
+      "text": "Track the first visa pilot or certificate-recognition agreement, then see whether travellers or operators can use it.",
       "progress": 24
     },
     {
-      "status": "Dedicated deployment announced",
-      "title": "Where companies run AI",
-      "text": "Track which services are available on site, what the vendor still manages and which organisations take up the offer.",
-      "progress": 35
+      "status": "Cabinet approved a draft",
+      "title": "Qatar’s bankruptcy framework",
+      "text": "Follow Shura Council review and the proposed protections available during a restructuring.",
+      "progress": 24
     },
     {
-      "status": "UAE withdrew",
-      "title": "Sudan ceasefire diplomacy",
-      "text": "Follow changes in mediation, any proposal accepted by both sides and practical measures to improve aid access.",
-      "progress": 25
+      "status": "Preliminary finding issued",
+      "title": "EU enforcement of platform advertising rules",
+      "text": "Watch for Meta’s response and changes that affect the approval of paid advertisements.",
+      "progress": 33
     }
   ]
 }
