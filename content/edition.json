@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Friday, 4 December 2026",
-    "edition": "098",
-    "updated": "7:05 AM"
+    "display": "Saturday, 5 December 2026",
+    "edition": "099",
+    "updated": "7:03 AM"
   },
-  "worldSentence": "Qatar took the chair of an Islamic tourism conference, US service businesses reported stronger orders and weaker employment, and EU regulators issued a preliminary finding against Meta over scam ads.",
-  "standfirst": "What Qatar’s tourism agreement could change for travellers and operators. Also today, civilian losses in Kyiv, a trial for US flights from a second Mexico City airport and a spacecraft that borrowed speed from Earth.",
+  "worldSentence": "Qatar and the US discussed keeping shipping lanes open, US hiring stalled in November, and France and Britain agreed to tighten enforcement against Russia’s shadow fleet.",
+  "standfirst": "Five minutes on the Gulf talks, the revisions behind the US jobs number, and the new JFK terminal where the same counter can serve different airlines.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -34,225 +34,233 @@
     }
   ],
   "connected": {
-    "title": "Three figures worth keeping",
+    "title": "Three numbers from Friday’s news",
     "signals": [
       {
-        "label": "US SERVICES NEW ORDERS",
-        "value": "61.9",
-        "text": "November’s ISM index, the highest reading since December 2021."
+        "label": "US PAYROLL REVISIONS",
+        "value": "−78,000",
+        "text": "The combined reduction to the September and October payroll estimates."
       },
       {
-        "label": "FELIPE ÁNGELES TO THE US",
-        "value": "11 routes",
-        "text": "Viva applications disclosed by Mexico’s transport secretary."
+        "label": "CALIFORNIA AI CONTRACT",
+        "value": "50%",
+        "text": "The usage discount OpenAI announced for eligible state and local agencies."
       },
       {
-        "label": "DOLLAR GENERAL TRAFFIC",
-        "value": "+1.4%",
-        "text": "Year-on-year increase at comparable stores in the third quarter."
+        "label": "RESTAURANT SALE",
+        "value": "$15m",
+        "text": "The proposed base price for 99 Restaurants, before adjustments and any performance payment."
       }
     ],
-    "note": "An index, an application count and a reported change in traffic."
+    "note": "The payroll figure revises measured employment. The other two are terms from announced agreements."
   },
   "stories": [
     {
-      "id": "qatar-oic-doha-tourism-resolution",
+      "id": "qatar-us-iran-mediation-december-4",
       "number": "01",
       "category": "Qatar & the Gulf",
-      "sourceNote": "Gulf Times · Qatar News Agency",
-      "title": "Qatar takes the chair as Islamic tourism ministers agree on visas and halal standards",
-      "changed": "Qatar took over from Uzbekistan on Thursday as ministers adopted the Doha Resolution, calling for easier visa procedures and mutual recognition of relevant halal certifications.",
-      "matters": "If countries follow through, travellers could face fewer visa steps and hospitality operators could have fewer certification systems to navigate.",
-      "watch": "The first country pairs to publish an agreement or pilot scheme, and which certificates or visa procedures it covers.",
+      "sourceNote": "Reuters · Axios",
+      "title": "Qatar and the US discuss de-escalation and keeping Gulf shipping lanes open",
+      "changed": "Qatar’s emir and US President Donald Trump discussed regional de-escalation and freedom of navigation on Friday, a day after Axios says US Vice-President JD Vance met Qatari and Emirati officials.",
+      "matters": "The Gulf intermediaries can relay positions to Tehran while Washington and Iran still have no announced talks. Clearer rules for passage would affect shipping decisions across the Gulf.",
+      "watch": "A date and agenda confirmed by Washington and Tehran, or a published change to arrangements for commercial shipping.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "Where a regional tourism agreement could change a traveller’s booking",
-        "note": "Member countries still set their own visa rules.",
+        "title": "What would move Gulf mediation towards an agreement?",
+        "note": "The Qatari readout confirms Friday’s call. The Thursday meeting and its purpose come from Axios reporting.",
         "break": false
       },
       "background": {
-        "title": "Two ways to make a trip easier to book",
-        "text": "A traveller weighs how difficult it is to get in and whether the destination has services they trust. A visa that asks for fewer documents can help with the first. If another country recognises a hotel supplier’s halal certificate, the operator may face less paperwork and visitors have a clearer basis for judging what is offered. Both gains depend on what governments or certifying bodies implement.",
-        "known": "The conference adopted a resolution that encourages cooperation and respects national law.",
-        "new": "Qatar now chairs the conference and can bring members together to develop specific projects.",
-        "unknown": "The announcement gives no countries, start dates or certificates for any reciprocal recognition scheme."
+        "title": "Mediators can test terms before principals meet",
+        "text": "An intermediary can find out which proposed steps the other side might accept and relay the answer privately. Axios reports that Vance wanted Qatar and the UAE to convey a consistent US position. The two governments have contacts with different parts of Iran’s leadership. That gives Washington more than one way to ask about Tehran’s terms, while Iran and the US still control whether talks begin.",
+        "known": "Qatar’s readout says maritime navigation and the protection of civilians in Gaza were discussed.",
+        "new": "Axios reported on Friday that Vance met Qatari and Emirati officials on Thursday about outreach to Iran.",
+        "unknown": "Whether Iran and the US will agree on conditions for meeting or issue any joint maritime assurances."
       },
       "evidence": {
         "left": {
-          "label": "Visa procedures",
-          "text": "The resolution calls for members to share ways to simplify travel procedures under their own laws."
+          "label": "Friday’s call",
+          "text": "Qatar publicly acknowledged the call and listed diplomacy, maritime navigation and Gaza among the topics."
         },
         "right": {
-          "label": "Certification",
-          "text": "Mutual recognition would require agreement over which standards and certifying bodies qualify."
+          "label": "Thursday’s meeting",
+          "text": "Axios, citing people briefed on the meeting, reported that Vance sought to align the messages conveyed to Iran."
         }
       },
       "sources": [
         {
-          "label": "Gulf Times · the Doha Resolution and Qatar’s chairmanship",
-          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/04/main-20261204-1-1796334392.pdf?ts=1796334392#page=1"
+          "label": "Reuters · Qatar’s account of the call",
+          "url": "https://www.investing.com/news/commodities-news/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza-5067958"
         },
         {
-          "label": "Qatar News Agency · the ministerial meeting and 2028–30 hosts",
-          "url": "https://qna.org.qa/en/news/news-details?date=3%2F12%2F2026&id=qatar-takes-over-presidency-of-oic-tourism-conference-as-members-adopt-doha-resolution"
+          "label": "Axios · the Vance meeting and the status of direct talks",
+          "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war"
         }
       ]
     },
     {
-      "id": "kyiv-mall-strike-december-3",
+      "id": "paris-russian-shadow-fleet-joint-statement",
       "number": "02",
       "category": "World affairs",
-      "sourceNote": "Associated Press",
-      "title": "Russian strikes kill five in Kyiv, four at a shopping mall",
-      "changed": "Kyiv’s military administration said four civilians died at a shopping mall and one elsewhere in the capital on Thursday.",
-      "matters": "The strikes add to civilian casualties as Ukraine faces sustained attacks on cities and its power grid heading into winter.",
-      "watch": "Updated casualty reports and the extent of power disruption from the week’s wider attacks.",
+      "sourceNote": "France Diplomatie · Associated Press",
+      "title": "France and Britain agree with partners to step up checks on Russia’s shadow fleet",
+      "changed": "Friday’s Paris statement calls for more coordinated boardings and inspections under international law, and for sanctions on more vessels and supporting businesses.",
+      "matters": "The fleet helps Russia keep oil exports moving under sanctions. Wider enforcement could raise the cost of sustaining those shipments.",
+      "watch": "New vessel or service-provider designations and evidence of follow-through on inspections.",
       "lead": false,
       "group": {
-        "label": "The world beyond the lead",
-        "title": "Civilian losses mount as winter approaches",
-        "note": "The casualty count comes from Kyiv’s military administration.",
+        "label": "World affairs",
+        "title": "A wider effort to enforce shipping sanctions",
+        "note": "The statement sets out commitments. The impact on Russian export volumes is still uncertain.",
         "break": true
       },
       "sources": [
         {
-          "label": "Associated Press · Kyiv casualty reports and the week’s strikes",
-          "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
+          "label": "France Diplomatie · the joint statement",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-ministerielle-consacree-a-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement"
+        },
+        {
+          "label": "Associated Press · what the partners agreed",
+          "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52"
         }
       ]
     },
     {
-      "id": "us-ism-november-services-orders-employment",
+      "id": "us-november-payrolls-revisions-2026",
       "number": "03",
       "category": "Economy & markets",
-      "sourceNote": "Institute for Supply Management · US Bureau of Labor Statistics",
-      "title": "US services orders climb as the survey’s employment index falls",
-      "changed": "Thursday’s ISM survey put November’s new-orders index at 61.9, its highest since December 2021. The employment index fell below 50 to 48.9.",
-      "matters": "More survey respondents reported stronger orders while the employment reading pointed to contraction. The two measures track different things.",
-      "watch": "The official US jobs release at 4:30 p.m. Doha time today, especially payroll growth and unemployment.",
+      "sourceNote": "US Bureau of Labor Statistics · Federal Reserve",
+      "title": "US payrolls edge down as earlier hiring estimates are cut",
+      "changed": "Friday’s report put November payrolls down 6,000, cut the September and October estimates by 78,000 combined, and put unemployment at 4.0%.",
+      "matters": "The revisions point to less hiring heading into November than previously measured, ahead of the Federal Reserve’s 8–9 December meeting.",
+      "watch": "The Fed’s new projections and whether December’s report revises the November estimate.",
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "New orders rose more broadly than staffing",
-        "note": "The ISM figures are survey indexes. Payroll counts come from a separate release.",
+        "title": "The backward revisions carry more weight than the November minus sign",
+        "note": "The statistics agency described the November payroll figure as essentially unchanged.",
         "break": true
+      },
+      "background": {
+        "title": "Count jobs and people separately",
+        "text": "The payroll survey asks employers how many jobs are on their books. The unemployment rate comes from a survey of households and counts the share of people in the labour force who are seeking a job. The measures can move differently. The revised figures put September hiring at 3,000 and October hiring at 144,000, so hiring still varied markedly between months.",
+        "known": "The two headline measures come from different surveys.",
+        "new": "September was revised from a gain of 60,000 to 3,000. October’s gain was cut from 165,000 to 144,000.",
+        "unknown": "How much later revisions will change November’s estimate and how the Fed will weigh weaker hiring against inflation."
+      },
+      "evidence": {
+        "left": {
+          "label": "November payrolls",
+          "text": "An estimated 6,000 fewer jobs. The agency characterised the change as essentially flat."
+        },
+        "right": {
+          "label": "September and October",
+          "text": "The earlier two monthly estimates were reduced by 57,000 and 21,000 respectively."
+        }
       },
       "sources": [
         {
-          "label": "Institute for Supply Management · November services report",
-          "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/nmi/wong202611svcs.pdf#page=1"
+          "label": "BLS · November jobs report and revisions",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
         },
         {
-          "label": "Bureau of Labor Statistics · jobs release schedule",
-          "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+          "label": "Federal Reserve · December meeting calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
         }
       ]
     },
     {
-      "id": "european-commission-meta-scam-ad-preliminary-findings",
+      "id": "california-openai-agency-procurement",
       "number": "04",
       "category": "AI & technology",
-      "sourceNote": "European Commission",
-      "title": "EU regulators issue preliminary findings against Meta over scam ads",
-      "changed": "The European Commission said it had preliminarily found Meta in breach of the Digital Services Act for failing to protect Facebook and Instagram users from scam advertising.",
-      "matters": "The Commission says millions of deceptive ads generated billions of impressions in the EU. The case tests how platforms assess and reduce risks from paid ads.",
-      "watch": "Meta’s response, any proposed changes to ad screening and the Commission’s eventual decision.",
+      "sourceNote": "OpenAI",
+      "title": "California agencies get a statewide way to buy ChatGPT Enterprise",
+      "changed": "OpenAI announced Friday that eligible state and local agencies face no monthly per-user platform fee, get a 50% usage discount and have no minimum seat or spending commitment.",
+      "matters": "Smaller agencies can test one workflow without buying seats across a whole department.",
+      "watch": "Which agencies opt in, which tasks they pick and whether they report results.",
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "What platforms are expected to do about paid scams",
-        "note": "The finding is preliminary.",
+        "title": "California lowers the cost of starting an agency trial",
+        "note": "The vendor announced the terms. Agency-level uptake and results are unknown.",
         "break": true
       },
       "sources": [
         {
-          "label": "European Commission · preliminary findings on Meta’s scam ads",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+          "label": "OpenAI · the agreement and published pricing terms",
+          "url": "https://openai.com/index/expanding-ai-access-california-government/"
         }
       ]
     },
     {
-      "id": "viva-aifa-us-route-applications",
+      "id": "jfk-terminal-6-shared-bag-drop",
       "number": "05",
       "category": "Aviation & tourism",
-      "sourceNote": "El Financiero · Expansión",
-      "title": "Viva seeks 11 US routes from Mexico City’s Felipe Ángeles airport",
-      "changed": "Mexico’s transport secretary disclosed 11 Viva Aerobus applications after the US lifted restrictions on new routes. The airport director has described a first-quarter trial.",
-      "matters": "Sustained US service would give the newer Mexico City airport a stronger international role and travellers another departure point.",
-      "watch": "The services Viva actually puts on sale and which frequencies it keeps after the trial.",
+      "sourceNote": "AFAR · SITA",
+      "title": "JFK opens Terminal 6 with shared check-in and bag drop",
+      "changed": "An All Nippon Airways flight became the terminal’s first commercial arrival on Thursday. AFAR reported on the opening Friday.",
+      "matters": "Airlines can share equipment and switch a bag drop between self-service and staffed operation as departure volumes change.",
+      "watch": "Queues and staff coverage as more airlines move in, especially on days when their departures cluster.",
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "The next test is a flight people will book",
-        "note": "The airline told El Financiero it was still working out routes, frequencies and schedules.",
+        "title": "The same bag drop can serve different airlines",
+        "note": "Opening day establishes that the terminal is operating. It gives little evidence about peak performance.",
         "break": true
       },
       "background": {
-        "title": "The value of a second airport depends on the whole journey",
-        "text": "A new nonstop looks good on a route map. A passenger choosing between two airports also weighs how long it takes to get there, when the flight leaves and how easily they can change plans. A trial gives Viva a chance to see how passengers make that trade-off before committing to a longer schedule.",
-        "known": "The transport secretary put Viva’s US applications from Felipe Ángeles at 11.",
-        "new": "The airport director described a trial in the first quarter of 2027, with continuation dependent on performance.",
-        "unknown": "Which routes, schedules and frequencies the airline will actually publish."
+        "title": "A bank of bag drops can be allocated as demand moves",
+        "text": "An airline needs its most check-in capacity when several departures overlap. A counter set aside for one carrier can sit idle while another carrier has a queue. SITA says Terminal 6 uses shared kiosks, counters and bag drops. The bag-drop unit can be staffed when a passenger needs help, and the airline decides whether to use facial recognition for identity checks.",
+        "known": "SITA documented the shared equipment and the staffing options before the opening.",
+        "new": "AFAR witnessed the first commercial arrival at Terminal 6 on 3 December.",
+        "unknown": "What happens to queues, staffing requirements and reliability as more airlines begin using the equipment."
       },
       "evidence": {
         "left": {
-          "label": "11 US applications",
-          "text": "The figure is the transport secretary’s count of Viva applications from Felipe Ángeles."
+          "label": "Shared hardware",
+          "text": "Airlines share counters, kiosks and bag drops through the terminal’s common-use system."
         },
         "right": {
-          "label": "First quarter of 2027",
-          "text": "The airport director’s trial window. The airline was still deciding schedules."
+          "label": "One first arrival",
+          "text": "All Nippon Airways operated the first arrival. The terminal opens in phases through 2028."
         }
       },
       "sources": [
         {
-          "label": "El Financiero · the Mexican transport secretary’s count and Viva’s response",
-          "url": "https://www.elfinanciero.com.mx/empresas/2026/12/02/viva-aerobus-tendra-11-vuelos-a-eu-a-partir-de-2027/"
+          "label": "AFAR · the first arrival and the phased airline move",
+          "url": "https://www.afar.com/magazine/a-first-look-at-jfks-new-terminal-6"
         },
         {
-          "label": "Expansión · airport director’s trial plan and remaining requirements",
-          "url": "https://expansion.mx/empresas/2026/12/03/aifa-suma-8-nuevas-rutas-internacionales-a-partir-de-2027?_amp=true"
+          "label": "SITA · the shared equipment and operating options",
+          "url": "https://www.sita.aero/about-us/pressroom/news-releases/jfks-new-terminal-6-sets-a-new-standard-for-the-airport-of-the-future-built-on-self-service-bag-drop-as-the-default/"
         }
       ]
     },
     {
-      "id": "dollar-general-traffic-fiscal-q3-2026",
+      "id": "cannae-ninety-nine-restaurants-sale",
       "number": "06",
       "category": "Restaurants & consumer",
-      "sourceNote": "Dollar General",
-      "title": "Dollar General reports more visits and bigger bills at existing stores",
-      "changed": "The US discount retailer said Thursday that third-quarter same-store sales rose 3.1%, with traffic up 1.4% and the average transaction up 1.6%.",
-      "matters": "The sales gain included more customer traffic, and operating profit also rose. One chain’s quarter gives a narrower signal than market-wide spending data.",
-      "watch": "Holiday-quarter traffic and whether the retailer can keep growing sales while holding margins.",
+      "sourceNote": "Cannae Holdings",
+      "title": "Cannae agrees to sell 99 Restaurants with up to $3m tied to performance",
+      "changed": "Cannae announced a $15 million base price, subject to adjustments, and up to $3 million more based on the chain’s performance in the three years after closing.",
+      "matters": "The performance payment gives the seller a stake in results after it hands over the business.",
+      "watch": "Closing, disclosure of the buyer and any operating changes the new owner announces.",
       "lead": false,
       "group": {
         "label": "Restaurants & consumer",
-        "title": "Store traffic explains part of the sales gain",
-        "note": "The quarter ended 30 October, ahead of the busiest holiday weeks.",
+        "title": "Future results determine part of the restaurant chain’s sale price",
+        "note": "Cannae did not identify the buyer. The deal remains subject to closing conditions.",
         "break": true
-      },
-      "background": {
-        "title": "Break a sales gain into visits and spending",
-        "text": "A retailer can book higher sales because more people check out, because each transaction is larger, or because both move up. Dollar General reported both across comparable stores. Operating profit rose 11.9%, while the company reported spending more than $650 million on improvements, upgrades, remodels and relocations of existing stores in the first 39 weeks of the year.",
-        "known": "Same-store sales, traffic and average transaction value all rose year on year.",
-        "new": "The company reported its quarter through 30 October and gave a fiscal 2027 real estate plan.",
-        "unknown": "How much of the traffic gain persists through the holidays, and what role price and product mix played in the bigger transactions."
-      },
-      "evidence": {
-        "left": {
-          "label": "1.4% more traffic",
-          "text": "Dollar General’s reported increase in visits at comparable stores."
-        },
-        "right": {
-          "label": "1.6% bigger transaction",
-          "text": "Dollar General’s reported increase in average transaction amount at comparable stores."
-        }
       },
       "sources": [
         {
-          "label": "Dollar General · reported results and store investment",
-          "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-reports-third-quarter-2026-results/7c1a8c7e-01ff-48d3-ad86-95c0b7c1198c"
+          "label": "Cannae Holdings · proposed price and deal terms",
+          "url": "https://www.businesswire.com/news/home/20261204632433/en/Cannae-Holdings-Inc.-Has-Entered-into-a-Definitive-Agreement-to-Sell-99-Restaurants"
+        },
+        {
+          "label": "Financial Times · syndicated company announcement",
+          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612041409BIZWIRE_USPRX____20261204_BW632433-1"
         }
       ]
     }
@@ -260,101 +268,103 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A spacecraft borrowed speed from Earth",
-      "text": "NASA’s Europa Clipper swung about 3,200 km above Earth on Thursday on its way to Jupiter. As Earth’s gravity bent the spacecraft’s path, the encounter changed its speed around the Sun. The planet loses a minuscule amount of orbital energy in the exchange. NASA also used the flyby to test instruments for studying what lies beneath Europa’s ice.",
-      "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+      "title": "How did wallabies reach an island across 100 kilometres of open water?",
+      "text": "Researchers found bones from two kinds of wallaby alongside early evidence of human occupation on Fordata in eastern Indonesia. The layer dates to around 42,000 years ago. The sea crossing from the animals’ native landmass makes human transport the researchers’ leading explanation. How the animals were carried and why remain open questions.",
+      "url": "https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago"
     },
     {
-      "label": "On the calendar",
-      "title": "Doha Forum opens on Saturday",
-      "text": "The 5–6 December programme includes sessions on global energy markets and regional mediation. A panel on the Iran crisis lists speakers from Qatar, Oman, Pakistan and Türkiye.",
-      "url": "https://dohaforum.org/program"
-    },
-    {
-      "label": "Conservation",
-      "title": "The sei whale moves from Endangered to Vulnerable",
-      "text": "The IUCN estimates about 45,000 mature sei whales worldwide, up from an estimated low of around 15,000 in the mid-1970s. The figures are projections for a whale that is hard to observe offshore.",
-      "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
+      "label": "Economy",
+      "title": "Canada’s job gains came from full-time work",
+      "text": "Statistics Canada reports 24,000 more people employed in November. Full-time employment grew by 47,000 while part-time employment fell by 23,000. The unemployment rate fell to 6.4% as fewer people looked for work.",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
     }
   ],
   "attention": {
-    "title": "Follow Europa Clipper’s path past Earth",
-    "text": "NASA’s Jet Propulsion Laboratory shows what the flyby did for the spacecraft’s route and how measuring Earth’s magnetic field helps prepare an instrument for Europa.",
-    "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+    "title": "See the outlines of Xochimilco’s island farms from above",
+    "text": "NASA’s aerial view shows how the long plots and narrow canals fit together on the edge of Mexico City.",
+    "url": "https://science.nasa.gov/earth/earth-observatory/relic-chinampas-in-mexico-city-150719/"
   },
   "ignore": {
-    "title": "Bitcoin’s one-day price move as a measure of encryption risk",
-    "text": "Thursday’s selloff shows how investors reacted to warnings. For the underlying security question, follow what researchers can demonstrate and whether services publish plans to update their systems."
+    "title": "The exact 6,000-job drop as a turning point",
+    "text": "The statistics agency treated November as essentially flat. The downward revisions to two prior months carry more information about the recent pace of hiring."
   },
   "history": {
-    "id": "history-antarctic-treaty-claims-science",
+    "id": "history-xochimilco-chinampas-lake-farms",
     "number": "07",
-    "readTime": "4 min",
-    "era": "1957–1961 · Antarctica",
-    "title": "How twelve countries agreed to leave Antarctica’s borders unresolved",
-    "deck": "Seven countries had territorial claims, some on the same ground. The Antarctic Treaty preserved their positions and gave signatories rules for doing science and inspecting one another’s stations.",
+    "readTime": "3 min",
+    "era": "Pre-Hispanic era to present · Basin of Mexico",
+    "title": "How Mexico’s lake farmers grew food for a city",
+    "deck": "In Xochimilco, people built narrow plots out of lake sediment and plants. The canals left between them watered the fields and carried produce to market.",
     "sections": [
       {
-        "title": "The scientists were already there",
-        "text": "During the International Geophysical Year of 1957–58, twelve countries established fifty Antarctic research stations, according to the US National Science Foundation. The effort showed what governments could do alongside one another on the continent. It also left a question for diplomacy. What would happen to those stations and the freedoms that made the research possible once the programme ended?"
+        "title": "A lake becomes farmland",
+        "text": "Picture a shallow lake with a strip of crops running out into the water. Growers marked off a narrow rectangle with stakes and branches, then built up the bed with lake sediment and decaying plants. The raised strip became a fixed plot called a chinampa. Repeating that process left a network of channels between the plots. Building one strip created a field. Building many created a farming district."
       },
       {
-        "title": "Seven claims went into the negotiations",
-        "text": "Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom had territorial claims. Some overlapped. Other countries declined to recognise any of them. Article IV let governments preserve those positions. It also ruled out new claims and extensions while the treaty is in force. Operating a station or conducting an expedition during that period could neither strengthen nor weaken a claim. Governments could therefore accept a rival’s presence without conceding territory."
+        "title": "The canals did several jobs",
+        "text": "Water stayed close to the crops on either side. The channels were part of the irrigation system and gave growers access to the mud and aquatic plants they used to renew the soil. Canoes could reach a plot and carry its harvest away. The layout made the same space serve three purposes. It supplied water, helped replace nutrients and provided a route to market."
       },
       {
-        "title": "A station could be inspected",
-        "text": "The treaty reserved Antarctica for peaceful purposes, preserved freedom of scientific investigation and called for the free exchange of research results. Its inspection provisions let parties entitled to appoint observers send them to stations, installations and equipment. A government assessing a rival’s presence had a way to see what was there. The treaty allowed use of military personnel or equipment for scientific research or another peaceful purpose, so an inspection could help distinguish the role of an installation from the uniforms of people operating it."
+        "title": "The system fed an expanding capital",
+        "text": "Raised fields in the Basin of Mexico predated the Mexica capital of Tenochtitlan. By the time the city grew into the centre of the Aztec empire, chinampa farming had become an important part of its food supply. Maize, squash and chiles were among the traditional crops. The fields outlived the empire. As the markets of Mexico City changed over the centuries, growers added vegetables and flowers alongside older crops."
       },
       {
-        "title": "The agreement separated ownership from day-to-day conduct",
-        "text": "The twelve participants signed in Washington in 1959, and the treaty came into force in 1961. The territorial positions stayed on the record. What changed was the set of actions governments could take together while those positions remained unresolved. They could continue research, share what they learned and inspect one another’s facilities under a common set of rules."
+        "title": "Saving a field means saving its water",
+        "text": "Surviving plots in Xochimilco became part of a World Heritage site in 1987. UNESCO identifies groundwater extraction, contamination, development and abandonment as threats to the system. The beds and canals depend on one another. A plot can keep its outline on a map while the deteriorating water around it makes the field harder to farm. The history is still visible from the air, and it continues wherever people can work the soil and maintain the channels."
       }
     ],
     "timeline": [
       {
-        "date": "1957–1958",
-        "text": "The International Geophysical Year brings twelve countries into Antarctic research."
+        "date": "Before the 14th century",
+        "text": "Raised-field farming is already practised in parts of the Basin of Mexico."
       },
       {
-        "date": "1 December 1959",
-        "text": "The twelve sign the Antarctic Treaty in Washington."
+        "date": "14th–16th centuries",
+        "text": "Chinampas supply food as Tenochtitlan grows into the Aztec capital."
       },
       {
-        "date": "1961",
-        "text": "The treaty enters into force."
+        "date": "1987",
+        "text": "UNESCO inscribes the historic centre of Mexico City and Xochimilco as a World Heritage site."
       }
     ],
     "sources": [
       {
-        "label": "Antarctic Treaty Secretariat · the agreement, territorial claims and inspections",
-        "url": "https://www.ats.aq/e/antarctictreaty.html"
+        "label": "FAO · field construction, irrigation and crop changes",
+        "url": "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampas-agricultural-system/en"
       },
       {
-        "label": "US National Science Foundation · International Geophysical Year stations and signatories",
-        "url": "https://www.nsf.gov/od/opp/us-antarctic-program"
+        "label": "UNESCO · the surviving landscape and pressures on it",
+        "url": "https://whc.unesco.org/en/list/412"
+      },
+      {
+        "label": "Ecology and Society · land-use and farming history in Xochimilco",
+        "url": "https://doi.org/10.5751/ES-11030-240315"
+      },
+      {
+        "label": "NASA Earth Observatory · the canals and fields seen from above",
+        "url": "https://science.nasa.gov/earth/earth-observatory/relic-chinampas-in-mexico-city-150719/"
       }
     ],
-    "thesis": "By preserving each party’s position on ownership, the treaty made it possible to agree on what countries could do on the continent."
+    "thesis": "Keeping canals between the fields made irrigation, soil renewal and transport part of the same design."
   },
   "threads": [
     {
-      "status": "Resolution adopted",
-      "title": "Travel and tourism rules across OIC countries",
-      "text": "Track the first visa pilot or certificate-recognition agreement, then see whether travellers or operators can use it.",
-      "progress": 24
+      "status": "Mediators in contact",
+      "title": "Gulf diplomacy and commercial shipping",
+      "text": "Follow any talks confirmed by both governments and published changes to navigation arrangements.",
+      "progress": 28
     },
     {
-      "status": "Cabinet approved a draft",
-      "title": "Qatar’s bankruptcy framework",
-      "text": "Follow Shura Council review and the proposed protections available during a restructuring.",
-      "progress": 24
+      "status": "New payroll estimates",
+      "title": "US hiring and the Fed’s rate path",
+      "text": "Track Wednesday’s projections and the next payroll revisions against the weaker autumn hiring figures.",
+      "progress": 49
     },
     {
-      "status": "Preliminary finding issued",
-      "title": "EU enforcement of platform advertising rules",
-      "text": "Watch for Meta’s response and changes that affect the approval of paid advertisements.",
-      "progress": 33
+      "status": "First phase open",
+      "title": "Shared ground operations at JFK Terminal 6",
+      "text": "Watch whether staffed and self-service bag drops cope as additional airlines and peak departures arrive.",
+      "progress": 32
     }
   ]
 }

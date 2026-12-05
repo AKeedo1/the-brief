@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "098",
-  "date": "Friday, 4 December 2026",
-  "editionHash": "d1ed45c6376af0584b2cf43a6bde27cb31d4cf6c08f289ca75c381d8faf3b4be",
-  "scriptHash": "955cbce4cbec685d1446a42bdcb201d94831999141a6428647f5084f7abfea2b",
+  "edition": "099",
+  "date": "Saturday, 5 December 2026",
+  "editionHash": "d6a41b3cac91aa0a9c5a609ece566aacf7dce4188711d1842b2e52b7db38ce16",
+  "scriptHash": "17f32c87573006a9d4387fabdcdef84eedfbfae127cac41f8113a744b10e4eaa",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/098/am_michael-sample-1119bbedf258.mp3",
-        "duration": 10.01
+        "src": "audio/099/am_michael-sample-896c473ff0cf.mp3",
+        "duration": 10.37
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Briefing · Friday, 4 December 2026",
-      "text": "Good morning. It’s Friday, December fourth. We start in Doha with two things that can make a holiday easier to book. One is getting a visa without much paperwork. The other is knowing that hotels and restaurants can offer the services you’re looking for. Tourism ministers from the Organisation of Islamic Cooperation adopted a resolution on Thursday that takes up both questions. They want countries to share ways to simplify visa procedures and work towards recognising one another’s halal certifications. Qatar has taken over as chair from Uzbekistan. The next thing to look for is a pair of countries that names the certificates it will accept or puts a simpler visa process into service.\n\nIn Ukraine, officials in Kyiv say Russian strikes killed five civilians in the capital on Thursday. Four were at a shopping mall. The strikes followed Wednesday’s attacks, which damaged Kyiv’s opera house. The Associated Press reports that Russia continues to target Ukraine’s power grid before winter. Watch how much power service is disrupted and how quickly it can be restored.\n\nIn the United States, businesses in the Institute for Supply Management’s services survey reported the broadest rise in new orders in almost five years. The employment index went the other way and dipped into contraction. A company can get more work without adding to its payroll. The survey gives a sense of how widely those changes are being reported. The official November jobs report is due at four thirty this afternoon in Doha. That will bring a separate count of jobs and the unemployment rate.\n\nThe European Commission says its preliminary finding is that Meta failed to protect people on Facebook and Instagram from scam advertising. The Commission says millions of deceptive ads generated billions of impressions in the European Union. An impression is an instance of an ad appearing on a screen, so the same person can account for several. Watch how Meta responds and whether the case leads to changes in what advertisers have to show before an ad goes live.\n\nIn Mexico, the transport secretary says Viva Aerobus applied for eleven routes to the United States from Felipe Ángeles, the newer airport serving Mexico City. The airport director has talked about a trial in the first quarter. The airline says it’s still working out the schedules. Once tickets appear, we’ll see which destinations get enough flights to make the airport an attractive alternative.\n\nDollar General reported that sales at comparable stores rose just over three percent in the quarter to late October. Customers made more visits and spent more per transaction. It’s a useful distinction for any shop owner. A bigger bill and more people coming through the door tell you different things. The holiday quarter will give us another reading on that foot traffic.\n\nAnd in Curiosity Corner, NASA’s Europa Clipper passed about thirty-two hundred kilometres above Earth yesterday. Earth’s gravity bent its path and gave it more speed around the Sun. It’s due to reach Jupiter in twenty thirty. There’s a separate Long View on the Antarctic Treaty. Twelve countries agreed to share research and inspect one another’s stations while leaving the question of who owned the territory open.",
+      "title": "Daymark Briefing · Saturday, 5 December 2026",
+      "text": "Good morning. It’s Saturday, December fifth. This is Daymark.\n\nWe start with a call between Qatar’s emir and President Trump. Qatar says the two leaders spoke Friday about reducing tensions in the region, keeping shipping lanes open and getting humanitarian aid to civilians in Gaza. Axios separately reported that Vice President Vance met Qatari and Emirati officials the day before. Vance wanted both governments to give Iran a consistent account of where Washington stands. Those governments speak with different parts of Iran’s leadership, which gives the Americans more than one way to test an idea before making it public. No direct meeting between Washington and Tehran has been announced. A date both sides confirm, or a concrete change in how commercial ships can sail through the Gulf, would tell us more.\n\nIn Paris, France and Britain brought partners together on Friday to coordinate enforcement against Russia’s shadow fleet. That’s the network of ships used to keep Russian oil moving despite sanctions. The joint statement commits to working together on more inspections and targeting more vessels and the businesses that support them. Watch who gets named on the sanctions lists and what action follows.\n\nNow to the US jobs report. The headline said payrolls fell by six thousand in November. The statistics agency describes that as essentially flat. There was a bigger change in the numbers for September and October. The government took a combined seventy-eight thousand jobs out of its previous estimates for those two months. Meanwhile the unemployment rate, which comes from a separate survey of households, was four percent. The Federal Reserve meets Tuesday and Wednesday. Its projections will show how officials expect employment and inflation to develop.\n\nIn California, OpenAI says a statewide agreement gives eligible public agencies a way to try ChatGPT Enterprise without paying a monthly fee per user or committing to a minimum number of seats. There is still a charge for usage, at a discount. Look for agencies to name the first tasks they’ll try it on and say how they’ll measure the results.\n\nAt New York’s JFK airport, All Nippon Airways brought the first commercial arrival into Terminal Six on Thursday. Here’s a detail to look for when you pass through. Airlines share the bag drops. A passenger can use one on their own, or an airline can staff the same machine when more travellers need help. The test comes when several airlines are running busy departures together.\n\nIn restaurants, Cannae agreed to sell the Ninety-Nine chain for a base price of fifteen million dollars, subject to adjustments. Up to another three million depends on how the chain does in the three years after closing. Cannae hasn’t named the buyer.\n\nAnd in Curiosity Corner, archaeologists found wallaby bones on an Indonesian island, in layers that go back about forty-two thousand years. More than a hundred kilometres of water lay between the island and the animals’ native landmass. The researchers think people probably carried the animals there alive. The bones give the team a good clue about the crossing and leave plenty of questions about the boats. That’s your short briefing. There’s a separate Long View on how the canals of Xochimilco once helped feed an expanding capital.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-briefing-24b31fa20545.mp3",
-          "duration": 214.18
+          "src": "audio/099/am_michael-briefing-a99793d8b925.mp3",
+          "duration": 217.42
         }
       }
     },
-    "qatar-oic-doha-tourism-resolution": {
-      "title": "Qatar takes the chair as Islamic tourism ministers agree on visas and halal standards",
-      "text": "Qatar has taken over as chair of the Organisation of Islamic Cooperation’s tourism conference. On Thursday in Doha, ministers adopted a resolution calling for easier visa procedures and cooperation on halal tourism. Imagine a traveller choosing between two destinations for the same weekend. It matters how much paperwork they have to fill in, and whether it’s easy to find services that meet their needs. Now look at the trip from the operator’s side. If a certification can be recognised by a partner country, the operator may have fewer separate processes to deal with. The important words here are if and when. Countries still apply their own visa laws, and the public announcement gives no dates for any mutual recognition of certificates. The next step worth watching is a published pilot or a specific agreement, including which countries are involved, what it covers and when a traveller or operator can start using it.",
+    "qatar-us-iran-mediation-december-4": {
+      "title": "Qatar and the US discuss de-escalation and keeping Gulf shipping lanes open",
+      "text": "Qatar’s emir and President Trump spoke on Friday. Qatar says the call covered efforts to reduce regional tensions and keep shipping lanes open. They also discussed Gaza, including aid deliveries and protecting civilians. Axios reports that Vice President Vance separately met Qatari and Emirati officials on Thursday to discuss outreach to Iran. An intermediary can take an idea to someone the other side isn’t speaking to directly and ask which parts could be accepted. Qatar and the Emirates have been speaking with different parts of Iran’s leadership. Axios says Vance wanted the Gulf officials to convey a consistent US position. That gives Washington more than one line into Tehran and gives Iran more than one route for sending a reply. We still have no announced direct meeting or new shipping arrangements. The next public sign of progress could be a date both Washington and Tehran confirm, or specific terms that change how commercial ships use Gulf waters.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-qatar-oic-doha-tourism-resolution-419110079612.mp3",
-          "duration": 61.46
+          "src": "audio/099/am_michael-qatar-us-iran-mediation-december-4-fd152496c166.mp3",
+          "duration": 66.24
         }
       }
     },
-    "kyiv-mall-strike-december-3": {
-      "title": "Russian strikes kill five in Kyiv, four at a shopping mall",
-      "text": "Kyiv’s military administration says Russian strikes killed five civilians in the capital on Thursday. Four were at a shopping mall, where officials say another twelve people were wounded. The fifth person was killed elsewhere in the city. The Associated Press reported the strikes a day after an attack that damaged Kyiv’s opera house and killed a long-serving musician. The timing matters for residents heading into winter, when reliable electricity and heating are especially important. Russia has also been targeting Ukraine’s power network. The reported deaths at the mall and elsewhere in the capital are Thursday’s count. Ukrainian authorities have been updating the figures for Wednesday separately. Any updates to the casualty count would tell us more about the immediate toll. The other thing to watch is what repair crews and local authorities report about electricity service after the wider wave of attacks, including where power is out and how long it takes to restore it.",
+    "paris-russian-shadow-fleet-joint-statement": {
+      "title": "France and Britain agree with partners to step up checks on Russia’s shadow fleet",
+      "text": "France and Britain hosted a meeting in Paris on Friday about Russia’s shadow fleet. The name refers to vessels used to move Russian oil despite sanctions. If a ship can still find the services needed to complete a voyage, targeting the vessel alone has limits. The joint statement calls for targeting more vessels as well as people and businesses that support the network. The partners also said they would coordinate to increase boardings and inspections in keeping with international law. The aim is to make those shipments harder or more expensive to carry out while enforcing maritime rules. How much pressure this puts on Russia depends on who acts on the agreement and what they actually do. Watch the next lists of vessels and maritime businesses subject to restrictions, which governments apply the measures, and whether authorities report more inspections. Those steps can be counted before anyone can judge the effect on Russian exports.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-kyiv-mall-strike-december-3-c993446bd76a.mp3",
-          "duration": 64.78
+          "src": "audio/099/am_michael-paris-russian-shadow-fleet-joint-statement-1c7e0cc1a30c.mp3",
+          "duration": 61.2
         }
       }
     },
-    "us-ism-november-services-orders-employment": {
-      "title": "US services orders climb as the survey’s employment index falls",
-      "text": "Thursday’s survey of American service businesses tells two different stories about November. The Institute for Supply Management says its index for new orders reached sixty-one point nine, the highest since December of twenty twenty-one. The employment index fell to forty-eight point nine, below the fifty mark that separates expansion from contraction. The indexes reflect how widely companies report changes. They don’t tell us the dollar value of the new orders or the exact number of jobs added or lost. Picture a business receiving more bookings and giving the extra work to its existing staff. That’s one way orders and employment can move in different directions. This afternoon, the Bureau of Labor Statistics is due to release the broader jobs report, with a payroll estimate and an unemployment rate drawn from a separate survey. The useful comparison is whether those official figures also point to a softer labour market while some businesses see better demand.",
+    "us-november-payrolls-revisions-2026": {
+      "title": "US payrolls edge down as earlier hiring estimates are cut",
+      "text": "The US Bureau of Labor Statistics says November payrolls fell by six thousand, a change it describes as essentially flat. It also reduced its September and October estimates by seventy-eight thousand jobs combined. September now shows a gain of three thousand, and October shows one hundred and forty-four thousand. Those revisions tell us the autumn was weaker than it previously looked, with a substantial gain still recorded for October. Meanwhile unemployment came in at four percent. That figure comes from a survey of households and measures the share of people in the labour force who are out of work and looking. The payroll survey counts jobs reported by employers, so the two numbers can move in different directions. The Federal Reserve meets on Tuesday and Wednesday. Look at the new employment and inflation projections together. The next jobs report will also tell us whether the estimate of a flat November holds once more returns arrive.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-us-ism-november-services-orders-employment-359da32cd2cb.mp3",
-          "duration": 64.63
+          "src": "audio/099/am_michael-us-november-payrolls-revisions-2026-0830c147f4d3.mp3",
+          "duration": 64.06
         }
       }
     },
-    "european-commission-meta-scam-ad-preliminary-findings": {
-      "title": "EU regulators issue preliminary findings against Meta over scam ads",
-      "text": "The European Commission says its preliminary view is that Meta failed to protect users of Facebook and Instagram from scam ads under the Digital Services Act. The regulator says millions of deceptive advertisements were shown billions of times across the European Union. That’s a count of appearances. A single user can see several of the same ad, and the statement does not say how many people lost money. Think about the decisions involved in putting up a paid ad. The platform can check who paid, what the ad claims and where someone is sent when they click. Any one of those checks can affect how much of the fraud reaches a person’s feed. The Commission is examining how Meta assesses risks from deceptive advertising and what it does to reduce them. Look next for the company’s response and for any specific changes to those checks. The Commission’s conclusion is still preliminary.",
+    "california-openai-agency-procurement": {
+      "title": "California agencies get a statewide way to buy ChatGPT Enterprise",
+      "text": "OpenAI says California state and local agencies now have a statewide agreement for buying ChatGPT Enterprise. An eligible department can start without a minimum number of staff accounts or a spending commitment. There is no monthly platform fee per user. OpenAI says it will charge for usage at a fifty percent discount. Say a small office wants to try summarising public documents. The pricing lets it start on that piece of work before committing to a larger rollout. It will still need a way to check whether the summaries are accurate and whether the trial saves staff time after they have reviewed the output. Those results will depend on the work and the agency using it. Friday’s announcement sets out what eligible agencies can buy. The next evidence will come from the agencies themselves, when they identify the services or tasks they want to improve and share what they found.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-european-commission-meta-scam-ad-preliminary-findings-970ae043063e.mp3",
-          "duration": 57.84
+          "src": "audio/099/am_michael-california-openai-agency-procurement-84bd1e127931.mp3",
+          "duration": 57.74
         }
       }
     },
-    "viva-aifa-us-route-applications": {
-      "title": "Viva seeks 11 US routes from Mexico City’s Felipe Ángeles airport",
-      "text": "Viva Aerobus has applied for eleven routes from Felipe Ángeles airport to the United States, according to Mexico’s transport secretary. Felipe Ángeles is the newer airport serving Mexico City. The airport director has described a trial in the first quarter of next year, and Viva told El Financiero it was still working out the routes, frequencies and schedules. Here’s how that might look to someone buying a ticket. If a nonstop leaves at a good time and the fare is right, a different airport might be worth the trip. A flight with few weekly departures leaves less flexibility if plans change. The airline will get better evidence about those trade-offs once it puts tickets on sale and operates the services. The number of applications tells you the scale of the proposal. The schedules and the routes it keeps after the trial will tell you where the newer airport can sustain service.",
+    "jfk-terminal-6-shared-bag-drop": {
+      "title": "JFK opens Terminal 6 with shared check-in and bag drop",
+      "text": "New York’s JFK airport opened the first phase of Terminal Six to flights on Thursday. The first arrival came from All Nippon Airways. On the departures side, airlines can share counters, kiosks and bag-drop units. A carrier can let most travellers drop their own bags and put an agent at the same type of machine when people need help. That gives the terminal a way to move resources as different airlines get busy during the day. For example, several flights can leave around the same time even when the terminal looks quiet an hour earlier. A shared setup gives airport operators the option of moving staff to the places where lines are forming. We’ve seen opening day. We’re still waiting to see the terminal handle a full schedule. Watch how quickly lines move when more carriers arrive, and what happens when a kiosk is out of service or someone needs an agent.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-viva-aifa-us-route-applications-1706fe9f85c1.mp3",
-          "duration": 58.34
+          "src": "audio/099/am_michael-jfk-terminal-6-shared-bag-drop-bc6d5546c16a.mp3",
+          "duration": 57.55
         }
       }
     },
-    "dollar-general-traffic-fiscal-q3-2026": {
-      "title": "Dollar General reports more visits and bigger bills at existing stores",
-      "text": "Dollar General says comparable-store sales were up three point one percent in the quarter that ended in late October. Customer traffic rose one point four percent and the average transaction was up one point six percent. Those two figures let you ask a better question about why sales rose. A larger bill could come from prices or from what someone puts in the basket. Higher traffic tells you the company counted more visits. The retailer also reported an increase in operating profit. It has been putting money into the existing store base as well as opening new locations. The comparable-store measure focuses on the stores that were already open long enough to compare with a year earlier. The holiday quarter will give us a chance to see whether traffic keeps rising and whether those sales translate into operating profit. One discount chain gives us a useful reading on its own customers, with other retailers offering different views.",
+    "cannae-ninety-nine-restaurants-sale": {
+      "title": "Cannae agrees to sell 99 Restaurants with up to $3m tied to performance",
+      "text": "Cannae Holdings has signed an agreement to sell the Ninety-Nine restaurant chain. The base price is fifteen million dollars, subject to adjustments, and the seller can receive up to another three million based on the chain’s performance during the three years after the deal closes. That second payment is often called an earn-out. If buyer and seller have different ideas of how the restaurants will do, they can agree on a base price and leave some of the rest to what happens under the new owner. The announcement gives the top amount and the time period, and it leaves out the exact performance targets. It also leaves the buyer unnamed. Cannae says it is selling businesses outside its push into sports and entertainment. Watch for the transaction to close and for the new owner to say what it plans to change. That will tell us more about the future of the chain.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-dollar-general-traffic-fiscal-q3-2026-61a3ecadfee5.mp3",
-          "duration": 62.52
+          "src": "audio/099/am_michael-cannae-ninety-nine-restaurants-sale-496928f2186f.mp3",
+          "duration": 53.57
         }
       }
     },
-    "history-antarctic-treaty-claims-science": {
-      "title": "How twelve countries agreed to leave Antarctica’s borders unresolved",
-      "text": "How twelve countries agreed to leave Antarctica’s borders unresolved\n\nSeven countries had territorial claims, some on the same ground. The Antarctic Treaty preserved their positions and gave signatories rules for doing science and inspecting one another’s stations.\n\nThe scientists were already there. During the International Geophysical Year of 1957–58, twelve countries established fifty Antarctic research stations, according to the US National Science Foundation. The effort showed what governments could do alongside one another on the continent. It also left a question for diplomacy. What would happen to those stations and the freedoms that made the research possible once the programme ended?\n\nSeven claims went into the negotiations. Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom had territorial claims. Some overlapped. Other countries declined to recognise any of them. Article IV let governments preserve those positions. It also ruled out new claims and extensions while the treaty is in force. Operating a station or conducting an expedition during that period could neither strengthen nor weaken a claim. Governments could therefore accept a rival’s presence without conceding territory.\n\nA station could be inspected. The treaty reserved Antarctica for peaceful purposes, preserved freedom of scientific investigation and called for the free exchange of research results. Its inspection provisions let parties entitled to appoint observers send them to stations, installations and equipment. A government assessing a rival’s presence had a way to see what was there. The treaty allowed use of military personnel or equipment for scientific research or another peaceful purpose, so an inspection could help distinguish the role of an installation from the uniforms of people operating it.\n\nThe agreement separated ownership from day-to-day conduct. The twelve participants signed in Washington in 1959, and the treaty came into force in 1961. The territorial positions stayed on the record. What changed was the set of actions governments could take together while those positions remained unresolved. They could continue research, share what they learned and inspect one another’s facilities under a common set of rules.",
+    "history-xochimilco-chinampas-lake-farms": {
+      "title": "How Mexico’s lake farmers grew food for a city",
+      "text": "How Mexico’s lake farmers grew food for a city\n\nIn Xochimilco, people built narrow plots out of lake sediment and plants. The canals left between them watered the fields and carried produce to market.\n\nA lake becomes farmland. Picture a shallow lake with a strip of crops running out into the water. Growers marked off a narrow rectangle with stakes and branches, then built up the bed with lake sediment and decaying plants. The raised strip became a fixed plot called a chinampa. Repeating that process left a network of channels between the plots. Building one strip created a field. Building many created a farming district.\n\nThe canals did several jobs. Water stayed close to the crops on either side. The channels were part of the irrigation system and gave growers access to the mud and aquatic plants they used to renew the soil. Canoes could reach a plot and carry its harvest away. The layout made the same space serve three purposes. It supplied water, helped replace nutrients and provided a route to market.\n\nThe system fed an expanding capital. Raised fields in the Basin of Mexico predated the Mexica capital of Tenochtitlan. By the time the city grew into the centre of the Aztec empire, chinampa farming had become an important part of its food supply. Maize, squash and chiles were among the traditional crops. The fields outlived the empire. As the markets of Mexico City changed over the centuries, growers added vegetables and flowers alongside older crops.\n\nSaving a field means saving its water. Surviving plots in Xochimilco became part of a World Heritage site in 1987. UNESCO identifies groundwater extraction, contamination, development and abandonment as threats to the system. The beds and canals depend on one another. A plot can keep its outline on a map while the deteriorating water around it makes the field harder to farm. The history is still visible from the air, and it continues wherever people can work the soil and maintain the channels.",
       "recordings": {
         "am_michael": {
-          "src": "audio/098/am_michael-history-antarctic-treaty-claims-science-d6807ac0abdc.mp3",
-          "duration": 153.5
+          "src": "audio/099/am_michael-history-xochimilco-chinampas-lake-farms-5c47172cbdf4.mp3",
+          "duration": 134.16
         }
       }
     }

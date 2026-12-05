@@ -1,0 +1,360 @@
+{
+  "date": {
+    "display": "Friday, 4 December 2026",
+    "edition": "098",
+    "updated": "7:05 AM"
+  },
+  "worldSentence": "Qatar took the chair of an Islamic tourism conference, US service businesses reported stronger orders and weaker employment, and EU regulators issued a preliminary finding against Meta over scam ads.",
+  "standfirst": "What Qatar’s tourism agreement could change for travellers and operators. Also today, civilian losses in Kyiv, a trial for US flights from a second Mexico City airport and a spacecraft that borrowed speed from Earth.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "Restaurants & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three figures worth keeping",
+    "signals": [
+      {
+        "label": "US SERVICES NEW ORDERS",
+        "value": "61.9",
+        "text": "November’s ISM index, the highest reading since December 2021."
+      },
+      {
+        "label": "FELIPE ÁNGELES TO THE US",
+        "value": "11 routes",
+        "text": "Viva applications disclosed by Mexico’s transport secretary."
+      },
+      {
+        "label": "DOLLAR GENERAL TRAFFIC",
+        "value": "+1.4%",
+        "text": "Year-on-year increase at comparable stores in the third quarter."
+      }
+    ],
+    "note": "An index, an application count and a reported change in traffic."
+  },
+  "stories": [
+    {
+      "id": "qatar-oic-doha-tourism-resolution",
+      "number": "01",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "Gulf Times · Qatar News Agency",
+      "title": "Qatar takes the chair as Islamic tourism ministers agree on visas and halal standards",
+      "changed": "Qatar took over from Uzbekistan on Thursday as ministers adopted the Doha Resolution, calling for easier visa procedures and mutual recognition of relevant halal certifications.",
+      "matters": "If countries follow through, travellers could face fewer visa steps and hospitality operators could have fewer certification systems to navigate.",
+      "watch": "The first country pairs to publish an agreement or pilot scheme, and which certificates or visa procedures it covers.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "Where a regional tourism agreement could change a traveller’s booking",
+        "note": "Member countries still set their own visa rules.",
+        "break": false
+      },
+      "background": {
+        "title": "Two ways to make a trip easier to book",
+        "text": "A traveller weighs how difficult it is to get in and whether the destination has services they trust. A visa that asks for fewer documents can help with the first. If another country recognises a hotel supplier’s halal certificate, the operator may face less paperwork and visitors have a clearer basis for judging what is offered. Both gains depend on what governments or certifying bodies implement.",
+        "known": "The conference adopted a resolution that encourages cooperation and respects national law.",
+        "new": "Qatar now chairs the conference and can bring members together to develop specific projects.",
+        "unknown": "The announcement gives no countries, start dates or certificates for any reciprocal recognition scheme."
+      },
+      "evidence": {
+        "left": {
+          "label": "Visa procedures",
+          "text": "The resolution calls for members to share ways to simplify travel procedures under their own laws."
+        },
+        "right": {
+          "label": "Certification",
+          "text": "Mutual recognition would require agreement over which standards and certifying bodies qualify."
+        }
+      },
+      "sources": [
+        {
+          "label": "Gulf Times · the Doha Resolution and Qatar’s chairmanship",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/04/main-20261204-1-1796334392.pdf?ts=1796334392#page=1"
+        },
+        {
+          "label": "Qatar News Agency · the ministerial meeting and 2028–30 hosts",
+          "url": "https://qna.org.qa/en/news/news-details?date=3%2F12%2F2026&id=qatar-takes-over-presidency-of-oic-tourism-conference-as-members-adopt-doha-resolution"
+        }
+      ]
+    },
+    {
+      "id": "kyiv-mall-strike-december-3",
+      "number": "02",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "Russian strikes kill five in Kyiv, four at a shopping mall",
+      "changed": "Kyiv’s military administration said four civilians died at a shopping mall and one elsewhere in the capital on Thursday.",
+      "matters": "The strikes add to civilian casualties as Ukraine faces sustained attacks on cities and its power grid heading into winter.",
+      "watch": "Updated casualty reports and the extent of power disruption from the week’s wider attacks.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Civilian losses mount as winter approaches",
+        "note": "The casualty count comes from Kyiv’s military administration.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · Kyiv casualty reports and the week’s strikes",
+          "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
+        }
+      ]
+    },
+    {
+      "id": "us-ism-november-services-orders-employment",
+      "number": "03",
+      "category": "Economy & markets",
+      "sourceNote": "Institute for Supply Management · US Bureau of Labor Statistics",
+      "title": "US services orders climb as the survey’s employment index falls",
+      "changed": "Thursday’s ISM survey put November’s new-orders index at 61.9, its highest since December 2021. The employment index fell below 50 to 48.9.",
+      "matters": "More survey respondents reported stronger orders while the employment reading pointed to contraction. The two measures track different things.",
+      "watch": "The official US jobs release at 4:30 p.m. Doha time today, especially payroll growth and unemployment.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "New orders rose more broadly than staffing",
+        "note": "The ISM figures are survey indexes. Payroll counts come from a separate release.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Institute for Supply Management · November services report",
+          "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/nmi/wong202611svcs.pdf#page=1"
+        },
+        {
+          "label": "Bureau of Labor Statistics · jobs release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+        }
+      ]
+    },
+    {
+      "id": "european-commission-meta-scam-ad-preliminary-findings",
+      "number": "04",
+      "category": "AI & technology",
+      "sourceNote": "European Commission",
+      "title": "EU regulators issue preliminary findings against Meta over scam ads",
+      "changed": "The European Commission said it had preliminarily found Meta in breach of the Digital Services Act for failing to protect Facebook and Instagram users from scam advertising.",
+      "matters": "The Commission says millions of deceptive ads generated billions of impressions in the EU. The case tests how platforms assess and reduce risks from paid ads.",
+      "watch": "Meta’s response, any proposed changes to ad screening and the Commission’s eventual decision.",
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "What platforms are expected to do about paid scams",
+        "note": "The finding is preliminary.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "European Commission · preliminary findings on Meta’s scam ads",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+        }
+      ]
+    },
+    {
+      "id": "viva-aifa-us-route-applications",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "El Financiero · Expansión",
+      "title": "Viva seeks 11 US routes from Mexico City’s Felipe Ángeles airport",
+      "changed": "Mexico’s transport secretary disclosed 11 Viva Aerobus applications after the US lifted restrictions on new routes. The airport director has described a first-quarter trial.",
+      "matters": "Sustained US service would give the newer Mexico City airport a stronger international role and travellers another departure point.",
+      "watch": "The services Viva actually puts on sale and which frequencies it keeps after the trial.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "The next test is a flight people will book",
+        "note": "The airline told El Financiero it was still working out routes, frequencies and schedules.",
+        "break": true
+      },
+      "background": {
+        "title": "The value of a second airport depends on the whole journey",
+        "text": "A new nonstop looks good on a route map. A passenger choosing between two airports also weighs how long it takes to get there, when the flight leaves and how easily they can change plans. A trial gives Viva a chance to see how passengers make that trade-off before committing to a longer schedule.",
+        "known": "The transport secretary put Viva’s US applications from Felipe Ángeles at 11.",
+        "new": "The airport director described a trial in the first quarter of 2027, with continuation dependent on performance.",
+        "unknown": "Which routes, schedules and frequencies the airline will actually publish."
+      },
+      "evidence": {
+        "left": {
+          "label": "11 US applications",
+          "text": "The figure is the transport secretary’s count of Viva applications from Felipe Ángeles."
+        },
+        "right": {
+          "label": "First quarter of 2027",
+          "text": "The airport director’s trial window. The airline was still deciding schedules."
+        }
+      },
+      "sources": [
+        {
+          "label": "El Financiero · the Mexican transport secretary’s count and Viva’s response",
+          "url": "https://www.elfinanciero.com.mx/empresas/2026/12/02/viva-aerobus-tendra-11-vuelos-a-eu-a-partir-de-2027/"
+        },
+        {
+          "label": "Expansión · airport director’s trial plan and remaining requirements",
+          "url": "https://expansion.mx/empresas/2026/12/03/aifa-suma-8-nuevas-rutas-internacionales-a-partir-de-2027?_amp=true"
+        }
+      ]
+    },
+    {
+      "id": "dollar-general-traffic-fiscal-q3-2026",
+      "number": "06",
+      "category": "Restaurants & consumer",
+      "sourceNote": "Dollar General",
+      "title": "Dollar General reports more visits and bigger bills at existing stores",
+      "changed": "The US discount retailer said Thursday that third-quarter same-store sales rose 3.1%, with traffic up 1.4% and the average transaction up 1.6%.",
+      "matters": "The sales gain included more customer traffic, and operating profit also rose. One chain’s quarter gives a narrower signal than market-wide spending data.",
+      "watch": "Holiday-quarter traffic and whether the retailer can keep growing sales while holding margins.",
+      "lead": false,
+      "group": {
+        "label": "Restaurants & consumer",
+        "title": "Store traffic explains part of the sales gain",
+        "note": "The quarter ended 30 October, ahead of the busiest holiday weeks.",
+        "break": true
+      },
+      "background": {
+        "title": "Break a sales gain into visits and spending",
+        "text": "A retailer can book higher sales because more people check out, because each transaction is larger, or because both move up. Dollar General reported both across comparable stores. Operating profit rose 11.9%, while the company reported spending more than $650 million on improvements, upgrades, remodels and relocations of existing stores in the first 39 weeks of the year.",
+        "known": "Same-store sales, traffic and average transaction value all rose year on year.",
+        "new": "The company reported its quarter through 30 October and gave a fiscal 2027 real estate plan.",
+        "unknown": "How much of the traffic gain persists through the holidays, and what role price and product mix played in the bigger transactions."
+      },
+      "evidence": {
+        "left": {
+          "label": "1.4% more traffic",
+          "text": "Dollar General’s reported increase in visits at comparable stores."
+        },
+        "right": {
+          "label": "1.6% bigger transaction",
+          "text": "Dollar General’s reported increase in average transaction amount at comparable stores."
+        }
+      },
+      "sources": [
+        {
+          "label": "Dollar General · reported results and store investment",
+          "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-reports-third-quarter-2026-results/7c1a8c7e-01ff-48d3-ad86-95c0b7c1198c"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A spacecraft borrowed speed from Earth",
+      "text": "NASA’s Europa Clipper swung about 3,200 km above Earth on Thursday on its way to Jupiter. As Earth’s gravity bent the spacecraft’s path, the encounter changed its speed around the Sun. The planet loses a minuscule amount of orbital energy in the exchange. NASA also used the flyby to test instruments for studying what lies beneath Europa’s ice.",
+      "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+    },
+    {
+      "label": "On the calendar",
+      "title": "Doha Forum opens on Saturday",
+      "text": "The 5–6 December programme includes sessions on global energy markets and regional mediation. A panel on the Iran crisis lists speakers from Qatar, Oman, Pakistan and Türkiye.",
+      "url": "https://dohaforum.org/program"
+    },
+    {
+      "label": "Conservation",
+      "title": "The sei whale moves from Endangered to Vulnerable",
+      "text": "The IUCN estimates about 45,000 mature sei whales worldwide, up from an estimated low of around 15,000 in the mid-1970s. The figures are projections for a whale that is hard to observe offshore.",
+      "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
+    }
+  ],
+  "attention": {
+    "title": "Follow Europa Clipper’s path past Earth",
+    "text": "NASA’s Jet Propulsion Laboratory shows what the flyby did for the spacecraft’s route and how measuring Earth’s magnetic field helps prepare an instrument for Europa.",
+    "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+  },
+  "ignore": {
+    "title": "Bitcoin’s one-day price move as a measure of encryption risk",
+    "text": "Thursday’s selloff shows how investors reacted to warnings. For the underlying security question, follow what researchers can demonstrate and whether services publish plans to update their systems."
+  },
+  "history": {
+    "id": "history-antarctic-treaty-claims-science",
+    "number": "07",
+    "readTime": "4 min",
+    "era": "1957–1961 · Antarctica",
+    "title": "How twelve countries agreed to leave Antarctica’s borders unresolved",
+    "deck": "Seven countries had territorial claims, some on the same ground. The Antarctic Treaty preserved their positions and gave signatories rules for doing science and inspecting one another’s stations.",
+    "sections": [
+      {
+        "title": "The scientists were already there",
+        "text": "During the International Geophysical Year of 1957–58, twelve countries established fifty Antarctic research stations, according to the US National Science Foundation. The effort showed what governments could do alongside one another on the continent. It also left a question for diplomacy. What would happen to those stations and the freedoms that made the research possible once the programme ended?"
+      },
+      {
+        "title": "Seven claims went into the negotiations",
+        "text": "Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom had territorial claims. Some overlapped. Other countries declined to recognise any of them. Article IV let governments preserve those positions. It also ruled out new claims and extensions while the treaty is in force. Operating a station or conducting an expedition during that period could neither strengthen nor weaken a claim. Governments could therefore accept a rival’s presence without conceding territory."
+      },
+      {
+        "title": "A station could be inspected",
+        "text": "The treaty reserved Antarctica for peaceful purposes, preserved freedom of scientific investigation and called for the free exchange of research results. Its inspection provisions let parties entitled to appoint observers send them to stations, installations and equipment. A government assessing a rival’s presence had a way to see what was there. The treaty allowed use of military personnel or equipment for scientific research or another peaceful purpose, so an inspection could help distinguish the role of an installation from the uniforms of people operating it."
+      },
+      {
+        "title": "The agreement separated ownership from day-to-day conduct",
+        "text": "The twelve participants signed in Washington in 1959, and the treaty came into force in 1961. The territorial positions stayed on the record. What changed was the set of actions governments could take together while those positions remained unresolved. They could continue research, share what they learned and inspect one another’s facilities under a common set of rules."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1957–1958",
+        "text": "The International Geophysical Year brings twelve countries into Antarctic research."
+      },
+      {
+        "date": "1 December 1959",
+        "text": "The twelve sign the Antarctic Treaty in Washington."
+      },
+      {
+        "date": "1961",
+        "text": "The treaty enters into force."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Antarctic Treaty Secretariat · the agreement, territorial claims and inspections",
+        "url": "https://www.ats.aq/e/antarctictreaty.html"
+      },
+      {
+        "label": "US National Science Foundation · International Geophysical Year stations and signatories",
+        "url": "https://www.nsf.gov/od/opp/us-antarctic-program"
+      }
+    ],
+    "thesis": "By preserving each party’s position on ownership, the treaty made it possible to agree on what countries could do on the continent."
+  },
+  "threads": [
+    {
+      "status": "Resolution adopted",
+      "title": "Travel and tourism rules across OIC countries",
+      "text": "Track the first visa pilot or certificate-recognition agreement, then see whether travellers or operators can use it.",
+      "progress": 24
+    },
+    {
+      "status": "Cabinet approved a draft",
+      "title": "Qatar’s bankruptcy framework",
+      "text": "Follow Shura Council review and the proposed protections available during a restructuring.",
+      "progress": 24
+    },
+    {
+      "status": "Preliminary finding issued",
+      "title": "EU enforcement of platform advertising rules",
+      "text": "Watch for Meta’s response and changes that affect the approval of paid advertisements.",
+      "progress": 33
+    }
+  ]
+}
