@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Saturday, 5 December 2026",
-    "edition": "099",
-    "updated": "7:03 AM"
+    "display": "Sunday, 6 December 2026",
+    "edition": "100",
+    "updated": "7:05 AM"
   },
-  "worldSentence": "Qatar and the US discussed keeping shipping lanes open, US hiring stalled in November, and France and Britain agreed to tighten enforcement against Russia’s shadow fleet.",
-  "standfirst": "Five minutes on the Gulf talks, the revisions behind the US jobs number, and the new JFK terminal where the same counter can serve different airlines.",
+  "worldSentence": "Gulf states backed protection for mediators in Doha, a local truce reopened a nuclear plant’s last grid connection, and Britain’s Black Friday sales diverged sharply by channel.",
+  "standfirst": "The latest from the Doha Forum, how an Indian lender would raise new capital, and what UK sales data says about where people shopped on Black Friday.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -30,237 +30,241 @@
     },
     {
       "count": 1,
-      "label": "Restaurants & consumer"
+      "label": "Retail & consumer"
     }
   ],
   "connected": {
-    "title": "Three numbers from Friday’s news",
+    "title": "Three numbers from this edition",
     "signals": [
       {
-        "label": "US PAYROLL REVISIONS",
-        "value": "−78,000",
-        "text": "The combined reduction to the September and October payroll estimates."
+        "label": "DOHA DECLARATION",
+        "value": "72",
+        "text": "Countries backing the initiative, alongside four international organisations."
       },
       {
-        "label": "CALIFORNIA AI CONTRACT",
-        "value": "50%",
-        "text": "The usage discount OpenAI announced for eligible state and local agencies."
+        "label": "BANK CAPITAL",
+        "value": "61%",
+        "text": "The share of IDFC FIRST Bank’s proposed maximum raise payable upfront."
       },
       {
-        "label": "RESTAURANT SALE",
-        "value": "$15m",
-        "text": "The proposed base price for 99 Restaurants, before adjustments and any performance payment."
+        "label": "BLACK FRIDAY WEEK",
+        "value": "−2.8%",
+        "text": "The change in comparable in-store sales for BDO’s UK discretionary retail sample."
       }
     ],
-    "note": "The payroll figure revises measured employment. The other two are terms from announced agreements."
+    "note": "The first counts supporters, the second describes proposed financing terms and the third measures sales."
   },
   "stories": [
     {
-      "id": "qatar-us-iran-mediation-december-4",
+      "id": "doha-forum-gulf-mediation-protection",
       "number": "01",
       "category": "Qatar & the Gulf",
-      "sourceNote": "Reuters · Axios",
-      "title": "Qatar and the US discuss de-escalation and keeping Gulf shipping lanes open",
-      "changed": "Qatar’s emir and US President Donald Trump discussed regional de-escalation and freedom of navigation on Friday, a day after Axios says US Vice-President JD Vance met Qatari and Emirati officials.",
-      "matters": "The Gulf intermediaries can relay positions to Tehran while Washington and Iran still have no announced talks. Clearer rules for passage would affect shipping decisions across the Gulf.",
-      "watch": "A date and agenda confirmed by Washington and Tehran, or a published change to arrangements for commercial shipping.",
+      "sourceNote": "Associated Press · Gulf Cooperation Council",
+      "title": "Gulf mediators get backing in Doha as US–Iran talks remain stalled",
+      "changed": "Qatar’s prime minister described obstacles to ending the US–Iran war on Saturday as the Gulf Cooperation Council welcomed a declaration on protecting mediation, adopted in Doha on Friday.",
+      "matters": "Backing from 72 countries and four international organisations gives Qatar and its partners a shared position on protecting mediation. A negotiated agreement still depends on Washington and Tehran.",
+      "watch": "Any talks confirmed by both governments or published terms for commercial passage through the Strait of Hormuz.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "What would move Gulf mediation towards an agreement?",
-        "note": "The Qatari readout confirms Friday’s call. The Thursday meeting and its purpose come from Axios reporting.",
+        "title": "A declaration on mediation meets a stalled negotiation",
+        "note": "The declaration and Saturday’s diplomatic remarks tell us about the intermediaries’ position. The parties announced no agreement in Doha.",
         "break": false
       },
       "background": {
-        "title": "Mediators can test terms before principals meet",
-        "text": "An intermediary can find out which proposed steps the other side might accept and relay the answer privately. Axios reports that Vance wanted Qatar and the UAE to convey a consistent US position. The two governments have contacts with different parts of Iran’s leadership. That gives Washington more than one way to ask about Tehran’s terms, while Iran and the US still control whether talks begin.",
-        "known": "Qatar’s readout says maritime navigation and the protection of civilians in Gaza were discussed.",
-        "new": "Axios reported on Friday that Vance met Qatari and Emirati officials on Thursday about outreach to Iran.",
-        "unknown": "Whether Iran and the US will agree on conditions for meeting or issue any joint maritime assurances."
+        "title": "Protecting the channel is a job in its own right",
+        "text": "Qatar, Türkiye and Finland worked on the declaration through the Group of Friends of Mediation. Its purpose is to protect mediators and keep their work going during armed conflicts. At the forum, Iran’s foreign minister met his counterparts from Egypt, Saudi Arabia, Pakistan and Iraq, according to AP. Those conversations can help identify what the parties might accept. The public record leaves the substance and outcome of the meetings open.",
+        "known": "Qatar and Pakistan previously brokered a June deal that briefly halted hostilities before falling apart.",
+        "new": "The GCC welcomed Friday’s declaration on Saturday, and Qatar’s prime minister publicly described the effort to end the war as facing periods of stalemate.",
+        "unknown": "Whether Washington and Tehran will agree to meet or accept common terms for navigation."
       },
       "evidence": {
         "left": {
-          "label": "Friday’s call",
-          "text": "Qatar publicly acknowledged the call and listed diplomacy, maritime navigation and Gaza among the topics."
+          "label": "The declaration’s support",
+          "text": "The Gulf Cooperation Council counted 72 countries and four international organisations and called for practical follow-through."
         },
         "right": {
-          "label": "Thursday’s meeting",
-          "text": "Axios, citing people briefed on the meeting, reported that Vance sought to align the messages conveyed to Iran."
+          "label": "The forum’s public record",
+          "text": "AP reported several meetings with Iran’s foreign minister and the Qatari prime minister’s account of obstacles to mediation."
         }
       },
       "sources": [
         {
-          "label": "Reuters · Qatar’s account of the call",
-          "url": "https://www.investing.com/news/commodities-news/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza-5067958"
+          "label": "Associated Press · Saturday’s forum and the status of mediation",
+          "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856"
         },
         {
-          "label": "Axios · the Vance meeting and the status of direct talks",
-          "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war"
+          "label": "Gulf Cooperation Council · the declaration and its supporters",
+          "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/News2026-12-5-1.aspx"
         }
       ]
     },
     {
-      "id": "paris-russian-shadow-fleet-joint-statement",
+      "id": "zaporizhzhia-grid-power-local-truce",
       "number": "02",
       "category": "World affairs",
-      "sourceNote": "France Diplomatie · Associated Press",
-      "title": "France and Britain agree with partners to step up checks on Russia’s shadow fleet",
-      "changed": "Friday’s Paris statement calls for more coordinated boardings and inspections under international law, and for sanctions on more vessels and supporting businesses.",
-      "matters": "The fleet helps Russia keep oil exports moving under sanctions. Wider enforcement could raise the cost of sustaining those shipments.",
-      "watch": "New vessel or service-provider designations and evidence of follow-through on inspections.",
+      "sourceNote": "IAEA · LB.ua",
+      "title": "A local truce lets crews restore grid access to Zaporizhzhia’s nuclear plant",
+      "changed": "The IAEA said its ninth local ceasefire let crews begin repairs on Saturday. Ukraine’s Energoatom later said the plant’s only remaining external line had been reconnected.",
+      "matters": "The plant had relied on emergency diesel to power essential safety functions since losing the line on 25 November.",
+      "watch": "Whether the repaired connection holds and whether the IAEA can secure monitored deliveries of backup diesel.",
       "lead": false,
       "group": {
-        "label": "World affairs",
-        "title": "A wider effort to enforce shipping sanctions",
-        "note": "The statement sets out commitments. The impact on Russian export volumes is still uncertain.",
+        "label": "The world beyond the lead",
+        "title": "A repair window for a nuclear power plant",
+        "note": "The IAEA confirmed the truce and the start of work. Energoatom reported the reconnection later in the day.",
         "break": true
       },
       "sources": [
         {
-          "label": "France Diplomatie · the joint statement",
-          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-ministerielle-consacree-a-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement"
+          "label": "IAEA · the ceasefire and the emergency power situation",
+          "url": "https://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine"
         },
         {
-          "label": "Associated Press · what the partners agreed",
-          "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52"
+          "label": "LB.ua · Energoatom’s confirmation of reconnection",
+          "url": "https://en.lb.ua/news/2026/12/05/53036_energoatom_says_power_supply.html"
         }
       ]
     },
     {
-      "id": "us-november-payrolls-revisions-2026",
+      "id": "idfc-first-bank-capital-warrants",
       "number": "03",
       "category": "Economy & markets",
-      "sourceNote": "US Bureau of Labor Statistics · Federal Reserve",
-      "title": "US payrolls edge down as earlier hiring estimates are cut",
-      "changed": "Friday’s report put November payrolls down 6,000, cut the September and October estimates by 78,000 combined, and put unemployment at 4.0%.",
-      "matters": "The revisions point to less hiring heading into November than previously measured, ahead of the Federal Reserve’s 8–9 December meeting.",
-      "watch": "The Fed’s new projections and whether December’s report revises the November estimate.",
+      "sourceNote": "IDFC FIRST Bank · exchange filing",
+      "title": "IDFC FIRST Bank proposes a ₹75bn raise with 61% payable upfront",
+      "changed": "The Indian lender’s board approved a proposed private placement of up to ₹7,500 crore through equity and warrants on Friday, subject to shareholder and required regulatory approvals.",
+      "matters": "The offer would raise ₹45.75 billion upfront at full subscription. The balance depends on investors paying to convert their warrants into shares.",
+      "watch": "Shareholder approval, the initial allotment and how many warrants are eventually exercised.",
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "The backward revisions carry more weight than the November minus sign",
-        "note": "The statistics agency described the November payroll figure as essentially unchanged.",
+        "title": "What an announced bank capital raise actually brings in",
+        "note": "The board approved the proposal. The filing describes potential proceeds at full subscription and exercise.",
         "break": true
       },
       "background": {
-        "title": "Count jobs and people separately",
-        "text": "The payroll survey asks employers how many jobs are on their books. The unemployment rate comes from a survey of households and counts the share of people in the labour force who are seeking a job. The measures can move differently. The revised figures put September hiring at 3,000 and October hiring at 144,000, so hiring still varied markedly between months.",
-        "known": "The two headline measures come from different surveys.",
-        "new": "September was revised from a gain of 60,000 to 3,000. October’s gain was cut from 165,000 to 144,000.",
-        "unknown": "How much later revisions will change November’s estimate and how the Fed will weigh weaker hiring against inflation."
+        "title": "Investors pay for today’s shares and reserve the option to buy more",
+        "text": "At full size, direct equity subscriptions account for ₹36 billion. Investors would also pay a quarter of the ₹39 billion warrant subscription value upfront. Each warrant lets its holder pay the remaining amount to receive a share. That spreads the timing of cash received and of the shares issued.",
+        "known": "The bank had already received general shareholder authority to raise up to ₹75 billion.",
+        "new": "Friday’s filing gives the structure and names the proposed buyers, including affiliates of CPP Investments and Warburg Pincus, plus India’s Life Insurance Corporation.",
+        "unknown": "Whether all required approvals come through and whether investors exercise every warrant."
       },
       "evidence": {
         "left": {
-          "label": "November payrolls",
-          "text": "An estimated 6,000 fewer jobs. The agency characterised the change as essentially flat."
+          "label": "Due at allotment",
+          "text": "₹36 billion in equity subscriptions and ₹9.75 billion for the initial warrant payments, at maximum size."
         },
         "right": {
-          "label": "September and October",
-          "text": "The earlier two monthly estimates were reduced by 57,000 and 21,000 respectively."
+          "label": "Conditional proceeds",
+          "text": "Up to another ₹29.25 billion when warrant holders pay to receive the shares."
         }
       },
       "sources": [
         {
-          "label": "BLS · November jobs report and revisions",
-          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
-        },
-        {
-          "label": "Federal Reserve · December meeting calendar",
-          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+          "label": "IDFC FIRST Bank · exchange filing with terms and proposed buyers",
+          "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/announcements/Outcome-of-Board-Meeting-December-04-2026.pdf"
         }
       ]
     },
     {
-      "id": "california-openai-agency-procurement",
+      "id": "dumfries-house-rezolve-ai-principles",
       "number": "04",
       "category": "AI & technology",
-      "sourceNote": "OpenAI",
-      "title": "California agencies get a statewide way to buy ChatGPT Enterprise",
-      "changed": "OpenAI announced Friday that eligible state and local agencies face no monthly per-user platform fee, get a 50% usage discount and have no minimum seat or spending commitment.",
-      "matters": "Smaller agencies can test one workflow without buying seats across a whole department.",
-      "watch": "Which agencies opt in, which tasks they pick and whether they report results.",
+      "sourceNote": "Ditchley Foundation · Rezolve Ai",
+      "title": "Rezolve Ai adopts Britain’s new voluntary AI principles",
+      "changed": "The commerce software company said on Saturday that it was adopting the Dumfries House principles, published Friday after discussions convened by King Charles III.",
+      "matters": "The principles ask developers to keep people accountable when AI is used for high-stakes decisions.",
+      "watch": "Whether companies adopting the principles publish who reviews high-stakes uses and how they test their systems.",
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "California lowers the cost of starting an agency trial",
-        "note": "The vendor announced the terms. Agency-level uptake and results are unknown.",
+        "title": "AI principles need a visible owner inside companies",
+        "note": "The declaration and Rezolve’s adoption are public. How Rezolve implements them remains open.",
         "break": true
       },
       "sources": [
         {
-          "label": "OpenAI · the agreement and published pricing terms",
-          "url": "https://openai.com/index/expanding-ai-access-california-government/"
+          "label": "Ditchley Foundation · the framework and who took part",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+        },
+        {
+          "label": "Rezolve Ai · Saturday’s announcement",
+          "url": "https://investor.rezolve.com/node/9326/pdf"
         }
       ]
     },
     {
-      "id": "jfk-terminal-6-shared-bag-drop",
+      "id": "vietjet-male-colombo-inaugural",
       "number": "05",
       "category": "Aviation & tourism",
-      "sourceNote": "AFAR · SITA",
-      "title": "JFK opens Terminal 6 with shared check-in and bag drop",
-      "changed": "An All Nippon Airways flight became the terminal’s first commercial arrival on Thursday. AFAR reported on the opening Friday.",
-      "matters": "Airlines can share equipment and switch a bag drop between self-service and staffed operation as departure volumes change.",
-      "watch": "Queues and staff coverage as more airlines move in, especially on days when their departures cluster.",
+      "sourceNote": "Maaldif · AeroRoutes · Vietjet",
+      "title": "Vietjet reaches the Maldives by extending its Colombo route",
+      "changed": "Vietjet’s inaugural flight from Ho Chi Minh City arrived in Malé via Colombo on Saturday, starting a three-times-weekly service.",
+      "matters": "Extending the existing flight gives the airline a way to serve two markets on one itinerary and gives the Maldives another link into Southeast Asia.",
+      "watch": "Whether the airline maintains or grows the frequency beyond the winter peak.",
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "The same bag drop can serve different airlines",
-        "note": "Opening day establishes that the terminal is operating. It gives little evidence about peak performance.",
+        "title": "Colombo becomes the stop on the way to Malé",
+        "note": "The airport launch confirms the service has begun. It is too early to tell how demand splits across the two legs.",
         "break": true
-      },
-      "background": {
-        "title": "A bank of bag drops can be allocated as demand moves",
-        "text": "An airline needs its most check-in capacity when several departures overlap. A counter set aside for one carrier can sit idle while another carrier has a queue. SITA says Terminal 6 uses shared kiosks, counters and bag drops. The bag-drop unit can be staffed when a passenger needs help, and the airline decides whether to use facial recognition for identity checks.",
-        "known": "SITA documented the shared equipment and the staffing options before the opening.",
-        "new": "AFAR witnessed the first commercial arrival at Terminal 6 on 3 December.",
-        "unknown": "What happens to queues, staffing requirements and reliability as more airlines begin using the equipment."
-      },
-      "evidence": {
-        "left": {
-          "label": "Shared hardware",
-          "text": "Airlines share counters, kiosks and bag drops through the terminal’s common-use system."
-        },
-        "right": {
-          "label": "One first arrival",
-          "text": "All Nippon Airways operated the first arrival. The terminal opens in phases through 2028."
-        }
       },
       "sources": [
         {
-          "label": "AFAR · the first arrival and the phased airline move",
-          "url": "https://www.afar.com/magazine/a-first-look-at-jfks-new-terminal-6"
+          "label": "Maaldif · inaugural flight and the airport’s account",
+          "url": "https://en.maaldif.com/15735/"
         },
         {
-          "label": "SITA · the shared equipment and operating options",
-          "url": "https://www.sita.aero/about-us/pressroom/news-releases/jfks-new-terminal-6-sets-a-new-standard-for-the-airport-of-the-future-built-on-self-service-bag-drop-as-the-default/"
+          "label": "AeroRoutes · schedule for the extension via Colombo",
+          "url": "https://www.aeroroutes.com/eng/261005-vjdec26mle"
+        },
+        {
+          "label": "Vietjet · August launch of Ho Chi Minh City–Colombo",
+          "url": "https://www.vietjetair.com/en/pages/news-1697697232035/vietjet-launches-direct-colombo-ho-chi-minh-city-route-opening-the-gateway-to-sri-lanka-1787112699511"
         }
       ]
     },
     {
-      "id": "cannae-ninety-nine-restaurants-sale",
+      "id": "uk-bdo-black-friday-channel-split",
       "number": "06",
-      "category": "Restaurants & consumer",
-      "sourceNote": "Cannae Holdings",
-      "title": "Cannae agrees to sell 99 Restaurants with up to $3m tied to performance",
-      "changed": "Cannae announced a $15 million base price, subject to adjustments, and up to $3 million more based on the chain’s performance in the three years after closing.",
-      "matters": "The performance payment gives the seller a stake in results after it hands over the business.",
-      "watch": "Closing, disclosure of the buyer and any operating changes the new owner announces.",
+      "category": "Retail & consumer",
+      "sourceNote": "BDO High Street Sales Tracker",
+      "title": "UK Black Friday week drew more spending online as store sales fell",
+      "changed": "In BDO’s sample of fashion, lifestyle and homeware retailers, same-store sales fell 2.8% during Black Friday week while comparable online sales rose 8.5% from a year earlier.",
+      "matters": "A combined sales figure can hide where customers bought and how much stock stores still have to sell before Christmas.",
+      "watch": "December sales by channel and how much discounting retailers need to clear stock in January.",
       "lead": false,
       "group": {
-        "label": "Restaurants & consumer",
-        "title": "Future results determine part of the restaurant chain’s sale price",
-        "note": "Cannae did not identify the buyer. The deal remains subject to closing conditions.",
+        "label": "Retail & consumer",
+        "title": "Where the Black Friday sales happened",
+        "note": "BDO’s sample covers discretionary retailers. The sales figures are in cash terms and give no direct measure of profitability.",
         "break": true
+      },
+      "background": {
+        "title": "The strongest week in the sample came before Black Friday",
+        "text": "Growth across both channels was about 6% in the week to 22 November and about 1.6% the following week. Some promotions may have moved purchases earlier, but the data cannot establish when individual shoppers would otherwise have bought. A retailer reviewing the campaign would want its sales, discounts and stock position for the full period.",
+        "known": "BDO compares sales on a like-for-like basis across its panel of fashion, lifestyle and homeware retailers.",
+        "new": "The tracker puts growth across the full five-week November period at 1.6%, down from 3.4% a year earlier.",
+        "unknown": "How much the promotions changed purchase timing and what happened to retailer margins."
+      },
+      "evidence": {
+        "left": {
+          "label": "Black Friday week in stores",
+          "text": "Comparable store sales fell 2.8% from the same week last year."
+        },
+        "right": {
+          "label": "Black Friday week online",
+          "text": "Comparable online sales grew about 8.5% on the same basis."
+        }
       },
       "sources": [
         {
-          "label": "Cannae Holdings · proposed price and deal terms",
-          "url": "https://www.businesswire.com/news/home/20261204632433/en/Cannae-Holdings-Inc.-Has-Entered-into-a-Definitive-Agreement-to-Sell-99-Restaurants"
+          "label": "BDO · the split between store and online sales",
+          "url": "https://www.bdo.co.uk/en-gb/news/2026/black-friday-fails-to-deliver-for-retailers-as-consumers-tighten-their-festive-spend"
         },
         {
-          "label": "Financial Times · syndicated company announcement",
-          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612041409BIZWIRE_USPRX____20261204_BW632433-1"
+          "label": "BDO · full tables for the five weeks to 29 November",
+          "url": "https://www.bdo.co.uk/getmedia/745b2964-2c71-4908-abce-e22dc1be0948/BDO-High-Street-Sales-Tracker-%28HSST%29-Monthly-Report-November-2026.pdf"
         }
       ]
     }
@@ -268,103 +272,103 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "How did wallabies reach an island across 100 kilometres of open water?",
-      "text": "Researchers found bones from two kinds of wallaby alongside early evidence of human occupation on Fordata in eastern Indonesia. The layer dates to around 42,000 years ago. The sea crossing from the animals’ native landmass makes human transport the researchers’ leading explanation. How the animals were carried and why remain open questions.",
-      "url": "https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago"
+      "title": "Baby squid grow brain cells next to their eyes",
+      "text": "In a Science study published on 3 December, researchers tracked new cells in bobtail squid. The labelled cells appeared in tissue near the eyes, then moved into the brain. An organ anatomists had known about since the 1950s turned out to supply neurons to the fast-growing brain.",
+      "url": "https://current.fas.harvard.edu/stories/how-did-squid-and-octopuses-get-so-smart-answer-found-outside-their-brains"
     },
     {
-      "label": "Economy",
-      "title": "Canada’s job gains came from full-time work",
-      "text": "Statistics Canada reports 24,000 more people employed in November. Full-time employment grew by 47,000 while part-time employment fell by 23,000. The unemployment rate fell to 6.4% as fewer people looked for work.",
-      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+      "label": "Entrepreneurship",
+      "title": "OYO’s parent is reportedly looking to list in December",
+      "text": "Press Trust of India reports that hospitality company Prism aims to file its prospectus in the coming week, with new shares worth up to ₹33.5 billion. Watch for an official prospectus and offer dates.",
+      "url": "https://cfo.economictimes.indiatimes.com/amp/news/corporate-finance/oyo-parent-prism-to-file-rhp-next-week-pre-pones-ipo-launch-to-december-sources/136450356"
     }
   ],
   "attention": {
-    "title": "See the outlines of Xochimilco’s island farms from above",
-    "text": "NASA’s aerial view shows how the long plots and narrow canals fit together on the edge of Mexico City.",
-    "url": "https://science.nasa.gov/earth/earth-observatory/relic-chinampas-in-mexico-city-150719/"
+    "title": "See the route a baby squid’s new brain cells take",
+    "text": "Harvard’s diagram shows the organ beside the optic nerve and the paths the cells take into different parts of the brain.",
+    "url": "https://current.fas.harvard.edu/stories/how-did-squid-and-octopuses-get-so-smart-answer-found-outside-their-brains"
   },
   "ignore": {
-    "title": "The exact 6,000-job drop as a turning point",
-    "text": "The statistics agency treated November as essentially flat. The downward revisions to two prior months carry more information about the recent pace of hiring."
+    "title": "A single verdict on Black Friday",
+    "text": "BDO’s UK sample shows online and store sales moving in opposite directions during the same week. The channel figures tell you more than the combined number."
   },
   "history": {
-    "id": "history-xochimilco-chinampas-lake-farms",
+    "id": "history-iceland-geothermal-district-heating",
     "number": "07",
     "readTime": "3 min",
-    "era": "Pre-Hispanic era to present · Basin of Mexico",
-    "title": "How Mexico’s lake farmers grew food for a city",
-    "deck": "In Xochimilco, people built narrow plots out of lake sediment and plants. The canals left between them watered the fields and carried produce to market.",
+    "era": "1930s–1980s · Iceland",
+    "title": "How Reykjavík put a hot spring on the city’s plumbing",
+    "deck": "One school demonstrated what hot water could do. A larger supply, a network of pipes and an oil shock changed how Iceland heated its homes.",
     "sections": [
       {
-        "title": "A lake becomes farmland",
-        "text": "Picture a shallow lake with a strip of crops running out into the water. Growers marked off a narrow rectangle with stakes and branches, then built up the bed with lake sediment and decaying plants. The raised strip became a fixed plot called a chinampa. Repeating that process left a network of channels between the plots. Building one strip created a field. Building many created a farming district."
+        "title": "A three-kilometre pipe",
+        "text": "In 1930, Reykjavík piped hot water about three kilometres from its geothermal washing basins to a city school. A few nearby homes were among the first buildings connected. Heat arrived through pipes instead of being made by burning coal in the building. By 1937, the utility counted 58 houses on the network. The city could show people a working system and learn how much water that first source could reliably deliver."
       },
       {
-        "title": "The canals did several jobs",
-        "text": "Water stayed close to the crops on either side. The channels were part of the irrigation system and gave growers access to the mud and aquatic plants they used to renew the soil. Canoes could reach a plot and carry its harvest away. The layout made the same space serve three purposes. It supplied water, helped replace nutrients and provided a route to market."
+        "title": "The first source could only go so far",
+        "text": "The city looked outside Reykjavík to reach enough hot water to supply a much larger network. Wells in the Reykir area fed the expanded system in the 1940s. Many buildings already had central heating pipes and radiators, so those owners could connect to the utility and keep much of the equipment already inside. The larger job was finding reliable water, moving it to town and laying distribution pipes in the streets."
       },
       {
-        "title": "The system fed an expanding capital",
-        "text": "Raised fields in the Basin of Mexico predated the Mexica capital of Tenochtitlan. By the time the city grew into the centre of the Aztec empire, chinampa farming had become an important part of its food supply. Maize, squash and chiles were among the traditional crops. The fields outlived the empire. As the markets of Mexico City changed over the centuries, growers added vegetables and flowers alongside older crops."
+        "title": "Cheap oil delayed the rest of the country",
+        "text": "Imported heating oil spread outside the capital after the Second World War, even as the state offered towns help exploring for hot water. A town had to spend money drilling before it knew whether it could build a network, and it could already buy fuel for an oil boiler. The oil price shock of 1973–74 changed that calculation. Iceland stepped up research, drilling and the development of heating utilities to reduce its exposure to fuel imports."
       },
       {
-        "title": "Saving a field means saving its water",
-        "text": "Surviving plots in Xochimilco became part of a World Heritage site in 1987. UNESCO identifies groundwater extraction, contamination, development and abandonment as threats to the system. The beds and canals depend on one another. A plot can keep its outline on a map while the deteriorating water around it makes the field harder to farm. The history is still visible from the air, and it continues wherever people can work the soil and maintain the channels."
+        "title": "A different heating system for different places",
+        "text": "By 2020, Iceland’s National Energy Authority estimated that geothermal energy supplied about 90% of the energy used to heat homes. Some places use electricity because they lack a suitable geothermal supply. Reykjavík’s experience began with one pipe to one school and grew through decades of testing, drilling and construction. The useful resource was below ground. The work that made it useful to a city happened above ground as well."
       }
     ],
     "timeline": [
       {
-        "date": "Before the 14th century",
-        "text": "Raised-field farming is already practised in parts of the Basin of Mexico."
+        "date": "1930",
+        "text": "A pipe carries hot water from Reykjavík’s washing basins to Austurbæjarskóli school."
       },
       {
-        "date": "14th–16th centuries",
-        "text": "Chinampas supply food as Tenochtitlan grows into the Aztec capital."
+        "date": "1940s",
+        "text": "Wells outside the city supply an expanded heating network."
       },
       {
-        "date": "1987",
-        "text": "UNESCO inscribes the historic centre of Mexico City and Xochimilco as a World Heritage site."
+        "date": "1973–74",
+        "text": "The oil-price shock accelerates the move to domestic heat around Iceland."
       }
     ],
     "sources": [
       {
-        "label": "FAO · field construction, irrigation and crop changes",
-        "url": "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampas-agricultural-system/en"
+        "label": "Iceland’s National Energy Authority · early systems and the national shift",
+        "url": "https://orkustofnun.is/en/natural_resources/district_heating"
       },
       {
-        "label": "UNESCO · the surviving landscape and pressures on it",
-        "url": "https://whc.unesco.org/en/list/412"
+        "label": "Reykjavík Energy · utility timeline and photographs",
+        "url": "https://www.orkuveitan.is/en/reykjavik-energy/the-company/the-story-of-reykjavik-energy"
       },
       {
-        "label": "Ecology and Society · land-use and farming history in Xochimilco",
-        "url": "https://doi.org/10.5751/ES-11030-240315"
+        "label": "International Geothermal Association archive · early wells and city expansion",
+        "url": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3099"
       },
       {
-        "label": "NASA Earth Observatory · the canals and fields seen from above",
-        "url": "https://science.nasa.gov/earth/earth-observatory/relic-chinampas-in-mexico-city-150719/"
+        "label": "Odinn Melsted · Iceland’s shift from coal and oil",
+        "url": "https://doi.org/10.1080/07341512.2022.2033386"
       }
     ],
-    "thesis": "Keeping canals between the fields made irrigation, soil renewal and transport part of the same design."
+    "thesis": "Reykjavík needed reliable wells, street pipes and buildings that could use the heat. An imported fuel-price shock made it worth building similar systems around Iceland."
   },
   "threads": [
     {
-      "status": "Mediators in contact",
+      "status": "Forum discussions",
       "title": "Gulf diplomacy and commercial shipping",
-      "text": "Follow any talks confirmed by both governments and published changes to navigation arrangements.",
-      "progress": 28
+      "text": "Track direct talks confirmed by both sides and any joint terms for commercial passage through Hormuz.",
+      "progress": 30
     },
     {
-      "status": "New payroll estimates",
+      "status": "Fed meeting this week",
       "title": "US hiring and the Fed’s rate path",
-      "text": "Track Wednesday’s projections and the next payroll revisions against the weaker autumn hiring figures.",
+      "text": "Compare Wednesday’s projections with the revised autumn payroll estimates.",
       "progress": 49
     },
     {
-      "status": "First phase open",
-      "title": "Shared ground operations at JFK Terminal 6",
-      "text": "Watch whether staffed and self-service bag drops cope as additional airlines and peak departures arrive.",
-      "progress": 32
+      "status": "External line reconnected",
+      "title": "Nuclear safety at Zaporizhzhia",
+      "text": "Watch whether grid power holds and whether the IAEA can monitor backup fuel deliveries.",
+      "progress": 33
     }
   ]
 }

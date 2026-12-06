@@ -1,0 +1,370 @@
+{
+  "date": {
+    "display": "Saturday, 5 December 2026",
+    "edition": "099",
+    "updated": "7:03 AM"
+  },
+  "worldSentence": "Qatar and the US discussed keeping shipping lanes open, US hiring stalled in November, and France and Britain agreed to tighten enforcement against Russia’s shadow fleet.",
+  "standfirst": "Five minutes on the Gulf talks, the revisions behind the US jobs number, and the new JFK terminal where the same counter can serve different airlines.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "Restaurants & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from Friday’s news",
+    "signals": [
+      {
+        "label": "US PAYROLL REVISIONS",
+        "value": "−78,000",
+        "text": "The combined reduction to the September and October payroll estimates."
+      },
+      {
+        "label": "CALIFORNIA AI CONTRACT",
+        "value": "50%",
+        "text": "The usage discount OpenAI announced for eligible state and local agencies."
+      },
+      {
+        "label": "RESTAURANT SALE",
+        "value": "$15m",
+        "text": "The proposed base price for 99 Restaurants, before adjustments and any performance payment."
+      }
+    ],
+    "note": "The payroll figure revises measured employment. The other two are terms from announced agreements."
+  },
+  "stories": [
+    {
+      "id": "qatar-us-iran-mediation-december-4",
+      "number": "01",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "Reuters · Axios",
+      "title": "Qatar and the US discuss de-escalation and keeping Gulf shipping lanes open",
+      "changed": "Qatar’s emir and US President Donald Trump discussed regional de-escalation and freedom of navigation on Friday, a day after Axios says US Vice-President JD Vance met Qatari and Emirati officials.",
+      "matters": "The Gulf intermediaries can relay positions to Tehran while Washington and Iran still have no announced talks. Clearer rules for passage would affect shipping decisions across the Gulf.",
+      "watch": "A date and agenda confirmed by Washington and Tehran, or a published change to arrangements for commercial shipping.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "What would move Gulf mediation towards an agreement?",
+        "note": "The Qatari readout confirms Friday’s call. The Thursday meeting and its purpose come from Axios reporting.",
+        "break": false
+      },
+      "background": {
+        "title": "Mediators can test terms before principals meet",
+        "text": "An intermediary can find out which proposed steps the other side might accept and relay the answer privately. Axios reports that Vance wanted Qatar and the UAE to convey a consistent US position. The two governments have contacts with different parts of Iran’s leadership. That gives Washington more than one way to ask about Tehran’s terms, while Iran and the US still control whether talks begin.",
+        "known": "Qatar’s readout says maritime navigation and the protection of civilians in Gaza were discussed.",
+        "new": "Axios reported on Friday that Vance met Qatari and Emirati officials on Thursday about outreach to Iran.",
+        "unknown": "Whether Iran and the US will agree on conditions for meeting or issue any joint maritime assurances."
+      },
+      "evidence": {
+        "left": {
+          "label": "Friday’s call",
+          "text": "Qatar publicly acknowledged the call and listed diplomacy, maritime navigation and Gaza among the topics."
+        },
+        "right": {
+          "label": "Thursday’s meeting",
+          "text": "Axios, citing people briefed on the meeting, reported that Vance sought to align the messages conveyed to Iran."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · Qatar’s account of the call",
+          "url": "https://www.investing.com/news/commodities-news/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza-5067958"
+        },
+        {
+          "label": "Axios · the Vance meeting and the status of direct talks",
+          "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war"
+        }
+      ]
+    },
+    {
+      "id": "paris-russian-shadow-fleet-joint-statement",
+      "number": "02",
+      "category": "World affairs",
+      "sourceNote": "France Diplomatie · Associated Press",
+      "title": "France and Britain agree with partners to step up checks on Russia’s shadow fleet",
+      "changed": "Friday’s Paris statement calls for more coordinated boardings and inspections under international law, and for sanctions on more vessels and supporting businesses.",
+      "matters": "The fleet helps Russia keep oil exports moving under sanctions. Wider enforcement could raise the cost of sustaining those shipments.",
+      "watch": "New vessel or service-provider designations and evidence of follow-through on inspections.",
+      "lead": false,
+      "group": {
+        "label": "World affairs",
+        "title": "A wider effort to enforce shipping sanctions",
+        "note": "The statement sets out commitments. The impact on Russian export volumes is still uncertain.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "France Diplomatie · the joint statement",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-ministerielle-consacree-a-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement"
+        },
+        {
+          "label": "Associated Press · what the partners agreed",
+          "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52"
+        }
+      ]
+    },
+    {
+      "id": "us-november-payrolls-revisions-2026",
+      "number": "03",
+      "category": "Economy & markets",
+      "sourceNote": "US Bureau of Labor Statistics · Federal Reserve",
+      "title": "US payrolls edge down as earlier hiring estimates are cut",
+      "changed": "Friday’s report put November payrolls down 6,000, cut the September and October estimates by 78,000 combined, and put unemployment at 4.0%.",
+      "matters": "The revisions point to less hiring heading into November than previously measured, ahead of the Federal Reserve’s 8–9 December meeting.",
+      "watch": "The Fed’s new projections and whether December’s report revises the November estimate.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "The backward revisions carry more weight than the November minus sign",
+        "note": "The statistics agency described the November payroll figure as essentially unchanged.",
+        "break": true
+      },
+      "background": {
+        "title": "Count jobs and people separately",
+        "text": "The payroll survey asks employers how many jobs are on their books. The unemployment rate comes from a survey of households and counts the share of people in the labour force who are seeking a job. The measures can move differently. The revised figures put September hiring at 3,000 and October hiring at 144,000, so hiring still varied markedly between months.",
+        "known": "The two headline measures come from different surveys.",
+        "new": "September was revised from a gain of 60,000 to 3,000. October’s gain was cut from 165,000 to 144,000.",
+        "unknown": "How much later revisions will change November’s estimate and how the Fed will weigh weaker hiring against inflation."
+      },
+      "evidence": {
+        "left": {
+          "label": "November payrolls",
+          "text": "An estimated 6,000 fewer jobs. The agency characterised the change as essentially flat."
+        },
+        "right": {
+          "label": "September and October",
+          "text": "The earlier two monthly estimates were reduced by 57,000 and 21,000 respectively."
+        }
+      },
+      "sources": [
+        {
+          "label": "BLS · November jobs report and revisions",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "label": "Federal Reserve · December meeting calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ]
+    },
+    {
+      "id": "california-openai-agency-procurement",
+      "number": "04",
+      "category": "AI & technology",
+      "sourceNote": "OpenAI",
+      "title": "California agencies get a statewide way to buy ChatGPT Enterprise",
+      "changed": "OpenAI announced Friday that eligible state and local agencies face no monthly per-user platform fee, get a 50% usage discount and have no minimum seat or spending commitment.",
+      "matters": "Smaller agencies can test one workflow without buying seats across a whole department.",
+      "watch": "Which agencies opt in, which tasks they pick and whether they report results.",
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "California lowers the cost of starting an agency trial",
+        "note": "The vendor announced the terms. Agency-level uptake and results are unknown.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "OpenAI · the agreement and published pricing terms",
+          "url": "https://openai.com/index/expanding-ai-access-california-government/"
+        }
+      ]
+    },
+    {
+      "id": "jfk-terminal-6-shared-bag-drop",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "AFAR · SITA",
+      "title": "JFK opens Terminal 6 with shared check-in and bag drop",
+      "changed": "An All Nippon Airways flight became the terminal’s first commercial arrival on Thursday. AFAR reported on the opening Friday.",
+      "matters": "Airlines can share equipment and switch a bag drop between self-service and staffed operation as departure volumes change.",
+      "watch": "Queues and staff coverage as more airlines move in, especially on days when their departures cluster.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "The same bag drop can serve different airlines",
+        "note": "Opening day establishes that the terminal is operating. It gives little evidence about peak performance.",
+        "break": true
+      },
+      "background": {
+        "title": "A bank of bag drops can be allocated as demand moves",
+        "text": "An airline needs its most check-in capacity when several departures overlap. A counter set aside for one carrier can sit idle while another carrier has a queue. SITA says Terminal 6 uses shared kiosks, counters and bag drops. The bag-drop unit can be staffed when a passenger needs help, and the airline decides whether to use facial recognition for identity checks.",
+        "known": "SITA documented the shared equipment and the staffing options before the opening.",
+        "new": "AFAR witnessed the first commercial arrival at Terminal 6 on 3 December.",
+        "unknown": "What happens to queues, staffing requirements and reliability as more airlines begin using the equipment."
+      },
+      "evidence": {
+        "left": {
+          "label": "Shared hardware",
+          "text": "Airlines share counters, kiosks and bag drops through the terminal’s common-use system."
+        },
+        "right": {
+          "label": "One first arrival",
+          "text": "All Nippon Airways operated the first arrival. The terminal opens in phases through 2028."
+        }
+      },
+      "sources": [
+        {
+          "label": "AFAR · the first arrival and the phased airline move",
+          "url": "https://www.afar.com/magazine/a-first-look-at-jfks-new-terminal-6"
+        },
+        {
+          "label": "SITA · the shared equipment and operating options",
+          "url": "https://www.sita.aero/about-us/pressroom/news-releases/jfks-new-terminal-6-sets-a-new-standard-for-the-airport-of-the-future-built-on-self-service-bag-drop-as-the-default/"
+        }
+      ]
+    },
+    {
+      "id": "cannae-ninety-nine-restaurants-sale",
+      "number": "06",
+      "category": "Restaurants & consumer",
+      "sourceNote": "Cannae Holdings",
+      "title": "Cannae agrees to sell 99 Restaurants with up to $3m tied to performance",
+      "changed": "Cannae announced a $15 million base price, subject to adjustments, and up to $3 million more based on the chain’s performance in the three years after closing.",
+      "matters": "The performance payment gives the seller a stake in results after it hands over the business.",
+      "watch": "Closing, disclosure of the buyer and any operating changes the new owner announces.",
+      "lead": false,
+      "group": {
+        "label": "Restaurants & consumer",
+        "title": "Future results determine part of the restaurant chain’s sale price",
+        "note": "Cannae did not identify the buyer. The deal remains subject to closing conditions.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Cannae Holdings · proposed price and deal terms",
+          "url": "https://www.businesswire.com/news/home/20261204632433/en/Cannae-Holdings-Inc.-Has-Entered-into-a-Definitive-Agreement-to-Sell-99-Restaurants"
+        },
+        {
+          "label": "Financial Times · syndicated company announcement",
+          "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612041409BIZWIRE_USPRX____20261204_BW632433-1"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "How did wallabies reach an island across 100 kilometres of open water?",
+      "text": "Researchers found bones from two kinds of wallaby alongside early evidence of human occupation on Fordata in eastern Indonesia. The layer dates to around 42,000 years ago. The sea crossing from the animals’ native landmass makes human transport the researchers’ leading explanation. How the animals were carried and why remain open questions.",
+      "url": "https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago"
+    },
+    {
+      "label": "Economy",
+      "title": "Canada’s job gains came from full-time work",
+      "text": "Statistics Canada reports 24,000 more people employed in November. Full-time employment grew by 47,000 while part-time employment fell by 23,000. The unemployment rate fell to 6.4% as fewer people looked for work.",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    }
+  ],
+  "attention": {
+    "title": "See the outlines of Xochimilco’s island farms from above",
+    "text": "NASA’s aerial view shows how the long plots and narrow canals fit together on the edge of Mexico City.",
+    "url": "https://science.nasa.gov/earth/earth-observatory/relic-chinampas-in-mexico-city-150719/"
+  },
+  "ignore": {
+    "title": "The exact 6,000-job drop as a turning point",
+    "text": "The statistics agency treated November as essentially flat. The downward revisions to two prior months carry more information about the recent pace of hiring."
+  },
+  "history": {
+    "id": "history-xochimilco-chinampas-lake-farms",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "Pre-Hispanic era to present · Basin of Mexico",
+    "title": "How Mexico’s lake farmers grew food for a city",
+    "deck": "In Xochimilco, people built narrow plots out of lake sediment and plants. The canals left between them watered the fields and carried produce to market.",
+    "sections": [
+      {
+        "title": "A lake becomes farmland",
+        "text": "Picture a shallow lake with a strip of crops running out into the water. Growers marked off a narrow rectangle with stakes and branches, then built up the bed with lake sediment and decaying plants. The raised strip became a fixed plot called a chinampa. Repeating that process left a network of channels between the plots. Building one strip created a field. Building many created a farming district."
+      },
+      {
+        "title": "The canals did several jobs",
+        "text": "Water stayed close to the crops on either side. The channels were part of the irrigation system and gave growers access to the mud and aquatic plants they used to renew the soil. Canoes could reach a plot and carry its harvest away. The layout made the same space serve three purposes. It supplied water, helped replace nutrients and provided a route to market."
+      },
+      {
+        "title": "The system fed an expanding capital",
+        "text": "Raised fields in the Basin of Mexico predated the Mexica capital of Tenochtitlan. By the time the city grew into the centre of the Aztec empire, chinampa farming had become an important part of its food supply. Maize, squash and chiles were among the traditional crops. The fields outlived the empire. As the markets of Mexico City changed over the centuries, growers added vegetables and flowers alongside older crops."
+      },
+      {
+        "title": "Saving a field means saving its water",
+        "text": "Surviving plots in Xochimilco became part of a World Heritage site in 1987. UNESCO identifies groundwater extraction, contamination, development and abandonment as threats to the system. The beds and canals depend on one another. A plot can keep its outline on a map while the deteriorating water around it makes the field harder to farm. The history is still visible from the air, and it continues wherever people can work the soil and maintain the channels."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Before the 14th century",
+        "text": "Raised-field farming is already practised in parts of the Basin of Mexico."
+      },
+      {
+        "date": "14th–16th centuries",
+        "text": "Chinampas supply food as Tenochtitlan grows into the Aztec capital."
+      },
+      {
+        "date": "1987",
+        "text": "UNESCO inscribes the historic centre of Mexico City and Xochimilco as a World Heritage site."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAO · field construction, irrigation and crop changes",
+        "url": "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampas-agricultural-system/en"
+      },
+      {
+        "label": "UNESCO · the surviving landscape and pressures on it",
+        "url": "https://whc.unesco.org/en/list/412"
+      },
+      {
+        "label": "Ecology and Society · land-use and farming history in Xochimilco",
+        "url": "https://doi.org/10.5751/ES-11030-240315"
+      },
+      {
+        "label": "NASA Earth Observatory · the canals and fields seen from above",
+        "url": "https://science.nasa.gov/earth/earth-observatory/relic-chinampas-in-mexico-city-150719/"
+      }
+    ],
+    "thesis": "Keeping canals between the fields made irrigation, soil renewal and transport part of the same design."
+  },
+  "threads": [
+    {
+      "status": "Mediators in contact",
+      "title": "Gulf diplomacy and commercial shipping",
+      "text": "Follow any talks confirmed by both governments and published changes to navigation arrangements.",
+      "progress": 28
+    },
+    {
+      "status": "New payroll estimates",
+      "title": "US hiring and the Fed’s rate path",
+      "text": "Track Wednesday’s projections and the next payroll revisions against the weaker autumn hiring figures.",
+      "progress": 49
+    },
+    {
+      "status": "First phase open",
+      "title": "Shared ground operations at JFK Terminal 6",
+      "text": "Watch whether staffed and self-service bag drops cope as additional airlines and peak departures arrive.",
+      "progress": 32
+    }
+  ]
+}
