@@ -1,98 +1,88 @@
 {
   "version": 1,
-  "edition": "100",
-  "date": "Sunday, 6 December 2026",
-  "editionHash": "29c48201f2b744a09dd96d66361b78151d39105237d9df5811630af28b8ae6af",
-  "scriptHash": "a9c6f10dff67a96e5dc06f0058d8179154dc6134ff7939bb412ec43e69be1ed5",
+  "edition": "101",
+  "date": "Monday, 7 December 2026",
+  "editionHash": "7548fe52c47b6cc31b69a63b43d852e5f46689f24016dfc134595b8b96a4352b",
+  "scriptHash": "fe8d9144e3fccbc475729c7349dbef544fbec2b008c2955deb3d2b67cd688643",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/100/am_michael-sample-19f42bf43d8a.mp3",
-        "duration": 12.53
+        "src": "audio/101/am_michael-sample-0f34992e5765.mp3",
+        "duration": 12.84
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Briefing · Sunday, 6 December 2026",
-      "text": "Good morning. It’s Sunday, December sixth. This is Daymark.\n\nAt the Doha Forum yesterday, Qatar’s prime minister described stretches of stalemate in efforts to end the US war with Iran. Iran’s foreign minister met his counterparts from Egypt, Saudi Arabia, Pakistan and Iraq on the sidelines. There was a separate show of support for the people keeping those channels open. The Gulf Cooperation Council welcomed the Doha Declaration on protecting mediation. Seventy-two countries and four international organisations backed it. We can look for a concrete development from the parties themselves, such as a date both governments announce for talks, or terms that would change how ships can use the Strait of Hormuz.\n\nIn Ukraine, a local ceasefire gave crews time to repair the last grid line serving the Zaporizhzhia nuclear plant. The International Atomic Energy Agency says the plant had been running essential safety equipment on emergency diesel since November twenty-fifth. Ukraine’s nuclear company says crews reconnected the line yesterday evening. The questions now are how reliably it holds, and whether the agency can arrange monitored deliveries of diesel for backup.\n\nIn India, I D F C First Bank’s board agreed to seek up to seventy-five billion rupees from a group of investors. About sixty-one percent of that could come in upfront, if the offer goes through at full size. That includes payment for shares and a deposit on warrants. A warrant gives its holder the option to buy a share later. The rest of the money comes in when investors use that option. Shareholders still need to approve the specific terms.\n\nThere’s a weekend update from Britain’s talks on artificial intelligence. The Ditchley Foundation published voluntary principles on Friday. One asks that people stay accountable when the stakes are high. The commerce software firm Rezolve said yesterday that it would adopt the principles. We’ll learn more when companies explain who is responsible for reviewing their systems in practice.\n\nVietjet’s first flight to the Maldives landed yesterday. It’s an extension of its service from Ho Chi Minh City to Colombo, and the airline plans to run the longer itinerary three times a week. That gives the Maldives another link into Southeast Asia. The part worth watching is how the schedule looks once the winter travel peak is over.\n\nIn British retail, B D O tracked what happened on Black Friday week. Compared with last year, sales in comparable shops fell nearly three percent and online sales rose about eight and a half percent in its sample. Growth across the two channels together had been stronger the week before. The tracker gives us sales for the period. We’ll need to see how much stock remains after Christmas to understand what it meant for retailers.\n\nAnd one surprise from the animal kingdom. Researchers tracking new cells in baby bobtail squid first saw them show up near the eyes. A few days later those cells were settling into the brain. The tissue making them was known to anatomists for decades. Only now do we know what it was doing there.\n\nThere’s a diagram you can look at in the edition, and a separate Long View on how Reykjavík used hot water from beneath the ground to heat a city, starting with a pipe to a school. That’s your short briefing.",
+      "title": "Daymark Briefing · Monday, 7 December 2026",
+      "text": "Good morning. It’s Monday, December seventh. This is Daymark.\n\nIn Riyadh, a drone fired by the Houthis hit Faisaliah Tower on Sunday. Saudi Civil Defense reported limited damage and no injuries. At the Doha Forum that same day, Saudi and Iranian officials took part in a regional meeting. The Saudi envoy told the Associated Press that her government is talking directly with Tehran as well as with Washington. There are two sets of talks worth following. One is about bringing the United States and Iran back to negotiations. The other is about stopping the fighting between Saudi Arabia and the Houthis in Yemen. A meeting in Doha tells us the channel is open. The next milestone would be an agreement on how to resume talks, confirmed by the governments involved.\n\nIn The Gambia, President Adama Barrow won a third term. The election commission’s Sunday results put him at roughly thirty-nine percent, and his closest challenger at about thirty-four. Barrow originally came to office after beating a ruler who had been in power for more than two decades. He had promised term limits, but two reform efforts failed in parliament. The next test of that promise is whether a new proposal reaches lawmakers.\n\nThe American stock market now has an overnight exchange session. Nasdaq opened it at five this morning, Doha time. On a full trading day, the exchange runs for twenty-three hours, with an hour set aside for maintenance. Some brokers already offered overnight access on other venues. The new hours bring the exchange itself into the early part of our day. What we still have to learn is how busy it will be. If fewer buyers and sellers show up overnight, the gap between what they’re willing to pay and what sellers are asking can still be wide. The regular closing auction still sets Nasdaq’s official closing price.\n\nIn Shanghai, MiniMax spent part of Sunday’s partner event explaining how it uses different kinds of chips. Its new model, M Four, went live as a hosted service last Thursday. The company says its design relies less heavily on fast, expensive chip memory. It also says only a portion of the model does the work for each piece of text. Since the full model is still enormous, that smaller active portion tells you very little about whether you could run the thing at home. The useful tests will come when people outside the company can compare setups, and when the promised weights are available.\n\nA Malaysia Airlines charter reached Langkawi from Tashkent yesterday with about a hundred and seventy people on board. It’s the first of ten planned flights. A winter charter series gives tour operators something they can build packages around for one season. The question now is whether they see enough demand to bring it back.\n\nOne date for your calendar. The Federal Reserve’s meeting ends Wednesday with new projections, so there’s a fresh look at what officials expect in twenty twenty-seven.\n\nAnd if you open one link in Daymark today, listen to two sand dunes. The recording from Morocco has a steady low note. The one from Oman sounds messier. Researchers sieved the Omani sand and found that a batch of similarly sized grains made a much clearer sound. You can hear the difference yourself.\n\nThat’s Daymark. Have a good Monday.",
       "recordings": {
         "am_michael": {
-          "src": "audio/100/am_michael-briefing-cce898f8e81c.mp3",
-          "duration": 216.96
+          "src": "audio/101/am_michael-briefing-798aa2b6e4ef.mp3",
+          "duration": 215.26
         }
       }
     },
-    "doha-forum-gulf-mediation-protection": {
-      "title": "Gulf mediators get backing in Doha as US–Iran talks remain stalled",
-      "text": "Two things happened in Doha this weekend. First, regional diplomats gave an update on efforts to end the war between the United States and Iran. Qatar’s prime minister described a process that hits stretches of stalemate. Iran’s foreign minister met ministers from several countries on the sidelines, including Egypt, Pakistan and Saudi Arabia. There was also an initiative about protecting people who work on negotiations. Qatar, Türkiye and Finland collaborated on a declaration that seventy-two countries and four international organisations backed. The Gulf Cooperation Council welcomed it on Saturday. Think of a mediator as someone who can bring a proposal privately to another government and find out which terms could work. That channel is especially valuable when relations are poor. The declaration gives governments a shared position on preserving that work. For signs of progress in this war, look for a date both sides confirm for negotiations or agreed terms about the passage of ships through the Strait of Hormuz.",
+    "riyadh-strike-doha-talks": {
+      "title": "A Houthi strike hits Riyadh as Saudi and Iranian officials meet in Doha",
+      "text": "Riyadh’s Faisaliah Tower was hit by a Houthi drone on Sunday. The tower contains offices, a hotel and a shopping mall. Saudi Civil Defense reported limited damage and no injuries. The Houthis said it was retaliation for a Saudi strike on Sanaa the day before. That was their account of the motive.\n\nIn Doha, Saudi envoy Manal Radwan told the Associated Press she had taken part in a meeting with Iran’s foreign minister and other regional officials. She said Riyadh was talking both to Tehran and to Washington. When asked about a proposal the Houthis had sent to Oman, she pointed to the United Nations process for Yemen.\n\nThat leaves two diplomatic tests. The first is whether the United States and Iran agree on a way back into negotiations after June’s agreement fell apart. The second is whether the parties in Yemen can agree on a reduction in fighting. Sunday’s public accounts disclosed no terms for either.",
       "recordings": {
         "am_michael": {
-          "src": "audio/100/am_michael-doha-forum-gulf-mediation-protection-1da3d7e826c4.mp3",
-          "duration": 69.53
+          "src": "audio/101/am_michael-riyadh-strike-doha-talks-7172afee9ac9.mp3",
+          "duration": 62.95
         }
       }
     },
-    "zaporizhzhia-grid-power-local-truce": {
-      "title": "A local truce lets crews restore grid access to Zaporizhzhia’s nuclear plant",
-      "text": "At Ukraine’s Zaporizhzhia nuclear plant, crews used a local ceasefire to repair the last remaining connection to the external power grid. The International Atomic Energy Agency says it brokered the pause and sent a team to observe the work. Later on Saturday, Ukraine’s nuclear company Energoatom reported that the line had been reconnected. Why does power coming into a nuclear plant matter? A plant needs electricity for essential safety systems even when its reactors are shut down. Pumps that move water to remove heat are one example. The agency reported that the site had been depending on its emergency diesel generators since the external line went down on November twenty-fifth. That stretches the job of keeping the plant safe into a separate problem of fuel and equipment maintenance. Saturday’s repair restores access to off-site power. The next things to watch are whether that supply stays steady and whether the agency can arrange a monitored delivery of backup fuel.",
+    "gambia-barrow-third-term": {
+      "title": "The Gambia re-elects Adama Barrow with about 39% of the vote",
+      "text": "The Gambia’s electoral commission announced on Sunday that President Adama Barrow had won the previous day’s election. Seven candidates stood, and Barrow took about thirty-nine percent of the vote. His closest challenger, Ousainou Darboe, took about thirty-four percent, according to the Associated Press.\n\nBarrow took office in twenty seventeen after defeating Yahya Jammeh, who had ruled for twenty-two years. Since then the country has restored many political freedoms, and his government has built roads and expanded infrastructure. The Associated Press also reports voter frustration with prices, power cuts and job prospects for young people.\n\nThe third term puts a long-running question back in front of parliament. Barrow once pledged to introduce a two-term presidential limit. Reform efforts failed in twenty twenty and again in twenty twenty-five. He says he remains committed to it. The useful watchpoint is whether the government actually submits a new proposal, and whether lawmakers can agree on its terms.",
       "recordings": {
         "am_michael": {
-          "src": "audio/100/am_michael-zaporizhzhia-grid-power-local-truce-6a4695c87cf4.mp3",
-          "duration": 66.41
+          "src": "audio/101/am_michael-gambia-barrow-third-term-ef775e783603.mp3",
+          "duration": 67.03
         }
       }
     },
-    "idfc-first-bank-capital-warrants": {
-      "title": "IDFC FIRST Bank proposes a ₹75bn raise with 61% payable upfront",
-      "text": "I D F C First Bank’s board in India has proposed a capital raise of up to seventy-five billion rupees. The bank plans to sell two things, ordinary shares and warrants. If investors subscribe for the full offer, they will pay thirty-six billion rupees for the shares. They will also pay just under ten billion rupees upfront on the warrants. Those warrants give investors the option to pay the rest of the price and receive additional shares later. That’s how the bank arrives at sixty-one percent of the total payable initially, with the remainder depending on investors taking up that option. The buyer list includes an affiliate of C P P Investments and the Life Insurance Corporation of India. The bank had broad permission from shareholders to raise funds, and it still needs their approval for these specific terms. The financial milestones to follow are the initial cash received and, later, how much more comes in as holders convert warrants into shares.",
+    "us-exchanges-overnight-trading-launch": {
+      "title": "Nasdaq starts trading 23 hours a day, five days a week",
+      "text": "At five on Monday morning in Doha, Nasdaq opened a new overnight session. It was nine on Sunday evening in New York. On a full day the exchange now runs for twenty-three hours, with one hour set aside for maintenance. Other venues, including NYSE Arca, are making similar changes.\n\nOvernight access already existed through some brokers. The difference is that registered national exchanges now run their own sessions, extending quote publication and trading oversight. The familiar opening and closing auctions continue, including the one that sets Nasdaq’s official closing price.\n\nThe first thing to watch is liquidity. An analysis cited by the Associated Press puts overnight trades at less than one percent of overall volume in the second quarter. That figure predates the new hours. When fewer people are trading, the best offer can sit well above the best bid. Over the coming weeks, watch where volume concentrates and whether those gaps narrow.",
       "recordings": {
         "am_michael": {
-          "src": "audio/100/am_michael-idfc-first-bank-capital-warrants-917162b6f189.mp3",
-          "duration": 64.1
+          "src": "audio/101/am_michael-us-exchanges-overnight-trading-launch-63245852caaa.mp3",
+          "duration": 65.64
         }
       }
     },
-    "dumfries-house-rezolve-ai-principles": {
-      "title": "Rezolve Ai adopts Britain’s new voluntary AI principles",
-      "text": "The Ditchley Foundation has published ten voluntary principles for artificial intelligence. They grew out of a meeting King Charles convened in Scotland and further discussions that included people from government, research and technology companies. On Saturday, the commerce software company Rezolve said it was formally adopting them. One principle calls for people to remain accountable when the stakes are high. Imagine software that helps decide which customer complaints get passed to a human. The company using it still has to decide who will investigate when an important complaint goes missing, and who can change the process. That gives you a practical way to read the new principles. Ask what a company actually requires its staff to do and what customers can see about that process. Rezolve has made public its decision to adopt the framework. The next thing to look for is how it and other adopters handle decisions about testing, oversight and responsibility in specific products.",
+    "minimax-m4-shanghai-chip-choice": {
+      "title": "MiniMax puts chip flexibility at the centre of its AI strategy",
+      "text": "At Sunday’s partner event in Shanghai, MiniMax explained how it tries to make use of different kinds of computing hardware. The event followed Thursday’s hosted launch of its new model, M Four. The company says the design lowers its reliance on high-bandwidth memory, the fast memory that feeds data to an AI accelerator.\n\nThere are two numbers behind that claim worth keeping straight. MiniMax reports two point seven four trillion parameters in all, and sixty-six billion active for each token. A token is a small unit of text. The software routes each token through a fraction of the model, which reduces how much calculation it does on each step. A machine serving the model still needs a way to access its weights.\n\nMiniMax is offering hosted access and says the weights will follow safety evaluations. The hardware comparisons so far come from the company. A better comparison will use the same tasks and report speed, cost and answer quality together.",
       "recordings": {
         "am_michael": {
-          "src": "audio/100/am_michael-dumfries-house-rezolve-ai-principles-500a3db705b4.mp3",
-          "duration": 64.9
+          "src": "audio/101/am_michael-minimax-m4-shanghai-chip-choice-91e1f58c714b.mp3",
+          "duration": 65.23
         }
       }
     },
-    "vietjet-male-colombo-inaugural": {
-      "title": "Vietjet reaches the Maldives by extending its Colombo route",
-      "text": "Vietjet has started flying to the Maldives from Ho Chi Minh City, with a stop in Colombo. Its inaugural flight reached Malé on Saturday, and the airline’s initial schedule gives it three return services a week on Tuesdays, Thursdays and Saturdays. Vietjet already began flying between Ho Chi Minh City and Colombo in August. Adding Malé lets it use that existing connection as the first leg of a longer service. Passengers can travel onwards from Vietnam, and people starting in Colombo get a link to Malé on the second leg. As a destination, the Maldives gains another way to reach passengers from Southeast Asia. A launch tells you the seats are available. The demand picture takes longer to emerge. One thing you can see from outside the airline is how it schedules the service next season. A change in frequency after winter gives you another sign of how the route fits with the rest of the airline’s network.",
+    "langkawi-tashkent-charter-launch": {
+      "title": "Langkawi gets its first Malaysia Airlines charter from Tashkent this winter",
+      "text": "A Malaysia Airlines flight from Tashkent touched down in Langkawi on Sunday with about one hundred and seventy passengers. It opened a series of ten winter charters. The Langkawi Development Authority told local media that the programme grew out of discussions with travel agents in Central Asia.\n\nA charter series helps tour operators offer a package with a direct flight for a defined season. The number of flights is decided in advance, which gives the destination a way to see how much traffic it can attract without counting on a year-round schedule.\n\nThe island is bringing in more services across the same period. Local reporting says a Polish charter is due later in December, and Air Astana plans a seasonal service from Almaty. A possible Guangzhou service is being treated as a test. For Tashkent, the one arrival confirms that the programme started. A renewal after winter would tell us more about whether it can last.",
       "recordings": {
         "am_michael": {
-          "src": "audio/100/am_michael-vietjet-male-colombo-inaugural-85734063a8de.mp3",
-          "duration": 62.57
+          "src": "audio/101/am_michael-langkawi-tashkent-charter-launch-67c61bd77871.mp3",
+          "duration": 62.14
         }
       }
     },
-    "uk-bdo-black-friday-channel-split": {
-      "title": "UK Black Friday week drew more spending online as store sales fell",
-      "text": "In Britain, B D O’s retail tracker put two very different results side by side for Black Friday week. Comparable in-store sales were down two point eight percent from a year earlier. Comparable online sales were up about eight and a half percent. The tracker covers participating retailers in fashion, lifestyle and homewares. Across both channels it found only about one and a half percent growth that week. It found about six percent growth in the week before. One possibility is that some shoppers bought early, while some turned to the web. The figures cannot follow individual shoppers and answer that question. They also measure sales in pounds and give no direct measure of the margin retailers earned. A shop might have sold through its stock, or it might still have extra inventory to clear after Christmas. That makes the December numbers and the amount of discounting in January the next parts of the story.",
+    "history-brunelleschi-florence-dome-construction": {
+      "title": "How Florence built a dome that had to stand as it grew",
+      "text": "How Florence built a dome that had to stand as it grew\n\nThe city committed to an enormous opening in its cathedral decades before it knew how to cover it. The job took a new way of laying bricks and a new way of getting them into the air.\n\nA decision the next generation had to build. In 1367 Florence approved an octagonal dome with an internal span of 45.5 metres. The plans gave the cathedral its shape and left the builders to work out how to cover the opening. A conventional arch could be built over a temporary wooden frame until its masonry locked together. At this scale, a frame capable of carrying the dome during construction was beyond the means of the builders.\n\nMasonry that could hold its position. When work began in 1420, Filippo Brunelleschi’s design used two shells connected by ribs, with a gap between them. The builders laid some bricks on end within the horizontal courses, leaving the zigzag pattern known as herringbone. That pattern is visible today. The precise way the brick courses and ribs carried loads during construction is still debated. The finished dome, by itself, cannot answer every question about how an unfinished course stayed in place.\n\nA worksite in the air. Brunelleschi designed hoists and cranes to lift materials to a working platform high above the cathedral floor. The construction body, the Opera di Santa Maria del Fiore, had spent years funding studies and models. Its records also name Lorenzo Ghiberti and Battista d’Antonio among those put in charge at the outset. Getting supplies to skilled workers every day was part of the engineering that made the structure possible.\n\nFrom open roof to city landmark. The principal dome was complete in 1436. The marble lantern and its golden ball came later. A visitor climbing the stairs between the shells can still see the gap that makes two structures look like one from the street. The shape Florence had committed to in the fourteenth century finally stood because its builders had worked out how to support the masonry at each stage on the way up.",
       "recordings": {
         "am_michael": {
-          "src": "audio/100/am_michael-uk-bdo-black-friday-channel-split-95595dac9eac.mp3",
-          "duration": 60.96
-        }
-      }
-    },
-    "history-iceland-geothermal-district-heating": {
-      "title": "How Reykjavík put a hot spring on the city’s plumbing",
-      "text": "How Reykjavík put a hot spring on the city’s plumbing\n\nOne school demonstrated what hot water could do. A larger supply, a network of pipes and an oil shock changed how Iceland heated its homes.\n\nA three-kilometre pipe. In 1930, Reykjavík piped hot water about three kilometres from its geothermal washing basins to a city school. A few nearby homes were among the first buildings connected. Heat arrived through pipes instead of being made by burning coal in the building. By 1937, the utility counted 58 houses on the network. The city could show people a working system and learn how much water that first source could reliably deliver.\n\nThe first source could only go so far. The city looked outside Reykjavík to reach enough hot water to supply a much larger network. Wells in the Reykir area fed the expanded system in the 1940s. Many buildings already had central heating pipes and radiators, so those owners could connect to the utility and keep much of the equipment already inside. The larger job was finding reliable water, moving it to town and laying distribution pipes in the streets.\n\nCheap oil delayed the rest of the country. Imported heating oil spread outside the capital after the Second World War, even as the state offered towns help exploring for hot water. A town had to spend money drilling before it knew whether it could build a network, and it could already buy fuel for an oil boiler. The oil price shock of 1973–74 changed that calculation. Iceland stepped up research, drilling and the development of heating utilities to reduce its exposure to fuel imports.\n\nA different heating system for different places. By 2020, Iceland’s National Energy Authority estimated that geothermal energy supplied about 90% of the energy used to heat homes. Some places use electricity because they lack a suitable geothermal supply. Reykjavík’s experience began with one pipe to one school and grew through decades of testing, drilling and construction. The useful resource was below ground. The work that made it useful to a city happened above ground as well.",
-      "recordings": {
-        "am_michael": {
-          "src": "audio/100/am_michael-history-iceland-geothermal-district-heating-1b99737a1bc2.mp3",
-          "duration": 143.33
+          "src": "audio/101/am_michael-history-brunelleschi-florence-dome-construction-b1485d60e61c.mp3",
+          "duration": 142.61
         }
       }
     }

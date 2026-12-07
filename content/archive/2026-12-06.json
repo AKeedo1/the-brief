@@ -1,0 +1,374 @@
+{
+  "date": {
+    "display": "Sunday, 6 December 2026",
+    "edition": "100",
+    "updated": "7:05 AM"
+  },
+  "worldSentence": "Gulf states backed protection for mediators in Doha, a local truce reopened a nuclear plant’s last grid connection, and Britain’s Black Friday sales diverged sharply by channel.",
+  "standfirst": "The latest from the Doha Forum, how an Indian lender would raise new capital, and what UK sales data says about where people shopped on Black Friday.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "Retail & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from this edition",
+    "signals": [
+      {
+        "label": "DOHA DECLARATION",
+        "value": "72",
+        "text": "Countries backing the initiative, alongside four international organisations."
+      },
+      {
+        "label": "BANK CAPITAL",
+        "value": "61%",
+        "text": "The share of IDFC FIRST Bank’s proposed maximum raise payable upfront."
+      },
+      {
+        "label": "BLACK FRIDAY WEEK",
+        "value": "−2.8%",
+        "text": "The change in comparable in-store sales for BDO’s UK discretionary retail sample."
+      }
+    ],
+    "note": "The first counts supporters, the second describes proposed financing terms and the third measures sales."
+  },
+  "stories": [
+    {
+      "id": "doha-forum-gulf-mediation-protection",
+      "number": "01",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "Associated Press · Gulf Cooperation Council",
+      "title": "Gulf mediators get backing in Doha as US–Iran talks remain stalled",
+      "changed": "Qatar’s prime minister described obstacles to ending the US–Iran war on Saturday as the Gulf Cooperation Council welcomed a declaration on protecting mediation, adopted in Doha on Friday.",
+      "matters": "Backing from 72 countries and four international organisations gives Qatar and its partners a shared position on protecting mediation. A negotiated agreement still depends on Washington and Tehran.",
+      "watch": "Any talks confirmed by both governments or published terms for commercial passage through the Strait of Hormuz.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "A declaration on mediation meets a stalled negotiation",
+        "note": "The declaration and Saturday’s diplomatic remarks tell us about the intermediaries’ position. The parties announced no agreement in Doha.",
+        "break": false
+      },
+      "background": {
+        "title": "Protecting the channel is a job in its own right",
+        "text": "Qatar, Türkiye and Finland worked on the declaration through the Group of Friends of Mediation. Its purpose is to protect mediators and keep their work going during armed conflicts. At the forum, Iran’s foreign minister met his counterparts from Egypt, Saudi Arabia, Pakistan and Iraq, according to AP. Those conversations can help identify what the parties might accept. The public record leaves the substance and outcome of the meetings open.",
+        "known": "Qatar and Pakistan previously brokered a June deal that briefly halted hostilities before falling apart.",
+        "new": "The GCC welcomed Friday’s declaration on Saturday, and Qatar’s prime minister publicly described the effort to end the war as facing periods of stalemate.",
+        "unknown": "Whether Washington and Tehran will agree to meet or accept common terms for navigation."
+      },
+      "evidence": {
+        "left": {
+          "label": "The declaration’s support",
+          "text": "The Gulf Cooperation Council counted 72 countries and four international organisations and called for practical follow-through."
+        },
+        "right": {
+          "label": "The forum’s public record",
+          "text": "AP reported several meetings with Iran’s foreign minister and the Qatari prime minister’s account of obstacles to mediation."
+        }
+      },
+      "sources": [
+        {
+          "label": "Associated Press · Saturday’s forum and the status of mediation",
+          "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856"
+        },
+        {
+          "label": "Gulf Cooperation Council · the declaration and its supporters",
+          "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/News2026-12-5-1.aspx"
+        }
+      ]
+    },
+    {
+      "id": "zaporizhzhia-grid-power-local-truce",
+      "number": "02",
+      "category": "World affairs",
+      "sourceNote": "IAEA · LB.ua",
+      "title": "A local truce lets crews restore grid access to Zaporizhzhia’s nuclear plant",
+      "changed": "The IAEA said its ninth local ceasefire let crews begin repairs on Saturday. Ukraine’s Energoatom later said the plant’s only remaining external line had been reconnected.",
+      "matters": "The plant had relied on emergency diesel to power essential safety functions since losing the line on 25 November.",
+      "watch": "Whether the repaired connection holds and whether the IAEA can secure monitored deliveries of backup diesel.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "A repair window for a nuclear power plant",
+        "note": "The IAEA confirmed the truce and the start of work. Energoatom reported the reconnection later in the day.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "IAEA · the ceasefire and the emergency power situation",
+          "url": "https://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine"
+        },
+        {
+          "label": "LB.ua · Energoatom’s confirmation of reconnection",
+          "url": "https://en.lb.ua/news/2026/12/05/53036_energoatom_says_power_supply.html"
+        }
+      ]
+    },
+    {
+      "id": "idfc-first-bank-capital-warrants",
+      "number": "03",
+      "category": "Economy & markets",
+      "sourceNote": "IDFC FIRST Bank · exchange filing",
+      "title": "IDFC FIRST Bank proposes a ₹75bn raise with 61% payable upfront",
+      "changed": "The Indian lender’s board approved a proposed private placement of up to ₹7,500 crore through equity and warrants on Friday, subject to shareholder and required regulatory approvals.",
+      "matters": "The offer would raise ₹45.75 billion upfront at full subscription. The balance depends on investors paying to convert their warrants into shares.",
+      "watch": "Shareholder approval, the initial allotment and how many warrants are eventually exercised.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "What an announced bank capital raise actually brings in",
+        "note": "The board approved the proposal. The filing describes potential proceeds at full subscription and exercise.",
+        "break": true
+      },
+      "background": {
+        "title": "Investors pay for today’s shares and reserve the option to buy more",
+        "text": "At full size, direct equity subscriptions account for ₹36 billion. Investors would also pay a quarter of the ₹39 billion warrant subscription value upfront. Each warrant lets its holder pay the remaining amount to receive a share. That spreads the timing of cash received and of the shares issued.",
+        "known": "The bank had already received general shareholder authority to raise up to ₹75 billion.",
+        "new": "Friday’s filing gives the structure and names the proposed buyers, including affiliates of CPP Investments and Warburg Pincus, plus India’s Life Insurance Corporation.",
+        "unknown": "Whether all required approvals come through and whether investors exercise every warrant."
+      },
+      "evidence": {
+        "left": {
+          "label": "Due at allotment",
+          "text": "₹36 billion in equity subscriptions and ₹9.75 billion for the initial warrant payments, at maximum size."
+        },
+        "right": {
+          "label": "Conditional proceeds",
+          "text": "Up to another ₹29.25 billion when warrant holders pay to receive the shares."
+        }
+      },
+      "sources": [
+        {
+          "label": "IDFC FIRST Bank · exchange filing with terms and proposed buyers",
+          "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/announcements/Outcome-of-Board-Meeting-December-04-2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dumfries-house-rezolve-ai-principles",
+      "number": "04",
+      "category": "AI & technology",
+      "sourceNote": "Ditchley Foundation · Rezolve Ai",
+      "title": "Rezolve Ai adopts Britain’s new voluntary AI principles",
+      "changed": "The commerce software company said on Saturday that it was adopting the Dumfries House principles, published Friday after discussions convened by King Charles III.",
+      "matters": "The principles ask developers to keep people accountable when AI is used for high-stakes decisions.",
+      "watch": "Whether companies adopting the principles publish who reviews high-stakes uses and how they test their systems.",
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "AI principles need a visible owner inside companies",
+        "note": "The declaration and Rezolve’s adoption are public. How Rezolve implements them remains open.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Ditchley Foundation · the framework and who took part",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+        },
+        {
+          "label": "Rezolve Ai · Saturday’s announcement",
+          "url": "https://investor.rezolve.com/node/9326/pdf"
+        }
+      ]
+    },
+    {
+      "id": "vietjet-male-colombo-inaugural",
+      "number": "05",
+      "category": "Aviation & tourism",
+      "sourceNote": "Maaldif · AeroRoutes · Vietjet",
+      "title": "Vietjet reaches the Maldives by extending its Colombo route",
+      "changed": "Vietjet’s inaugural flight from Ho Chi Minh City arrived in Malé via Colombo on Saturday, starting a three-times-weekly service.",
+      "matters": "Extending the existing flight gives the airline a way to serve two markets on one itinerary and gives the Maldives another link into Southeast Asia.",
+      "watch": "Whether the airline maintains or grows the frequency beyond the winter peak.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "Colombo becomes the stop on the way to Malé",
+        "note": "The airport launch confirms the service has begun. It is too early to tell how demand splits across the two legs.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Maaldif · inaugural flight and the airport’s account",
+          "url": "https://en.maaldif.com/15735/"
+        },
+        {
+          "label": "AeroRoutes · schedule for the extension via Colombo",
+          "url": "https://www.aeroroutes.com/eng/261005-vjdec26mle"
+        },
+        {
+          "label": "Vietjet · August launch of Ho Chi Minh City–Colombo",
+          "url": "https://www.vietjetair.com/en/pages/news-1697697232035/vietjet-launches-direct-colombo-ho-chi-minh-city-route-opening-the-gateway-to-sri-lanka-1787112699511"
+        }
+      ]
+    },
+    {
+      "id": "uk-bdo-black-friday-channel-split",
+      "number": "06",
+      "category": "Retail & consumer",
+      "sourceNote": "BDO High Street Sales Tracker",
+      "title": "UK Black Friday week drew more spending online as store sales fell",
+      "changed": "In BDO’s sample of fashion, lifestyle and homeware retailers, same-store sales fell 2.8% during Black Friday week while comparable online sales rose 8.5% from a year earlier.",
+      "matters": "A combined sales figure can hide where customers bought and how much stock stores still have to sell before Christmas.",
+      "watch": "December sales by channel and how much discounting retailers need to clear stock in January.",
+      "lead": false,
+      "group": {
+        "label": "Retail & consumer",
+        "title": "Where the Black Friday sales happened",
+        "note": "BDO’s sample covers discretionary retailers. The sales figures are in cash terms and give no direct measure of profitability.",
+        "break": true
+      },
+      "background": {
+        "title": "The strongest week in the sample came before Black Friday",
+        "text": "Growth across both channels was about 6% in the week to 22 November and about 1.6% the following week. Some promotions may have moved purchases earlier, but the data cannot establish when individual shoppers would otherwise have bought. A retailer reviewing the campaign would want its sales, discounts and stock position for the full period.",
+        "known": "BDO compares sales on a like-for-like basis across its panel of fashion, lifestyle and homeware retailers.",
+        "new": "The tracker puts growth across the full five-week November period at 1.6%, down from 3.4% a year earlier.",
+        "unknown": "How much the promotions changed purchase timing and what happened to retailer margins."
+      },
+      "evidence": {
+        "left": {
+          "label": "Black Friday week in stores",
+          "text": "Comparable store sales fell 2.8% from the same week last year."
+        },
+        "right": {
+          "label": "Black Friday week online",
+          "text": "Comparable online sales grew about 8.5% on the same basis."
+        }
+      },
+      "sources": [
+        {
+          "label": "BDO · the split between store and online sales",
+          "url": "https://www.bdo.co.uk/en-gb/news/2026/black-friday-fails-to-deliver-for-retailers-as-consumers-tighten-their-festive-spend"
+        },
+        {
+          "label": "BDO · full tables for the five weeks to 29 November",
+          "url": "https://www.bdo.co.uk/getmedia/745b2964-2c71-4908-abce-e22dc1be0948/BDO-High-Street-Sales-Tracker-%28HSST%29-Monthly-Report-November-2026.pdf"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Baby squid grow brain cells next to their eyes",
+      "text": "In a Science study published on 3 December, researchers tracked new cells in bobtail squid. The labelled cells appeared in tissue near the eyes, then moved into the brain. An organ anatomists had known about since the 1950s turned out to supply neurons to the fast-growing brain.",
+      "url": "https://current.fas.harvard.edu/stories/how-did-squid-and-octopuses-get-so-smart-answer-found-outside-their-brains"
+    },
+    {
+      "label": "Entrepreneurship",
+      "title": "OYO’s parent is reportedly looking to list in December",
+      "text": "Press Trust of India reports that hospitality company Prism aims to file its prospectus in the coming week, with new shares worth up to ₹33.5 billion. Watch for an official prospectus and offer dates.",
+      "url": "https://cfo.economictimes.indiatimes.com/amp/news/corporate-finance/oyo-parent-prism-to-file-rhp-next-week-pre-pones-ipo-launch-to-december-sources/136450356"
+    }
+  ],
+  "attention": {
+    "title": "See the route a baby squid’s new brain cells take",
+    "text": "Harvard’s diagram shows the organ beside the optic nerve and the paths the cells take into different parts of the brain.",
+    "url": "https://current.fas.harvard.edu/stories/how-did-squid-and-octopuses-get-so-smart-answer-found-outside-their-brains"
+  },
+  "ignore": {
+    "title": "A single verdict on Black Friday",
+    "text": "BDO’s UK sample shows online and store sales moving in opposite directions during the same week. The channel figures tell you more than the combined number."
+  },
+  "history": {
+    "id": "history-iceland-geothermal-district-heating",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1930s–1980s · Iceland",
+    "title": "How Reykjavík put a hot spring on the city’s plumbing",
+    "deck": "One school demonstrated what hot water could do. A larger supply, a network of pipes and an oil shock changed how Iceland heated its homes.",
+    "sections": [
+      {
+        "title": "A three-kilometre pipe",
+        "text": "In 1930, Reykjavík piped hot water about three kilometres from its geothermal washing basins to a city school. A few nearby homes were among the first buildings connected. Heat arrived through pipes instead of being made by burning coal in the building. By 1937, the utility counted 58 houses on the network. The city could show people a working system and learn how much water that first source could reliably deliver."
+      },
+      {
+        "title": "The first source could only go so far",
+        "text": "The city looked outside Reykjavík to reach enough hot water to supply a much larger network. Wells in the Reykir area fed the expanded system in the 1940s. Many buildings already had central heating pipes and radiators, so those owners could connect to the utility and keep much of the equipment already inside. The larger job was finding reliable water, moving it to town and laying distribution pipes in the streets."
+      },
+      {
+        "title": "Cheap oil delayed the rest of the country",
+        "text": "Imported heating oil spread outside the capital after the Second World War, even as the state offered towns help exploring for hot water. A town had to spend money drilling before it knew whether it could build a network, and it could already buy fuel for an oil boiler. The oil price shock of 1973–74 changed that calculation. Iceland stepped up research, drilling and the development of heating utilities to reduce its exposure to fuel imports."
+      },
+      {
+        "title": "A different heating system for different places",
+        "text": "By 2020, Iceland’s National Energy Authority estimated that geothermal energy supplied about 90% of the energy used to heat homes. Some places use electricity because they lack a suitable geothermal supply. Reykjavík’s experience began with one pipe to one school and grew through decades of testing, drilling and construction. The useful resource was below ground. The work that made it useful to a city happened above ground as well."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1930",
+        "text": "A pipe carries hot water from Reykjavík’s washing basins to Austurbæjarskóli school."
+      },
+      {
+        "date": "1940s",
+        "text": "Wells outside the city supply an expanded heating network."
+      },
+      {
+        "date": "1973–74",
+        "text": "The oil-price shock accelerates the move to domestic heat around Iceland."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iceland’s National Energy Authority · early systems and the national shift",
+        "url": "https://orkustofnun.is/en/natural_resources/district_heating"
+      },
+      {
+        "label": "Reykjavík Energy · utility timeline and photographs",
+        "url": "https://www.orkuveitan.is/en/reykjavik-energy/the-company/the-story-of-reykjavik-energy"
+      },
+      {
+        "label": "International Geothermal Association archive · early wells and city expansion",
+        "url": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3099"
+      },
+      {
+        "label": "Odinn Melsted · Iceland’s shift from coal and oil",
+        "url": "https://doi.org/10.1080/07341512.2022.2033386"
+      }
+    ],
+    "thesis": "Reykjavík needed reliable wells, street pipes and buildings that could use the heat. An imported fuel-price shock made it worth building similar systems around Iceland."
+  },
+  "threads": [
+    {
+      "status": "Forum discussions",
+      "title": "Gulf diplomacy and commercial shipping",
+      "text": "Track direct talks confirmed by both sides and any joint terms for commercial passage through Hormuz.",
+      "progress": 30
+    },
+    {
+      "status": "Fed meeting this week",
+      "title": "US hiring and the Fed’s rate path",
+      "text": "Compare Wednesday’s projections with the revised autumn payroll estimates.",
+      "progress": 49
+    },
+    {
+      "status": "External line reconnected",
+      "title": "Nuclear safety at Zaporizhzhia",
+      "text": "Watch whether grid power holds and whether the IAEA can monitor backup fuel deliveries.",
+      "progress": 33
+    }
+  ]
+}
