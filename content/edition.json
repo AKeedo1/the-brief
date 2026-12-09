@@ -1,16 +1,16 @@
 {
   "date": {
-    "display": "Tuesday, 8 December 2026",
-    "edition": "102",
-    "updated": "7:02 AM"
+    "display": "Wednesday, 9 December 2026",
+    "edition": "103",
+    "updated": "7:03 AM"
   },
-  "worldSentence": "China’s export boom kept its trade surplus near a record, two tanker strikes were reported in Hormuz, and Qatar Airways gave fine art a dedicated cargo service.",
-  "standfirst": "Why China’s trade gap can widen when imports surge, what an airline sells when it moves a painting, and the plan to keep Abu Dhabi’s financial district busy after work.",
+  "worldSentence": "Airlines expect to carry more people and earn less in 2027, Germany’s far right won its first state premiership, and Qatar’s development bank announced three venture programmes.",
+  "standfirst": "Why an airline’s fuel bill can rise after prices stabilise, what British shoppers are paying for at the supermarket, and why Bombay once ran on two clocks.",
   "listenTime": "12 min",
   "coverage": [
     {
       "count": 1,
-      "label": "Economy & markets"
+      "label": "Aviation & tourism"
     },
     {
       "count": 1,
@@ -22,7 +22,7 @@
     },
     {
       "count": 1,
-      "label": "Aviation & tourism"
+      "label": "Economy & markets"
     },
     {
       "count": 1,
@@ -37,230 +37,238 @@
     "title": "Three numbers from this edition",
     "signals": [
       {
-        "label": "CHINA GOODS SURPLUS",
-        "value": "$1.16T",
-        "text": "Approximate US dollar surplus from January through November."
+        "label": "AIRLINE PROFIT PER PASSENGER",
+        "value": "$2.70",
+        "text": "IATA’s global forecast for 2027, down from its $4.30 estimate for 2026."
       },
       {
-        "label": "BATTERY FACTORIES",
-        "value": "10 of 15",
-        "text": "LG Energy Solution facilities back in production as of Monday evening in South Korea."
+        "label": "SAXONY-ANHALT PREMIER VOTE",
+        "value": "44 of 83",
+        "text": "State lawmakers voting for Ulrich Siegmund on the second ballot."
       },
       {
-        "label": "AL MARYAH RETAIL & DINING",
-        "value": "19,000 m²",
-        "text": "Floor space planned for retail and dining in the first phase."
+        "label": "BRITISH PREMIUM OWN LABEL",
+        "value": "+6.8%",
+        "text": "Year-on-year change in spending in the four weeks to 29 November, according to Worldpanel."
       }
     ],
-    "note": "The trade surplus and factory restarts are reported results. The floor space is planned."
+    "note": "The airline figure is a forecast, the vote is final, and the grocery figure is a panel estimate of spending."
   },
   "stories": [
     {
-      "id": "china-november-trade-surplus",
       "number": "01",
-      "category": "Economy & markets",
-      "sourceNote": "Reuters · Associated Press",
-      "title": "China’s goods surplus reaches $1.16 trillion through November",
-      "changed": "Chinese customs data released Tuesday showed November exports up 30.2% from a year earlier and imports up 41.8%. The monthly surplus widened to $117.5 billion.",
-      "matters": "Foreign sales remain a major source of growth for China, and the surplus is approaching last year’s full-year record with December still to count.",
-      "watch": "December’s shipments and any decisions on trade restrictions when US and Chinese leaders meet later this month.",
+      "id": "iata-airline-margin-outlook-2027",
+      "category": "Aviation & tourism",
+      "sourceNote": "IATA",
+      "title": "IATA expects more flyers and thinner airline margins in 2027",
+      "changed": "IATA’s Tuesday outlook forecasts 2.2% more passengers in 2027, while global net profit falls from an estimated $21.6 billion this year to $13.9 billion.",
+      "matters": "Carriers are expected to collect more revenue, but higher costs leave less room to absorb disruption or weak demand.",
+      "watch": "Jet fuel costs as older hedges expire, and whether fares hold as Middle Eastern airlines restore capacity.",
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "China’s trade gap widens even as imports accelerate",
-        "note": "The November figures are reported customs data. A full-year record is still a possibility.",
+        "title": "More passengers, less profit per traveller",
+        "note": "IATA projects $2.70 in net profit per passenger in 2027, down from its $4.30 estimate for 2026.",
         "break": false
       },
       "background": {
-        "title": "How imports can grow faster while the surplus gets bigger",
-        "text": "The growth rates compare each side of trade with November last year. The surplus subtracts the dollar value of imports from exports. Exports started from a larger base, so a smaller percentage rise can add more dollars. For the month-to-month comparison, the surplus went from $105.3 billion in October to $117.5 billion in November.",
-        "known": "Strong exports of goods including chips and electric vehicles have supported growth this year while Chinese domestic demand has remained weak, AP reports.",
-        "new": "November export growth eased from October’s 35.2% year-on-year rate. Imports grew a little faster than in October.",
-        "unknown": "How much of the improvement persists after December and whether trading partners add restrictions."
+        "title": "Why the fuel bill can keep rising after prices stabilise",
+        "text": "Hedging lets airlines fix some fuel costs in advance. As contracts struck before the energy shock expire, more of what airlines actually pay reflects today’s higher prices. Two carriers can see similar traffic growth and face very different fuel bills, depending on when and how much they hedged.",
+        "known": "IATA estimates fuel hedges and contracts softened the initial industry-wide price shock by roughly 30–40%, with substantial regional differences.",
+        "new": "IATA forecasts a 1.1% global net margin in 2027, down from an estimated 1.8% in 2026.",
+        "unknown": "The result depends on realised fuel prices, how much cost airlines pass to travellers, and how quickly traffic recovers."
       },
       "evidence": {
         "left": {
-          "label": "Monthly flows",
-          "text": "November exports rose 30.2% year on year and imports 41.8%. The monthly surplus was $117.5 billion."
+          "label": "Worldwide",
+          "text": "Ticket revenue is forecast to rise 9.6%, with higher fares doing more of the work than passenger growth."
         },
         "right": {
-          "label": "Cumulative balance",
-          "text": "The first 11 months produced a surplus of about $1.16 trillion, close to the roughly $1.2 trillion recorded across all of 2025."
+          "label": "Middle East",
+          "text": "IATA projects a move from a $2.9 billion loss in 2026 to a $900 million profit in 2027, as traffic and capacity recover."
         }
       },
       "sources": [
         {
-          "label": "Reuters · November customs figures",
-          "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
+          "label": "IATA · forecast and regional breakdown",
+          "url": "https://www.iata.org/en/pressroom/2026-releases/08-12-airline-margins-will-be-squeezed-in-2027/"
         },
         {
-          "label": "Associated Press · the monthly balance and trade-policy context",
-          "url": "https://apnews.com/article/china-trade-data-surplus-november-a857088a5a5533e859197b230ee71812"
+          "label": "IATA · fuel hedges and industry economics",
+          "url": "https://www.iata.org/en/publications/economics/reports/global-outlook-for-air-transport-december-2026/"
         }
       ]
     },
     {
-      "id": "un-humanitarian-appeal-2027",
       "number": "02",
+      "id": "saxony-anhalt-afd-premier",
       "category": "World affairs",
-      "sourceNote": "Associated Press · International Rescue Committee",
-      "title": "The UN asks for $37 billion in humanitarian aid for 2027",
-      "changed": "The UN and its partners launched an appeal on Monday to reach 148 million people across 41 countries in 2027.",
-      "matters": "Donors had funded 46% of the revised 2026 appeal by the launch. The new request includes $3.3 billion for Sudan and $4.6 billion for the Occupied Palestinian Territory.",
-      "watch": "Which donors commit funds and where humanitarian teams can deliver aid safely.",
+      "sourceNote": "Saxony-Anhalt parliament · Associated Press",
+      "title": "Germany’s AfD wins its first state premiership",
+      "changed": "On Tuesday, Saxony-Anhalt’s parliament elected the far-right AfD’s Ulrich Siegmund state premier with 44 of 83 votes on the second ballot.",
+      "matters": "It is the first time since the Second World War that the far right will lead a German state, giving the party executive authority over areas including schools and policing.",
+      "watch": "Which parties back the minority government’s first budget and bills.",
       "lead": false,
       "group": {
         "label": "The world beyond the lead",
-        "title": "An appeal built against a funding shortfall",
-        "note": "The 148 million figure describes the people the plan aims to reach. The broader estimate of people in need is 234 million.",
+        "title": "A state election breaks a postwar barrier",
+        "note": "The AfD holds 39 seats. The secret ballot leaves the identity of its outside supporters unconfirmed.",
         "break": true
       },
       "sources": [
         {
-          "label": "Associated Press · the appeal, allocations and 2026 funding",
-          "url": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa"
+          "label": "Saxony-Anhalt parliament · the two ballots",
+          "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
         },
         {
-          "label": "International Rescue Committee · the broader need estimate",
-          "url": "https://www.rescue.org/press-release/new-un-figures-show-234-million-need-humanitarian-aid-irc-warns-must-not-become-new"
+          "label": "Associated Press · the postwar precedent and state powers",
+          "url": "https://apnews.com/article/germany-far-right-afd-firewall-siegmund-826daea2d5db02c29e88cdda0ec3b9d0"
+        },
+        {
+          "label": "Reuters · the new state cabinet",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/factbox-who-makes-up-germany-s-first-far-right-state-government"
         }
       ]
     },
     {
-      "id": "hormuz-tanker-reports-december-7",
       "number": "03",
+      "id": "qdb-three-venture-programmes",
       "category": "Qatar & the Gulf",
-      "sourceNote": "UKMTO · Associated Press",
-      "title": "Shipping monitor reports two tanker strikes in Hormuz",
-      "changed": "UK Maritime Trade Operations reported on Monday that two tankers had been hit by unidentified projectiles. It reported a fire aboard one, an outbound liquefied natural gas tanker, and said both crews were safe.",
-      "matters": "The reports put fresh pressure on commercial shipping through a passage the Gulf relies on to export oil and gas.",
-      "watch": "Verified reports of the ships’ condition, along with any changes in commercial transit.",
+      "sourceNote": "Qatar Development Bank · Gulf Times",
+      "title": "Qatar Development Bank opens three routes for private venture investors",
+      "changed": "QDB announced three programmes on Tuesday to invest in venture funds, co-invest alongside managers, and support organisations that build or incubate startups.",
+      "matters": "Private managers get a larger role in picking and supporting companies, with different entry points for fund managers, co-investors and accelerators.",
+      "watch": "Which managers sign on and what the newly announced Golden Gate Ventures platform invests in first.",
       "lead": false,
       "group": {
         "label": "Qatar & the Gulf",
-        "title": "Two tanker reports amid competing accounts",
-        "note": "Iran’s Revolutionary Guard separately claimed three tankers struck mines. AP could not verify that claim or establish whether the reports overlapped.",
-        "break": true
-      },
-      "sources": [
-        {
-          "label": "UKMTO · the 7 December alert for one tanker",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_236_26.pdf"
-        },
-        {
-          "label": "Associated Press · UKMTO’s two reports and Iran’s separate claim",
-          "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
-        }
-      ]
-    },
-    {
-      "id": "qatar-airways-cargo-art-masterpiece",
-      "number": "04",
-      "category": "Aviation & tourism",
-      "sourceNote": "Qatar Airways Cargo · TIACA",
-      "title": "Qatar Airways Cargo gives fine art its own service",
-      "changed": "Qatar Airways Cargo announced Masterpiece on Monday, with three handling options for artworks, antiques and other irreplaceable objects.",
-      "matters": "Museums, galleries and shippers can specify the level of monitoring and protection they need when they book.",
-      "watch": "Which galleries and freight partners use the service, including around Art Basel Qatar in January.",
-      "lead": false,
-      "group": {
-        "label": "Aviation & tourism",
-        "title": "An airline sells different levels of care for the same cargo category",
-        "note": "The published options describe handling. The launch announcement gives no rates or booking volumes.",
+        "title": "QDB recruits more people to pick and build companies",
+        "note": "The agreement with Golden Gate Ventures describes a platform of up to QAR 36.5 million. That figure is the announced ceiling.",
         "break": true
       },
       "background": {
-        "title": "A fragile shipment can have different needs from a high-value one",
-        "text": "A customer moving a sensitive object may need extra monitoring at handling points. A customer moving an especially valuable piece may need stronger security and secure storage. By specifying those services in advance, the airline makes the handling agreement part of what the customer is buying.",
-        "known": "The airline says it has carried art for more than two decades.",
-        "new": "Masterpiece names three options. Classic uses trained handling, Delicate adds monitoring and specialised handling, and Prestige adds measures including strong-room storage.",
-        "unknown": "How frequently customers book each tier and whether the service picks up repeat traffic."
+        "title": "Where each programme puts the money",
+        "text": "Q Fund backs venture funds as an investor in the fund itself. Q Capital works alongside eligible managers on startup investments. Q Innovate can support the organisations that run accelerators and incubators, including their operating costs. Each backs a different part of getting a company from formation to financing.",
+        "known": "QDB’s published Q Fund criteria call for a Qatar team and a portion of its contribution to be invested locally.",
+        "new": "Under a memorandum signed at the forum, QDB and Golden Gate Ventures will establish a co-investment platform.",
+        "unknown": "The scale of deployed funding, the pipeline of eligible companies and the pace of deals remain to be seen."
       },
       "evidence": {
         "left": {
-          "label": "The three service levels",
-          "text": "Qatar Airways Cargo calls them Classic, Delicate and Prestige."
+          "label": "Fund-level support",
+          "text": "Q Fund looks for managers investing from pre-seed through Series A. The local investment commitment is agreed with each manager."
         },
         "right": {
-          "label": "A date in Doha",
-          "text": "Qatar Airways Group says it will support the second Art Basel Qatar, scheduled for 28–30 January 2027."
+          "label": "Company-level support",
+          "text": "Q Capital gives eligible funds access to additional capital for co-investment with QDB."
         }
       },
       "sources": [
         {
-          "label": "Qatar Airways Cargo · Masterpiece service details",
-          "url": "https://www.qrcargo.com/s/products/masterpiece"
+          "label": "Qatar Development Bank · Q Fund eligibility and local commitments",
+          "url": "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-fund"
         },
         {
-          "label": "TIACA · Qatar Airways Cargo’s dated launch statement",
-          "url": "https://tiaca.org/moving-masterpieces-qatar-airways-cargo-launches-dedicated-solution-for-transporting-cultural-treasures/"
+          "label": "Gulf Times · three programmes and the Golden Gate agreement",
+          "url": "https://www.gulf-times.com/article/739813/business/qdb-launches-3-programmes-to-strengthen-qatars-investment-ecosystem/amp"
         }
       ]
     },
     {
-      "id": "lg-energy-solution-factory-restarts",
+      "number": "04",
+      "id": "myanmar-growth-forecast-december-2026",
+      "category": "Economy & markets",
+      "sourceNote": "World Bank · Associated Press",
+      "title": "World Bank halves its Myanmar growth forecast",
+      "changed": "The World Bank on Tuesday put growth at 1% for the fiscal year ending in March 2027, down from the 2% it previously expected.",
+      "matters": "Fuel prices rose 57% from a year earlier, compounding the costs of power shortages, import restrictions and conflict for factories and households.",
+      "watch": "Whether electricity and access to imported inputs improve enough for firms to restore production and hiring.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "Myanmar’s recovery slows as costs rise",
+        "note": "The 1% is a projection. The fuel-price change is already recorded in the World Bank’s report.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "World Bank · December Myanmar Economic Monitor findings",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/rising-costs-weigh-on-myanmar-s-economy-as-growth-outlook-weakens"
+        },
+        {
+          "label": "Associated Press · June comparison and manufacturing conditions",
+          "url": "https://apnews.com/article/myanmar-economy-war-oil-el-nino-5b15ff7f84a9d4d0573524aeae4d9a65"
+        }
+      ]
+    },
+    {
       "number": "05",
+      "id": "anthropic-claude-cryptography-policy",
       "category": "AI & technology",
-      "sourceNote": "Associated Press",
-      "title": "LG Energy Solution restarts ten factories after cyber shutdown",
-      "changed": "LG Energy Solution said ten of its 15 production facilities had resumed work Monday after it took systems offline in response to a cyberattack detected Sunday.",
-      "matters": "A security problem in corporate systems interrupted physical production across a major battery supplier’s factory network.",
-      "watch": "When the remaining five plants resume work and whether the pause affects customer deliveries.",
+      "sourceNote": "Anthropic · Anthropic and OpenAI joint statement",
+      "title": "Anthropic tightens Claude’s rules on cryptography",
+      "changed": "Anthropic on Tuesday barred the use of Claude to develop ways to break widely used cryptography and extended safeguards on three of its models.",
+      "matters": "The company is turning a warning from controlled AI evaluations into a rule for how customers can use its commercial models.",
+      "watch": "How often legitimate work is caught by the safeguards and how quickly organisations upgrade their cryptography.",
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "A corporate IT shutdown reaches factory floors",
-        "note": "The company described the halt as a precaution. It had yet to estimate the financial impact.",
+        "title": "A lab finding changes the terms of access",
+        "note": "The findings remain private. Anthropic and OpenAI say they do not affect NIST’s post-quantum standards.",
         "break": true
       },
       "sources": [
         {
-          "label": "Associated Press · the restart count and company account of the shutdown",
-          "url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+          "label": "Anthropic · the 8 December change and affected models",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "label": "Anthropic and OpenAI · 5 December joint disclosure",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
         }
       ]
     },
     {
-      "id": "al-maryah-island-expansion-2027",
       "number": "06",
+      "id": "british-grocers-premium-own-label",
       "category": "Business & consumer",
-      "sourceNote": "Mubadala · Emirates News Agency",
-      "title": "Mubadala and Aldar set a 2027 start for Al Maryah Island’s expansion",
-      "changed": "The developers said Monday that their AED 60 billion-plus expansion of Abu Dhabi’s financial district will start in 2027. The initial phase includes offices, homes, three hotels and retail and dining space.",
-      "matters": "The plan puts apartments, workplaces and hotels within walking distance of the same shops and restaurants, giving businesses a potential customer base across more of the day.",
-      "watch": "Office pre-leases, named retail and hotel tenants, and when the buildings and pedestrian links actually open.",
+      "sourceNote": "Worldpanel by Numerator · NielsenIQ",
+      "title": "British grocers’ premium house brands outpace the market",
+      "changed": "Worldpanel said Tuesday that premium own-label sales rose 6.8% in the four weeks to 29 November from a year earlier, against 1.6% growth in overall take-home grocery sales.",
+      "matters": "A supermarket can sell a higher-priced range under its own name even as customers face a 3.2% rise in like-for-like grocery prices.",
+      "watch": "Whether premium ranges hold their share after the holiday period and how much growth comes from units sold.",
       "lead": false,
       "group": {
         "label": "Business & consumer",
-        "title": "Abu Dhabi plans for customers after office hours",
-        "note": "The 2027 date is a start date. Floor areas and hotel counts are planned.",
+        "title": "A small upgrade inside the weekly shop",
+        "note": "November’s figures measure spending. Worldpanel forecasts a record Christmas share for premium own label.",
         "break": true
       },
       "background": {
-        "title": "An office tenant, a resident and a hotel guest visit at different times",
-        "text": "Mubadala says four existing Abu Dhabi Global Market office towers are 99% occupied. That gives the developers a reason to add office space. The hotels and homes create a separate bet on evenings and weekends. Clustering them around shaded and climate-controlled walking links could matter to a restaurant as much as the total floor area.",
-        "known": "The island already has The Galleria, offices, and the Four Seasons and Rosewood hotels.",
-        "new": "The first phase is planned to add more than 1,100 waterfront homes and 19,000 square metres of retail and dining space.",
-        "unknown": "Whether the new populations arrive in time to support the mix of retailers and restaurants the developers want."
+        "title": "A shopper can economise and still buy one nicer thing",
+        "text": "A premium supermarket line gives shoppers a route to trade up on particular items within the same shop. That can coexist with trading down elsewhere in the trolley. The sales split is consistent with that behaviour, but the published totals cannot identify what an individual household switched from.",
+        "known": "Worldpanel measures like-for-like grocery prices separately from the amount people spend at the till.",
+        "new": "Worldpanel forecasts premium own-label spending near £1.2 billion over Christmas.",
+        "unknown": "The release does not isolate changes in volume, product mix, prices or promotion for the premium tier."
       },
       "evidence": {
         "left": {
-          "label": "Office demand",
-          "text": "Mubadala reports 99% occupancy across four existing ADGM office towers. The first phase envisages more than 460,000 square metres of premium office space."
+          "label": "Economy across the basket",
+          "text": "Like-for-like prices rose 3.2% and total take-home grocery spending rose 1.6% in Worldpanel’s latest four-week window."
         },
         "right": {
-          "label": "Reasons to stay",
-          "text": "The plans include three hotels, waterfront homes and climate-controlled walking links to The Galleria and other landmarks."
+          "label": "The premium tier",
+          "text": "Premium own-label sales grew 6.8% by value in the same period. The price index covers the wider market."
         }
       },
       "sources": [
         {
-          "label": "Mubadala · first-phase plans and existing office occupancy",
-          "url": "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+          "label": "Worldpanel · spending, prices and the premium own-label forecast",
+          "url": "https://worldpanelbynumerator.com/insights/christmas-grocery-spend-14-billion-inflation-rises-2026"
         },
         {
-          "label": "Emirates News Agency · the phased expansion and pedestrian links",
-          "url": "https://www.wam.ae/en/article/17k9y6l-mubadala-aldar-commence-aed-60%2B-bln-mixed-use"
+          "label": "NielsenIQ · separate supermarket sales panel",
+          "url": "https://nielseniq.com/global/en/news-center/2026/christmas-favourites-saved-a-muted-november-as-black-friday-stole-attention/"
         }
       ]
     }
@@ -268,109 +276,113 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A trail of stars was hiding in plain sight",
-      "text": "In a 3 December preprint, astronomers report a stream called Beas that stretches about 55 degrees across the southern sky. Its faint stars became easier to pick out when the team matched how they move in Gaia’s data with how bright they are in a deeper survey. A model suggests the stars may have come from a dwarf galaxy. Follow-up measurements are needed to establish their origin.",
-      "url": "https://arxiv.org/abs/2612.06135v1"
+      "title": "The beetle that bends to get underwater",
+      "text": "Cornell reported Tuesday on a 4 December study of whirligig beetles. High-speed video showed a beetle bending its abdomen to pitch beneath the water, with no change in how it paddles its legs. A bend of about 30 degrees beat a sharper bend in the researchers’ analysis. Bending farther increased the turning force but also added drag.",
+      "url": "https://news.cornell.edu/stories/2026/12/aquatic-beetles-bend-down-speed-diving-inspire-robots"
     },
     {
-      "label": "Food & retail",
-      "title": "A chocolate maker turns its factory into a shop window",
-      "text": "LAND Chocolate plans to open a factory, café and shop in a Hoxton railway arch on 14 January. A glass wall will let café customers see the chocolate being made. The café will also sell pastries made on site with LAND’s own chocolate.",
-      "url": "https://www.theupcoming.co.uk/2026/12/07/land-chocolate-to-open-hoxton-factory-shop-and-cafe/"
+      "label": "Gulf finance",
+      "title": "Qatari banks get an electronic market for short-term funding",
+      "text": "Qatar Central Bank and Bloomberg launched interbank repo trading on Tuesday. Participating banks can raise short-term cash against riyal-denominated government securities. The launch establishes the trading channel. How heavily banks use it remains to be seen.",
+      "url": "https://thepeninsulaqatar.com/article/08/12/2026/qatar-central-bank-expands-financial-market-infrastructure-launches-interbank-qatari-riyal-repo-market"
     },
     {
-      "label": "Aviation & tourism",
-      "title": "Oman’s visitor mix shifts as overall arrivals soften",
-      "text": "Preliminary figures published Monday put Oman at about 3.10 million arrivals through October, down 1.6% from a year earlier. In October itself, Indian arrivals rose 21.8% from a year earlier, according to The Edge’s calculation from the official counts.",
-      "url": "https://edgeconsultancykw.com/oman-tourism-indicators-november-2026-visitors-departures-hotels/"
+      "label": "Rates",
+      "title": "The Fed’s December meeting ends today",
+      "text": "The Federal Reserve lists its policy announcement for 2 p.m. US Eastern, or 10 p.m. in Qatar. Compare its updated projections with September’s for any shift in where officials see rates and inflation heading in 2027.",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
     }
   ],
   "attention": {
-    "title": "See how a stellar stream emerges from two surveys",
-    "text": "Figure 1 in the Beas preprint shows the trail of stars that emerges when the team filters for similar motion, colour and brightness.",
-    "url": "https://arxiv.org/html/2612.06135v1#S3.F1"
+    "title": "Watch a beetle vanish through the water’s surface",
+    "text": "Cornell’s high-speed footage lets you see the bend just before the whirligig pitches forward.",
+    "url": "https://news.cornell.edu/stories/2026/12/aquatic-beetles-bend-down-speed-diving-inspire-robots"
   },
   "ignore": {
-    "title": "One session’s verdict on AI spending",
-    "text": "Monday’s sell-off gives share prices for one session. Company disclosures on whether customers are using and paying for the new capacity will tell you more about the return on spending."
+    "title": "A one-session market verdict ahead of the Fed",
+    "text": "Tuesday’s index moves captured expectations ahead of the decision. The Fed’s own projections tonight will show how officials see the coming year."
   },
   "history": {
-    "id": "history-chicago-refrigerated-beef-network",
+    "id": "history-bombay-clock-standard-time",
     "number": "07",
     "readTime": "3 min",
-    "era": "1860s–1906 · United States",
-    "title": "How Chicago put fresh beef on an eastbound train",
-    "deck": "Meatpackers had an obvious way to cut the freight bill. To make it work year-round, they needed a railway willing to carry their ice-cooled cars and a way to sell the meat at the other end.",
+    "era": "1860s–mid-20th century · India",
+    "title": "Why Bombay kept two times on its clocks",
+    "deck": "A railway needed to run to the same time across India. At a Bombay cotton mill, moving the clock forward raised a different question about how long a day’s work would last.",
     "sections": [
       {
-        "title": "The cost of shipping a whole animal",
-        "text": "When Gustavus Swift shipped cattle east from Chicago, he paid freight on the whole animal, fed it on the journey and could lose saleable weight by the time it arrived. He could slaughter the cattle in Chicago and send the parts a butcher could sell. The hard part was keeping fresh beef cool during a trip that might take several days, including in warm weather. Other entrepreneurs had already tried ice-cooled cars, and early designs struggled to circulate cold air reliably."
+        "title": "Two times on one timetable",
+        "text": "A passenger in Bombay could find two times for the same train in a late nineteenth-century timetable. One was the city’s time. The other was Madras time, which many railway companies used to make their schedules agree across long distances. The telegraph had already adopted Madras time in 1862. Telegraph signals made it possible to relay time from an observatory, so distant stations could keep their clocks in step even when the sun reached its highest point at different local hours."
       },
       {
-        "title": "A railway without the same business to protect",
-        "text": "Railroads that already carried cattle had reason to resist a service that would take traffic away from their existing business. The Grand Trunk Railway had little cattle traffic on the route and agreed to carry Swift’s cars if he provided them. Swift hired engineer Andrew Chase to design a car that circulated air cooled by ice. Shipping in warm weather turned fresh beef into something buyers could order throughout the year."
+        "title": "The network changes first",
+        "text": "In 1905 the colonial government directed railways and telegraph offices to adopt a time five and a half hours ahead of Greenwich. That put the new standard 39 minutes ahead of Bombay’s time. It brought transport and communications onto a common schedule. Port and commercial interests had reasons to support the change, while residents who organised their day around local time could give a different answer to the question of when work or a meeting should begin."
       },
       {
-        "title": "The destination mattered as much as the train",
-        "text": "Chicago’s big packing companies built distribution centres that let them supply retailers far from the slaughterhouse. A butcher could sell beef packed in Chicago even if the town had no business capable of shipping it that far. Local wholesalers faced a competitor with access to a much bigger market. Historian Joshua Specht notes that Chicago’s four largest packing houses directly or indirectly controlled most US beef and pork by 1890."
+        "title": "A clock on the factory wall",
+        "text": "In 1906, Bombay mill owners moved their workplaces to standard time. Workers in several mills complained that the change lengthened their working day. In the dispute at the Jacob Sassoon Mill, workers went on strike and smashed the factory clock. Historian Hatice Yıldız describes time and wages as overlapping grievances. The owners eventually gave way, and the mills went back to Bombay time."
       },
       {
-        "title": "A cheaper trip changed who held power",
-        "text": "An animal might be raised in Texas, slaughtered in Chicago and eaten in New York. That wider supply chain made fresh beef more widely available, while putting more of the industry under the control of large employers. In 1906, Upton Sinclair’s novel The Jungle drew attention to the conditions workers faced inside their plants. The refrigerated railcar solved a physical problem. The firms that controlled processing and distribution decided how the gains from that solution were shared."
+        "title": "The city takes longer",
+        "text": "Some institutions kept Bombay time for decades, even as the railway ran on the new standard. Historian Vanessa Ogle describes public clocks still showing local time around the middle of the twentieth century. Someone making an appointment might need to know which clock the other person used. The railway could standardise its own operations quickly. A shared civic clock took much longer because people used it to coordinate different parts of their lives."
       }
     ],
     "timeline": [
       {
-        "date": "1867",
-        "text": "J. B. Sutherland patents an ice-cooled railcar in the United States."
+        "date": "1862",
+        "text": "Madras mean time becomes the common reference for telegraph operations in colonial India."
       },
       {
-        "date": "Late 1870s",
-        "text": "Swift and Chase develop a car for shipping fresh beef through warm weather."
-      },
-      {
-        "date": "By 1890",
-        "text": "Chicago’s four biggest packers control most US beef and pork, directly or indirectly."
+        "date": "1905",
+        "text": "The Railway Board directs most railway lines and telegraph offices to move to a Greenwich-based standard."
       },
       {
         "date": "1906",
-        "text": "Upton Sinclair publishes The Jungle."
+        "text": "Bombay cotton mill workers protest over working hours amid the switch to standard time."
+      },
+      {
+        "date": "Mid-20th century",
+        "text": "Local Bombay time persists on public clocks well into the age of the national standard."
       }
     ],
     "sources": [
       {
-        "label": "National Park Service · the Grand Trunk agreement and Chase’s design",
-        "url": "https://npgallery.nps.gov/GetAsset/13aba591-0036-4d19-ae18-3299a34099ed#page=4"
+        "label": "South Western Railway · timetables and the 1905 circular",
+        "url": "https://swr.indianrailways.gov.in/uploads/files/1586072780205-What%20is%20in%20time.pdf#page=3"
       },
       {
-        "label": "IEEE REACH · early patents and the refrigerated railcar",
-        "url": "https://reach.ieee.org/wp-content/uploads/2018/01/Refrigerated-Rail-Car-Teacher-Background.pdf#page=4"
+        "label": "European Journal of International Law · railway time and the Bombay debate",
+        "url": "https://w.ejil.org/pdfs/29/4/2921.pdf#page=14"
       },
       {
-        "label": "Joshua Specht, Red Meat Republic · distribution, concentration and labour",
-        "url": "https://assets.press.princeton.edu/chapters/i14209.pdf"
+        "label": "Hatice Yıldız · cotton-mill work and the 1906 dispute",
+        "url": "https://academic.oup.com/jsh/article-pdf/54/1/206/33891583/shz016.pdf#page=20"
+      },
+      {
+        "label": "Vanessa Ogle · the persistence of local time",
+        "url": "https://doi.org/10.1093/ahr/118.5.1376"
       }
     ],
-    "thesis": "An ice-cooled car let producers move food farther. Rail access, distribution centres and control over processing determined which firms could turn that reach into a national business."
+    "thesis": "A shared standard can solve a scheduling problem while raising a question about who decides when other people’s days begin and end."
   },
   "threads": [
     {
-      "status": "New tanker reports on Monday",
-      "title": "Gulf diplomacy and commercial shipping",
-      "text": "Watch whether new verified incident and transit reports change the picture of commercial access after the weekend talks in Doha.",
-      "progress": 32
+      "status": "IATA updates the regional forecast",
+      "title": "Gulf aviation recovery",
+      "text": "Track passenger traffic and restored capacity alongside fares and realised fuel costs. IATA’s regional return to profit is a forecast to test against airline results.",
+      "progress": 41
     },
     {
-      "status": "November customs release",
-      "title": "China’s export boom and trade restrictions",
-      "text": "Track whether export growth persists and whether trading partners respond with measures that extend beyond specific products.",
-      "progress": 56
-    },
-    {
-      "status": "Projections due Wednesday",
+      "status": "Decision and projections due Wednesday",
       "title": "US hiring and the Fed’s rate path",
-      "text": "Compare the Fed’s December projections with the November jobs report and its revisions to autumn payrolls.",
+      "text": "Compare December’s projections with the November jobs report and September’s rate outlook. Watch whether officials’ expectations for 2027 have moved.",
       "progress": 49
+    },
+    {
+      "status": "Anthropic expands Claude safeguards",
+      "title": "AI safeguards and encryption upgrades",
+      "text": "Track the companies’ migration timetable and what users report about the effect of the new safeguards on legitimate research, following this week’s disclosure.",
+      "progress": 32
     }
   ]
 }

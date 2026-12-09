@@ -1,0 +1,376 @@
+{
+  "date": {
+    "display": "Tuesday, 8 December 2026",
+    "edition": "102",
+    "updated": "7:02 AM"
+  },
+  "worldSentence": "China’s export boom kept its trade surplus near a record, two tanker strikes were reported in Hormuz, and Qatar Airways gave fine art a dedicated cargo service.",
+  "standfirst": "Why China’s trade gap can widen when imports surge, what an airline sells when it moves a painting, and the plan to keep Abu Dhabi’s financial district busy after work.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from this edition",
+    "signals": [
+      {
+        "label": "CHINA GOODS SURPLUS",
+        "value": "$1.16T",
+        "text": "Approximate US dollar surplus from January through November."
+      },
+      {
+        "label": "BATTERY FACTORIES",
+        "value": "10 of 15",
+        "text": "LG Energy Solution facilities back in production as of Monday evening in South Korea."
+      },
+      {
+        "label": "AL MARYAH RETAIL & DINING",
+        "value": "19,000 m²",
+        "text": "Floor space planned for retail and dining in the first phase."
+      }
+    ],
+    "note": "The trade surplus and factory restarts are reported results. The floor space is planned."
+  },
+  "stories": [
+    {
+      "id": "china-november-trade-surplus",
+      "number": "01",
+      "category": "Economy & markets",
+      "sourceNote": "Reuters · Associated Press",
+      "title": "China’s goods surplus reaches $1.16 trillion through November",
+      "changed": "Chinese customs data released Tuesday showed November exports up 30.2% from a year earlier and imports up 41.8%. The monthly surplus widened to $117.5 billion.",
+      "matters": "Foreign sales remain a major source of growth for China, and the surplus is approaching last year’s full-year record with December still to count.",
+      "watch": "December’s shipments and any decisions on trade restrictions when US and Chinese leaders meet later this month.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "China’s trade gap widens even as imports accelerate",
+        "note": "The November figures are reported customs data. A full-year record is still a possibility.",
+        "break": false
+      },
+      "background": {
+        "title": "How imports can grow faster while the surplus gets bigger",
+        "text": "The growth rates compare each side of trade with November last year. The surplus subtracts the dollar value of imports from exports. Exports started from a larger base, so a smaller percentage rise can add more dollars. For the month-to-month comparison, the surplus went from $105.3 billion in October to $117.5 billion in November.",
+        "known": "Strong exports of goods including chips and electric vehicles have supported growth this year while Chinese domestic demand has remained weak, AP reports.",
+        "new": "November export growth eased from October’s 35.2% year-on-year rate. Imports grew a little faster than in October.",
+        "unknown": "How much of the improvement persists after December and whether trading partners add restrictions."
+      },
+      "evidence": {
+        "left": {
+          "label": "Monthly flows",
+          "text": "November exports rose 30.2% year on year and imports 41.8%. The monthly surplus was $117.5 billion."
+        },
+        "right": {
+          "label": "Cumulative balance",
+          "text": "The first 11 months produced a surplus of about $1.16 trillion, close to the roughly $1.2 trillion recorded across all of 2025."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · November customs figures",
+          "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
+        },
+        {
+          "label": "Associated Press · the monthly balance and trade-policy context",
+          "url": "https://apnews.com/article/china-trade-data-surplus-november-a857088a5a5533e859197b230ee71812"
+        }
+      ]
+    },
+    {
+      "id": "un-humanitarian-appeal-2027",
+      "number": "02",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · International Rescue Committee",
+      "title": "The UN asks for $37 billion in humanitarian aid for 2027",
+      "changed": "The UN and its partners launched an appeal on Monday to reach 148 million people across 41 countries in 2027.",
+      "matters": "Donors had funded 46% of the revised 2026 appeal by the launch. The new request includes $3.3 billion for Sudan and $4.6 billion for the Occupied Palestinian Territory.",
+      "watch": "Which donors commit funds and where humanitarian teams can deliver aid safely.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "An appeal built against a funding shortfall",
+        "note": "The 148 million figure describes the people the plan aims to reach. The broader estimate of people in need is 234 million.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · the appeal, allocations and 2026 funding",
+          "url": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa"
+        },
+        {
+          "label": "International Rescue Committee · the broader need estimate",
+          "url": "https://www.rescue.org/press-release/new-un-figures-show-234-million-need-humanitarian-aid-irc-warns-must-not-become-new"
+        }
+      ]
+    },
+    {
+      "id": "hormuz-tanker-reports-december-7",
+      "number": "03",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "UKMTO · Associated Press",
+      "title": "Shipping monitor reports two tanker strikes in Hormuz",
+      "changed": "UK Maritime Trade Operations reported on Monday that two tankers had been hit by unidentified projectiles. It reported a fire aboard one, an outbound liquefied natural gas tanker, and said both crews were safe.",
+      "matters": "The reports put fresh pressure on commercial shipping through a passage the Gulf relies on to export oil and gas.",
+      "watch": "Verified reports of the ships’ condition, along with any changes in commercial transit.",
+      "lead": false,
+      "group": {
+        "label": "Qatar & the Gulf",
+        "title": "Two tanker reports amid competing accounts",
+        "note": "Iran’s Revolutionary Guard separately claimed three tankers struck mines. AP could not verify that claim or establish whether the reports overlapped.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "UKMTO · the 7 December alert for one tanker",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_236_26.pdf"
+        },
+        {
+          "label": "Associated Press · UKMTO’s two reports and Iran’s separate claim",
+          "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
+        }
+      ]
+    },
+    {
+      "id": "qatar-airways-cargo-art-masterpiece",
+      "number": "04",
+      "category": "Aviation & tourism",
+      "sourceNote": "Qatar Airways Cargo · TIACA",
+      "title": "Qatar Airways Cargo gives fine art its own service",
+      "changed": "Qatar Airways Cargo announced Masterpiece on Monday, with three handling options for artworks, antiques and other irreplaceable objects.",
+      "matters": "Museums, galleries and shippers can specify the level of monitoring and protection they need when they book.",
+      "watch": "Which galleries and freight partners use the service, including around Art Basel Qatar in January.",
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "An airline sells different levels of care for the same cargo category",
+        "note": "The published options describe handling. The launch announcement gives no rates or booking volumes.",
+        "break": true
+      },
+      "background": {
+        "title": "A fragile shipment can have different needs from a high-value one",
+        "text": "A customer moving a sensitive object may need extra monitoring at handling points. A customer moving an especially valuable piece may need stronger security and secure storage. By specifying those services in advance, the airline makes the handling agreement part of what the customer is buying.",
+        "known": "The airline says it has carried art for more than two decades.",
+        "new": "Masterpiece names three options. Classic uses trained handling, Delicate adds monitoring and specialised handling, and Prestige adds measures including strong-room storage.",
+        "unknown": "How frequently customers book each tier and whether the service picks up repeat traffic."
+      },
+      "evidence": {
+        "left": {
+          "label": "The three service levels",
+          "text": "Qatar Airways Cargo calls them Classic, Delicate and Prestige."
+        },
+        "right": {
+          "label": "A date in Doha",
+          "text": "Qatar Airways Group says it will support the second Art Basel Qatar, scheduled for 28–30 January 2027."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar Airways Cargo · Masterpiece service details",
+          "url": "https://www.qrcargo.com/s/products/masterpiece"
+        },
+        {
+          "label": "TIACA · Qatar Airways Cargo’s dated launch statement",
+          "url": "https://tiaca.org/moving-masterpieces-qatar-airways-cargo-launches-dedicated-solution-for-transporting-cultural-treasures/"
+        }
+      ]
+    },
+    {
+      "id": "lg-energy-solution-factory-restarts",
+      "number": "05",
+      "category": "AI & technology",
+      "sourceNote": "Associated Press",
+      "title": "LG Energy Solution restarts ten factories after cyber shutdown",
+      "changed": "LG Energy Solution said ten of its 15 production facilities had resumed work Monday after it took systems offline in response to a cyberattack detected Sunday.",
+      "matters": "A security problem in corporate systems interrupted physical production across a major battery supplier’s factory network.",
+      "watch": "When the remaining five plants resume work and whether the pause affects customer deliveries.",
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "A corporate IT shutdown reaches factory floors",
+        "note": "The company described the halt as a precaution. It had yet to estimate the financial impact.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Associated Press · the restart count and company account of the shutdown",
+          "url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+        }
+      ]
+    },
+    {
+      "id": "al-maryah-island-expansion-2027",
+      "number": "06",
+      "category": "Business & consumer",
+      "sourceNote": "Mubadala · Emirates News Agency",
+      "title": "Mubadala and Aldar set a 2027 start for Al Maryah Island’s expansion",
+      "changed": "The developers said Monday that their AED 60 billion-plus expansion of Abu Dhabi’s financial district will start in 2027. The initial phase includes offices, homes, three hotels and retail and dining space.",
+      "matters": "The plan puts apartments, workplaces and hotels within walking distance of the same shops and restaurants, giving businesses a potential customer base across more of the day.",
+      "watch": "Office pre-leases, named retail and hotel tenants, and when the buildings and pedestrian links actually open.",
+      "lead": false,
+      "group": {
+        "label": "Business & consumer",
+        "title": "Abu Dhabi plans for customers after office hours",
+        "note": "The 2027 date is a start date. Floor areas and hotel counts are planned.",
+        "break": true
+      },
+      "background": {
+        "title": "An office tenant, a resident and a hotel guest visit at different times",
+        "text": "Mubadala says four existing Abu Dhabi Global Market office towers are 99% occupied. That gives the developers a reason to add office space. The hotels and homes create a separate bet on evenings and weekends. Clustering them around shaded and climate-controlled walking links could matter to a restaurant as much as the total floor area.",
+        "known": "The island already has The Galleria, offices, and the Four Seasons and Rosewood hotels.",
+        "new": "The first phase is planned to add more than 1,100 waterfront homes and 19,000 square metres of retail and dining space.",
+        "unknown": "Whether the new populations arrive in time to support the mix of retailers and restaurants the developers want."
+      },
+      "evidence": {
+        "left": {
+          "label": "Office demand",
+          "text": "Mubadala reports 99% occupancy across four existing ADGM office towers. The first phase envisages more than 460,000 square metres of premium office space."
+        },
+        "right": {
+          "label": "Reasons to stay",
+          "text": "The plans include three hotels, waterfront homes and climate-controlled walking links to The Galleria and other landmarks."
+        }
+      },
+      "sources": [
+        {
+          "label": "Mubadala · first-phase plans and existing office occupancy",
+          "url": "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+        },
+        {
+          "label": "Emirates News Agency · the phased expansion and pedestrian links",
+          "url": "https://www.wam.ae/en/article/17k9y6l-mubadala-aldar-commence-aed-60%2B-bln-mixed-use"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A trail of stars was hiding in plain sight",
+      "text": "In a 3 December preprint, astronomers report a stream called Beas that stretches about 55 degrees across the southern sky. Its faint stars became easier to pick out when the team matched how they move in Gaia’s data with how bright they are in a deeper survey. A model suggests the stars may have come from a dwarf galaxy. Follow-up measurements are needed to establish their origin.",
+      "url": "https://arxiv.org/abs/2612.06135v1"
+    },
+    {
+      "label": "Food & retail",
+      "title": "A chocolate maker turns its factory into a shop window",
+      "text": "LAND Chocolate plans to open a factory, café and shop in a Hoxton railway arch on 14 January. A glass wall will let café customers see the chocolate being made. The café will also sell pastries made on site with LAND’s own chocolate.",
+      "url": "https://www.theupcoming.co.uk/2026/12/07/land-chocolate-to-open-hoxton-factory-shop-and-cafe/"
+    },
+    {
+      "label": "Aviation & tourism",
+      "title": "Oman’s visitor mix shifts as overall arrivals soften",
+      "text": "Preliminary figures published Monday put Oman at about 3.10 million arrivals through October, down 1.6% from a year earlier. In October itself, Indian arrivals rose 21.8% from a year earlier, according to The Edge’s calculation from the official counts.",
+      "url": "https://edgeconsultancykw.com/oman-tourism-indicators-november-2026-visitors-departures-hotels/"
+    }
+  ],
+  "attention": {
+    "title": "See how a stellar stream emerges from two surveys",
+    "text": "Figure 1 in the Beas preprint shows the trail of stars that emerges when the team filters for similar motion, colour and brightness.",
+    "url": "https://arxiv.org/html/2612.06135v1#S3.F1"
+  },
+  "ignore": {
+    "title": "One session’s verdict on AI spending",
+    "text": "Monday’s sell-off gives share prices for one session. Company disclosures on whether customers are using and paying for the new capacity will tell you more about the return on spending."
+  },
+  "history": {
+    "id": "history-chicago-refrigerated-beef-network",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1860s–1906 · United States",
+    "title": "How Chicago put fresh beef on an eastbound train",
+    "deck": "Meatpackers had an obvious way to cut the freight bill. To make it work year-round, they needed a railway willing to carry their ice-cooled cars and a way to sell the meat at the other end.",
+    "sections": [
+      {
+        "title": "The cost of shipping a whole animal",
+        "text": "When Gustavus Swift shipped cattle east from Chicago, he paid freight on the whole animal, fed it on the journey and could lose saleable weight by the time it arrived. He could slaughter the cattle in Chicago and send the parts a butcher could sell. The hard part was keeping fresh beef cool during a trip that might take several days, including in warm weather. Other entrepreneurs had already tried ice-cooled cars, and early designs struggled to circulate cold air reliably."
+      },
+      {
+        "title": "A railway without the same business to protect",
+        "text": "Railroads that already carried cattle had reason to resist a service that would take traffic away from their existing business. The Grand Trunk Railway had little cattle traffic on the route and agreed to carry Swift’s cars if he provided them. Swift hired engineer Andrew Chase to design a car that circulated air cooled by ice. Shipping in warm weather turned fresh beef into something buyers could order throughout the year."
+      },
+      {
+        "title": "The destination mattered as much as the train",
+        "text": "Chicago’s big packing companies built distribution centres that let them supply retailers far from the slaughterhouse. A butcher could sell beef packed in Chicago even if the town had no business capable of shipping it that far. Local wholesalers faced a competitor with access to a much bigger market. Historian Joshua Specht notes that Chicago’s four largest packing houses directly or indirectly controlled most US beef and pork by 1890."
+      },
+      {
+        "title": "A cheaper trip changed who held power",
+        "text": "An animal might be raised in Texas, slaughtered in Chicago and eaten in New York. That wider supply chain made fresh beef more widely available, while putting more of the industry under the control of large employers. In 1906, Upton Sinclair’s novel The Jungle drew attention to the conditions workers faced inside their plants. The refrigerated railcar solved a physical problem. The firms that controlled processing and distribution decided how the gains from that solution were shared."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1867",
+        "text": "J. B. Sutherland patents an ice-cooled railcar in the United States."
+      },
+      {
+        "date": "Late 1870s",
+        "text": "Swift and Chase develop a car for shipping fresh beef through warm weather."
+      },
+      {
+        "date": "By 1890",
+        "text": "Chicago’s four biggest packers control most US beef and pork, directly or indirectly."
+      },
+      {
+        "date": "1906",
+        "text": "Upton Sinclair publishes The Jungle."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Park Service · the Grand Trunk agreement and Chase’s design",
+        "url": "https://npgallery.nps.gov/GetAsset/13aba591-0036-4d19-ae18-3299a34099ed#page=4"
+      },
+      {
+        "label": "IEEE REACH · early patents and the refrigerated railcar",
+        "url": "https://reach.ieee.org/wp-content/uploads/2018/01/Refrigerated-Rail-Car-Teacher-Background.pdf#page=4"
+      },
+      {
+        "label": "Joshua Specht, Red Meat Republic · distribution, concentration and labour",
+        "url": "https://assets.press.princeton.edu/chapters/i14209.pdf"
+      }
+    ],
+    "thesis": "An ice-cooled car let producers move food farther. Rail access, distribution centres and control over processing determined which firms could turn that reach into a national business."
+  },
+  "threads": [
+    {
+      "status": "New tanker reports on Monday",
+      "title": "Gulf diplomacy and commercial shipping",
+      "text": "Watch whether new verified incident and transit reports change the picture of commercial access after the weekend talks in Doha.",
+      "progress": 32
+    },
+    {
+      "status": "November customs release",
+      "title": "China’s export boom and trade restrictions",
+      "text": "Track whether export growth persists and whether trading partners respond with measures that extend beyond specific products.",
+      "progress": 56
+    },
+    {
+      "status": "Projections due Wednesday",
+      "title": "US hiring and the Fed’s rate path",
+      "text": "Compare the Fed’s December projections with the November jobs report and its revisions to autumn payrolls.",
+      "progress": 49
+    }
+  ]
+}

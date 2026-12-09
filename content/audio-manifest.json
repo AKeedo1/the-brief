@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "102",
-  "date": "Tuesday, 8 December 2026",
-  "editionHash": "82b6a046f56a87ff4b81eac9940a832279e75c7d5dfa51c2e598f868a3bea102",
-  "scriptHash": "40dfff31dbd575940c3a17fd05b3a955232fca87f6b60d967206c57183742cf3",
+  "edition": "103",
+  "date": "Wednesday, 9 December 2026",
+  "editionHash": "da69b41c820473a63922ecae55429df05fb018a93be4cc911f44b146b26d65b2",
+  "scriptHash": "1f5f973999296e5e67931574bb87a89b419bdfc42b2ed296b459cc2f997088b3",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/102/am_michael-sample-5ff88a4378bd.mp3",
-        "duration": 12.55
+        "src": "audio/103/am_michael-sample-20d935752125.mp3",
+        "duration": 10.97
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Briefing · Tuesday, 8 December 2026",
-      "text": "Good morning. It’s Tuesday, December eighth, and this is Daymark.\n\nChina’s latest trade figures are out. Exports were up just over thirty percent in November compared with a year earlier. Imports grew even faster, by nearly forty-two percent. And yet the monthly surplus widened to about a hundred and seventeen and a half billion US dollars. The trick is that you calculate the surplus by subtracting two dollar amounts. The growth rates are percentages of two different starting amounts. Through November, the country’s goods surplus stood at about one point one six trillion dollars, close to what it recorded across all of last year. Watch what happens to that export momentum as China’s trading partners weigh more restrictions.\n\nThe United Nations and its partners are asking for thirty-seven billion dollars to reach a hundred and forty-eight million people with humanitarian assistance next year. The Associated Press reports that the revised appeal for this year was only forty-six percent funded at the time of the announcement. Sudan and the Palestinian territories are among the largest requests. Donor commitments and safe access will determine how much of the plan can happen.\n\nCloser to home, the British maritime monitor reported that two tankers had been struck in the Strait of Hormuz. One was carrying liquefied natural gas and caught fire. Both crews were reported safe. Iran’s Revolutionary Guard gave a separate account involving three tankers and mines. The Associated Press couldn’t establish whether the reports overlap. For now, the firmer facts are the two reports from the shipping monitor.\n\nIn Doha, Qatar Airways Cargo has given fine art its own booking options. It calls the service Masterpiece. Picture two crates. One needs extra care because the piece is delicate. The other needs a secure room because it’s exceptionally valuable. The carrier can quote different handling for the two jobs. Art Basel Qatar, at the end of January, offers an early occasion to see how the service is used. The airline hasn’t published booking volumes.\n\nIn South Korea, battery maker LG Energy Solution said ten of its fifteen factories had resumed production on Monday. It had taken systems offline after detecting a cyberattack on Sunday, stopping output across its factory network. The other plants were due to reopen after checks. The company had yet to estimate the cost or say how customer deliveries would be affected.\n\nAnd in Abu Dhabi, Mubadala and Aldar say they’ll start expanding Al Maryah Island next year. The first phase mixes offices with waterfront homes, three hotels and room for shops and restaurants. The plan includes cooled walking links. From a restaurant’s perspective, the question is whether the office worker who comes for lunch, the resident who comes for dinner and the hotel guest all have an easy way to get there. Watch what gets leased and what opens first.\n\nOne thing for the curious. Astronomers found signs of a thin stream of stars running across about fifty-five degrees of the southern sky. It became clear when they combined a map of how the stars move with another survey that catches fainter stars. They think the stream may be debris from a dwarf galaxy. That interpretation still needs follow-up measurements.\n\nThe source links and individual recordings are on Daymark. There’s a separate Long View on the iced railway cars that carried Chicago beef to eastern cities.",
+      "title": "Daymark Briefing · Wednesday, 9 December 2026",
+      "text": "Good morning. It’s Wednesday, December ninth, and this is Daymark.\n\nStart with the airline forecast. The International Air Transport Association expects about two percent more passengers next year, and less profit. Its estimate drops from twenty-one point six billion dollars this year to thirteen point nine billion next year. That works out at two dollars and seventy cents per passenger worldwide. One reason is timing. If a carrier locked in a lower fuel price before the energy shock, it may pay more when that deal expires, even if prices have stopped climbing. The Middle East goes the other way in the forecast. The trade group expects its airlines to return to profit as traffic recovers. The pace of that recovery still matters.\n\nIn Germany, the far-right Alternative for Germany will lead a state government for the first time. Ulrich Siegmund won forty-four votes in Saxony-Anhalt’s eighty-three-seat parliament. His party holds thirty-nine seats. The ballot was secret, so we know there was support beyond his party without knowing who cast those votes. Watch the state’s first budget for a clearer sense of who will work with the new government.\n\nIn Doha, Qatar Development Bank has announced three venture programmes. One puts the bank’s money into venture funds. A second lets eligible managers invest alongside the bank in companies. A third helps pay for incubators and accelerators. The bank and Golden Gate Ventures also announced plans for a co-investment platform of up to thirty-six and a half million riyals. The interesting part will be seeing who gets funded and what those companies do.\n\nIn Myanmar, the World Bank cut its growth forecast in half, to one percent for the fiscal year that ends in March. It reports that fuel prices rose fifty-seven percent from a year earlier. Manufacturers are also dealing with power cuts and difficulty getting materials. More expensive transport and unreliable electricity leave employers with less room to keep shifts running or hire.\n\nAnthropic has updated Claude’s usage rules to restrict work on breaking widely used cryptography. It has added safeguards on three models. On Saturday the company and OpenAI said they’d found weaknesses during tests on models that hadn’t been released. Both companies say the findings leave newer post-quantum standards unaffected. Anthropic says its safeguards may sometimes interrupt legitimate research. Watch how those restrictions work in practice and how quickly companies update their own systems.\n\nIn British supermarkets, spending on premium house brands rose nearly seven percent from a year earlier in Worldpanel’s latest four-week figures. That’s faster than take-home grocery spending as a whole, even with like-for-like prices up just over three percent. A shopper can save on staples and still pick a nicer item for Christmas dinner. The numbers tell us how much people spent. We’ll have to wait to see how many items they bought and how the ranges do in January.\n\nAnd for the curious, a whirligig beetle can disappear under the water in less than a tenth of a second. High-speed video from Cornell caught it bending its abdomen down while its legs kept paddling. A sharper bend adds drag, which helps explain why it goes with a shallower one. There’s footage on Daymark, plus a separate Long View on why Bombay once printed two times for the same train.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-briefing-050136696aca.mp3",
-          "duration": 228.96
+          "src": "audio/103/am_michael-briefing-44135c79c3d5.mp3",
+          "duration": 222.55
         }
       }
     },
-    "china-november-trade-surplus": {
-      "title": "China’s goods surplus reaches $1.16 trillion through November",
-      "text": "Here’s a useful way to read China’s November trade numbers. Customs reports that exports rose thirty point two percent from a year earlier. Imports rose forty-one point eight percent. Those figures tell us how fast two different amounts grew. Each rate starts from its own base. The trade surplus is the difference between the amounts in dollars, so it can grow even when the percentage increase in imports is larger.\n\nThe monthly surplus was about a hundred and seventeen and a half billion dollars, up from around a hundred and five billion in October. Add January through November together and you get about one point one six trillion dollars, near last year’s full-year total.\n\nThe Associated Press points to goods such as chips and electric vehicles as sources of export strength. December will tell us where the year ends. Also watch whether partners’ concern about the trade gap turns into new restrictions.",
+    "iata-airline-margin-outlook-2027": {
+      "title": "IATA expects more flyers and thinner airline margins in 2027",
+      "text": "A healthy departure board can hide a thin margin. The International Air Transport Association expects global airline passenger numbers to rise two point two percent next year. It expects net profit to fall from twenty-one point six billion dollars to thirteen point nine billion. Both numbers are part of the trade group’s December outlook.\n\nThe fuel bill helps explain the difference. An airline can use contracts to fix the price on some of its fuel ahead of time. When a cheaper contract expires, the cost that actually comes through the accounts can rise even if the market price has levelled off. Different airlines bought that protection at different times and in different amounts.\n\nThere’s a regional exception in the projections. The Middle East is forecast to go from a net loss this year to a profit next year. That assumes a recovery in traffic. Compare capacity returning to the market with bookings, fares and fuel costs as the year goes on.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-china-november-trade-surplus-679eb8ea8cf9.mp3",
-          "duration": 60.55
+          "src": "audio/103/am_michael-iata-airline-margin-outlook-2027-10cf7de5d43b.mp3",
+          "duration": 62.33
         }
       }
     },
-    "un-humanitarian-appeal-2027": {
-      "title": "The UN asks for $37 billion in humanitarian aid for 2027",
-      "text": "The United Nations and its partners launched their appeal for next year on Monday. They’re asking for thirty-seven billion US dollars to deliver humanitarian assistance to a hundred and forty-eight million people in forty-one countries. That is the group the plan aims to reach. The International Rescue Committee says the United Nations estimates a larger group, two hundred and thirty-four million people, will need assistance.\n\nThe Associated Press reports that proposed allocations include three point three billion dollars for Sudan and four point six billion for the Occupied Palestinian Territory. Different operations need different things, from shelter and water to health services and cash assistance.\n\nThere are two limits to watch. Money has to arrive. The revised appeal for this year was only forty-six percent funded when the new one was announced. And even when funds arrive, aid teams need safe access. Commitments from donors and access on the ground will determine how many people the plan can reach.",
+    "saxony-anhalt-afd-premier": {
+      "title": "Germany’s AfD wins its first state premiership",
+      "text": "The eastern German state of Saxony-Anhalt has a new premier. Ulrich Siegmund, of the far-right Alternative for Germany, won forty-four votes in the state parliament on Tuesday. The first ballot left him a vote short of the required majority. The second put him over it.\n\nHis party holds thirty-nine of the eighty-three seats. That means at least five votes came from outside the party. Since the vote was secret, the result gives no reliable list of who crossed over. Siegmund named his cabinet after the vote, Reuters reports.\n\nThis is the first time the far right will lead a German state since the Second World War. The new government can set priorities in areas such as policing and education. Getting bills through a parliament where the party lacks a majority is a separate challenge. The first budget will offer a clearer test of what the government can pass and with whose help.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-un-humanitarian-appeal-2027-92a5ebf94b9b.mp3",
-          "duration": 66.91
+          "src": "audio/103/am_michael-saxony-anhalt-afd-premier-48fd2d905c43.mp3",
+          "duration": 57.55
         }
       }
     },
-    "hormuz-tanker-reports-december-7": {
-      "title": "Shipping monitor reports two tanker strikes in Hormuz",
-      "text": "Two tankers transiting the Strait of Hormuz were reported struck on Monday. United Kingdom Maritime Trade Operations said it received reports of hits by unidentified projectiles. One of the vessels was a tanker carrying liquefied natural gas, and the monitor reported a fire aboard it. Both crews were reported safe.\n\nThere was a separate account from Iran’s Revolutionary Guard. It said three oil tankers struck mines. The Associated Press said it couldn’t independently verify that account or establish whether it covered any of the same vessels. Those accounts should be read separately until there’s evidence linking them.\n\nThe practical question for Gulf exporters is what repeated incidents do to commercial traffic through Hormuz. One warning can tell a ship operator what happened to a vessel. A set of verified updates can help establish the wider effect. Watch for confirmed damage and what happens to the number of vessels making the passage.",
+    "qdb-three-venture-programmes": {
+      "title": "Qatar Development Bank opens three routes for private venture investors",
+      "text": "Qatar Development Bank announced three programmes at its investment forum on Tuesday. Their names sound similar, so follow where the money goes.\n\nQ Fund invests in venture funds. The fund manager then chooses which businesses to back. The bank says participating managers need a Qatar team and must commit some of the bank’s contribution to local investments. Q Capital works closer to the company itself. An eligible manager can invest alongside the development bank in startups. Q Innovate is for the organisations that help start and grow new businesses, including incubators and accelerators. It can help cover some of their operating costs.\n\nThe bank and Golden Gate Ventures signed a memorandum for a co-investment platform worth up to thirty-six and a half million riyals. That gives us an idea of its intended scale. The companies selected and the amounts actually invested will show what this changes for founders who need money and support.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-hormuz-tanker-reports-december-7-0c8e93f83be9.mp3",
-          "duration": 63.67
+          "src": "audio/103/am_michael-qdb-three-venture-programmes-323208d42f80.mp3",
+          "duration": 63.48
         }
       }
     },
-    "qatar-airways-cargo-art-masterpiece": {
-      "title": "Qatar Airways Cargo gives fine art its own service",
-      "text": "When a gallery sends something to Doha, it matters what kind of protection the work needs in transit. A delicate piece might need closer monitoring and specialised handling. A high-value acquisition may need secure storage as well. Qatar Airways Cargo has put three options for artworks and antiques under a dedicated product called Masterpiece.\n\nThe carrier calls the three levels Classic, Delicate and Prestige. Classic identifies the shipment and assigns trained handling. Delicate adds monitoring and special handling. Prestige includes extra security measures such as access to a strong room. The airline says it already has more than two decades of experience carrying art. The new offer makes it easier for a gallery or its freight partner to request a defined level of service for each shipment.\n\nArt Basel Qatar is scheduled for late January, and the airline group says it will support the fair. What we don’t have yet are the prices or an indication of how often galleries book each option.",
+    "myanmar-growth-forecast-december-2026": {
+      "title": "World Bank halves its Myanmar growth forecast",
+      "text": "The World Bank has cut its growth forecast for Myanmar to one percent for the fiscal year ending in March. In June it had expected two percent. The World Bank’s Tuesday report says domestic fuel prices rose fifty-seven percent from a year earlier. Higher fuel prices make it more expensive to ship goods and to keep some businesses running when the power fails.\n\nThe squeeze is coming from several directions. Conflict disrupts travel and trade. Import restrictions make it harder to get some materials. Factories are operating at about three-quarters of capacity on average, according to the Associated Press’s account of the report. That leaves less room for businesses to put people on shifts or raise pay when household budgets are already strained.\n\nOne percent is still the bank’s forecast. The next evidence to look for is whether businesses get more reliable electricity and easier access to materials. Those changes would tell us more about the prospects for factory output and jobs.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-qatar-airways-cargo-art-masterpiece-77f5b10899ab.mp3",
-          "duration": 66.31
+          "src": "audio/103/am_michael-myanmar-growth-forecast-december-2026-e39ea7bf9ef8.mp3",
+          "duration": 65.47
         }
       }
     },
-    "lg-energy-solution-factory-restarts": {
-      "title": "LG Energy Solution restarts ten factories after cyber shutdown",
-      "text": "LG Energy Solution makes batteries for major carmakers. On Sunday it detected an attack on corporate computer systems. The company told regulators that it took its systems offline as a precaution. That step stopped production across its factory network, including at sites far from its base in South Korea.\n\nBy Monday evening, the company said ten of its fifteen production facilities had passed system checks and were operating again. It didn’t say which sites remained offline. Its plan was to bring the final five back in stages as checks were completed.\n\nThe interesting part is how much of an industrial operation can be interrupted by taking its computer systems down. The public account doesn’t establish that factory equipment was damaged. It does establish that manufacturing stopped while systems were being checked. The financial impact is still unclear. The next test is when the remaining sites come back and whether customers see delays.",
+    "anthropic-claude-cryptography-policy": {
+      "title": "Anthropic tightens Claude’s rules on cryptography",
+      "text": "Anthropic changed its usage policy for Claude on Tuesday. It now bars customers from using it to develop new or improved ways to break widely used cryptography. The company says it has expanded safeguards to enforce the policy on three models.\n\nThe decision follows a joint statement with OpenAI. The two companies say they independently found weaknesses while testing models before release and notified the United States government. They’re keeping the details private. Their statement says the findings do not affect the newer post-quantum standards, and both companies say they are bringing forward plans to migrate their own systems.\n\nThe change will matter to some people who use these tools for mathematics and security research. Anthropic acknowledges that the safeguards can sometimes interrupt legitimate work. The two things to watch are how well the safeguards make that distinction and how quickly organisations can move old systems onto newer standards. The announcement gives a policy and a timetable, with both outcomes still to be demonstrated.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-lg-energy-solution-factory-restarts-59d57aeb50c4.mp3",
-          "duration": 63.22
+          "src": "audio/103/am_michael-anthropic-claude-cryptography-policy-059b798c0e4c.mp3",
+          "duration": 70.13
         }
       }
     },
-    "al-maryah-island-expansion-2027": {
-      "title": "Mubadala and Aldar set a 2027 start for Al Maryah Island’s expansion",
-      "text": "Mubadala and Aldar say their expansion of Al Maryah Island will start next year. The site is Abu Dhabi’s financial district. Mubadala puts occupancy in four existing office towers at ninety-nine percent. There’s a straightforward case for adding office space on that evidence.\n\nThe first phase also includes more than eleven hundred waterfront homes, three hotels and nineteen thousand square metres of retail and dining. Think about when each group uses the neighbourhood. Offices give a café a weekday lunch rush. People who live there can come down in the evening. Hotel guests give a restaurant another reason to open on a weekend. Covered, cooled pedestrian routes are part of the plan because each of those trips has to be easy in practice.\n\nThe parties describe the whole development as more than sixty billion dirhams. Watch the leases, the sequencing of the openings and the dates for the pedestrian links. Those are the pieces that can turn floor space into customers.",
+    "british-grocers-premium-own-label": {
+      "title": "British grocers’ premium house brands outpace the market",
+      "text": "British grocery shoppers spent one point six percent more on take-home food and other groceries in Worldpanel’s latest four-week report. Its measure of like-for-like prices rose three point two percent. One part of the shop grew much faster. Spending on supermarkets’ premium own brands rose six point eight percent from a year earlier.\n\nThink of a customer who normally buys the least expensive staples but wants something a bit more special for one meal. A supermarket can offer that upgrade in the same aisle under its own name. Worldpanel’s figures are consistent with selective spending. They don’t tell us whether the same households traded down on other items or what share of the increase came from higher prices.\n\nWorldpanel expects premium own-label spending to approach one point two billion pounds over Christmas. The next test for retailers is whether these lines hold on to their share once shoppers are back to an ordinary week.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-al-maryah-island-expansion-2027-146b8d391fef.mp3",
-          "duration": 65.06
+          "src": "audio/103/am_michael-british-grocers-premium-own-label-0a99702a2654.mp3",
+          "duration": 61.78
         }
       }
     },
-    "history-chicago-refrigerated-beef-network": {
-      "title": "How Chicago put fresh beef on an eastbound train",
-      "text": "How Chicago put fresh beef on an eastbound train\n\nMeatpackers had an obvious way to cut the freight bill. To make it work year-round, they needed a railway willing to carry their ice-cooled cars and a way to sell the meat at the other end.\n\nThe cost of shipping a whole animal. When Gustavus Swift shipped cattle east from Chicago, he paid freight on the whole animal, fed it on the journey and could lose saleable weight by the time it arrived. He could slaughter the cattle in Chicago and send the parts a butcher could sell. The hard part was keeping fresh beef cool during a trip that might take several days, including in warm weather. Other entrepreneurs had already tried ice-cooled cars, and early designs struggled to circulate cold air reliably.\n\nA railway without the same business to protect. Railroads that already carried cattle had reason to resist a service that would take traffic away from their existing business. The Grand Trunk Railway had little cattle traffic on the route and agreed to carry Swift’s cars if he provided them. Swift hired engineer Andrew Chase to design a car that circulated air cooled by ice. Shipping in warm weather turned fresh beef into something buyers could order throughout the year.\n\nThe destination mattered as much as the train. Chicago’s big packing companies built distribution centres that let them supply retailers far from the slaughterhouse. A butcher could sell beef packed in Chicago even if the town had no business capable of shipping it that far. Local wholesalers faced a competitor with access to a much bigger market. Historian Joshua Specht notes that Chicago’s four largest packing houses directly or indirectly controlled most US beef and pork by 1890.\n\nA cheaper trip changed who held power. An animal might be raised in Texas, slaughtered in Chicago and eaten in New York. That wider supply chain made fresh beef more widely available, while putting more of the industry under the control of large employers. In 1906, Upton Sinclair’s novel The Jungle drew attention to the conditions workers faced inside their plants. The refrigerated railcar solved a physical problem. The firms that controlled processing and distribution decided how the gains from that solution were shared.",
+    "history-bombay-clock-standard-time": {
+      "title": "Why Bombay kept two times on its clocks",
+      "text": "Why Bombay kept two times on its clocks\n\nA railway needed to run to the same time across India. At a Bombay cotton mill, moving the clock forward raised a different question about how long a day’s work would last.\n\nTwo times on one timetable. A passenger in Bombay could find two times for the same train in a late nineteenth-century timetable. One was the city’s time. The other was Madras time, which many railway companies used to make their schedules agree across long distances. The telegraph had already adopted Madras time in 1862. Telegraph signals made it possible to relay time from an observatory, so distant stations could keep their clocks in step even when the sun reached its highest point at different local hours.\n\nThe network changes first. In 1905 the colonial government directed railways and telegraph offices to adopt a time five and a half hours ahead of Greenwich. That put the new standard 39 minutes ahead of Bombay’s time. It brought transport and communications onto a common schedule. Port and commercial interests had reasons to support the change, while residents who organised their day around local time could give a different answer to the question of when work or a meeting should begin.\n\nA clock on the factory wall. In 1906, Bombay mill owners moved their workplaces to standard time. Workers in several mills complained that the change lengthened their working day. In the dispute at the Jacob Sassoon Mill, workers went on strike and smashed the factory clock. Historian Hatice Yıldız describes time and wages as overlapping grievances. The owners eventually gave way, and the mills went back to Bombay time.\n\nThe city takes longer. Some institutions kept Bombay time for decades, even as the railway ran on the new standard. Historian Vanessa Ogle describes public clocks still showing local time around the middle of the twentieth century. Someone making an appointment might need to know which clock the other person used. The railway could standardise its own operations quickly. A shared civic clock took much longer because people used it to coordinate different parts of their lives.",
       "recordings": {
         "am_michael": {
-          "src": "audio/102/am_michael-history-chicago-refrigerated-beef-network-2bceb9341659.mp3",
-          "duration": 148.34
+          "src": "audio/103/am_michael-history-bombay-clock-standard-time-aaade6149475.mp3",
+          "duration": 144.26
         }
       }
     }
