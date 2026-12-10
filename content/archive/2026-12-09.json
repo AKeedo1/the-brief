@@ -1,0 +1,388 @@
+{
+  "date": {
+    "display": "Wednesday, 9 December 2026",
+    "edition": "103",
+    "updated": "7:03 AM"
+  },
+  "worldSentence": "Airlines expect to carry more people and earn less in 2027, Germany’s far right won its first state premiership, and Qatar’s development bank announced three venture programmes.",
+  "standfirst": "Why an airline’s fuel bill can rise after prices stabilise, what British shoppers are paying for at the supermarket, and why Bombay once ran on two clocks.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from this edition",
+    "signals": [
+      {
+        "label": "AIRLINE PROFIT PER PASSENGER",
+        "value": "$2.70",
+        "text": "IATA’s global forecast for 2027, down from its $4.30 estimate for 2026."
+      },
+      {
+        "label": "SAXONY-ANHALT PREMIER VOTE",
+        "value": "44 of 83",
+        "text": "State lawmakers voting for Ulrich Siegmund on the second ballot."
+      },
+      {
+        "label": "BRITISH PREMIUM OWN LABEL",
+        "value": "+6.8%",
+        "text": "Year-on-year change in spending in the four weeks to 29 November, according to Worldpanel."
+      }
+    ],
+    "note": "The airline figure is a forecast, the vote is final, and the grocery figure is a panel estimate of spending."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "iata-airline-margin-outlook-2027",
+      "category": "Aviation & tourism",
+      "sourceNote": "IATA",
+      "title": "IATA expects more flyers and thinner airline margins in 2027",
+      "changed": "IATA’s Tuesday outlook forecasts 2.2% more passengers in 2027, while global net profit falls from an estimated $21.6 billion this year to $13.9 billion.",
+      "matters": "Carriers are expected to collect more revenue, but higher costs leave less room to absorb disruption or weak demand.",
+      "watch": "Jet fuel costs as older hedges expire, and whether fares hold as Middle Eastern airlines restore capacity.",
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "More passengers, less profit per traveller",
+        "note": "IATA projects $2.70 in net profit per passenger in 2027, down from its $4.30 estimate for 2026.",
+        "break": false
+      },
+      "background": {
+        "title": "Why the fuel bill can keep rising after prices stabilise",
+        "text": "Hedging lets airlines fix some fuel costs in advance. As contracts struck before the energy shock expire, more of what airlines actually pay reflects today’s higher prices. Two carriers can see similar traffic growth and face very different fuel bills, depending on when and how much they hedged.",
+        "known": "IATA estimates fuel hedges and contracts softened the initial industry-wide price shock by roughly 30–40%, with substantial regional differences.",
+        "new": "IATA forecasts a 1.1% global net margin in 2027, down from an estimated 1.8% in 2026.",
+        "unknown": "The result depends on realised fuel prices, how much cost airlines pass to travellers, and how quickly traffic recovers."
+      },
+      "evidence": {
+        "left": {
+          "label": "Worldwide",
+          "text": "Ticket revenue is forecast to rise 9.6%, with higher fares doing more of the work than passenger growth."
+        },
+        "right": {
+          "label": "Middle East",
+          "text": "IATA projects a move from a $2.9 billion loss in 2026 to a $900 million profit in 2027, as traffic and capacity recover."
+        }
+      },
+      "sources": [
+        {
+          "label": "IATA · forecast and regional breakdown",
+          "url": "https://www.iata.org/en/pressroom/2026-releases/08-12-airline-margins-will-be-squeezed-in-2027/"
+        },
+        {
+          "label": "IATA · fuel hedges and industry economics",
+          "url": "https://www.iata.org/en/publications/economics/reports/global-outlook-for-air-transport-december-2026/"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "id": "saxony-anhalt-afd-premier",
+      "category": "World affairs",
+      "sourceNote": "Saxony-Anhalt parliament · Associated Press",
+      "title": "Germany’s AfD wins its first state premiership",
+      "changed": "On Tuesday, Saxony-Anhalt’s parliament elected the far-right AfD’s Ulrich Siegmund state premier with 44 of 83 votes on the second ballot.",
+      "matters": "It is the first time since the Second World War that the far right will lead a German state, giving the party executive authority over areas including schools and policing.",
+      "watch": "Which parties back the minority government’s first budget and bills.",
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "A state election breaks a postwar barrier",
+        "note": "The AfD holds 39 seats. The secret ballot leaves the identity of its outside supporters unconfirmed.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Saxony-Anhalt parliament · the two ballots",
+          "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+        },
+        {
+          "label": "Associated Press · the postwar precedent and state powers",
+          "url": "https://apnews.com/article/germany-far-right-afd-firewall-siegmund-826daea2d5db02c29e88cdda0ec3b9d0"
+        },
+        {
+          "label": "Reuters · the new state cabinet",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/factbox-who-makes-up-germany-s-first-far-right-state-government"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "id": "qdb-three-venture-programmes",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "Qatar Development Bank · Gulf Times",
+      "title": "Qatar Development Bank opens three routes for private venture investors",
+      "changed": "QDB announced three programmes on Tuesday to invest in venture funds, co-invest alongside managers, and support organisations that build or incubate startups.",
+      "matters": "Private managers get a larger role in picking and supporting companies, with different entry points for fund managers, co-investors and accelerators.",
+      "watch": "Which managers sign on and what the newly announced Golden Gate Ventures platform invests in first.",
+      "lead": false,
+      "group": {
+        "label": "Qatar & the Gulf",
+        "title": "QDB recruits more people to pick and build companies",
+        "note": "The agreement with Golden Gate Ventures describes a platform of up to QAR 36.5 million. That figure is the announced ceiling.",
+        "break": true
+      },
+      "background": {
+        "title": "Where each programme puts the money",
+        "text": "Q Fund backs venture funds as an investor in the fund itself. Q Capital works alongside eligible managers on startup investments. Q Innovate can support the organisations that run accelerators and incubators, including their operating costs. Each backs a different part of getting a company from formation to financing.",
+        "known": "QDB’s published Q Fund criteria call for a Qatar team and a portion of its contribution to be invested locally.",
+        "new": "Under a memorandum signed at the forum, QDB and Golden Gate Ventures will establish a co-investment platform.",
+        "unknown": "The scale of deployed funding, the pipeline of eligible companies and the pace of deals remain to be seen."
+      },
+      "evidence": {
+        "left": {
+          "label": "Fund-level support",
+          "text": "Q Fund looks for managers investing from pre-seed through Series A. The local investment commitment is agreed with each manager."
+        },
+        "right": {
+          "label": "Company-level support",
+          "text": "Q Capital gives eligible funds access to additional capital for co-investment with QDB."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar Development Bank · Q Fund eligibility and local commitments",
+          "url": "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-fund"
+        },
+        {
+          "label": "Gulf Times · three programmes and the Golden Gate agreement",
+          "url": "https://www.gulf-times.com/article/739813/business/qdb-launches-3-programmes-to-strengthen-qatars-investment-ecosystem/amp"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "id": "myanmar-growth-forecast-december-2026",
+      "category": "Economy & markets",
+      "sourceNote": "World Bank · Associated Press",
+      "title": "World Bank halves its Myanmar growth forecast",
+      "changed": "The World Bank on Tuesday put growth at 1% for the fiscal year ending in March 2027, down from the 2% it previously expected.",
+      "matters": "Fuel prices rose 57% from a year earlier, compounding the costs of power shortages, import restrictions and conflict for factories and households.",
+      "watch": "Whether electricity and access to imported inputs improve enough for firms to restore production and hiring.",
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "Myanmar’s recovery slows as costs rise",
+        "note": "The 1% is a projection. The fuel-price change is already recorded in the World Bank’s report.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "World Bank · December Myanmar Economic Monitor findings",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/rising-costs-weigh-on-myanmar-s-economy-as-growth-outlook-weakens"
+        },
+        {
+          "label": "Associated Press · June comparison and manufacturing conditions",
+          "url": "https://apnews.com/article/myanmar-economy-war-oil-el-nino-5b15ff7f84a9d4d0573524aeae4d9a65"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "id": "anthropic-claude-cryptography-policy",
+      "category": "AI & technology",
+      "sourceNote": "Anthropic · Anthropic and OpenAI joint statement",
+      "title": "Anthropic tightens Claude’s rules on cryptography",
+      "changed": "Anthropic on Tuesday barred the use of Claude to develop ways to break widely used cryptography and extended safeguards on three of its models.",
+      "matters": "The company is turning a warning from controlled AI evaluations into a rule for how customers can use its commercial models.",
+      "watch": "How often legitimate work is caught by the safeguards and how quickly organisations upgrade their cryptography.",
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "A lab finding changes the terms of access",
+        "note": "The findings remain private. Anthropic and OpenAI say they do not affect NIST’s post-quantum standards.",
+        "break": true
+      },
+      "sources": [
+        {
+          "label": "Anthropic · the 8 December change and affected models",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "label": "Anthropic and OpenAI · 5 December joint disclosure",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "id": "british-grocers-premium-own-label",
+      "category": "Business & consumer",
+      "sourceNote": "Worldpanel by Numerator · NielsenIQ",
+      "title": "British grocers’ premium house brands outpace the market",
+      "changed": "Worldpanel said Tuesday that premium own-label sales rose 6.8% in the four weeks to 29 November from a year earlier, against 1.6% growth in overall take-home grocery sales.",
+      "matters": "A supermarket can sell a higher-priced range under its own name even as customers face a 3.2% rise in like-for-like grocery prices.",
+      "watch": "Whether premium ranges hold their share after the holiday period and how much growth comes from units sold.",
+      "lead": false,
+      "group": {
+        "label": "Business & consumer",
+        "title": "A small upgrade inside the weekly shop",
+        "note": "November’s figures measure spending. Worldpanel forecasts a record Christmas share for premium own label.",
+        "break": true
+      },
+      "background": {
+        "title": "A shopper can economise and still buy one nicer thing",
+        "text": "A premium supermarket line gives shoppers a route to trade up on particular items within the same shop. That can coexist with trading down elsewhere in the trolley. The sales split is consistent with that behaviour, but the published totals cannot identify what an individual household switched from.",
+        "known": "Worldpanel measures like-for-like grocery prices separately from the amount people spend at the till.",
+        "new": "Worldpanel forecasts premium own-label spending near £1.2 billion over Christmas.",
+        "unknown": "The release does not isolate changes in volume, product mix, prices or promotion for the premium tier."
+      },
+      "evidence": {
+        "left": {
+          "label": "Economy across the basket",
+          "text": "Like-for-like prices rose 3.2% and total take-home grocery spending rose 1.6% in Worldpanel’s latest four-week window."
+        },
+        "right": {
+          "label": "The premium tier",
+          "text": "Premium own-label sales grew 6.8% by value in the same period. The price index covers the wider market."
+        }
+      },
+      "sources": [
+        {
+          "label": "Worldpanel · spending, prices and the premium own-label forecast",
+          "url": "https://worldpanelbynumerator.com/insights/christmas-grocery-spend-14-billion-inflation-rises-2026"
+        },
+        {
+          "label": "NielsenIQ · separate supermarket sales panel",
+          "url": "https://nielseniq.com/global/en/news-center/2026/christmas-favourites-saved-a-muted-november-as-black-friday-stole-attention/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The beetle that bends to get underwater",
+      "text": "Cornell reported Tuesday on a 4 December study of whirligig beetles. High-speed video showed a beetle bending its abdomen to pitch beneath the water, with no change in how it paddles its legs. A bend of about 30 degrees beat a sharper bend in the researchers’ analysis. Bending farther increased the turning force but also added drag.",
+      "url": "https://news.cornell.edu/stories/2026/12/aquatic-beetles-bend-down-speed-diving-inspire-robots"
+    },
+    {
+      "label": "Gulf finance",
+      "title": "Qatari banks get an electronic market for short-term funding",
+      "text": "Qatar Central Bank and Bloomberg launched interbank repo trading on Tuesday. Participating banks can raise short-term cash against riyal-denominated government securities. The launch establishes the trading channel. How heavily banks use it remains to be seen.",
+      "url": "https://thepeninsulaqatar.com/article/08/12/2026/qatar-central-bank-expands-financial-market-infrastructure-launches-interbank-qatari-riyal-repo-market"
+    },
+    {
+      "label": "Rates",
+      "title": "The Fed’s December meeting ends today",
+      "text": "The Federal Reserve lists its policy announcement for 2 p.m. US Eastern, or 10 p.m. in Qatar. Compare its updated projections with September’s for any shift in where officials see rates and inflation heading in 2027.",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
+  ],
+  "attention": {
+    "title": "Watch a beetle vanish through the water’s surface",
+    "text": "Cornell’s high-speed footage lets you see the bend just before the whirligig pitches forward.",
+    "url": "https://news.cornell.edu/stories/2026/12/aquatic-beetles-bend-down-speed-diving-inspire-robots"
+  },
+  "ignore": {
+    "title": "A one-session market verdict ahead of the Fed",
+    "text": "Tuesday’s index moves captured expectations ahead of the decision. The Fed’s own projections tonight will show how officials see the coming year."
+  },
+  "history": {
+    "id": "history-bombay-clock-standard-time",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1860s–mid-20th century · India",
+    "title": "Why Bombay kept two times on its clocks",
+    "deck": "A railway needed to run to the same time across India. At a Bombay cotton mill, moving the clock forward raised a different question about how long a day’s work would last.",
+    "sections": [
+      {
+        "title": "Two times on one timetable",
+        "text": "A passenger in Bombay could find two times for the same train in a late nineteenth-century timetable. One was the city’s time. The other was Madras time, which many railway companies used to make their schedules agree across long distances. The telegraph had already adopted Madras time in 1862. Telegraph signals made it possible to relay time from an observatory, so distant stations could keep their clocks in step even when the sun reached its highest point at different local hours."
+      },
+      {
+        "title": "The network changes first",
+        "text": "In 1905 the colonial government directed railways and telegraph offices to adopt a time five and a half hours ahead of Greenwich. That put the new standard 39 minutes ahead of Bombay’s time. It brought transport and communications onto a common schedule. Port and commercial interests had reasons to support the change, while residents who organised their day around local time could give a different answer to the question of when work or a meeting should begin."
+      },
+      {
+        "title": "A clock on the factory wall",
+        "text": "In 1906, Bombay mill owners moved their workplaces to standard time. Workers in several mills complained that the change lengthened their working day. In the dispute at the Jacob Sassoon Mill, workers went on strike and smashed the factory clock. Historian Hatice Yıldız describes time and wages as overlapping grievances. The owners eventually gave way, and the mills went back to Bombay time."
+      },
+      {
+        "title": "The city takes longer",
+        "text": "Some institutions kept Bombay time for decades, even as the railway ran on the new standard. Historian Vanessa Ogle describes public clocks still showing local time around the middle of the twentieth century. Someone making an appointment might need to know which clock the other person used. The railway could standardise its own operations quickly. A shared civic clock took much longer because people used it to coordinate different parts of their lives."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1862",
+        "text": "Madras mean time becomes the common reference for telegraph operations in colonial India."
+      },
+      {
+        "date": "1905",
+        "text": "The Railway Board directs most railway lines and telegraph offices to move to a Greenwich-based standard."
+      },
+      {
+        "date": "1906",
+        "text": "Bombay cotton mill workers protest over working hours amid the switch to standard time."
+      },
+      {
+        "date": "Mid-20th century",
+        "text": "Local Bombay time persists on public clocks well into the age of the national standard."
+      }
+    ],
+    "sources": [
+      {
+        "label": "South Western Railway · timetables and the 1905 circular",
+        "url": "https://swr.indianrailways.gov.in/uploads/files/1586072780205-What%20is%20in%20time.pdf#page=3"
+      },
+      {
+        "label": "European Journal of International Law · railway time and the Bombay debate",
+        "url": "https://w.ejil.org/pdfs/29/4/2921.pdf#page=14"
+      },
+      {
+        "label": "Hatice Yıldız · cotton-mill work and the 1906 dispute",
+        "url": "https://academic.oup.com/jsh/article-pdf/54/1/206/33891583/shz016.pdf#page=20"
+      },
+      {
+        "label": "Vanessa Ogle · the persistence of local time",
+        "url": "https://doi.org/10.1093/ahr/118.5.1376"
+      }
+    ],
+    "thesis": "A shared standard can solve a scheduling problem while raising a question about who decides when other people’s days begin and end."
+  },
+  "threads": [
+    {
+      "status": "IATA updates the regional forecast",
+      "title": "Gulf aviation recovery",
+      "text": "Track passenger traffic and restored capacity alongside fares and realised fuel costs. IATA’s regional return to profit is a forecast to test against airline results.",
+      "progress": 41
+    },
+    {
+      "status": "Decision and projections due Wednesday",
+      "title": "US hiring and the Fed’s rate path",
+      "text": "Compare December’s projections with the November jobs report and September’s rate outlook. Watch whether officials’ expectations for 2027 have moved.",
+      "progress": 49
+    },
+    {
+      "status": "Anthropic expands Claude safeguards",
+      "title": "AI safeguards and encryption upgrades",
+      "text": "Track the companies’ migration timetable and what users report about the effect of the new safeguards on legitimate research, following this week’s disclosure.",
+      "progress": 32
+    }
+  ]
+}
