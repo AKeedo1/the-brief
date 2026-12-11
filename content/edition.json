@@ -1,17 +1,13 @@
 {
   "date": {
-    "display": "Thursday, 10 December 2026",
-    "edition": "104",
-    "updated": "7:04 AM"
+    "display": "Friday, 11 December 2026",
+    "edition": "105",
+    "updated": "7:02 AM"
   },
-  "worldSentence": "US and Qatari interest rates rose by a quarter point, Qatar approved a smaller 2027 budget, and the European Commission proposed faster trade defences.",
-  "standfirst": "What Qatar’s budget assumes about oil, why Google puts rival models inside its agent, and how France turned recognition of Haiti into a debt.",
+  "worldSentence": "Israel swore in a new prime minister, lower petrol prices pulled down the US price index, and Qatar hosted investment talks on food production with the Netherlands.",
+  "standfirst": "The economics of a greenhouse in Qatar, what Costco earns from membership fees, and how Marshallese navigators learned to recognise an island by its waves.",
   "listenTime": "12 min",
   "coverage": [
-    {
-      "count": 1,
-      "label": "Economy & markets"
-    },
     {
       "count": 1,
       "label": "World affairs"
@@ -22,7 +18,7 @@
     },
     {
       "count": 1,
-      "label": "Aviation & tourism"
+      "label": "Economy & markets"
     },
     {
       "count": 1,
@@ -31,356 +27,352 @@
     {
       "count": 1,
       "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
     }
   ],
   "connected": {
     "title": "Three numbers from this edition",
     "signals": [
       {
-        "label": "FED RATE AT END-2027",
-        "value": "4.6%",
-        "text": "The median December projection, up from 4.1% in September."
+        "label": "ISRAELI CONFIDENCE VOTE",
+        "value": "58–50",
+        "text": "The Knesset approved Gadi Eisenkot’s new cabinet on Thursday."
       },
       {
-        "label": "QATAR’S PLANNED DEFICIT",
-        "value": "QAR 19.7bn",
-        "text": "The expected 2027 gap between revenue and spending."
+        "label": "US PETROL PRICES",
+        "value": "−8.6%",
+        "text": "November change from the previous month, seasonally adjusted."
       },
       {
-        "label": "DOHA–MANILA FLIGHTS",
-        "value": "21 a week",
-        "text": "Qatar Airways’ scheduled frequency starting 19 December."
+        "label": "COSTCO MEMBERSHIP FEES",
+        "value": "$1.41bn",
+        "text": "Fees recognised in the quarter, up from $1.33 billion a year earlier."
       }
     ],
-    "note": "The Fed figure is a projection, the deficit is a budget estimate, and the flights are announced schedules."
+    "note": "The vote counts lawmakers. The other figures measure a monthly price change and a quarterly revenue line."
   },
   "stories": [
     {
       "number": "01",
-      "id": "fed-december-hike-qatar-rates",
-      "category": "Economy & markets",
-      "sourceNote": "Federal Reserve · Qatar Central Bank",
-      "title": "Fed raises rates and sees a higher path for 2027",
-      "changed": "The Federal Reserve voted 12–0 on Wednesday to raise its policy range by a quarter point to 4.00–4.25%. Qatar announced same-sized increases to its three policy rates, effective Thursday.",
-      "matters": "The median Fed participant now sees a 4.6% rate at the end of 2027, up from 4.1% in September. That implies roughly two more quarter-point hikes from the current range.",
-      "watch": "US inflation and employment data, and when local banks reprice floating-rate loans and deposits.",
+      "id": "israel-eisenkot-confidence-vote",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · The Guardian",
+      "title": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s prime minister",
+      "changed": "Israel’s parliament approved Eisenkot’s government 58–50 on Thursday. He and his cabinet were sworn in, and Netanyahu moved into opposition.",
+      "matters": "Eisenkot says he will cooperate with the stalled US ceasefire plan for Gaza and set up an inquiry into the security failures around 7 October 2023.",
+      "watch": "The terms of the inquiry and the new cabinet’s first decisions on Gaza and the occupied West Bank.",
+      "sources": [
+        {
+          "label": "Associated Press · vote, swearing-in and policy pledges",
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa"
+        },
+        {
+          "label": "The Guardian · formation of the minority government",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+        }
+      ],
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "One hike now, two more in the median projection",
-        "note": "Wednesday’s vote set the current range. The dots reflect individual views of appropriate future rates.",
+        "title": "Israel has a new government after a narrow confidence vote",
+        "note": "Twelve lawmakers abstained or were absent.",
         "break": false
-      },
-      "background": {
-        "title": "Why the move travels to Doha",
-        "text": "Qatar keeps the riyal at 3.64 per US dollar. Its central bank manages short-term interbank rates to support that fixed exchange rate. Households and firms feel a policy move through the rates their banks offer and the terms of their existing contracts.",
-        "known": "The Fed’s December statement described spending as resilient and inflation as still elevated.",
-        "new": "Qatar raised the deposit, repo and lending rates to 4.35%, 4.60% and 4.85%, respectively.",
-        "unknown": "When or by how much individual banks reprice loans and deposits depends on the bank and contract."
-      },
-      "evidence": {
-        "left": {
-          "label": "September projection",
-          "text": "The median end-2027 federal funds rate was 4.1%."
-        },
-        "right": {
-          "label": "December projection",
-          "text": "The new median is 4.6%. Individual end-2027 projections span 3.6% to 4.9%."
-        }
-      },
-      "sources": [
-        {
-          "label": "Federal Reserve · decision and vote",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-        },
-        {
-          "label": "Federal Reserve · December and September projections",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
-        },
-        {
-          "label": "The Peninsula · Qatar Central Bank’s three rate increases",
-          "url": "https://thepeninsulaqatar.com/article/09/12/2026/qatar-central-bank-increases-interest-rates"
-        },
-        {
-          "label": "Qatar Central Bank · the decree fixing the riyal at 3.64 per dollar",
-          "url": "https://www.qcb.gov.qa/Documents/BankInstructions/EN/01-01.pdf#page=2"
-        },
-        {
-          "label": "Associated Press · market reaction after the decision",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca"
-        }
-      ]
+      }
     },
     {
       "number": "02",
-      "id": "eu-diversify-supply-chains",
-      "category": "World affairs",
-      "sourceNote": "European Commission · Associated Press",
-      "title": "EU proposes speeding up trade defences and reducing reliance on single suppliers",
-      "changed": "On Wednesday the European Commission unveiled DiversifyEU, a package that would help companies find alternative suppliers and give the bloc faster ways to respond to trade pressure.",
-      "matters": "The proposals could bring provisional duties forward by up to two months. AP reports that many measures appear aimed at China, although the package names no country.",
-      "watch": "Which dependencies Brussels identifies first, and how the European Parliament and member states amend the proposals.",
+      "id": "qatar-netherlands-food-technology",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "Qatar Free Zones Authority · Amiri Diwan · Dutch Royal House",
+      "title": "Qatar and the Netherlands explore investment in food production",
+      "changed": "Qatar’s municipality minister and free-zone officials met a Dutch delegation on Thursday after the governments signed a memorandum on agriculture and food security on Wednesday.",
+      "matters": "The Dutch mission singled out climate-controlled cultivation. For Qatar, a greenhouse that saves water still has to cover its cooling and power costs.",
+      "watch": "Named operators, pilot sites and results on water and electricity use per kilogram of produce.",
+      "background": {
+        "title": "The greenhouse changes the inputs",
+        "text": "A protected greenhouse gives growers more control over heat and water. That control can help them supply crops more consistently, but it also costs money to maintain through a Gulf summer. Measuring water and power per kilogram of saleable produce would help a buyer or investor compare local production with the alternatives.",
+        "known": "The Doha meetings followed a signed memorandum on agriculture and food security.",
+        "new": "Qatar Free Zones Authority discussed agricultural investment with the Dutch food security minister at Ras Bufontas.",
+        "unknown": "The announcements gave no greenhouse project budget, production target or delivery date."
+      },
+      "evidence": {
+        "left": {
+          "label": "Wednesday · government agreement",
+          "text": "The Amiri Diwan confirmed a memorandum between the ministries responsible for agriculture and food security."
+        },
+        "right": {
+          "label": "Thursday · investment talks",
+          "text": "The Free Zones Authority reported meetings during a trade visit involving more than 35 Dutch companies and institutions across several sectors."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar Free Zones Authority · Thursday’s investment talks",
+          "url": "https://qfz.gov.qa/qfz-welcomes-high-level-dutch-trade-delegation/"
+        },
+        {
+          "label": "Amiri Diwan · signed agriculture and food security memorandum",
+          "url": "https://www.diwan.gov.qa/en/briefing-room/news/receiving-guests/2026/december/9/hh-the-amir-and-king-of-the-netherlands-witness-the-signing-memoranda-of-understanding"
+        },
+        {
+          "label": "Dutch Royal House · trade mission and the focus on protected cultivation",
+          "url": "https://www.royal-house.nl/latest/news/2026/12/07/state-visit-to-qatar-programme"
+        },
+        {
+          "label": "The Peninsula · meeting between the Qatari and Dutch ministers",
+          "url": "https://thepeninsulaqatar.com/article/10/12/2026/minister-of-municipality-meets-dutch-minister-of-food-security"
+        }
+      ],
       "lead": false,
       "group": {
         "label": "The world beyond the lead",
-        "title": "Brussels wants more room to act before a supply shock",
-        "note": "The Commission has unveiled the package. The legislative proposals still need approval.",
+        "title": "In Doha, the Dutch trade mission looks at how food gets grown",
+        "note": "The meetings explored investment and technical cooperation.",
         "break": true
-      },
-      "sources": [
-        {
-          "label": "European Commission · proposed tools and next steps",
-          "url": "https://www.eeas.europa.eu/delegations/gambia/european-commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and_en"
-        },
-        {
-          "label": "Associated Press · China context and Beijing’s response",
-          "url": "https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884"
-        }
-      ]
+      }
     },
     {
       "number": "03",
-      "id": "qatar-2027-state-budget",
-      "category": "Qatar & the Gulf",
-      "sourceNote": "Amiri Diwan · Qatar News Agency",
-      "title": "Qatar approves a smaller 2027 budget with a QAR 19.7 billion projected deficit",
-      "changed": "The Amir approved the 2027 budget on Wednesday. The finance minister expects QAR 189 billion of revenue and QAR 208.7 billion of spending, both below the 2026 budget estimates.",
-      "matters": "Spending is budgeted to fall faster than revenue, narrowing the planned shortfall. The ministry expects to finance the gap through domestic and external debt.",
-      "watch": "Detailed spending allocations, borrowing terms, and how actual revenue compares with the budget as oil prices move.",
-      "lead": false,
-      "group": {
-        "label": "Qatar & the Gulf",
-        "title": "Lower planned spending, even with a higher oil assumption",
-        "note": "The 2027 revenue estimate uses $60 a barrel, up from $55 in the previous budget.",
-        "break": true
-      },
+      "id": "us-november-cpi-gasoline-core",
+      "category": "Economy & markets",
+      "sourceNote": "US Bureau of Labor Statistics · Federal Reserve",
+      "title": "Cheaper petrol pulls US prices down, while core prices keep rising",
+      "changed": "November’s US consumer price index fell 0.1% from October as petrol prices fell 8.6%. Prices excluding food and energy rose 0.2%.",
+      "matters": "Households got some relief at the pump. The rest of the report gives the Fed less reason to change course after Wednesday’s rate increase.",
+      "watch": "The December CPI release on 13 January, especially shelter and other services prices.",
       "background": {
-        "title": "Compare plans before comparing performance",
-        "text": "The government budgeted QAR 199 billion of revenue and QAR 220.8 billion of spending for 2026. On the same planning basis, next year’s revenue is QAR 10 billion lower, and spending is QAR 12.1 billion lower. The difference between those two changes is the QAR 2.1 billion improvement in the planned deficit.",
-        "known": "The 2027 budget has been adopted by law.",
-        "new": "The finance minister says domestic and external debt instruments will fund the expected gap, with the mix depending on needs and market conditions.",
-        "unknown": "The announced figures leave actual revenue, expenditure and the financing mix open."
+        "title": "What one cheaper item can do to the index",
+        "text": "The headline index captures spending categories such as petrol and food. The core index excludes food and energy to reduce the influence of volatile prices. November’s headline fell as energy prices dropped, while shelter rose 0.4% over the month. The Fed’s inflation target applies to a separate measure, the personal consumption expenditures price index.",
+        "known": "The monthly headline decline and the rise in core prices are seasonally adjusted.",
+        "new": "The November release followed the Fed’s quarter-point increase by one day.",
+        "unknown": "One month cannot establish whether weaker petrol prices will last or whether broader inflation will ease."
       },
       "evidence": {
         "left": {
-          "label": "2026 budget",
-          "text": "QAR 21.8 billion planned deficit at a $55 oil assumption."
+          "label": "Headline CPI · month on month",
+          "text": "−0.1% after +0.4% in October."
         },
         "right": {
-          "label": "2027 budget",
-          "text": "QAR 19.7 billion planned deficit at a $60 oil assumption."
+          "label": "Core CPI · month on month",
+          "text": "+0.2% after +0.3% in October."
         }
       },
       "sources": [
         {
-          "label": "Amiri Diwan · the law approving the budget",
-          "url": "https://www.diwan.gov.qa/en/briefing-room/news/general/lg/2026/december/9/lg01"
+          "label": "US Bureau of Labor Statistics · November CPI, components and release calendar",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
         },
         {
-          "label": "QNA via Qatar Tribune · finance minister’s figures and borrowing plan",
-          "url": "https://www.qatar-tribune.com/article/268925/latest-news/2027-state-budget-revenue-forecast-at-qr189-bn-finance-minister"
+          "label": "Federal Reserve · Wednesday’s rate decision and inflation goal",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         },
         {
-          "label": "Al Jazeera · 2026 and 2027 budget comparison",
-          "url": "https://www.aljazeera.net/ebusiness/2026/12/9/%D9%82%D8%B7%D8%B1-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A8%D9%86%D8%AD%D9%88-52-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A"
+          "label": "Federal Reserve · the price index used for the inflation goal",
+          "url": "https://www.federalreserve.gov/faqs/economy_14419.htm"
         }
-      ]
+      ],
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "A lower fuel bill and a stickier cost of living",
+        "note": "Headline CPI rose 3.7% over the year. Core CPI rose 2.9%.",
+        "break": true
+      }
     },
     {
       "number": "04",
-      "id": "qatar-airways-manila-triple-daily",
-      "category": "Aviation & tourism",
-      "sourceNote": "Qatar Airways",
-      "title": "Qatar Airways adds three weekly Doha–Manila flights",
-      "changed": "Qatar Airways said Wednesday it will move from 18 to 21 weekly Doha–Manila flights on 19 December, taking the route to three departures a day.",
-      "matters": "More departure times can open up connections through Doha. Philippine Airlines codeshares extend the route’s reach beyond Manila.",
-      "watch": "Which connection windows improve and how demand and fares respond to the extra departures.",
-      "lead": false,
-      "group": {
-        "label": "Aviation & tourism",
-        "title": "Manila goes triple daily",
-        "note": "Bookings are open. The airline plans to use Boeing 777-300ER aircraft.",
-        "break": true
-      },
+      "id": "deepseek-reported-shanghai-listing",
+      "category": "AI & technology",
+      "sourceNote": "Reuters",
+      "title": "DeepSeek is weighing a Shanghai listing at about $250 billion, Reuters reports",
+      "changed": "Reuters says two people familiar with the plans put DeepSeek’s target valuation near $250 billion and say it aims to file in Shanghai by early February.",
+      "matters": "A listing on Shanghai’s STAR Market would show what public investors are willing to pay for a major Chinese AI model maker.",
+      "watch": "An actual filing disclosing the business, how much the company wants to raise and where the money would go.",
       "sources": [
         {
-          "label": "Qatar Airways · new frequencies, aircraft and onward connections",
-          "url": "https://www.qatarairways.com/press-releases/en-WW/278008-qatar-airways-enhances-manila-connectivity-with-triple-daily-flights/"
+          "label": "Reuters via Investing.com · reported target and timetable",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482"
         }
-      ]
+      ],
+      "lead": false,
+      "group": {
+        "label": "Technology, business & travel",
+        "title": "DeepSeek eyes a public market test",
+        "note": "Reuters’ sources said the valuation and timetable could still change.",
+        "break": true
+      }
     },
     {
       "number": "05",
-      "id": "google-gemini-agent-rival-models",
-      "category": "AI & technology",
-      "sourceNote": "Google · Axios",
-      "title": "Google opens its workplace agent to rival AI models",
-      "changed": "Google expanded Gemini agent access on Wednesday. Administrators can add two Claude models now, with OpenAI models due in preview next week.",
-      "matters": "Companies can compare models inside the same workplace product. Google can still provide the connections to email, documents and business applications when a customer picks a rival model.",
-      "watch": "Whether model choice carries across the same tasks and permissions, and whether the OpenAI preview arrives on schedule.",
-      "lead": false,
-      "group": {
-        "label": "AI & technology",
-        "title": "Google wants to be where the work gets done",
-        "note": "The enterprise rollout has begun. Some of the automation and data features are still in preview.",
-        "break": true
-      },
+      "id": "costco-membership-quarter",
+      "category": "Business & consumer",
+      "sourceNote": "Costco quarterly release · 2026 annual report",
+      "title": "Costco’s comparable sales rise 11% as membership fees grow",
+      "changed": "Costco said Thursday that first-quarter comparable sales rose 11% year on year excluding petrol prices and currency effects. Membership fee revenue reached $1.41 billion, up 6.2%.",
+      "matters": "Costco says Executive members represented half of its paid members and about three quarters of sales in fiscal 2026. The two revenue lines help show how heavily its model depends on repeat shoppers.",
+      "watch": "Whether more members renew or upgrade after the holidays, and whether sales at existing locations keep growing.",
       "background": {
-        "title": "The model is one part of the system",
-        "text": "A team asking an agent to prepare a weekly update needs it to find the right records, use the team’s permissions and deliver the result where colleagues work. Google is selling those connections alongside access to models, including ones it does not make.",
-        "known": "Google names Claude Opus 5.5 and Claude Sonnet 5.5 as administrator options.",
-        "new": "Google is adding the agent to Workspace and lists connectors for Microsoft 365, Salesforce and Slack.",
-        "unknown": "The announcement gives no independent comparison of how reliably different models complete the same work."
+        "title": "What a membership business gets to measure",
+        "text": "Costco earns fees when people pay to shop and revenue when they fill a basket. Its Executive tier includes an annual reward on qualifying purchases, giving frequent shoppers a reason to upgrade. The sales split shows how much those members spend. It leaves open whether rewards cause shoppers to spend more or whether people who already shop more often are likelier to upgrade.",
+        "known": "Costco separately reports net sales and membership fees.",
+        "new": "Net sales were $74.36 billion, up 12.7%, and membership fees grew by $83 million year on year.",
+        "unknown": "The published totals do not tell us how much spending a customer changes after upgrading."
       },
       "evidence": {
         "left": {
-          "label": "Available in the rollout",
-          "text": "Administrators can include Claude alongside Gemini."
+          "label": "Comparable sales",
+          "text": "Up 11.0% excluding petrol price and currency effects."
         },
         "right": {
-          "label": "Preview announced",
-          "text": "OpenAI models are due in preview next week. Agents for repeatable team tasks are already in preview."
+          "label": "Membership fees",
+          "text": "$1.412 billion, versus $1.329 billion a year earlier."
         }
       },
       "sources": [
         {
-          "label": "Google · model availability and workplace integrations",
-          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+          "label": "Costco · December 10 quarterly release and income statement",
+          "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
         },
         {
-          "label": "Axios · the enterprise strategy and rollout",
-          "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+          "label": "Costco · 2026 annual report, tier economics and Executive member sales share",
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000178/costannualreport2026flat.pdf#page=3"
         }
-      ]
+      ],
+      "lead": false,
+      "group": {
+        "label": "Retail",
+        "title": "A membership fee and a basket of groceries tell different stories",
+        "note": "The sales figure covers the 12 weeks ended 22 November.",
+        "break": false
+      }
     },
     {
       "number": "06",
-      "id": "sizzling-platter-jersey-mikes-acquisition",
-      "category": "Business & consumer",
-      "sourceNote": "FOCUS Investment Banking · Sizzling Platter",
-      "title": "A multi-brand operator buys 29 Jersey Mike’s shops",
-      "changed": "The seller’s adviser disclosed Wednesday that Sizzling Platter acquired MM Subs, the operator of 29 Jersey Mike’s stores around Chicago and in Wisconsin.",
-      "matters": "The buyer runs more than 800 restaurants across several brands, so the deal adds a cluster of existing shops to a larger operating network.",
-      "watch": "Whether the buyer keeps the existing footprint and adds stores nearby. The adviser’s announcement gives no deal price.",
-      "lead": false,
-      "group": {
-        "label": "Business & consumer",
-        "title": "The franchisees change hands",
-        "note": "The sale transfers the operating company behind the locations.",
-        "break": true
-      },
+      "id": "guggenheim-abu-dhabi-opening",
+      "category": "Aviation & tourism",
+      "sourceNote": "Guggenheim Foundation · Wallpaper*",
+      "title": "Guggenheim Abu Dhabi is scheduled to open to visitors today",
+      "changed": "The foundation set 11 December as the public opening date for its modern and contemporary art museum on Saadiyat Island.",
+      "matters": "The museum gives visitors another reason to spend time in a district that already includes Louvre Abu Dhabi. The collection holds more than 70 works by Emirati artist Hassan Sharif.",
+      "watch": "How the opening exhibitions bring Gulf artists into the presentation of modern art, and whether the district can sustain repeat visits.",
       "sources": [
         {
-          "label": "FOCUS Investment Banking · transaction announcement",
-          "url": "https://focusib.com/transaction/mm-subs-inc-has-been-acquired-by-sizzling-platter/"
+          "label": "Guggenheim Foundation · opening date and collection",
+          "url": "https://www.guggenheim.org/press-release/guggenheim-abu-dhabi-reveals-new-details-of-its-collection-and-curatorial-vision"
         },
         {
-          "label": "Sizzling Platter · Jersey Mike’s store directory",
-          "url": "https://sizzlingplatter.com/jerseymikes-store-locations"
+          "label": "Wallpaper* · the museums and institutions of Saadiyat",
+          "url": "https://www.wallpaper.com/architecture/tour-of-saadiyat-cultural-district-abu-dhabi-uae"
         }
-      ]
+      ],
+      "lead": false,
+      "group": {
+        "label": "Travel",
+        "title": "A new museum joins Abu Dhabi’s cultural district",
+        "note": "The collection includes painting, sculpture, installation, photography, moving image and new media.",
+        "break": false
+      }
     }
   ],
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "The sea snails that pick what sticks",
-      "text": "Carrier snails grow shell around objects they collect, fixing them in place. University of Michigan researchers compared the snails’ attachments with debris on the seabed. Some picked uncommon clam shells over plentiful rubble. Two species sharing the same habitat also collected different materials. The study shows selection, while the reason for those preferences remains open.",
-      "url": "https://phys.org/news/2026-12-deep-sea-carrier-snails-shell.html"
+      "title": "A paper bottle holds water for 28 days",
+      "text": "In a laboratory demonstration reported by University College London on Wednesday, a paper-based bottle held water for four weeks without a conventional plastic lining. The researchers coated the paper with a material built from plant-derived substances and tiny porous structures. The coating slowed the passage of water vapour and oxygen, both of which can spoil food. The trial leaves practical questions about filling, sealing and shelf life for products beyond water.",
+      "url": "https://www.ucl.ac.uk/news/2026/dec/new-plastic-free-paper-bottle-could-transform-future-packaging"
     },
     {
-      "label": "World affairs",
-      "title": "Canada sets a target for selling beyond the United States",
-      "text": "Ottawa’s new North Star strategy, unveiled Wednesday, aims to double exports to markets outside the US over ten years. Foreign Minister Anita Anand says the US remains Canada’s most important bilateral relationship. Where Canada expands its diplomatic and trade presence will help show how the strategy is being put into practice.",
-      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/remarks-by-the-honourable-anita-anand-minister-of-foreign-affairs-unveiling-north-star-canadas-foreign-policy.html"
+      "label": "Doha",
+      "title": "A Dutch design exhibition opens to the public",
+      "text": "The National Museum of Qatar’s exhibition opened to official guests on Thursday. Public viewing begins Friday and runs through 18 January, according to Qatar Living.",
+      "url": "https://www.qatarliving.com/en/article/hh-the-amir-and-dutch-royal-couple-visit-dutch-design-exhibition-at-national-museum-of-qatar"
     },
     {
-      "label": "AI infrastructure",
-      "title": "Samsung agrees to pay about $14.5 billion for data-centre cooling maker",
-      "text": "Samsung announced a deal for Modexus Solutions on Wednesday, adding air and liquid cooling systems and a base of large North American data-centre customers. Samsung expects to close in 2027, subject to shareholder and regulatory approval.",
-      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+      "label": "Climate",
+      "title": "NOAA sees a very strong El Niño nearing its peak",
+      "text": "Thursday’s update says El Niño strengthened in the eastern equatorial Pacific in November. Forecasters expect it to peak in the next month or two before weakening. The timing of ocean temperatures and the timing of local weather effects can differ.",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf"
     }
   ],
   "attention": {
-    "title": "Look closely at a carrier snail’s shell",
-    "text": "The University of Michigan’s photographs show how differently the snails build around materials they find. The accompanying report explains how researchers tested whether the objects were simply the most common debris nearby.",
-    "url": "https://phys.org/news/2026-12-deep-sea-carrier-snails-shell.html"
+    "title": "Turn a Marshallese wave chart around",
+    "text": "The Library of Congress shows a teaching chart, a chart for much of the archipelago and one for a single island chain. Look at how the meaning of a shell changes across the three objects.",
+    "url": "https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/"
   },
   "ignore": {
-    "title": "The verdict from one afternoon of stock trading",
-    "text": "The S&P 500 erased its drop after Wednesday’s rate decision. The Fed’s new projections and the data that could revise them are a better guide to the path of borrowing costs."
+    "title": "The final price tag on DeepSeek’s IPO",
+    "text": "The reported $250 billion is a target under discussion. A filing and an offer price would give investors firmer grounds for judging the deal."
   },
   "history": {
-    "id": "history-haiti-recognition-indemnity",
+    "id": "history-marshallese-stick-charts",
     "number": "07",
     "readTime": "3 min",
-    "era": "1804–1838 · Haiti and France",
-    "title": "The two debts behind France’s recognition of Haiti",
-    "deck": "Haiti won independence in 1804. When France agreed to recognise it twenty-one years later, the price set by the French king sent Haiti straight to French lenders.",
+    "era": "Traditional navigation · Marshall Islands",
+    "title": "How Marshallese navigators learned to read the waves",
+    "deck": "A low atoll can disappear from sight long before a canoe reaches the next one. Marshallese navigators trained to recognise how those islands changed the movement of the sea.",
     "sections": [
       {
-        "title": "Independence first",
-        "text": "On 1 January 1804, Jean-Jacques Dessalines and the generals gathered at Gonaïves declared independence after a revolution led by formerly enslaved people. Their declaration addressed foreign powers and committed Haiti to defending the freedom it had won. France withheld recognition. Haitian leaders differed on whether to offer compensation for confiscated property, but they resisted any return to French sovereignty."
+        "title": "Land you could feel before you could see it",
+        "text": "At sea, the curve of the horizon hides low islands quite close to an outrigger canoe. Swells can carry information about islands beyond view. They can bend as the water shallows and change direction as they encounter reefs. Marshallese navigators learned to recognise patterns of motion around particular islands and use them to guide a passage. Knowledge of the sea connected communities spread across a large area of the North Pacific."
       },
       {
-        "title": "Recognition comes with a bill",
-        "text": "In 1825 Charles X issued an ordinance tying recognition to preferential customs terms and 150 million francs in compensation for former colonial property owners. The bill came due in five instalments. As the Bibliothèque nationale de France explains, the French commission deciding how to compensate claimants could count the enslaved people an owner had held when valuing a plantation. The freedom Haiti had fought to secure was factored into the sum charged to its government."
+        "title": "A lesson made of strips and shells",
+        "text": "A teacher could tie curved and straight pieces of palm or coconut into an open lattice and attach cowrie shells. A mattang taught general features of the swell around an island. The shells on the Library of Congress example stand for the idea of an island, so an apprentice can see how forces meet on the chart before trying to feel them at sea. Different chartmakers could have their own conventions. The chart made sense in the hands of someone who could explain how to read it."
       },
       {
-        "title": "A lender for the first payment",
-        "text": "To meet the first instalment, Haiti borrowed 30 million francs in France at six percent. It received just 24 million after banking charges and had to draw on its treasury to make up the balance. Haiti now owed money on two accounts, the indemnity and the loan it took out to pay it. It fell behind on both. Coffee grown by small farmers was a mainstay of government revenue, exposing debt payments to a market Haitian officials could scarcely influence."
+        "title": "The lesson becomes a route",
+        "text": "Other diagrams reflected real geography. The rebbelib in the Library of Congress collection marks atolls and islands across both major Marshallese chains. A meddo describes a smaller area. The collection’s western-chain example places a large shell near the centre for Kwajalein and uses a herringbone pattern to show swells near Jaluit. A skilled navigator could use the relationships learned on shore to interpret what the canoe was doing on the water."
       },
       {
-        "title": "The treaty changes the terms",
-        "text": "Two agreements in 1838 separated unconditional French recognition from a financial settlement. The indemnity was cut to 90 million francs in total, with the payments spread out, and the original loan was later rescheduled. The pressure on Haiti’s public finances persisted. Historian Alex Dupuy cautions against treating every later Haitian loan as part of the indemnity, or the indemnity as a complete explanation for the country’s economic trajectory."
+        "title": "What it takes to pass the knowledge on",
+        "text": "Use of traditional navigation declined from the late nineteenth century. Before his death in 2017, the Marshallese captain Korent Joel worked with Waan Aelõñ in Majel to teach younger people the navigation he had learned from his grandfather. A museum can preserve the chart’s shape. The older practice also needed someone who could explain the lines and help an apprentice recognise them in the moving sea."
       }
     ],
     "timeline": [
       {
-        "date": "1804",
-        "text": "Haiti declares independence at Gonaïves."
+        "date": "Before modern charting",
+        "text": "Marshallese voyagers develop canoe navigation based in part on reading swells around islands."
       },
       {
-        "date": "1825",
-        "text": "Charles X ties recognition to customs concessions and a 150 million franc indemnity."
+        "date": "Late 19th century",
+        "text": "Use of traditional navigation techniques begins to decline."
       },
       {
-        "date": "1825",
-        "text": "Haiti borrows 30 million francs in France for the first instalment."
+        "date": "1920s",
+        "text": "The three charts discussed by the Library of Congress are made in Majuro."
       },
       {
-        "date": "1838",
-        "text": "France recognises Haiti unconditionally and the countries renegotiate the indemnity separately."
+        "date": "Before 2017",
+        "text": "Captain Korent Joel teaches traditional methods to Marshallese youth."
       }
     ],
     "sources": [
       {
-        "label": "Haiti and the Atlantic World · declaration, transcription and translation",
-        "url": "https://haitidoi.com/doi/"
+        "label": "Library of Congress · three surviving charts and the work of Korent Joel",
+        "url": "https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/"
       },
       {
-        "label": "Bibliothèque nationale de France · the ordinance, loan and 1838 agreements",
-        "url": "https://heritage.bnf.fr/france-ameriques/dette-lindependance-dhaiti-lesclave-comme-unite-compte-1794-1922"
-      },
-      {
-        "label": "Alex Dupuy · Haitian negotiations and the distinction between later loans and the indemnity",
-        "url": "https://repository.law.miami.edu/umialr/vol55/iss1/7/"
+        "label": "Smithsonian Ocean · how navigators trained and sensed swells",
+        "url": "https://ocean.si.edu/human-connections/history-cultures/navigating-waters-micronesian-stick-charts"
       }
     ],
-    "thesis": "Haiti’s first payment shows how a demand for compensation can create a separate, lasting obligation when the debtor has to borrow to meet it."
+    "thesis": "A chart could teach a navigator what to feel. Steering between islands depended on recognising those patterns in the movement of the canoe."
   },
   "threads": [
     {
-      "status": "Fed raises rates and lifts the 2027 median",
+      "status": "November core prices rise 0.2% in the month",
       "title": "US hiring and the Fed’s rate path",
-      "text": "December’s median points to roughly two more quarter-point increases next year. Follow inflation and hiring for evidence that the path is holding or shifting.",
-      "progress": 53
+      "text": "The November price report arrived one day after the Fed’s hike. Watch whether services prices and hiring data reinforce the higher rate path officials projected.",
+      "progress": 54
     },
     {
-      "status": "Qatar Airways adds Manila frequencies",
+      "status": "Guggenheim Abu Dhabi sets its public opening",
       "title": "Gulf aviation recovery",
-      "text": "Track how additional seats and connection times translate into bookings and fares. IATA’s expected regional return to profit is still a forecast.",
-      "progress": 42
+      "text": "More Gulf attractions give travellers reasons to stop over or stay longer. Keep watching whether airline schedules and actual visitor numbers move together.",
+      "progress": 43
     },
     {
       "status": "2027 budget approved",

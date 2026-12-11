@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "104",
-  "date": "Thursday, 10 December 2026",
-  "editionHash": "9e508a286913ed96d30cdae7746927ab8781e9f67f00095079f27c6500ae3bde",
-  "scriptHash": "e2e85d8a5e4d08ab0593cea7bf2359eeb60ab1e0467a805305a25086980d52b8",
+  "edition": "105",
+  "date": "Friday, 11 December 2026",
+  "editionHash": "efa4023f66537d71c9ce9a493558b15a5e4033e2185d39eb289b0885f8ee590a",
+  "scriptHash": "a98c6ffe33a74096212c7e2df1c7a53ae869d7a9b1f7f5f4e63e3766d2b11f30",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/104/am_michael-sample-7e9456dff36c.mp3",
-        "duration": 10.39
+        "src": "audio/105/am_michael-sample-d8652b1ed9a1.mp3",
+        "duration": 11.81
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Briefing — Thursday, 10 December 2026",
-      "text": "Good morning. It’s Thursday, December tenth, and this is Daymark.\n\nThe Federal Reserve raised its benchmark rate by a quarter of a percentage point yesterday. It’s now in a range of four percent to four and a quarter. The part that reaches into next year is the forecast. In September, the middle estimate among Fed officials put the rate at four point one percent at the end of twenty twenty-seven. Yesterday, it moved up to four point six. That would take about two more hikes of the size we just saw. A fresh round of inflation and jobs data could change the picture.\n\nThe move has already reached Doha. Qatar’s central bank lifted all three of its policy rates by a quarter point, effective today. The riyal’s peg to the dollar helps explain why the decisions often travel together. For a household or business with a floating-rate loan, when any change shows up depends on how the loan is priced and when it resets.\n\nThere’s also a new state budget. Qatar plans to spend just under two hundred and nine billion riyals next year and expects to collect a hundred and eighty-nine billion. Both figures are lower than in the budget for this year. Spending is set to fall a little faster, so the planned gap narrows to nineteen point seven billion riyals. The oil assumption actually went up, from fifty-five dollars a barrel to sixty. The finance minister says the government expects to cover the gap with a mix of debt raised at home and abroad.\n\nIn Brussels, the European Commission wants to make it easier for companies to change suppliers before they have a shortage. It’s also proposing to bring forward some provisional import duties by as much as two months. The Associated Press says many of the measures appear directed at China, though the Commission’s package names no country. European lawmakers and governments still have to agree on the proposals.\n\nGoogle is expanding its Gemini agent for businesses. Administrators can now add two models from Anthropic. Google says models from OpenAI are coming in preview next week. A team could try a different model for the same assignment and keep working in its usual apps. Google is betting it can supply the place where that work happens regardless of which model a company picks. How well the same task runs across models is still an open question.\n\nOn the hardware side, Samsung has agreed to pay about fourteen and a half billion dollars for Modexus. It makes cooling systems for data centres. The deal still needs approval, but the price gives you a sense of what Samsung is willing to spend to get into more of those facilities.\n\nTwo other developments. Qatar Airways is adding three weekly flights to Manila from December nineteenth, taking the route to three flights a day. And around Chicago and in Wisconsin, twenty-nine Jersey Mike’s sandwich shops are changing operators in one transaction. The buyer, Sizzling Platter, already runs other restaurant brands, including Wingstop and Little Caesars.\n\nIn Curiosity Corner, meet a sea snail that grows its shell around objects it finds. Researchers checked what the snails had picked against what was on the seabed. Some chose scarce clam shells even with rubble all around them. And in the separate Long View, follow the first payment Haiti made after France agreed to recognise its independence. It started with a loan and ended with two bills.\n\nThat’s Daymark for Thursday.",
+      "title": "Daymark Briefing — Friday, 11 December 2026",
+      "text": "Good morning. It’s Friday, December eleventh, and this is Daymark.\n\nIsrael has a new prime minister. Gadi Eisenkot, a former military chief, took office on Thursday after parliament approved his government by fifty-eight votes to fifty. Benjamin Netanyahu moved into opposition. Eisenkot says he will cooperate with the stalled American ceasefire plan for Gaza and set up an inquiry into the security failures around the October seventh attacks. Those are promises. The first things to look for are who gets to run the inquiry, what it can investigate, and what the government actually does on Gaza and the occupied West Bank.\n\nIn Doha, food production came up in meetings with a Dutch trade delegation. Qatar and the Netherlands signed a memorandum on agriculture and food security on Wednesday. On Thursday, the Dutch food security minister met Qatar’s free zone authority about investment. The trade mission is interested in growing food in spaces where you can control the temperature and water. A greenhouse can help a farm deliver a steady crop through the year. In Qatar, you’d want to know how much electricity it takes to keep that greenhouse cool for every kilo of produce the grower can sell. The meetings produced no public figures on a specific project.\n\nIn the United States, cheaper petrol brought the consumer price index down a tenth of a percent in November. Petrol prices dropped more than eight percent in the month. Take out food and energy, and prices rose two tenths of a percent, with shelter still getting more expensive. That helps explain why drivers can feel some relief while the Federal Reserve still has reason to stay concerned about inflation. We get another reading on January thirteenth.\n\nCostco’s results give us another way to look at the consumer. Comparable sales rose eleven percent, after adjusting for petrol prices and currency movements. Membership fees rose to just over one point four billion dollars for the quarter. In its annual report, Costco says about half of paid members are on its Executive tier and they account for roughly three quarters of sales. That’s a reminder of how much the regular customer is worth. It’s also worth asking how many of those people upgraded because they already knew they’d shop there often.\n\nReuters reports that DeepSeek is aiming to file for a Shanghai listing by early February at a valuation of around two hundred and fifty billion dollars. That figure comes from people familiar with the plans. The filing is the part to watch. It could show where the money would go and how the company makes its own.\n\nAnd on Saadiyat Island, the Guggenheim Abu Dhabi is scheduled to open to the public today. Its collection gives substantial space to artists from the Emirates, including more than seventy works by Hassan Sharif.\n\nIn Curiosity Corner, a coated paper bottle held water for twenty-eight days in a lab. The same work could help with a more familiar problem. A paper cup typically needs a lining to stop it leaking. And in the separate Long View, see how Marshallese navigators used strips of palm and cowrie shells to learn what an island could do to the waves before they could see land.\n\nThat’s Daymark for Friday.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-briefing-4cdb3243ca83.mp3",
-          "duration": 223.08
+          "src": "audio/105/am_michael-briefing-a4dcecf33250.mp3",
+          "duration": 210.74
         }
       }
     },
-    "fed-december-hike-qatar-rates": {
-      "title": "Fed raises rates and sees a higher path for 2027",
-      "text": "The Federal Reserve raised rates by a quarter point on Wednesday, to a range of four percent to four and a quarter. The vote was unanimous. Its statement described spending as resilient and inflation as still elevated.\n\nThen there’s the set of dots the Fed publishes. Each one represents an official’s view of where rates should be. In September the middle estimate for the end of next year was four point one percent. Now it’s four point six, a level consistent with roughly two more quarter point increases. Officials can revise those views as the economy changes.\n\nIn Doha, Qatar Central Bank announced quarter point increases to its deposit, repo and lending rates from Thursday. Its monetary policy is organised around keeping the riyal stable against the dollar. The thing to check locally is when the higher policy rates show up in quotes for deposits and loans, or in the next reset on a floating rate contract.",
+    "israel-eisenkot-confidence-vote": {
+      "title": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s prime minister",
+      "text": "Israel’s parliament approved a new government on Thursday. Gadi Eisenkot and his cabinet were sworn in after winning fifty-eight votes to fifty. Twelve lawmakers abstained or were absent. Benjamin Netanyahu, Israel’s longest-serving prime minister, is now in opposition.\n\nThe election in October left both men short of a majority in parliament. Eisenkot assembled enough support for the confidence vote after a late deal with an ultra-Orthodox party that had backed Netanyahu. Support for taking office and support for particular policies are two different tests. The government will face the second test as it tries to put its agenda into practice.\n\nEisenkot says he plans to cooperate with the long stalled U.S. ceasefire plan for Gaza and to establish an inquiry into the security failures around the attacks of October seventh, twenty twenty-three. The vote establishes who governs. The first cabinet decisions will tell us more about how its members intend to govern, and where the coalition might hold together under pressure.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-fed-december-hike-qatar-rates-7d458e3ed6a8.mp3",
-          "duration": 61.56
+          "src": "audio/105/am_michael-israel-eisenkot-confidence-vote-eac2be4b5c88.mp3",
+          "duration": 69.17
         }
       }
     },
-    "eu-diversify-supply-chains": {
-      "title": "EU proposes speeding up trade defences and reducing reliance on single suppliers",
-      "text": "Imagine a factory that gets a critical input from one place. The cheapest supplier on a normal day may also be the hardest one to replace in a hurry. The European Commission’s new package, called Diversify EU, would give the bloc more ways to deal with that dependence before production is interrupted.\n\nThe proposal includes tools to encourage companies to find alternative suppliers. Separately, Brussels wants to bring forward some provisional trade duties by up to two months when it investigates cases of dumping or unfair subsidies. The two measures work on different problems. One is about having more places to buy from. The other is about how quickly the government can step in.\n\nThe Associated Press reports that many of the proposals appear aimed at China. The Commission did not name a country in the package. The European Parliament and member governments will now have a say. Watch which supply chains the Commission identifies and how the powers change as legislators weigh them.",
+    "qatar-netherlands-food-technology": {
+      "title": "Qatar and the Netherlands explore investment in food production",
+      "text": "Qatar and the Netherlands signed a memorandum on agriculture and food security on Wednesday. By Thursday, the Dutch food security minister was meeting with Qatar’s Free Zones Authority at Ras Bufontas to explore investment in agricultural technology. More than thirty-five companies and institutions joined the Dutch delegation across several industries.\n\nThere’s a practical reason why a visit like this gets into greenhouses. If you can control the growing environment, you can change how much water a crop needs and when it reaches a shop or a restaurant. But running a protected greenhouse through the hottest months means paying to keep that environment within bounds. To compare a greenhouse with another way of getting the same crop, look at both electricity and water per kilo of produce that can actually be sold.\n\nThe public accounts of the talks give us the areas of interest. A named partner and a pilot with results through the summer would tell us how far the idea can go.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-eu-diversify-supply-chains-20c1ccefb836.mp3",
-          "duration": 65.62
+          "src": "audio/105/am_michael-qatar-netherlands-food-technology-3389ef6f8c05.mp3",
+          "duration": 65.52
         }
       }
     },
-    "qatar-2027-state-budget": {
-      "title": "Qatar approves a smaller 2027 budget with a QAR 19.7 billion projected deficit",
-      "text": "Qatar’s budget for next year is now law. Finance Minister Ali bin Ahmed Al Kuwari says the government expects to bring in a hundred and eighty-nine billion riyals and spend two hundred and eight point seven billion. That leaves a planned gap of nineteen point seven billion riyals.\n\nThe comparison is between budgets. The plan for this year put the deficit at twenty-one point eight billion. For next year, revenue is expected to fall by ten billion and spending by a little over twelve billion, so the gap narrows by just over two billion. The average oil price used to build the revenue estimate actually rises by five dollars, to sixty dollars a barrel.\n\nThe government expects to finance the gap with debt issued at home and abroad. The useful things to look for next are details on which spending commitments are protected, the rates Qatar pays when it borrows, and the revenue the government actually collects.",
+    "us-november-cpi-gasoline-core": {
+      "title": "Cheaper petrol pulls US prices down, while core prices keep rising",
+      "text": "On Thursday the United States released its November inflation report. The consumer price index fell a tenth of a percent from October. Gasoline prices dropped eight point six percent in a single month, which pushed the overall figure lower.\n\nThink about the bills that show up when you’ve already parked the car. Shelter prices rose four tenths of a percent. And the index that leaves out both food and energy went up two tenths. Over the previous twelve months, prices overall rose three point seven percent. Core prices rose two point nine percent.\n\nThose measures can move in different directions, especially when fuel prices swing. The Fed had just raised its policy rate by a quarter point the day before the report came out. It uses a separate price index to judge progress against its inflation target. For the next look at the consumer price index, the date is January thirteenth. Track shelter and the prices of other services alongside what’s happening at the pump.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-qatar-2027-state-budget-e1d228808bd6.mp3",
-          "duration": 61.15
+          "src": "audio/105/am_michael-us-november-cpi-gasoline-core-aef158496e53.mp3",
+          "duration": 65.09
         }
       }
     },
-    "qatar-airways-manila-triple-daily": {
-      "title": "Qatar Airways adds three weekly Doha–Manila flights",
-      "text": "Qatar Airways is adding three flights a week between Doha and Manila, starting December nineteenth. The route moves from eighteen flights a week to twenty-one, or three a day. The airline says it will operate the route with Boeing triple-seven three hundred E R aircraft.\n\nThe extra seats are part of the story. The timing of those flights can matter just as much. An extra departure timed to meet a different group of arrivals in Doha can make a journey possible with a shorter connection. Whether that happens on a particular trip depends on the timetable in both directions.\n\nAt the Manila end, Qatar Airways also works with Philippine Airlines. Their codeshare network includes onward destinations such as Caticlan and Puerto Princesa. The airline has opened bookings for the new flights. Watch where the schedule improves connection times and whether demand keeps pace with the added frequencies, especially once the year-end travel period is over.",
+    "deepseek-reported-shanghai-listing": {
+      "title": "DeepSeek is weighing a Shanghai listing at about $250 billion, Reuters reports",
+      "text": "Reuters reports that the Chinese AI developer DeepSeek wants to file for a Shanghai listing by early February. Two people familiar with the discussions put the valuation it is seeking at around two hundred and fifty billion dollars. Both the timing and the number could change.\n\nOne distinction is worth keeping in mind. A company’s target valuation is a view of what the whole business could be worth. The amount it could actually raise would depend on how many shares it sells and at what price. Investors have yet to see those terms in a prospectus.\n\nReuters says the plan is to list on Shanghai’s STAR Market. A public filing could explain the company’s revenue, research spending and the investment it needs for computing infrastructure. A firm offer would then test what investors are willing to pay. Until those steps happen, the most revealing part of the story is that a prominent Chinese model developer is reportedly looking to raise money in Shanghai.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-qatar-airways-manila-triple-daily-8d2fe0a273ff.mp3",
-          "duration": 62.3
+          "src": "audio/105/am_michael-deepseek-reported-shanghai-listing-3e3312928840.mp3",
+          "duration": 62.88
         }
       }
     },
-    "google-gemini-agent-rival-models": {
-      "title": "Google opens its workplace agent to rival AI models",
-      "text": "Google is expanding its Gemini agent for businesses, and the choice it’s offering is unusually direct. An administrator can include two Anthropic Claude models alongside Gemini now. Google says access to OpenAI models is due in preview next week.\n\nSay a team needs to assemble a weekly pipeline report. The agent has to find the right records, work within the team’s access permissions, and produce something colleagues can use. The model handles part of the work. The connections to business systems such as Salesforce, Slack and Microsoft 365 are part of what Google wants to provide.\n\nThat means a team that prefers Claude for one job could still be working inside Google’s agent. Google has also announced preview tools for recurring tasks. We know when the company says the different models and features are due. The open question is how consistently those choices carry over to the same workflow, with the same permissions and review steps.",
+    "costco-membership-quarter": {
+      "title": "Costco’s comparable sales rise 11% as membership fees grow",
+      "text": "Costco has published its latest quarterly results. Net sales rose by nearly thirteen percent. Comparable sales, which make it easier to see how established locations are doing, rose eleven percent once the company stripped out the effects of petrol prices and currency movements. Costco also reported a little over one point four billion dollars in membership fee revenue.\n\nThat second source of revenue matters because Costco gets paid for access to the warehouse and then gets paid again when someone buys their groceries. In its annual report, the company says the Executive tier now accounts for half of its paid members and about three quarters of sales. It offers a reward on qualifying purchases, so the upgrade can make economic sense for people who already buy a lot there.\n\nThe figures show how important those households are to Costco. They leave open how much the tier itself changes behaviour. In the next report, look at whether people keep renewing and whether the stores keep growing comparable sales.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-google-gemini-agent-rival-models-0c47dd8a4db1.mp3",
-          "duration": 64.49
+          "src": "audio/105/am_michael-costco-membership-quarter-d759f8cad29f.mp3",
+          "duration": 67.73
         }
       }
     },
-    "sizzling-platter-jersey-mikes-acquisition": {
-      "title": "A multi-brand operator buys 29 Jersey Mike’s shops",
-      "text": "The company operating twenty-nine Jersey Mike’s sandwich shops around Chicago and in Wisconsin has been sold. FOCUS Investment Banking, which advised the seller, disclosed the sale on Wednesday. The buyer is Sizzling Platter, a franchise operator that also runs locations under brands including Wingstop and Little Caesars.\n\nFrom the street, a customer sees the Jersey Mike’s name. Behind it is the business that hires people, runs shifts and operates a group of restaurants. It’s that business which has changed hands. The seller’s adviser says Sizzling Platter operates more than eight hundred locations across the United States and Mexico.\n\nBuying an existing cluster gives a multi-brand operator an immediate presence with stores already trading. The possible advantages depend on how those stores fit with the buyer’s other operations. The announcement did not give a sale price, so there’s no public figure for what the buyer paid per shop. Watch whether the operator changes the footprint or adds stores nearby.",
+    "guggenheim-abu-dhabi-opening": {
+      "title": "Guggenheim Abu Dhabi is scheduled to open to visitors today",
+      "text": "The Guggenheim Abu Dhabi is due to open to visitors today, December eleventh, in the Saadiyat Cultural District. The Guggenheim Foundation says the museum focuses on modern and contemporary art, from around the nineteen sixties onward.\n\nA collection like this can introduce an artist through more than one work. The museum holds over seventy pieces by the Emirati artist Hassan Sharif, so a visitor can see different parts of his career in the context of a broader collection. The foundation also describes a programme that places artists from the region alongside peers from elsewhere. Paintings are just part of what it collects. There are installations, photographs and moving images too.\n\nSaadiyat already has Louvre Abu Dhabi. The new museum gives a visitor a reason to spend longer there, perhaps on a second day. How well the cultural district brings people back after the opening will depend in part on what the museums keep putting on, and how easily visitors can make a trip around several of them.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-sizzling-platter-jersey-mikes-acquisition-52932870a86b.mp3",
-          "duration": 68.3
+          "src": "audio/105/am_michael-guggenheim-abu-dhabi-opening-05ad0c5865eb.mp3",
+          "duration": 65.5
         }
       }
     },
-    "history-haiti-recognition-indemnity": {
-      "title": "The two debts behind France’s recognition of Haiti",
-      "text": "The two debts behind France’s recognition of Haiti\n\nHaiti won independence in 1804. When France agreed to recognise it twenty-one years later, the price set by the French king sent Haiti straight to French lenders.\n\nIndependence first. On 1 January 1804, Jean-Jacques Dessalines and the generals gathered at Gonaïves declared independence after a revolution led by formerly enslaved people. Their declaration addressed foreign powers and committed Haiti to defending the freedom it had won. France withheld recognition. Haitian leaders differed on whether to offer compensation for confiscated property, but they resisted any return to French sovereignty.\n\nRecognition comes with a bill. In 1825 Charles X issued an ordinance tying recognition to preferential customs terms and 150 million francs in compensation for former colonial property owners. The bill came due in five instalments. As the Bibliothèque nationale de France explains, the French commission deciding how to compensate claimants could count the enslaved people an owner had held when valuing a plantation. The freedom Haiti had fought to secure was factored into the sum charged to its government.\n\nA lender for the first payment. To meet the first instalment, Haiti borrowed 30 million francs in France at six percent. It received just 24 million after banking charges and had to draw on its treasury to make up the balance. Haiti now owed money on two accounts, the indemnity and the loan it took out to pay it. It fell behind on both. Coffee grown by small farmers was a mainstay of government revenue, exposing debt payments to a market Haitian officials could scarcely influence.\n\nThe treaty changes the terms. Two agreements in 1838 separated unconditional French recognition from a financial settlement. The indemnity was cut to 90 million francs in total, with the payments spread out, and the original loan was later rescheduled. The pressure on Haiti’s public finances persisted. Historian Alex Dupuy cautions against treating every later Haitian loan as part of the indemnity, or the indemnity as a complete explanation for the country’s economic trajectory.",
+    "history-marshallese-stick-charts": {
+      "title": "How Marshallese navigators learned to read the waves",
+      "text": "How Marshallese navigators learned to read the waves\n\nA low atoll can disappear from sight long before a canoe reaches the next one. Marshallese navigators trained to recognise how those islands changed the movement of the sea.\n\nLand you could feel before you could see it. At sea, the curve of the horizon hides low islands quite close to an outrigger canoe. Swells can carry information about islands beyond view. They can bend as the water shallows and change direction as they encounter reefs. Marshallese navigators learned to recognise patterns of motion around particular islands and use them to guide a passage. Knowledge of the sea connected communities spread across a large area of the North Pacific.\n\nA lesson made of strips and shells. A teacher could tie curved and straight pieces of palm or coconut into an open lattice and attach cowrie shells. A mattang taught general features of the swell around an island. The shells on the Library of Congress example stand for the idea of an island, so an apprentice can see how forces meet on the chart before trying to feel them at sea. Different chartmakers could have their own conventions. The chart made sense in the hands of someone who could explain how to read it.\n\nThe lesson becomes a route. Other diagrams reflected real geography. The rebbelib in the Library of Congress collection marks atolls and islands across both major Marshallese chains. A meddo describes a smaller area. The collection’s western-chain example places a large shell near the centre for Kwajalein and uses a herringbone pattern to show swells near Jaluit. A skilled navigator could use the relationships learned on shore to interpret what the canoe was doing on the water.\n\nWhat it takes to pass the knowledge on. Use of traditional navigation declined from the late nineteenth century. Before his death in 2017, the Marshallese captain Korent Joel worked with Waan Aelõñ in Majel to teach younger people the navigation he had learned from his grandfather. A museum can preserve the chart’s shape. The older practice also needed someone who could explain the lines and help an apprentice recognise them in the moving sea.",
       "recordings": {
         "am_michael": {
-          "src": "audio/104/am_michael-history-haiti-recognition-indemnity-7c6be1d4ba66.mp3",
-          "duration": 147.34
+          "src": "audio/105/am_michael-history-marshallese-stick-charts-6ffecf914530.mp3",
+          "duration": 141.79
         }
       }
     }
