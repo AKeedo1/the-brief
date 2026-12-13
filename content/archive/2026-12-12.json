@@ -1,0 +1,380 @@
+{
+  "date": {
+    "display": "Saturday, 12 December 2026",
+    "edition": "106",
+    "updated": "7:08 AM"
+  },
+  "worldSentence": "The IEA sees a smaller oil surplus in 2027, Russia and Ukraine are preparing for a prisoner exchange, and Nvidia plans to keep ownership of the newest AI systems it rents to overseas regional cloud providers.",
+  "standfirst": "Why oil inventories can absorb a production recovery, what a chip lease puts on Nvidia’s books, and how an elevator brake changed the value of the top floor.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & the Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from this edition",
+    "signals": [
+      {
+        "label": "2027 OIL SURPLUS",
+        "value": "2.5m b/d",
+        "text": "The IEA’s new forecast, down from 3.8 million barrels a day."
+      },
+      {
+        "label": "PROPOSED PRISONER EXCHANGE",
+        "value": "3,404",
+        "text": "The combined number of Russians and Ukrainians in the announced swap."
+      },
+      {
+        "label": "DURBAN NONSTOPS",
+        "value": "7 weekly",
+        "text": "Ethiopian schedules one flight a day in each direction."
+      }
+    ],
+    "note": "The first figure is a forecast, the second a planned exchange and the third a published schedule."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "iea-oil-surplus-inventories",
+      "category": "Qatar & the Gulf",
+      "sourceNote": "International Energy Agency · Reuters",
+      "title": "The IEA cuts its 2027 oil surplus forecast by a third",
+      "changed": "Friday’s oil report put next year’s forecast surplus at 2.5 million barrels a day, down from 3.8 million, Reuters reported.",
+      "matters": "The agency says rebuilding depleted inventories could absorb much of the projected surplus, keeping supplies tighter than the annual balance suggests.",
+      "watch": "Whether Gulf exports recover and whether higher refinery output eases tight diesel supplies.",
+      "background": {
+        "title": "An annual surplus can coexist with tight fuel supplies",
+        "text": "The forecast compares the flow of newly supplied oil with expected demand. Stocks are a separate measure. The IEA says buyers may use part of the surplus to refill commercial tanks or add to emergency reserves. The fuel mix matters too. The agency expects diesel and gasoil to stay tight into 2027 as refinery throughput remains under pressure.",
+        "known": "The IEA estimates that November Gulf exports fell by nearly one million barrels a day from October, while flows through Hormuz were broadly steady.",
+        "new": "Projected 2027 world oil supply is 106.9 million barrels a day, 1.3 million below the previous forecast.",
+        "unknown": "The forecast depends on shipping security, production and the pace of stock rebuilding."
+      },
+      "evidence": {
+        "left": {
+          "label": "Gulf oil exports · November estimate",
+          "text": "17.8 million barrels a day. Shipments through bypass routes fell to 6 million barrels a day."
+        },
+        "right": {
+          "label": "Land inventories · November estimate",
+          "text": "Up 57 million barrels in the month, still 419 million below pre-war levels."
+        }
+      },
+      "sources": [
+        {
+          "label": "IEA · December Oil Market Report",
+          "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+        },
+        {
+          "label": "Reuters · the revised surplus and inventory outlook",
+          "url": "https://uk.marketscreener.com/news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-ce7850d8df8cf225"
+        }
+      ],
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "The oil market has stocks to rebuild",
+        "note": "The IEA estimates November Gulf exports were still 28% below pre-war levels.",
+        "break": false
+      }
+    },
+    {
+      "number": "02",
+      "id": "ukraine-holiday-pauses-prisoner-exchange",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · Reuters",
+      "title": "A Russia–Ukraine prisoner swap is set for next week, US and Russian officials say",
+      "changed": "Donald Trump said Friday that a call with Vladimir Putin finalised an exchange of 3,404 prisoners and yielded two planned holiday ceasefires. Volodymyr Zelenskyy said he discussed both with Trump.",
+      "matters": "An exchange would bring 1,702 people home on each side. The proposed pauses cover New Year and Orthodox Christmas.",
+      "watch": "Whether the exchange takes place on 15–16 December, as the Kremlin says, and what terms both sides publish for the pauses.",
+      "sources": [
+        {
+          "label": "Associated Press · the three leaders’ accounts",
+          "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc"
+        },
+        {
+          "label": "Reuters · exchange and proposed dates",
+          "url": "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "A prisoner exchange follows talks in Abu Dhabi",
+        "note": "The swap and the proposed holiday pauses have separate timetables.",
+        "break": true
+      }
+    },
+    {
+      "number": "03",
+      "id": "uk-october-gdp-services",
+      "category": "Economy & markets",
+      "sourceNote": "Office for National Statistics · Reuters",
+      "title": "The UK economy was flat in October as services slipped",
+      "changed": "Friday’s official estimate showed October GDP unchanged from September. Services fell 0.1%, offsetting growth in production and construction.",
+      "matters": "The three-month measure still rose 0.6%. A softer October left Britain with weaker momentum entering the final quarter.",
+      "watch": "The next output estimate and whether October’s services decline carries into November.",
+      "sources": [
+        {
+          "label": "Office for National Statistics · October GDP release",
+          "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+        },
+        {
+          "label": "Reuters · UK output and the October breakdown",
+          "url": "https://live.euronext.com/en/financial-news/uk-economy-shows-no-growth-october"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "One flat month follows a stronger run",
+        "note": "The figures are estimates of seasonally adjusted real output.",
+        "break": true
+      }
+    },
+    {
+      "number": "04",
+      "id": "nvidia-retains-overseas-ai-systems",
+      "category": "AI & technology",
+      "sourceNote": "Reuters",
+      "title": "Nvidia plans to rent its newest AI systems to overseas regional cloud providers",
+      "changed": "Jensen Huang said Nvidia would keep ownership of the systems it supplies under the new arrangement. Reuters reported Friday that the policy would apply to its latest Vera Rubin systems for the affected providers.",
+      "matters": "Nvidia gets more visibility over where the equipment goes and takes on some of the risk that it loses value faster than the rental income comes in.",
+      "watch": "The first contract terms, how Nvidia verifies who uses the machines, and who absorbs idle capacity.",
+      "background": {
+        "title": "What changes when the biggest piece of equipment stays on your books",
+        "text": "An outright sale transfers future resale and replacement risk to the buyer. A lease can create recurring income for Nvidia, while leaving it exposed to the fall in an older system’s value as faster hardware arrives. The contract decides who pays when a system sits idle. Retaining ownership also gives Nvidia a continuing relationship through which it can monitor the equipment.",
+        "known": "Huang described retaining ownership and allowing inspection as part of the arrangement.",
+        "new": "Reuters reported the newest systems would be offered to affected overseas providers under these arrangements.",
+        "unknown": "The rollout, lease economics and extent of any compliance benefit depend on terms and enforcement."
+      },
+      "evidence": {
+        "left": {
+          "label": "Control",
+          "text": "Nvidia says the change is intended to limit diversion to China amid scrutiny of export-control compliance."
+        },
+        "right": {
+          "label": "Capital",
+          "text": "Reuters’ analysts say renting would exchange upfront chip sales for recurring revenue and exposure to ageing hardware."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · Huang’s remarks and the balance-sheet implications",
+          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Technology, business & travel",
+        "title": "The owner of the chip carries its depreciation",
+        "note": "The plan comes amid US scrutiny of chip diversion and export controls.",
+        "break": true
+      }
+    },
+    {
+      "number": "05",
+      "id": "us-hemp-thc-beverage-retail",
+      "category": "Business & consumer",
+      "sourceNote": "Associated Press · Axios",
+      "title": "New US hemp rules squeeze THC drinks out of ordinary retail",
+      "changed": "Friday’s federal change caps THC and certain similar compounds in finished hemp products at a combined 0.4 milligrams per container.",
+      "matters": "The limit puts most intoxicating hemp seltzers and gummies outside the federal hemp definition that let them reach mainstream shelves.",
+      "watch": "How states and federal agencies enforce the rule and whether Congress revisits the limit.",
+      "sources": [
+        {
+          "label": "Associated Press · effects on producers and stores",
+          "url": "https://apnews.com/article/hemp-thc-marijuana-ban-congress-e184838f9f8375ead43f1c7a5c7259b2"
+        },
+        {
+          "label": "Axios · what the federal threshold covers",
+          "url": "https://www.axios.com/2026/12/11/federal-thc-ban-drinks-gummies-hemp"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Retail",
+        "title": "A beverage category loses a route to market",
+        "note": "The cap applies to the whole container.",
+        "break": false
+      }
+    },
+    {
+      "number": "06",
+      "id": "ethiopian-durban-daily-return",
+      "category": "Aviation & tourism",
+      "sourceNote": "Ethiopian Airlines · Ethiopian News Agency · AeroRoutes",
+      "title": "Ethiopian Airlines restores daily Addis Ababa–Durban service",
+      "changed": "Ethiopian returned to Durban on Friday, reopening the nonstop route after more than nine years. Durban joins Johannesburg and Cape Town on its South African network.",
+      "matters": "Travellers in KwaZulu-Natal gain a daily route into Ethiopian’s Addis Ababa connections.",
+      "watch": "Whether the larger aircraft filed for most of the first month stay in the schedule after 12 January.",
+      "background": {
+        "title": "What a daily flight offers a connecting hub",
+        "text": "A daily schedule makes a connection available across the week and gives passengers another option after a missed connection. A bigger aircraft can add seats without adding a departure. The temporary assignment is worth watching because the opening month spans the holiday season, when the aircraft choice may reflect demand that will change in January.",
+        "known": "The airline’s daily Durban flights feed its Addis Ababa hub alongside its two other cities in South Africa.",
+        "new": "AeroRoutes reported that a Boeing 787-8 was filed on most dates through 12 January in place of a Boeing 737 MAX 8.",
+        "unknown": "The filed aircraft can change. Route-level bookings, fares and aircraft plans beyond the temporary window are unclear."
+      },
+      "evidence": {
+        "left": {
+          "label": "Launch",
+          "text": "The Ethiopian News Agency reported the inauguration on 11 December."
+        },
+        "right": {
+          "label": "Schedule",
+          "text": "AeroRoutes’ 10 December snapshot identifies a limited widebody window with some exceptions."
+        }
+      },
+      "sources": [
+        {
+          "label": "Ethiopian News Agency · Friday’s inauguration",
+          "url": "https://www.ena.et/web/eng/w/eng_10072809"
+        },
+        {
+          "label": "Ethiopian Airlines · daily service",
+          "url": "https://corporate.ethiopianairlines.com/home_/ethiopian-airlines-set-to-resume-flights-to-durban-south-africa"
+        },
+        {
+          "label": "AeroRoutes · filed aircraft and date range",
+          "url": "https://www.aeroroutes.com/eng/261210-etdec26dur"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Aviation",
+        "title": "A third South African gateway for Ethiopian",
+        "note": "AeroRoutes reports a temporary widebody assignment on most opening dates.",
+        "break": false
+      }
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A star-nosed mole puts its best touch sensors on the target",
+      "text": "From the research archive. A star-nosed mole sweeps 22 fleshy rays over its surroundings. When one of the outer rays touches something promising, the mole shifts its nose to inspect it with a central pair. Vanderbilt’s Catania Lab compares this shift to moving your eyes to bring an object into sharp focus. The brain gives the central pair more space than its size would suggest.",
+      "url": "https://as.vanderbilt.edu/catanialab/research/star-nosed-mole/"
+    },
+    {
+      "label": "Trade",
+      "title": "Beijing confirms Xi will attend the G20 summit in Miami",
+      "text": "China’s foreign ministry confirmed the trip on Friday. Its briefing left open whether a further extension of the trade truce with the United States would be announced.",
+      "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261211_12078063.html"
+    },
+    {
+      "label": "Gulf capital markets",
+      "title": "A second Energy Oman sukuk series lists in Muscat",
+      "text": "Muscat Stock Exchange’s approval of the 52.5 million rial listing took effect on Thursday. The second series matures in December 2031.",
+      "url": "https://gulfbusiness.news/news/muscat-stock-exchange-approves-omr52-500-000-energy-oman-sukuk-listing"
+    }
+  ],
+  "attention": {
+    "title": "Read the oil report’s final highlight",
+    "text": "The IEA explains where its projected surplus could go. The difference between oil burned now and oil put back into storage helps make sense of a market that still has pockets of scarcity.",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+  },
+  "ignore": {
+    "title": "Friday’s single-session rebound in AI shares",
+    "text": "One day of trading tells us little about what matters for these businesses: whether their computing revenue will cover their financing and the cost of replacing ageing hardware."
+  },
+  "history": {
+    "id": "history-otis-elevator-safety-brake",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1850s onward · New York",
+    "title": "The elevator brake that made upper floors worth more",
+    "deck": "Elisha Otis made it possible for a hoist to catch itself when its rope failed. An early installation in a shop helped turn a freight machine into something customers would ride.",
+    "sections": [
+      {
+        "title": "The load could go up. The question was whether it would stay up.",
+        "text": "Factories could lift freight with ropes, pulleys and counterweights long before the passenger elevator became commonplace. A frayed rope or an overloaded hoist could send a platform down the shaft. That risk complicated freight handling and made carrying paying customers a harder proposition. Otis focused on what happened in the moment after the rope stopped pulling."
+      },
+      {
+        "title": "Let the failure operate the brake",
+        "text": "Otis mounted a flat spring across the hoist. Tension from the rope held the mechanism clear of notches in the shaft’s guide rails. As soon as that tension disappeared, the spring pushed the catches into those notches. The platform could fall a short distance before it stopped. At the Crystal Palace exhibition in New York in 1854, Otis demonstrated the principle publicly by having the hoist rope cut while he stood on the platform."
+      },
+      {
+        "title": "A Broadway store asks customers to step aboard",
+        "text": "A passenger installation followed in 1857 at E. V. Haughwout’s department store in Manhattan. A five-storey shop could give shoppers access to its upper floors without asking them to climb four flights of stairs. From the store’s perspective that made the upper floors easier to use for selling. The same change would matter in offices and hotels, where getting upstairs quickly affects how useful the space is."
+      },
+      {
+        "title": "The top floor gains an advantage",
+        "text": "As reliable passenger lifts spread, buyers and tenants could enjoy light, quiet and a view without a daily climb. The National Academy of Engineering describes the shift in coveted space from near the entrance towards upper floors. Steel frames helped buildings grow taller and better hoisting systems gave them speed and capacity. The early brake addressed the prior question of whether ordinary passengers could trust the trip."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1853",
+        "text": "Otis makes his first sale of a hoist fitted with his safety brake."
+      },
+      {
+        "date": "1854",
+        "text": "The safety mechanism is demonstrated publicly at New York’s Crystal Palace."
+      },
+      {
+        "date": "1857",
+        "text": "Otis installs a passenger elevator at E. V. Haughwout’s Manhattan store."
+      },
+      {
+        "date": "1861",
+        "text": "Otis patents the safety device."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Academy of Engineering · the brake and the economics of height",
+        "url": "https://www.nationalacademies.org/read/24906/chapter/19"
+      },
+      {
+        "label": "Otis · company timeline and the Haughwout installation",
+        "url": "https://www.otis.com/en-GB/our-company/history"
+      },
+      {
+        "label": "Scientific American · drawings of early Otis elevators",
+        "url": "https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/"
+      }
+    ],
+    "thesis": "A shaft catch changed the consequences of a rope failure. Once people could trust the ride, the upper floors of a building could compete on light, quiet and views."
+  },
+  "threads": [
+    {
+      "status": "The IEA trims its estimate of next year’s surplus",
+      "title": "Hormuz flows and oil recovery",
+      "text": "Track exports via the strait and bypass routes separately. Watch when inventories on land recover and whether diesel supplies loosen alongside crude.",
+      "progress": 52
+    },
+    {
+      "status": "October GDP stalls",
+      "title": "Britain’s growth and interest rates",
+      "text": "October services output slipped after a stronger three-month stretch. The next releases will show whether that weakness reaches employment and prices.",
+      "progress": 39
+    },
+    {
+      "status": "2027 budget approved",
+      "title": "Qatar’s budget and borrowing",
+      "text": "Follow the spending plans and the mix of domestic and external debt the government uses to fund its expected QAR 19.7 billion gap.",
+      "progress": 25
+    }
+  ]
+}
