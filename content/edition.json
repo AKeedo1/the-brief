@@ -1,20 +1,20 @@
 {
   "date": {
-    "display": "Monday, 14 December 2026",
-    "edition": "108",
+    "display": "Tuesday, 15 December 2026",
+    "edition": "109",
     "updated": "7:07 AM"
   },
-  "worldSentence": "Iran and the United States gave conflicting accounts of alleged mine strikes in Hormuz, Japan’s largest manufacturers reported stronger conditions, and Philippine Airlines is scheduled to return to India today.",
-  "standfirst": "What would verify the tanker claims, why Samsung is looking at a Korean chip designer, and the knotted records found in an Inca storehouse.",
+  "worldSentence": "The US and Vietnam moved closer to a trade agreement, a tanker caught fire off Oman, and Chipotle began rolling out software that forecasts how much food its kitchens should prepare.",
+  "standfirst": "The tariff details still to come, how restaurant prep forecasts could earn their keep, and the machine that cast a newspaper line in one piece.",
   "listenTime": "12 min",
   "coverage": [
     {
       "count": 1,
-      "label": "Qatar & Gulf"
+      "label": "World affairs"
     },
     {
       "count": 1,
-      "label": "World affairs"
+      "label": "Qatar & Gulf"
     },
     {
       "count": 1,
@@ -37,242 +37,242 @@
     "title": "Three numbers from today’s edition",
     "signals": [
       {
-        "label": "HORMUZ OIL FLOWS",
-        "value": "11.8m b/d",
-        "text": "The IEA’s estimate for November."
+        "label": "SUN PHUQUOC AIRWAYS",
+        "value": "Up to 20",
+        "text": "Boeing 777-9s in the order announced on Sunday."
       },
       {
-        "label": "JAPAN’S BIG MANUFACTURERS",
-        "value": "+27",
-        "text": "The December survey reading, up from +24 in September."
+        "label": "US CEO OUTLOOK",
+        "value": "93",
+        "text": "Business Roundtable’s Q4 index, against a historical average of 83."
       },
       {
-        "label": "PHILIPPINE AIRLINES TO INDIA",
-        "value": "7 flights",
-        "text": "The combined weekly schedule from Manila once both services start."
+        "label": "AIR ARABIA DAMMAM",
+        "value": "8 weekly",
+        "text": "Combined scheduled departures to Taif and Al Qassim."
       }
     ],
-    "note": "The figures describe a monthly flow estimate, a survey balance and a flying schedule."
+    "note": "The first figure is an order ceiling, the second is a survey index and the third comes from the timetable."
   },
   "stories": [
     {
       "number": "01",
-      "id": "hormuz-mine-claims-december-13",
-      "category": "Qatar & Gulf",
-      "sourceNote": "Reuters · IEA · JMIC",
-      "title": "Iran and the US dispute whether mines struck tankers in Hormuz",
-      "changed": "Iran’s Revolutionary Guards said five tankers struck mines on Sunday. US Central Command said no vessels had hit mines in internationally recognised traffic lanes. The reported incidents lack independent confirmation.",
-      "matters": "Operators and insurers have to assess whether specific vessels were damaged and whether the oil route is becoming riskier. The IEA estimates 11.8 million barrels a day still moved through the strait in November.",
-      "watch": "Named ships, operator or flag-state reports, and updated passage counts from maritime monitors.",
+      "id": "us-vietnam-joint-statement-miami",
+      "category": "World affairs",
+      "sourceNote": "US–Vietnam joint statement · White House · Boeing",
+      "title": "The US and Vietnam reach the closing stage of trade talks",
+      "changed": "In Miami on Monday, the two governments signed a statement saying negotiations were substantially complete. Both still have domestic steps to take before signing the trade agreement and bringing it into force.",
+      "matters": "Washington says Vietnam would remove duties on substantially all US industrial and agricultural exports. The final schedules will tell importers which costs actually change.",
+      "watch": "The agreement text, tariff schedules on both sides and the effective dates.",
       "background": {
-        "title": "How to read conflicting reports from the strait",
-        "text": "The American response applies to internationally recognised traffic lanes. Iran described events in several parts of the strait. Those statements have different scopes. The Joint Maritime Information Center’s earlier December bulletin distinguished confirmed strikes on tankers from the unconfirmed claim that mines caused them. Identifying a vessel and identifying what damaged it are separate steps.",
-        "known": "The IEA estimates total Gulf oil exports in November were 28% below pre-war levels.",
-        "new": "Iran issued two statements on Sunday and US Central Command publicly disputed the mine claims in recognised lanes.",
-        "unknown": "The identities of the vessels, the cause of the reported damage and any change in traffic following Sunday’s claims."
+        "title": "Three documents to keep apart",
+        "text": "The joint statement sets out where the talks stand. The US fact sheet describes negotiated terms from Washington’s perspective. The tariff schedules will spell out which goods receive which rates and when. Boeing also announced an order for up to 20 jets from Sun PhuQuoc Airways on Sunday, which it says was booked in November.",
+        "known": "Boeing lists the order as booked in November and announced it on 13 December.",
+        "new": "The leaders signed the joint statement in Miami on 14 December.",
+        "unknown": "The final product schedules and the date the agreement takes effect."
       },
       "evidence": {
         "left": {
-          "label": "Independent reporting",
-          "text": "Reuters recorded the Sunday claims and the scope of the US response. Neither account independently identified five confirmed cases."
+          "label": "The signed document",
+          "text": "The two governments say internal processes will prepare the agreement for signature and entry into force."
         },
         "right": {
-          "label": "Traffic baseline",
-          "text": "The IEA estimated that Hormuz oil flows were broadly steady from October to November. Its December report predates Sunday’s claims."
+          "label": "The US account of the terms",
+          "text": "The fact sheet gives dairy and some vehicles as examples of US exports covered by the planned Vietnamese tariff removals."
         }
       },
       "sources": [
         {
-          "label": "Reuters · Sunday’s conflicting statements",
-          "url": "https://www.streetinsider.com/Reuters/Iran%2Bsays%2Bmines%2Bhit%2Bfive%2Btankers%2Bin%2BStrait%2Bof%2BHormuz%2C%2BUS%2Bdenies%2Bany%2Bships%2Bhit/27468785.html"
+          "label": "US and Vietnam · signed joint statement",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
         },
         {
-          "label": "IEA · November oil flows and Gulf exports",
-          "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+          "label": "White House · proposed market-access terms",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
         },
         {
-          "label": "JMIC · 10 December maritime assessment",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf?rev=fcaf505a80a54872ae460d36258bb929#page=2"
+          "label": "Boeing · aircraft order and booking date",
+          "url": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-and-Sun-PhuQuoc-Airways-Announce-Order-for-up-to-20-777X-Jets/default.aspx"
         }
       ],
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "The evidence for disruptions in Hormuz",
-        "note": "Sunday’s mine claims are unverified.",
+        "title": "A milestone for US–Vietnam trade",
+        "note": "The statement and the agreement have separate signatures.",
         "break": false
       }
     },
     {
       "number": "02",
-      "id": "ukraine-prisoner-exchange-dates",
-      "category": "World affairs",
-      "sourceNote": "Associated Press",
-      "title": "The Kremlin puts dates on a Russia–Ukraine prisoner exchange",
-      "changed": "A Kremlin aide said the planned exchange would take place on 15–16 December. Donald Trump said the agreement covers 1,702 people from each side.",
-      "matters": "A completed exchange would bring thousands home while Russian attacks on Ukraine’s power grid continue.",
-      "watch": "Confirmation of the handovers from both sides, followed by whether the announced holiday pauses take effect.",
+      "id": "oman-tanker-december-14",
+      "category": "Qatar & Gulf",
+      "sourceNote": "UKMTO · The Maritime Executive",
+      "title": "A tanker catches fire after a projectile strike off Oman",
+      "changed": "Britain’s maritime reporting centre relayed a report from a departing tanker’s master that an unidentified projectile struck the ship early Monday. The Maritime Executive cited independent analysts identifying the tanker as Acers.",
+      "matters": "A documented incident gives ship operators and insurers fresh evidence about risks to outbound traffic.",
+      "watch": "Confirmation from the operator or authorities of the ship’s condition, the cause of the damage and any pollution.",
       "sources": [
         {
-          "label": "Associated Press · exchange timetable and holiday truce proposals",
-          "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df"
+          "label": "UK Maritime Trade Operations · Monday’s incident report",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e#page=1"
+        },
+        {
+          "label": "The Maritime Executive · analysts’ vessel identification",
+          "url": "https://news.maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz"
         }
       ],
       "lead": false,
       "group": {
-        "label": "The world beyond the lead",
-        "title": "A timetable for prisoners to return",
-        "note": "The exchanges were still pending as of Monday morning in Doha.",
+        "label": "Qatar & Gulf",
+        "title": "A new report from a ship’s master",
+        "note": "Sunday’s mine claims remain unresolved.",
         "break": true
       }
     },
     {
       "number": "03",
-      "id": "japan-december-tankan-manufacturers",
+      "id": "us-ceo-investment-hiring-q4",
       "category": "Economy & markets",
-      "sourceNote": "Bank of Japan · Reuters",
-      "title": "Japan’s large manufacturers report their strongest mood since 1991",
-      "changed": "The Bank of Japan’s December Tankan puts large manufacturers at +27, up from +24 in September. Their own outlook for the next survey is +23.",
-      "matters": "A stronger current reading gives the central bank evidence that large industry has held up as rates rose. The weaker outlook gives policymakers a reason to weigh how quickly they move.",
-      "watch": "The Bank of Japan’s 17–18 December meeting and its guidance on the pace of any further increases.",
-      "background": {
-        "title": "The present and the outlook come from the same survey",
-        "text": "The Tankan subtracts the share describing business conditions as unfavourable from the share calling them favourable. December’s plus 27 describes conditions now. The plus 23 outlook comes from the same businesses looking ahead. Firms can be in better shape today while expecting a tougher next quarter.",
-        "known": "Japan’s policy rate is 1.25% following September’s increase.",
-        "new": "Reuters reports that the large-manufacturer reading is the highest since May 1991. Large non-manufacturers also improved, to +36 from +35.",
-        "unknown": "Whether the weaker outlook will show up in actual demand, or change the bank’s guidance beyond the December meeting."
-      },
-      "evidence": {
-        "left": {
-          "label": "Large manufacturers",
-          "text": "The Bank of Japan reports +27 for current conditions and +23 for the outlook."
-        },
-        "right": {
-          "label": "Large non-manufacturers",
-          "text": "The same survey reports +36 for current conditions and +32 for the outlook."
-        }
-      },
+      "sourceNote": "Business Roundtable",
+      "title": "US chief executives plan more investment than hiring",
+      "changed": "The Business Roundtable’s quarterly index slipped from 94 to 93. About 53% of surveyed CEOs expected US capital spending to rise over six months, while 34% expected to add US employees.",
+      "matters": "Strong investment plans can coexist with more cautious hiring at the large firms in the survey.",
+      "watch": "Whether company spending and payroll data bear out those plans in the first half of 2027.",
       "sources": [
         {
-          "label": "Bank of Japan · December Tankan tables",
-          "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf#page=1"
-        },
-        {
-          "label": "Reuters · historical comparison and policy context",
-          "url": "https://www.aol.com/articles/japan-business-mood-improves-boj-003907000.html"
-        },
-        {
-          "label": "Bank of Japan · meeting calendar",
-          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+          "label": "Business Roundtable · Q4 survey and tables",
+          "url": "https://www.businessroundtable.org/media/ceo-economic-outlook-index/ceo-economic-outlook-index-q4-2026"
         }
       ],
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "The week’s first reading on Japan",
-        "note": "Companies sound more upbeat about current conditions than their outlook.",
+        "title": "A gap between investment and hiring",
+        "note": "The survey covers plans, ahead of actual spending and employment.",
         "break": true
       }
     },
     {
       "number": "04",
-      "id": "samsung-rebellions-inference-stake",
+      "id": "chipotle-cook-to-needs-national",
       "category": "AI & technology",
-      "sourceNote": "Yonhap · Seoul Economic Daily · Rebellions",
-      "title": "Samsung weighs an investment in Korean AI chip designer Rebellions",
-      "changed": "Yonhap reported Sunday that Samsung is considering an equity investment of about ₩300 billion. Seoul Economic Daily reported a smaller figure, and the terms are still being worked out.",
-      "matters": "Samsung already manufactures a Rebellions chip. A stake could deepen a partnership in the hardware used to serve AI models.",
-      "watch": "A signed agreement, any manufacturing commitments and deployment by customers outside the two companies.",
+      "sourceNote": "Chipotle · Reuters · Restaurant Dive",
+      "title": "Chipotle rolls out a tool that forecasts how much food to prep",
+      "changed": "Chipotle announced a US rollout of Cook to Needs, which uses historical sales, catering orders and same-day sales to forecast ingredient needs at each location.",
+      "matters": "A more accurate prep estimate could reduce leftovers and keep ingredients available during a rush. Chipotle has yet to publish a measured reduction in waste.",
+      "watch": "Ingredient shortages and discarded food per store, measured together as adoption spreads.",
       "background": {
-        "title": "The customer Samsung could help build",
-        "text": "Rebellions designs accelerators for inference, the work a trained model does when it answers a request. It relies on manufacturers to make those designs. Samsung already manufactures its Atom chip, according to the startup’s technical paper. A stake would give Samsung a financial interest in the designer alongside the existing manufacturing relationship.",
-        "known": "Rebellions’ technical paper identifies Samsung’s five-nanometre process as the one used for Atom.",
-        "new": "Korean outlets reported talks over an investment through a Samsung vehicle in the United States.",
-        "unknown": "The final size and terms of a stake, whether it closes and whether Samsung would receive additional manufacturing work."
+        "title": "How a kitchen forecast earns its keep",
+        "text": "A kitchen commits to prep before it knows what customers will order. Yesterday’s sales provide a baseline, a catering booking gives a known requirement, and today’s sales can show demand running ahead of plan. The tool gives staff an updated estimate. The value depends on whether a team can adjust what it prepares before it runs short or ends the shift with excess food.",
+        "known": "Chipotle tested the system in some restaurants before the national rollout.",
+        "new": "Chipotle brought the rollout forward from its original 2027 plan.",
+        "unknown": "The size of any waste savings, the time staff save and whether the pilot’s guest results repeat across the chain."
       },
       "evidence": {
         "left": {
-          "label": "Existing hardware",
-          "text": "The Atom paper describes a chip designed for inference and manufactured by Samsung."
+          "label": "What the pilot measured publicly",
+          "text": "Chipotle reported fewer refunds and complaints at restaurants that used the tool more often. The release gives no numerical effect sizes."
         },
         "right": {
-          "label": "Proposed equity",
-          "text": "Yonhap cites roughly ₩300 billion. Seoul Economic Daily cites roughly US$200 million. Both describe an investment under consideration."
+          "label": "What would strengthen the case",
+          "text": "Compare waste and availability before and after rollout in stores with similar sales patterns. Higher adoption alone cannot establish the cause of the pilot results."
         }
       },
       "sources": [
         {
-          "label": "Yonhap · reported terms and investment vehicle",
-          "url": "https://en.yna.co.kr/view/AEN20261213001800320?section=economy-finance/economy"
+          "label": "Chipotle · rollout and pilot comparison",
+          "url": "https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI"
         },
         {
-          "label": "Seoul Economic Daily · separate account of the talks",
-          "url": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions"
+          "label": "Reuters · how the forecast uses live sales",
+          "url": "https://www.investing.com/news/stock-market-news/chipotles-new-aipowered-tool-predicts-how-much-food-to-cook-at-restaurants-5085610"
         },
         {
-          "label": "Rebellions · technical paper on the Atom chip",
-          "url": "https://rebellions.ai/wp-content/uploads/2026/03/Rebellions_Whitepaper_EN_v.01.pdf#page=3"
+          "label": "Restaurant Dive · what Chipotle reported from the pilot",
+          "url": "https://www.restaurantdive.com/news/chipotle-cook-to-needs-ai-forecast-tool/877198/"
         }
       ],
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "Who builds the chips that run AI",
-        "note": "Samsung already makes a chip for Rebellions.",
+        "title": "Forecasting for the kitchen",
+        "note": "Ingredient needs depend on what guests are ordering now.",
         "break": true
       }
     },
     {
       "number": "05",
-      "id": "doha-steak-town-second-branch",
+      "id": "unilever-prestige-regional-expansion",
       "category": "Business & consumer",
-      "sourceNote": "Gulf Times",
-      "title": "Doha’s Steak Town opens a second hotel restaurant",
-      "changed": "Gulf Times reported Sunday that the local steakhouse opened at Steigenberger Hotel on Old Airport Road, following its first site at Sapphire Plaza Hotel in Bin Mahmoud.",
-      "matters": "The new branch keeps the hot-stone format, where diners finish their steak at the table, and puts it in another hotel neighbourhood.",
-      "watch": "Whether the second site keeps drawing repeat diners after launch. Branch sales and customer mix have yet to be disclosed.",
+      "sourceNote": "Reuters · Unilever",
+      "title": "Unilever’s prestige beauty growth shifts beyond the US",
+      "changed": "Unilever told Reuters that markets outside the US accounted for more than half of Prestige’s sales growth this year. It is targeting further expansion in Europe and Asia.",
+      "matters": "The company is trying to expand brands such as Tatcha and Hourglass while preserving the identity each built independently.",
+      "watch": "Which retailers and markets carry the brands, and whether Unilever discloses standalone Prestige sales and margins.",
+      "background": {
+        "title": "How the names on the shelf stay separate",
+        "text": "Reuters reports that Dermalogica, Hourglass and Tatcha initially kept their leaders and teams after acquisition. Their marketing and packaging continued to foreground the individual brands. Geographic expansion now tests how much that autonomy can coexist with larger distribution.",
+        "known": "Unilever acquired the three brands independently between 2015 and 2019.",
+        "new": "Unilever told Reuters that more than half of Prestige’s sales growth this year came from outside the US.",
+        "unknown": "The size and profitability of the division’s expansion by market."
+      },
+      "evidence": {
+        "left": {
+          "label": "The company’s own disclosure",
+          "text": "Unilever declined to give Reuters exact Prestige figures. Its third-quarter results called out growth at K18 within its broader hair-care reporting."
+        },
+        "right": {
+          "label": "The outside estimate",
+          "text": "Barclays projects just under €3 billion in Prestige sales by 2030. Reuters identifies it as a forecast from analysts."
+        }
+      },
       "sources": [
         {
-          "label": "Gulf Times · second site and dining format",
-          "url": "https://www.gulf-times.com/article/740134/business/steak-town-turns-up-the-heat-in-doha-with-the-grand-opening-of-its-second-branch-at-steigenberger-hotel"
+          "label": "Reuters · interview and Prestige strategy",
+          "url": "https://www.investing.com/news/stock-market-news/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-5084410"
+        },
+        {
+          "label": "Unilever · third-quarter reporting on its beauty business",
+          "url": "https://www.unilever.com/news/news-search/2026/whats-behind-unilevers-third-quarter-2026-results/"
         }
       ],
       "lead": false,
       "group": {
         "label": "Business & consumer",
-        "title": "A local dining format gets a second address",
-        "note": "Both Steak Town locations are inside Doha hotels.",
+        "title": "An international test for independent beauty brands",
+        "note": "The overseas growth share comes from Unilever.",
         "break": true
       }
     },
     {
       "number": "06",
-      "id": "philippine-airlines-delhi-mumbai-return",
+      "id": "air-arabia-dammam-taif-qassim",
       "category": "Aviation & tourism",
-      "sourceNote": "Philippine Airlines · AeroRoutes · MapMyTimes",
-      "title": "Philippine Airlines schedules its India return with Delhi and Mumbai",
-      "changed": "The published schedule has three weekly Manila–Delhi flights starting tonight and four weekly Manila–Mumbai flights starting Tuesday. The airline last served Delhi via Bangkok in 2013.",
-      "matters": "Nonstop capacity can draw travellers who used to connect and gives the carrier another way to feed flights through Manila.",
-      "watch": "Inaugural operations, whether the two schedules hold and how demand divides between point-to-point passengers and connections.",
+      "sourceNote": "Air Arabia · Flightradar24",
+      "title": "Air Arabia Dammam adds Taif and Al Qassim to its Saudi network",
+      "changed": "Four weekly flights on each route entered the schedule from Monday. Flight tracking confirms the first Dammam–Taif flight landed that day.",
+      "matters": "The additional services extend a young low-cost operation into two regional markets from its eastern Saudi base.",
+      "watch": "Whether both routes keep their published frequencies and which other routes the airline adds from Dammam.",
       "sources": [
         {
-          "label": "Philippine Airlines · original route announcement",
-          "url": "https://www.philippineairlines.com/us/en/newsevent-listingpage/press-releases-statements/pal-to-launch-delhi-and-mumbai-services.html"
+          "label": "Air Arabia · both routes and the four-per-week schedules",
+          "url": "https://press.airarabia.com/air-arabia-dammam-expands-its-domestic-network-with-new-flights-to-taif-and-al-qassim/"
         },
         {
-          "label": "AeroRoutes · aircraft, frequencies and route history",
-          "url": "https://www.aeroroutes.com/eng/60925-prnw26in"
+          "label": "Flightradar24 · 14 December Taif arrival",
+          "url": "https://www.flightradar24.com/data/flights/4p139"
         },
         {
-          "label": "MapMyTimes · 13 December timetable check",
-          "url": "https://mapmytimes.com/articles/philippine-airlines-manila-delhi-mumbai-nonstop-flights-14-december-2026"
+          "label": "Air Arabia · September launch and operating certificate",
+          "url": "https://feeds.dfm.ae/documents/2026/Nov/12/ea1925fa-e741-43cb-a750-561a7edf9e74/Air%20Arabia%203Q2026%20Results%20EN%20FINAL.Pdf.pdf#page=2"
         }
       ],
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "Seven weekly departures from Manila",
-        "note": "Flights from Manila to the two Indian cities are scheduled overnight.",
+        "title": "More flying from eastern Saudi Arabia",
+        "note": "The timetable now includes five Saudi destinations from Dammam.",
         "break": true
       }
     }
@@ -280,115 +280,109 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A cuttlefish can make its skin as spiky as its hiding place",
-      "text": "From the research archive. When juvenile European cuttlefish settled beside rocks in a lab, they adjusted the small projections in their skin. More bumps rose beside rough rocks. The skin flattened when the scientists replaced those rocks with smooth ones. Look for the paired photographs in Figure 1.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5377043/"
+      "title": "Why a tough glass drop shatters when you snap its tail",
+      "text": "From the research archive. The outside of a Prince Rupert’s drop cools first, leaving the skin squeezed and the interior stretched. That squeeze helps the bulb resist blows. A crack from the thin tail reaches the stretched interior, where it races through the glass.",
+      "url": "https://www.purdue.edu/newsroom/archive/releases/2017/Q2/research-solves-centuries-old-riddle-of-prince-ruperts-drops.html"
     },
     {
       "label": "Qatar",
-      "title": "Qatar joins Gulf and EU talks in Brussels",
-      "text": "Qatar sent Minister of State for Foreign Affairs Sultan bin Saad Al Muraikhi on Sunday. Freedom of navigation was on the EU agenda. Watch for practical commitments from the two blocs.",
-      "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/13/qatar-participates-in-30th-gcc-eu-joint-ministerial-meeting"
+      "title": "Qatar Exports is preparing a new regional office",
+      "text": "The agency’s chief executive told QNA that another regional office is planned, following its first in Saudi Arabia. He also reported that exports of electrical products and plastics and packaging rose in the first half of 2026.",
+      "url": "https://www.gulf-times.com/article/740270/business/qatar-private-sector-stays-resilient-with-global-market-presence"
     },
     {
-      "label": "Trade",
-      "title": "EU leaders press Xi for more reliable supply chains",
-      "text": "António Costa and Ursula von der Leyen met Xi Jinping in Miami on Sunday. Their account calls for trade talks to deliver changes in market access, fair competition and supply reliability. The EU statement gives no timetable.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/"
-    },
-    {
-      "label": "Follow-up",
-      "title": "Serbia’s factory-blast death toll reaches 14",
-      "text": "Associated Press reports that search teams found more victims on Sunday. The investigation into the cause of Saturday’s blasts in Barič continues.",
-      "url": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84"
+      "label": "Tourism",
+      "title": "Tulum gets a hotel built around live music",
+      "text": "UMusic Hotel Tulum and the first ODEA House of Music beach club have a private unveiling scheduled today. The public opening is expected in late December. The venue’s schedule will show how often music and dining are paired.",
+      "url": "https://www.musicbusinessworldwide.com/umgs-hospitality-arm-to-unveil-umusic-hotel-tulum-and-odea-beach-club-on-december-15/"
     }
   ],
   "attention": {
-    "title": "Open the cuttlefish experiment",
-    "text": "Figure 1 lets you see the raised and flattened skin beside different surfaces. The researchers changed the object and watched the same animal adjust.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5377043/"
+    "title": "Read what the two governments actually signed",
+    "text": "The joint statement is short enough to read in a minute. The sentence about domestic procedures tells you when the finished agreement can be signed and take effect.",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
   },
   "ignore": {
-    "title": "The G20 venue coverage",
-    "text": "The summit location is settled. Follow the published meeting readouts for any changes to trade rules or supply commitments."
+    "title": "The G20 dinner menu",
+    "text": "The summit’s dinner got a live update. The signed trade statement has more bearing on what importers will do next."
   },
   "history": {
-    "id": "history-inkawasi-storehouse-accounts",
+    "id": "history-linotype-newspaper-deadline",
     "number": "07",
     "readTime": "3 min",
-    "era": "Late Inca period · Cañete Valley, Peru",
-    "title": "The knotted ledgers of an Inca storehouse",
-    "deck": "At Inkawasi, archaeologists found knotted cords in a complex that supplied Inca troops. Some were buried with the goods they may have counted.",
+    "era": "1880s–1900s · United States",
+    "title": "The machine that cast a whole line of news",
+    "deck": "At the New York Tribune in 1886, a keyboard and a small metal foundry took over a job that had kept compositors sorting individual letters by hand.",
     "sections": [
       {
-        "title": "An army needs a storehouse",
-        "text": "As the Inca state expanded across the southern coast of what is now Peru, it built a garrison at Inkawasi in the Cañete Valley. The complex housed and provisioned troops during the campaign against the Huarco. Keeping food close to the garrison answered one problem. Knowing how much was there, and recording what moved through the storehouse, was a different job."
+        "title": "The deadline was in the composing room",
+        "text": "A reporter could finish a story and still wait for it to become a printable page. Compositors took small metal letters from cases, arranged them by hand and adjusted the spaces to fit the column. When a printing job was finished, the letters had to be sorted back into their compartments before they could be used again. Early experiments in mechanising the work struggled to replace all the steps."
       },
       {
-        "title": "Place value in the hand",
-        "text": "A khipu typically has a main cord with other cords hanging from it. On an accounting khipu, the positions and shapes of the knots can encode decimal values. A knot lower on a hanging cord can stand for units, with tens and hundreds higher up. The same cord can hold several digits, and neighbouring cords can group entries that belong together."
+        "title": "Cast the line, return the moulds",
+        "text": "Ottmar Mergenthaler’s machine used a keyboard to release metal moulds for the letters. It gathered the moulds in a row and adjusted the spacing to the column width. Molten metal filled the moulds, producing a single solid line called a slug. The moulds went back to their channels while the finished slug went to the page. The metal in the slugs could be melted down after printing."
       },
       {
-        "title": "The stockrooms preserved the evidence",
-        "text": "Excavators recorded thirty-four khipus at Inkawasi. Some were found with chilli peppers, peanuts or black beans. The researchers suggest that the cords may have recorded those particular goods. They also found grids marked into the floors of work areas. One hypothesis is that workers spread crops across the squares and used each square as a consistent unit before recording the count."
+        "title": "A newspaper puts it to work",
+        "text": "On 3 July 1886, the New York Tribune used the machine for its editorial page. The US Government Printing Office’s history records that the whole issue of 6 July demonstrated the machine’s use. Other newspaper publishers, who had helped finance the venture, were among the early buyers. By 1904 the Government Printing Office had installed an improved version."
       },
       {
-        "title": "What survived the empire",
-        "text": "After the Spanish conquest, khipus continued in use into the colonial period. Spanish written records gradually displaced them in formal administration. Many numerical readings are now understood, while the meanings of other cord features remain disputed. At Inkawasi the food, floors and cords survived together. That unusual combination gives historians a way to reconstruct how the storehouse counted and recorded its stock."
+        "title": "More room for news",
+        "text": "Casting a complete line saved time in composition, and returning the moulds automatically saved sorting after each line. The publisher could use that time for more copy or keep a story open later in the day. The deadline had always belonged partly to the people who turned words into metal. The Linotype changed how much of their work could fit before a press run."
       }
     ],
     "timeline": [
       {
-        "date": "Late Inca period",
-        "text": "Inkawasi is built to house and supply troops in the Cañete Valley."
+        "date": "1885",
+        "text": "Mergenthaler receives a patent for the machine that would become the Linotype."
       },
       {
-        "date": "16th century",
-        "text": "Khipu use continues during the colonial period as written records take over formal administration."
+        "date": "3 July 1886",
+        "text": "The New York Tribune uses the machine to compose its editorial page."
       },
       {
-        "date": "2013–14",
-        "text": "Excavations find a collection of knotted cords in the Inkawasi storage complex."
+        "date": "6 July 1886",
+        "text": "The Tribune demonstrates the machine across an issue."
       },
       {
-        "date": "2015",
-        "text": "Researchers publish the association between cords, stored crops and gridded work areas."
+        "date": "1904",
+        "text": "The US Government Printing Office installs an improved version."
       }
     ],
     "sources": [
       {
-        "label": "Latin American Antiquity · the Inkawasi excavation and accounting evidence",
-        "url": "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/accounting-in-the-kings-storehouse-the-inkawasi-khipu-archive/417CED6AB7ED0F6D37DC7A3E84F698D5"
+        "label": "Smithsonian · Mergenthaler and the Linotype company archives",
+        "url": "https://sova.si.edu/record/nmah.ac.0666"
       },
       {
-        "label": "NIST Museum · how decimal place value worked in a khipu",
-        "url": "https://www.nist.gov/nist-museum/standardizing-empire"
+        "label": "US Government Printing Office · the New York Tribune trials and later adoption",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-4938ab5a455054f8d34d9c153eba2bf1/pdf/GOVPUB-GP3-4938ab5a455054f8d34d9c153eba2bf1.pdf#page=78"
       },
       {
-        "label": "UNESCO registry nomination · state archives and colonial continuation",
-        "url": "https://media.unesco.org/sites/default/files/webform/mtd001/148_2016_eng.pdf#page=3"
+        "label": "Amalgamated Printers’ Association · mechanism and the first installation",
+        "url": "https://apa-letterpress.com/?page_id=26329"
       }
     ],
-    "thesis": "The cords recorded quantities. The foods and gridded floors offer clues to the procedure that gave those quantities meaning."
+    "thesis": "The Linotype sped up a newspaper by changing the unit of work from a letter to a line and putting the reusable moulds back automatically."
   },
   "threads": [
     {
-      "status": "New claims about Sunday’s tanker traffic",
-      "title": "What actually moves through Hormuz",
-      "text": "Track identified vessel incidents beside oil volumes, so changes in the safety of individual passages and changes in the flow of fuel are visible.",
-      "progress": 60
-    },
-    {
-      "status": "The EU and China meet before the G20",
+      "status": "US and Vietnam sign a joint statement",
       "title": "Trade agreements and tariff deadlines",
-      "text": "Look for measures on market access, the Vietnam trade text and any formal extension of the US–China tariff truce.",
-      "progress": 41
+      "text": "Follow the tariff schedules and entry into force for Vietnam alongside any formal extension of the US–China tariff truce.",
+      "progress": 51
     },
     {
-      "status": "The large-manufacturer Tankan hits +27",
+      "status": "A ship’s master reports a separate Monday strike",
+      "title": "What actually moves through Hormuz",
+      "text": "Keep identified incidents separate from changes in oil volumes. Monday’s report adds evidence of damage to one ship.",
+      "progress": 65
+    },
+    {
+      "status": "Policy meeting later this week",
       "title": "Japan’s return to higher interest rates",
-      "text": "Follow the policy meeting this week and the next survey’s test of whether the weaker company outlook was borne out.",
-      "progress": 43
+      "text": "Watch the rate decision and what the central bank makes of the gap between current business conditions and company expectations.",
+      "progress": 44
     }
   ]
 }

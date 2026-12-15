@@ -1,0 +1,394 @@
+{
+  "date": {
+    "display": "Monday, 14 December 2026",
+    "edition": "108",
+    "updated": "7:07 AM"
+  },
+  "worldSentence": "Iran and the United States gave conflicting accounts of alleged mine strikes in Hormuz, Japan’s largest manufacturers reported stronger conditions, and Philippine Airlines is scheduled to return to India today.",
+  "standfirst": "What would verify the tanker claims, why Samsung is looking at a Korean chip designer, and the knotted records found in an Inca storehouse.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from today’s edition",
+    "signals": [
+      {
+        "label": "HORMUZ OIL FLOWS",
+        "value": "11.8m b/d",
+        "text": "The IEA’s estimate for November."
+      },
+      {
+        "label": "JAPAN’S BIG MANUFACTURERS",
+        "value": "+27",
+        "text": "The December survey reading, up from +24 in September."
+      },
+      {
+        "label": "PHILIPPINE AIRLINES TO INDIA",
+        "value": "7 flights",
+        "text": "The combined weekly schedule from Manila once both services start."
+      }
+    ],
+    "note": "The figures describe a monthly flow estimate, a survey balance and a flying schedule."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "hormuz-mine-claims-december-13",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Reuters · IEA · JMIC",
+      "title": "Iran and the US dispute whether mines struck tankers in Hormuz",
+      "changed": "Iran’s Revolutionary Guards said five tankers struck mines on Sunday. US Central Command said no vessels had hit mines in internationally recognised traffic lanes. The reported incidents lack independent confirmation.",
+      "matters": "Operators and insurers have to assess whether specific vessels were damaged and whether the oil route is becoming riskier. The IEA estimates 11.8 million barrels a day still moved through the strait in November.",
+      "watch": "Named ships, operator or flag-state reports, and updated passage counts from maritime monitors.",
+      "background": {
+        "title": "How to read conflicting reports from the strait",
+        "text": "The American response applies to internationally recognised traffic lanes. Iran described events in several parts of the strait. Those statements have different scopes. The Joint Maritime Information Center’s earlier December bulletin distinguished confirmed strikes on tankers from the unconfirmed claim that mines caused them. Identifying a vessel and identifying what damaged it are separate steps.",
+        "known": "The IEA estimates total Gulf oil exports in November were 28% below pre-war levels.",
+        "new": "Iran issued two statements on Sunday and US Central Command publicly disputed the mine claims in recognised lanes.",
+        "unknown": "The identities of the vessels, the cause of the reported damage and any change in traffic following Sunday’s claims."
+      },
+      "evidence": {
+        "left": {
+          "label": "Independent reporting",
+          "text": "Reuters recorded the Sunday claims and the scope of the US response. Neither account independently identified five confirmed cases."
+        },
+        "right": {
+          "label": "Traffic baseline",
+          "text": "The IEA estimated that Hormuz oil flows were broadly steady from October to November. Its December report predates Sunday’s claims."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · Sunday’s conflicting statements",
+          "url": "https://www.streetinsider.com/Reuters/Iran%2Bsays%2Bmines%2Bhit%2Bfive%2Btankers%2Bin%2BStrait%2Bof%2BHormuz%2C%2BUS%2Bdenies%2Bany%2Bships%2Bhit/27468785.html"
+        },
+        {
+          "label": "IEA · November oil flows and Gulf exports",
+          "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+        },
+        {
+          "label": "JMIC · 10 December maritime assessment",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf?rev=fcaf505a80a54872ae460d36258bb929#page=2"
+        }
+      ],
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "The evidence for disruptions in Hormuz",
+        "note": "Sunday’s mine claims are unverified.",
+        "break": false
+      }
+    },
+    {
+      "number": "02",
+      "id": "ukraine-prisoner-exchange-dates",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "The Kremlin puts dates on a Russia–Ukraine prisoner exchange",
+      "changed": "A Kremlin aide said the planned exchange would take place on 15–16 December. Donald Trump said the agreement covers 1,702 people from each side.",
+      "matters": "A completed exchange would bring thousands home while Russian attacks on Ukraine’s power grid continue.",
+      "watch": "Confirmation of the handovers from both sides, followed by whether the announced holiday pauses take effect.",
+      "sources": [
+        {
+          "label": "Associated Press · exchange timetable and holiday truce proposals",
+          "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "A timetable for prisoners to return",
+        "note": "The exchanges were still pending as of Monday morning in Doha.",
+        "break": true
+      }
+    },
+    {
+      "number": "03",
+      "id": "japan-december-tankan-manufacturers",
+      "category": "Economy & markets",
+      "sourceNote": "Bank of Japan · Reuters",
+      "title": "Japan’s large manufacturers report their strongest mood since 1991",
+      "changed": "The Bank of Japan’s December Tankan puts large manufacturers at +27, up from +24 in September. Their own outlook for the next survey is +23.",
+      "matters": "A stronger current reading gives the central bank evidence that large industry has held up as rates rose. The weaker outlook gives policymakers a reason to weigh how quickly they move.",
+      "watch": "The Bank of Japan’s 17–18 December meeting and its guidance on the pace of any further increases.",
+      "background": {
+        "title": "The present and the outlook come from the same survey",
+        "text": "The Tankan subtracts the share describing business conditions as unfavourable from the share calling them favourable. December’s plus 27 describes conditions now. The plus 23 outlook comes from the same businesses looking ahead. Firms can be in better shape today while expecting a tougher next quarter.",
+        "known": "Japan’s policy rate is 1.25% following September’s increase.",
+        "new": "Reuters reports that the large-manufacturer reading is the highest since May 1991. Large non-manufacturers also improved, to +36 from +35.",
+        "unknown": "Whether the weaker outlook will show up in actual demand, or change the bank’s guidance beyond the December meeting."
+      },
+      "evidence": {
+        "left": {
+          "label": "Large manufacturers",
+          "text": "The Bank of Japan reports +27 for current conditions and +23 for the outlook."
+        },
+        "right": {
+          "label": "Large non-manufacturers",
+          "text": "The same survey reports +36 for current conditions and +32 for the outlook."
+        }
+      },
+      "sources": [
+        {
+          "label": "Bank of Japan · December Tankan tables",
+          "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf#page=1"
+        },
+        {
+          "label": "Reuters · historical comparison and policy context",
+          "url": "https://www.aol.com/articles/japan-business-mood-improves-boj-003907000.html"
+        },
+        {
+          "label": "Bank of Japan · meeting calendar",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "The week’s first reading on Japan",
+        "note": "Companies sound more upbeat about current conditions than their outlook.",
+        "break": true
+      }
+    },
+    {
+      "number": "04",
+      "id": "samsung-rebellions-inference-stake",
+      "category": "AI & technology",
+      "sourceNote": "Yonhap · Seoul Economic Daily · Rebellions",
+      "title": "Samsung weighs an investment in Korean AI chip designer Rebellions",
+      "changed": "Yonhap reported Sunday that Samsung is considering an equity investment of about ₩300 billion. Seoul Economic Daily reported a smaller figure, and the terms are still being worked out.",
+      "matters": "Samsung already manufactures a Rebellions chip. A stake could deepen a partnership in the hardware used to serve AI models.",
+      "watch": "A signed agreement, any manufacturing commitments and deployment by customers outside the two companies.",
+      "background": {
+        "title": "The customer Samsung could help build",
+        "text": "Rebellions designs accelerators for inference, the work a trained model does when it answers a request. It relies on manufacturers to make those designs. Samsung already manufactures its Atom chip, according to the startup’s technical paper. A stake would give Samsung a financial interest in the designer alongside the existing manufacturing relationship.",
+        "known": "Rebellions’ technical paper identifies Samsung’s five-nanometre process as the one used for Atom.",
+        "new": "Korean outlets reported talks over an investment through a Samsung vehicle in the United States.",
+        "unknown": "The final size and terms of a stake, whether it closes and whether Samsung would receive additional manufacturing work."
+      },
+      "evidence": {
+        "left": {
+          "label": "Existing hardware",
+          "text": "The Atom paper describes a chip designed for inference and manufactured by Samsung."
+        },
+        "right": {
+          "label": "Proposed equity",
+          "text": "Yonhap cites roughly ₩300 billion. Seoul Economic Daily cites roughly US$200 million. Both describe an investment under consideration."
+        }
+      },
+      "sources": [
+        {
+          "label": "Yonhap · reported terms and investment vehicle",
+          "url": "https://en.yna.co.kr/view/AEN20261213001800320?section=economy-finance/economy"
+        },
+        {
+          "label": "Seoul Economic Daily · separate account of the talks",
+          "url": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions"
+        },
+        {
+          "label": "Rebellions · technical paper on the Atom chip",
+          "url": "https://rebellions.ai/wp-content/uploads/2026/03/Rebellions_Whitepaper_EN_v.01.pdf#page=3"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "Who builds the chips that run AI",
+        "note": "Samsung already makes a chip for Rebellions.",
+        "break": true
+      }
+    },
+    {
+      "number": "05",
+      "id": "doha-steak-town-second-branch",
+      "category": "Business & consumer",
+      "sourceNote": "Gulf Times",
+      "title": "Doha’s Steak Town opens a second hotel restaurant",
+      "changed": "Gulf Times reported Sunday that the local steakhouse opened at Steigenberger Hotel on Old Airport Road, following its first site at Sapphire Plaza Hotel in Bin Mahmoud.",
+      "matters": "The new branch keeps the hot-stone format, where diners finish their steak at the table, and puts it in another hotel neighbourhood.",
+      "watch": "Whether the second site keeps drawing repeat diners after launch. Branch sales and customer mix have yet to be disclosed.",
+      "sources": [
+        {
+          "label": "Gulf Times · second site and dining format",
+          "url": "https://www.gulf-times.com/article/740134/business/steak-town-turns-up-the-heat-in-doha-with-the-grand-opening-of-its-second-branch-at-steigenberger-hotel"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Business & consumer",
+        "title": "A local dining format gets a second address",
+        "note": "Both Steak Town locations are inside Doha hotels.",
+        "break": true
+      }
+    },
+    {
+      "number": "06",
+      "id": "philippine-airlines-delhi-mumbai-return",
+      "category": "Aviation & tourism",
+      "sourceNote": "Philippine Airlines · AeroRoutes · MapMyTimes",
+      "title": "Philippine Airlines schedules its India return with Delhi and Mumbai",
+      "changed": "The published schedule has three weekly Manila–Delhi flights starting tonight and four weekly Manila–Mumbai flights starting Tuesday. The airline last served Delhi via Bangkok in 2013.",
+      "matters": "Nonstop capacity can draw travellers who used to connect and gives the carrier another way to feed flights through Manila.",
+      "watch": "Inaugural operations, whether the two schedules hold and how demand divides between point-to-point passengers and connections.",
+      "sources": [
+        {
+          "label": "Philippine Airlines · original route announcement",
+          "url": "https://www.philippineairlines.com/us/en/newsevent-listingpage/press-releases-statements/pal-to-launch-delhi-and-mumbai-services.html"
+        },
+        {
+          "label": "AeroRoutes · aircraft, frequencies and route history",
+          "url": "https://www.aeroroutes.com/eng/60925-prnw26in"
+        },
+        {
+          "label": "MapMyTimes · 13 December timetable check",
+          "url": "https://mapmytimes.com/articles/philippine-airlines-manila-delhi-mumbai-nonstop-flights-14-december-2026"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "Seven weekly departures from Manila",
+        "note": "Flights from Manila to the two Indian cities are scheduled overnight.",
+        "break": true
+      }
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A cuttlefish can make its skin as spiky as its hiding place",
+      "text": "From the research archive. When juvenile European cuttlefish settled beside rocks in a lab, they adjusted the small projections in their skin. More bumps rose beside rough rocks. The skin flattened when the scientists replaced those rocks with smooth ones. Look for the paired photographs in Figure 1.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5377043/"
+    },
+    {
+      "label": "Qatar",
+      "title": "Qatar joins Gulf and EU talks in Brussels",
+      "text": "Qatar sent Minister of State for Foreign Affairs Sultan bin Saad Al Muraikhi on Sunday. Freedom of navigation was on the EU agenda. Watch for practical commitments from the two blocs.",
+      "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/13/qatar-participates-in-30th-gcc-eu-joint-ministerial-meeting"
+    },
+    {
+      "label": "Trade",
+      "title": "EU leaders press Xi for more reliable supply chains",
+      "text": "António Costa and Ursula von der Leyen met Xi Jinping in Miami on Sunday. Their account calls for trade talks to deliver changes in market access, fair competition and supply reliability. The EU statement gives no timetable.",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/"
+    },
+    {
+      "label": "Follow-up",
+      "title": "Serbia’s factory-blast death toll reaches 14",
+      "text": "Associated Press reports that search teams found more victims on Sunday. The investigation into the cause of Saturday’s blasts in Barič continues.",
+      "url": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84"
+    }
+  ],
+  "attention": {
+    "title": "Open the cuttlefish experiment",
+    "text": "Figure 1 lets you see the raised and flattened skin beside different surfaces. The researchers changed the object and watched the same animal adjust.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5377043/"
+  },
+  "ignore": {
+    "title": "The G20 venue coverage",
+    "text": "The summit location is settled. Follow the published meeting readouts for any changes to trade rules or supply commitments."
+  },
+  "history": {
+    "id": "history-inkawasi-storehouse-accounts",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "Late Inca period · Cañete Valley, Peru",
+    "title": "The knotted ledgers of an Inca storehouse",
+    "deck": "At Inkawasi, archaeologists found knotted cords in a complex that supplied Inca troops. Some were buried with the goods they may have counted.",
+    "sections": [
+      {
+        "title": "An army needs a storehouse",
+        "text": "As the Inca state expanded across the southern coast of what is now Peru, it built a garrison at Inkawasi in the Cañete Valley. The complex housed and provisioned troops during the campaign against the Huarco. Keeping food close to the garrison answered one problem. Knowing how much was there, and recording what moved through the storehouse, was a different job."
+      },
+      {
+        "title": "Place value in the hand",
+        "text": "A khipu typically has a main cord with other cords hanging from it. On an accounting khipu, the positions and shapes of the knots can encode decimal values. A knot lower on a hanging cord can stand for units, with tens and hundreds higher up. The same cord can hold several digits, and neighbouring cords can group entries that belong together."
+      },
+      {
+        "title": "The stockrooms preserved the evidence",
+        "text": "Excavators recorded thirty-four khipus at Inkawasi. Some were found with chilli peppers, peanuts or black beans. The researchers suggest that the cords may have recorded those particular goods. They also found grids marked into the floors of work areas. One hypothesis is that workers spread crops across the squares and used each square as a consistent unit before recording the count."
+      },
+      {
+        "title": "What survived the empire",
+        "text": "After the Spanish conquest, khipus continued in use into the colonial period. Spanish written records gradually displaced them in formal administration. Many numerical readings are now understood, while the meanings of other cord features remain disputed. At Inkawasi the food, floors and cords survived together. That unusual combination gives historians a way to reconstruct how the storehouse counted and recorded its stock."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Late Inca period",
+        "text": "Inkawasi is built to house and supply troops in the Cañete Valley."
+      },
+      {
+        "date": "16th century",
+        "text": "Khipu use continues during the colonial period as written records take over formal administration."
+      },
+      {
+        "date": "2013–14",
+        "text": "Excavations find a collection of knotted cords in the Inkawasi storage complex."
+      },
+      {
+        "date": "2015",
+        "text": "Researchers publish the association between cords, stored crops and gridded work areas."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Latin American Antiquity · the Inkawasi excavation and accounting evidence",
+        "url": "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/accounting-in-the-kings-storehouse-the-inkawasi-khipu-archive/417CED6AB7ED0F6D37DC7A3E84F698D5"
+      },
+      {
+        "label": "NIST Museum · how decimal place value worked in a khipu",
+        "url": "https://www.nist.gov/nist-museum/standardizing-empire"
+      },
+      {
+        "label": "UNESCO registry nomination · state archives and colonial continuation",
+        "url": "https://media.unesco.org/sites/default/files/webform/mtd001/148_2016_eng.pdf#page=3"
+      }
+    ],
+    "thesis": "The cords recorded quantities. The foods and gridded floors offer clues to the procedure that gave those quantities meaning."
+  },
+  "threads": [
+    {
+      "status": "New claims about Sunday’s tanker traffic",
+      "title": "What actually moves through Hormuz",
+      "text": "Track identified vessel incidents beside oil volumes, so changes in the safety of individual passages and changes in the flow of fuel are visible.",
+      "progress": 60
+    },
+    {
+      "status": "The EU and China meet before the G20",
+      "title": "Trade agreements and tariff deadlines",
+      "text": "Look for measures on market access, the Vietnam trade text and any formal extension of the US–China tariff truce.",
+      "progress": 41
+    },
+    {
+      "status": "The large-manufacturer Tankan hits +27",
+      "title": "Japan’s return to higher interest rates",
+      "text": "Follow the policy meeting this week and the next survey’s test of whether the weaker company outlook was borne out.",
+      "progress": 43
+    }
+  ]
+}
