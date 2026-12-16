@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Tuesday, 15 December 2026",
-    "edition": "109",
-    "updated": "7:07 AM"
+    "display": "Wednesday, 16 December 2026",
+    "edition": "110",
+    "updated": "7:05 AM"
   },
-  "worldSentence": "The US and Vietnam moved closer to a trade agreement, a tanker caught fire off Oman, and Chipotle began rolling out software that forecasts how much food its kitchens should prepare.",
-  "standfirst": "The tariff details still to come, how restaurant prep forecasts could earn their keep, and the machine that cast a newspaper line in one piece.",
+  "worldSentence": "China’s November data showed strong exports alongside weak retail growth, Qatar and India wrapped up investment talks, and Donatos pitched smaller ways to open a pizza shop.",
+  "standfirst": "What to take from China’s November numbers, where a restaurant can fit when a standard kitchen won’t, and how Ghanaian farmers built an export industry one plot at a time.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -17,7 +17,7 @@
       "label": "Qatar & Gulf"
     },
     {
-      "count": 1,
+      "count": 2,
       "label": "Economy & markets"
     },
     {
@@ -37,242 +37,222 @@
     "title": "Three numbers from today’s edition",
     "signals": [
       {
-        "label": "SUN PHUQUOC AIRWAYS",
-        "value": "Up to 20",
-        "text": "Boeing 777-9s in the order announced on Sunday."
+        "label": "CHINA RETAIL SALES",
+        "value": "+0.5%",
+        "text": "November against the same month a year earlier."
       },
       {
-        "label": "US CEO OUTLOOK",
-        "value": "93",
-        "text": "Business Roundtable’s Q4 index, against a historical average of 83."
+        "label": "US PRODUCER SERVICES",
+        "value": "+0.5%",
+        "text": "November against October, seasonally adjusted."
       },
       {
-        "label": "AIR ARABIA DAMMAM",
-        "value": "8 weekly",
-        "text": "Combined scheduled departures to Taif and Al Qassim."
+        "label": "VIENNA–PERTH",
+        "value": "3 weekly",
+        "text": "Planned departures from Vienna in the first season."
       }
     ],
-    "note": "The first figure is an order ceiling, the second is a survey index and the third comes from the timetable."
+    "note": "The two percentages look alike but measure different things over different periods."
   },
   "stories": [
     {
       "number": "01",
-      "id": "us-vietnam-joint-statement-miami",
-      "category": "World affairs",
-      "sourceNote": "US–Vietnam joint statement · White House · Boeing",
-      "title": "The US and Vietnam reach the closing stage of trade talks",
-      "changed": "In Miami on Monday, the two governments signed a statement saying negotiations were substantially complete. Both still have domestic steps to take before signing the trade agreement and bringing it into force.",
-      "matters": "Washington says Vietnam would remove duties on substantially all US industrial and agricultural exports. The final schedules will tell importers which costs actually change.",
-      "watch": "The agreement text, tariff schedules on both sides and the effective dates.",
+      "id": "china-november-output-retail-investment",
+      "category": "Economy & markets",
+      "sourceNote": "China’s National Bureau of Statistics",
+      "title": "China’s factories keep growing as retail sales barely rise",
+      "changed": "Tuesday’s November release showed industrial output at larger firms rising 4.6% year on year, retail sales up 0.5% and goods exports up 23.4% by value.",
+      "matters": "Domestic shoppers gave businesses much less of a lift than the export figures suggest. Property development investment was down 22.1% over the first 11 months.",
+      "watch": "December retail sales and property investment will show whether domestic demand starts to catch up.",
       "background": {
-        "title": "Three documents to keep apart",
-        "text": "The joint statement sets out where the talks stand. The US fact sheet describes negotiated terms from Washington’s perspective. The tariff schedules will spell out which goods receive which rates and when. Boeing also announced an order for up to 20 jets from Sun PhuQuoc Airways on Sunday, which it says was booked in November.",
-        "known": "Boeing lists the order as booked in November and announced it on 13 December.",
-        "new": "The leaders signed the joint statement in Miami on 14 December.",
-        "unknown": "The final product schedules and the date the agreement takes effect."
+        "title": "Separate the measures before comparing them",
+        "text": "The industrial figure measures inflation-adjusted value added at larger firms. Retail sales and goods exports are reported in current yuan. Their growth rates give a broad read on where activity is stronger. Subtracting one from the other would give a misleading estimate of the domestic shortfall.",
+        "known": "Fixed-asset investment excluding rural households was down 8.9% in January–November. Excluding property development, it was down 6.0%.",
+        "new": "November catering revenue rose 0.8% from a year earlier, while retail sales of goods rose 0.4%.",
+        "unknown": "Whether stronger exports persist and whether households and businesses increase spending in December."
       },
       "evidence": {
         "left": {
-          "label": "The signed document",
-          "text": "The two governments say internal processes will prepare the agreement for signature and entry into force."
+          "label": "Consumer spending",
+          "text": "Services retail sales rose 4.9% in January–November in the bureau’s separate services series. The 0.5% headline is November’s goods-and-catering retail measure."
         },
         "right": {
-          "label": "The US account of the terms",
-          "text": "The fact sheet gives dairy and some vehicles as examples of US exports covered by the planned Vietnamese tariff removals."
+          "label": "Investment",
+          "text": "For January–November, the bureau reports manufacturing investment down 3.7%, infrastructure down 6.0% and property development down 22.1%."
         }
       },
       "sources": [
         {
-          "label": "US and Vietnam · signed joint statement",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
-        },
-        {
-          "label": "White House · proposed market-access terms",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
-        },
-        {
-          "label": "Boeing · aircraft order and booking date",
-          "url": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-and-Sun-PhuQuoc-Airways-Announce-Order-for-up-to-20-777X-Jets/default.aspx"
+          "label": "China’s National Bureau of Statistics · November activity release",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html"
         }
       ],
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "A milestone for US–Vietnam trade",
-        "note": "The statement and the agreement have separate signatures.",
+        "title": "Two speeds in China’s November data",
+        "note": "Output and export growth are running ahead of the retail figures.",
         "break": false
       }
     },
     {
       "number": "02",
-      "id": "oman-tanker-december-14",
+      "id": "qatar-india-investment-agreement-talks",
       "category": "Qatar & Gulf",
-      "sourceNote": "UKMTO · The Maritime Executive",
-      "title": "A tanker catches fire after a projectile strike off Oman",
-      "changed": "Britain’s maritime reporting centre relayed a report from a departing tanker’s master that an unidentified projectile struck the ship early Monday. The Maritime Executive cited independent analysts identifying the tanker as Acers.",
-      "matters": "A documented incident gives ship operators and insurers fresh evidence about risks to outbound traffic.",
-      "watch": "Confirmation from the operator or authorities of the ship’s condition, the cause of the damage and any pollution.",
+      "sourceNote": "India’s Ministry of Finance · The Economic Times",
+      "title": "Qatar and India finish negotiating an investment agreement",
+      "changed": "The two sides confirmed the negotiations had concluded at their joint investment task force meeting in New Delhi on Tuesday.",
+      "matters": "The eventual text will show which investments qualify for protection and what recourse investors would have.",
+      "watch": "Publication of the text, formal signature and entry into force. The ministry’s readout gave no dates for those steps.",
       "sources": [
         {
-          "label": "UK Maritime Trade Operations · Monday’s incident report",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e#page=1"
+          "label": "India’s Ministry of Finance · New Delhi meeting readout",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349878&lang=1&reg=3"
         },
         {
-          "label": "The Maritime Executive · analysts’ vessel identification",
-          "url": "https://news.maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz"
+          "label": "The Economic Times · talks and signing status",
+          "url": "https://m.economictimes.com/news/economy/foreign-trade/india-qatar-conclude-investment-pact-talks-to-deepen-bilateral-investment-ties/articleshow/136763466.cms"
         }
       ],
       "lead": false,
       "group": {
         "label": "Qatar & Gulf",
-        "title": "A new report from a ship’s master",
-        "note": "Sunday’s mine claims remain unresolved.",
+        "title": "A milestone for cross-border investment",
+        "note": "The wording of the finished agreement will determine its practical reach.",
         "break": true
       }
     },
     {
       "number": "03",
-      "id": "us-ceo-investment-hiring-q4",
+      "id": "us-november-producer-price-split",
       "category": "Economy & markets",
-      "sourceNote": "Business Roundtable",
-      "title": "US chief executives plan more investment than hiring",
-      "changed": "The Business Roundtable’s quarterly index slipped from 94 to 93. About 53% of surveyed CEOs expected US capital spending to rise over six months, while 34% expected to add US employees.",
-      "matters": "Strong investment plans can coexist with more cautious hiring at the large firms in the survey.",
-      "watch": "Whether company spending and payroll data bear out those plans in the first half of 2027.",
+      "sourceNote": "US Bureau of Labor Statistics",
+      "title": "US producer prices dip while services get more expensive",
+      "changed": "November producer prices fell 0.1% from October as goods fell 1.4% and services rose 0.5%. The overall index was still up 5.7% from a year earlier.",
+      "matters": "The mix makes it hard to call the headline a broad easing in price pressure. The measure excluding food, energy and trade services rose 0.4% for a second month.",
+      "watch": "Whether the next consumer and producer readings show the pressure easing across more categories.",
       "sources": [
         {
-          "label": "Business Roundtable · Q4 survey and tables",
-          "url": "https://www.businessroundtable.org/media/ceo-economic-outlook-index/ceo-economic-outlook-index-q4-2026"
+          "label": "US Bureau of Labor Statistics · November producer prices",
+          "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
         }
       ],
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "A gap between investment and hiring",
-        "note": "The survey covers plans, ahead of actual spending and employment.",
+        "title": "A split in the US inflation data",
+        "note": "The headline reads differently once the goods and services figures are separated.",
         "break": true
       }
     },
     {
       "number": "04",
-      "id": "chipotle-cook-to-needs-national",
+      "id": "google-gemini-live-background-errands",
       "category": "AI & technology",
-      "sourceNote": "Chipotle · Reuters · Restaurant Dive",
-      "title": "Chipotle rolls out a tool that forecasts how much food to prep",
-      "changed": "Chipotle announced a US rollout of Cook to Needs, which uses historical sales, catering orders and same-day sales to forecast ingredient needs at each location.",
-      "matters": "A more accurate prep estimate could reduce leftovers and keep ingredients available during a rush. Chipotle has yet to publish a measured reduction in waste.",
-      "watch": "Ingredient shortages and discarded food per store, measured together as adoption spreads.",
-      "background": {
-        "title": "How a kitchen forecast earns its keep",
-        "text": "A kitchen commits to prep before it knows what customers will order. Yesterday’s sales provide a baseline, a catering booking gives a known requirement, and today’s sales can show demand running ahead of plan. The tool gives staff an updated estimate. The value depends on whether a team can adjust what it prepares before it runs short or ends the shift with excess food.",
-        "known": "Chipotle tested the system in some restaurants before the national rollout.",
-        "new": "Chipotle brought the rollout forward from its original 2027 plan.",
-        "unknown": "The size of any waste savings, the time staff save and whether the pilot’s guest results repeat across the chain."
-      },
-      "evidence": {
-        "left": {
-          "label": "What the pilot measured publicly",
-          "text": "Chipotle reported fewer refunds and complaints at restaurants that used the tool more often. The release gives no numerical effect sizes."
-        },
-        "right": {
-          "label": "What would strengthen the case",
-          "text": "Compare waste and availability before and after rollout in stores with similar sales patterns. Higher adoption alone cannot establish the cause of the pilot results."
-        }
-      },
+      "sourceNote": "Google Australia · Google",
+      "title": "Google lets Gemini carry on after a voice conversation ends",
+      "changed": "Google’s 15 December rollout note said Gemini Live can hand tasks to the agent to finish in the background. The standalone agent is rolling out free in four initial markets.",
+      "matters": "A spoken request can turn into a task that carries on while the user does something else. The result still depends on which apps and features the account can access.",
+      "watch": "Which tasks are available locally, what Gemini confirms before it acts and how it reports failures.",
       "sources": [
         {
-          "label": "Chipotle · rollout and pilot comparison",
-          "url": "https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI"
+          "label": "Google Australia · 15 December rollout details",
+          "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/"
         },
         {
-          "label": "Reuters · how the forecast uses live sales",
-          "url": "https://www.investing.com/news/stock-market-news/chipotles-new-aipowered-tool-predicts-how-much-food-to-cook-at-restaurants-5085610"
-        },
-        {
-          "label": "Restaurant Dive · what Chipotle reported from the pilot",
-          "url": "https://www.restaurantdive.com/news/chipotle-cook-to-needs-ai-forecast-tool/877198/"
+          "label": "Google · Gemini Live and background tasks",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
         }
       ],
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "Forecasting for the kitchen",
-        "note": "Ingredient needs depend on what guests are ordering now.",
+        "title": "Voice requests that outlast the call",
+        "note": "Gemini Live and the standalone agent have different rollout footprints.",
         "break": true
       }
     },
     {
       "number": "05",
-      "id": "unilever-prestige-regional-expansion",
+      "id": "donatos-pizza-venue-formats",
       "category": "Business & consumer",
-      "sourceNote": "Reuters · Unilever",
-      "title": "Unilever’s prestige beauty growth shifts beyond the US",
-      "changed": "Unilever told Reuters that markets outside the US accounted for more than half of Prestige’s sales growth this year. It is targeting further expansion in Europe and Asia.",
-      "matters": "The company is trying to expand brands such as Tatcha and Hourglass while preserving the identity each built independently.",
-      "watch": "Which retailers and markets carry the brands, and whether Unilever discloses standalone Prestige sales and margins.",
+      "sourceNote": "Donatos · company announcement",
+      "title": "Donatos wants to sell pizza where a full kitchen won’t fit",
+      "changed": "On Tuesday Donatos said it was seeking venue partners for compact sites and automated pizza kiosks in places such as hospitals, campuses and airports.",
+      "matters": "Sharing a venue’s utilities and using a shorter lease or a share of sales can change how many orders a small site needs to cover its costs.",
+      "watch": "Signed venues and repeat orders, plus what operators spend on rent, restocking, maintenance and downtime.",
       "background": {
-        "title": "How the names on the shelf stay separate",
-        "text": "Reuters reports that Dermalogica, Hourglass and Tatcha initially kept their leaders and teams after acquisition. Their marketing and packaging continued to foreground the individual brands. Geographic expansion now tests how much that autonomy can coexist with larger distribution.",
-        "known": "Unilever acquired the three brands independently between 2015 and 2019.",
-        "new": "Unilever told Reuters that more than half of Prestige’s sales growth this year came from outside the US.",
-        "unknown": "The size and profitability of the division’s expansion by market."
+        "title": "One menu, several ways into a venue",
+        "text": "Donatos put an automated made-to-order unit at Columbus’s airport in 2025. Its new pitch also includes small modular counters that can use a host’s utilities, and adding Donatos pizza to an existing venue menu. Those formats ask the host to take on different amounts of equipment, labour and floor space.",
+        "known": "Donatos has operated an automated airport unit since 2025, according to the company.",
+        "new": "The chain is seeking new operators across multiple formats, with both shorter leases and revenue-sharing among the options it describes.",
+        "unknown": "The statement gives no comparable unit economics or new signed-site count."
       },
       "evidence": {
         "left": {
-          "label": "The company’s own disclosure",
-          "text": "Unilever declined to give Reuters exact Prestige figures. Its third-quarter results called out growth at K18 within its broader hair-care reporting."
+          "label": "The airport example",
+          "text": "The company says the Columbus unit makes pizzas to order around the clock."
         },
         "right": {
-          "label": "The outside estimate",
-          "text": "Barclays projects just under €3 billion in Prestige sales by 2030. Reuters identifies it as a forecast from analysts."
+          "label": "The modular example",
+          "text": "A host can share utilities with the counter. The economics depend on the agreement and the work the host still has to do."
         }
       },
       "sources": [
         {
-          "label": "Reuters · interview and Prestige strategy",
-          "url": "https://www.investing.com/news/stock-market-news/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-5084410"
-        },
-        {
-          "label": "Unilever · third-quarter reporting on its beauty business",
-          "url": "https://www.unilever.com/news/news-search/2026/whats-behind-unilevers-third-quarter-2026-results/"
+          "label": "Donatos · expansion announcement",
+          "url": "https://www.prnewswire.com/news-releases/donatos-pizza-extends-new-growth-channels-with-non-traditional-locations-302967317.html"
         }
       ],
       "lead": false,
       "group": {
         "label": "Business & consumer",
-        "title": "An international test for independent beauty brands",
-        "note": "The overseas growth share comes from Unilever.",
+        "title": "Opening a smaller site",
+        "note": "The venue and the operating contract matter as much as the equipment.",
         "break": true
       }
     },
     {
       "number": "06",
-      "id": "air-arabia-dammam-taif-qassim",
+      "id": "austrian-seasonal-vienna-perth",
       "category": "Aviation & tourism",
-      "sourceNote": "Air Arabia · Flightradar24",
-      "title": "Air Arabia Dammam adds Taif and Al Qassim to its Saudi network",
-      "changed": "Four weekly flights on each route entered the schedule from Monday. Flight tracking confirms the first Dammam–Taif flight landed that day.",
-      "matters": "The additional services extend a young low-cost operation into two regional markets from its eastern Saudi base.",
-      "watch": "Whether both routes keep their published frequencies and which other routes the airline adds from Dammam.",
+      "sourceNote": "Lufthansa Group · Western Australian Government",
+      "title": "Austrian Airlines plans a nonstop from Vienna to Perth",
+      "changed": "Lufthansa Group announced three weekly Boeing 787-9 flights beginning 2 December 2027, with the first season running through 28 February 2028.",
+      "matters": "It gives European travellers another way to reach Western Australia without changing planes and tests the demand during the Australian summer.",
+      "watch": "Whether demand is strong enough to bring the route back for a second season or extend it beyond summer.",
+      "background": {
+        "title": "Three departures a week for one season",
+        "text": "The Perth-bound flight is scheduled for about 15 hours and 10 minutes, and the return for 16 hours and 20 minutes. Each round trip ties up a widebody for more than 31 hours in the air. The seasonal timetable gives Austrian a chance to measure demand when Australia is warm and Europe is cold before committing more aircraft time.",
+        "known": "The published first season covers December 2027 through February 2028 and uses a 787-9.",
+        "new": "Lufthansa Group put the route on sale with Tuesday’s announcement.",
+        "unknown": "The airline has published no plan for a second season or year-round service."
+      },
+      "evidence": {
+        "left": {
+          "label": "The airline",
+          "text": "The proposed Vienna flight departs Mondays, Thursdays and Saturdays."
+        },
+        "right": {
+          "label": "The destination",
+          "text": "Western Australia’s government says it will market the link in Europe. It reports 128,000 visitors from continental Europe in the year to June 2026."
+        }
+      },
       "sources": [
         {
-          "label": "Air Arabia · both routes and the four-per-week schedules",
-          "url": "https://press.airarabia.com/air-arabia-dammam-expands-its-domestic-network-with-new-flights-to-taif-and-al-qassim/"
+          "label": "Lufthansa Group · Vienna–Perth timetable",
+          "url": "https://newsroom.lufthansagroup.com/en/historic-premier-austrian-airlines-becomes-the-first-and-only-european-airline-to-connect-europe-non-stop-with-the-continent-of-australia/"
         },
         {
-          "label": "Flightradar24 · 14 December Taif arrival",
-          "url": "https://www.flightradar24.com/data/flights/4p139"
-        },
-        {
-          "label": "Air Arabia · September launch and operating certificate",
-          "url": "https://feeds.dfm.ae/documents/2026/Nov/12/ea1925fa-e741-43cb-a750-561a7edf9e74/Air%20Arabia%203Q2026%20Results%20EN%20FINAL.Pdf.pdf#page=2"
+          "label": "Western Australian Government · seasonal service and tourism plan",
+          "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/WA-lands-Vienna-flights-in-Australian-first-for-European-carrier-20261215"
         }
       ],
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "More flying from eastern Saudi Arabia",
-        "note": "The timetable now includes five Saudi destinations from Dammam.",
+        "title": "A European carrier tests a long nonstop",
+        "note": "The first season starts in December 2027.",
         "break": true
       }
     }
@@ -280,108 +260,112 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "Why a tough glass drop shatters when you snap its tail",
-      "text": "From the research archive. The outside of a Prince Rupert’s drop cools first, leaving the skin squeezed and the interior stretched. That squeeze helps the bulb resist blows. A crack from the thin tail reaches the stretched interior, where it races through the glass.",
-      "url": "https://www.purdue.edu/newsroom/archive/releases/2017/Q2/research-solves-centuries-old-riddle-of-prince-ruperts-drops.html"
+      "title": "Why a gliding snake keeps wriggling in midair",
+      "text": "From the research archive. A paradise tree snake flattens its body to generate lift. Using motion capture from real glides, researchers modelled what would happen if it stopped undulating. In the simulation the wriggle helped keep the snake from rolling over and let it glide farther.",
+      "url": "https://news.vt.edu/articles/2020/06/eng-flying-snakes-2020-study.html"
     },
     {
-      "label": "Qatar",
-      "title": "Qatar Exports is preparing a new regional office",
-      "text": "The agency’s chief executive told QNA that another regional office is planned, following its first in Saudi Arabia. He also reported that exports of electrical products and plastics and packaging rose in the first half of 2026.",
-      "url": "https://www.gulf-times.com/article/740270/business/qatar-private-sector-stays-resilient-with-global-market-presence"
+      "label": "World affairs",
+      "title": "The Florida G20 ends without new US–China truce terms",
+      "text": "Trump and Xi met over dinner on Tuesday. The AP reported no formal breakthrough, with the existing trade truce due to expire in January. Look for a written extension.",
+      "url": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150"
     },
     {
-      "label": "Tourism",
-      "title": "Tulum gets a hotel built around live music",
-      "text": "UMusic Hotel Tulum and the first ODEA House of Music beach club have a private unveiling scheduled today. The public opening is expected in late December. The venue’s schedule will show how often music and dining are paired.",
-      "url": "https://www.musicbusinessworldwide.com/umgs-hospitality-arm-to-unveil-umusic-hotel-tulum-and-odea-beach-club-on-december-15/"
+      "label": "Gulf aviation",
+      "title": "Riyadh Air’s Milan service is scheduled to begin today",
+      "text": "The airline’s previously published timetable starts on 16 December, with four weekly flights to Malpensa. The schedule is the basis for the launch date.",
+      "url": "https://www.riyadhair.com/en-sa/media-hub/riyadh-air-milan-ticket-sales-europe-expansion"
     }
   ],
   "attention": {
-    "title": "Read what the two governments actually signed",
-    "text": "The joint statement is short enough to read in a minute. The sentence about domestic procedures tells you when the finished agreement can be signed and take effect.",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+    "title": "Open China’s November activity tables",
+    "text": "The release puts consumption, investment and goods trade on one page. Start with section four for what shoppers bought, then check section five to see how far the investment decline extends beyond property.",
+    "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html"
   },
   "ignore": {
-    "title": "The G20 dinner menu",
-    "text": "The summit’s dinner got a live update. The signed trade statement has more bearing on what importers will do next."
+    "title": "The US producer-price headline on its own",
+    "text": "The monthly index dipped. The same release says service prices rose and the measure excluding food, energy and trade services kept rising. Read the split before drawing a conclusion."
   },
   "history": {
-    "id": "history-linotype-newspaper-deadline",
+    "id": "history-gold-coast-cocoa-farmers",
     "number": "07",
     "readTime": "3 min",
-    "era": "1880s–1900s · United States",
-    "title": "The machine that cast a whole line of news",
-    "deck": "At the New York Tribune in 1886, a keyboard and a small metal foundry took over a job that had kept compositors sorting individual letters by hand.",
+    "era": "1890s–1930s · Gold Coast, present-day Ghana",
+    "title": "The growers who made the Gold Coast a cocoa power",
+    "deck": "Farmers planted trees that took years to pay. Within two decades, the Gold Coast had overtaken Brazil as the world’s largest cocoa exporter. The boom changed how people got land and how workers got paid.",
     "sections": [
       {
-        "title": "The deadline was in the composing room",
-        "text": "A reporter could finish a story and still wait for it to become a printable page. Compositors took small metal letters from cases, arranged them by hand and adjusted the spaces to fit the column. When a printing job was finished, the letters had to be sorted back into their compartments before they could be used again. Early experiments in mechanising the work struggled to replace all the steps."
+        "title": "A crop you had to wait for",
+        "text": "By 1911 the Gold Coast was exporting about 40,000 tonnes of cocoa a year. It had exported virtually none in the early 1890s. Economic historian Gareth Austin traces the rise to African farmers shifting effort and investment toward cocoa. Unlike an annual harvest, a plot of cocoa tied up money and labour for several years before the trees bore fruit. Farmers had to be confident they could keep using the land long enough to harvest what they planted."
       },
       {
-        "title": "Cast the line, return the moulds",
-        "text": "Ottmar Mergenthaler’s machine used a keyboard to release metal moulds for the letters. It gathered the moulds in a row and adjusted the spacing to the column width. Molten metal filled the moulds, producing a single solid line called a slug. The moulds went back to their channels while the finished slug went to the page. The metal in the slugs could be melted down after printing."
+        "title": "Migrant growers bought a way in",
+        "text": "In Akyem Abuakwa, an early centre of production, many migrant farmers from the southeast bought large tracts of forest land. Some had capital to hire workers and wait for a harvest. Other migrants got access through agreements that gave landholders a share. As planting spread, the terms under which someone could work a plot became more consequential. British indirect rule also strengthened the position of chiefs as custodians of land, affecting who could negotiate those terms."
       },
       {
-        "title": "A newspaper puts it to work",
-        "text": "On 3 July 1886, the New York Tribune used the machine for its editorial page. The US Government Printing Office’s history records that the whole issue of 6 July demonstrated the machine’s use. Other newspaper publishers, who had helped finance the venture, were among the early buyers. By 1904 the Government Printing Office had installed an improved version."
+        "title": "Workers bargained for a stake",
+        "text": "The terms changed again in parts of South Asante. Austin found that larger growers had increasingly separated wage labour from control of a farm. By the mid-1930s, some northern workers pushed to replace annual wages with sharecropping arrangements in which they managed farms. A wage paid for work that year. A share gave a manager an interest in the harvest and put some of its risk on them too."
       },
       {
-        "title": "More room for news",
-        "text": "Casting a complete line saved time in composition, and returning the moulds automatically saved sorting after each line. The publisher could use that time for more copy or keep a story open later in the day. The deadline had always belonged partly to the people who turned words into metal. The Linotype changed how much of their work could fit before a press run."
+        "title": "What the export figures miss",
+        "text": "European demand opened a market and better transport helped get beans to port. The farms still had to be assembled plot by plot, with people willing to move and a way to finance the years before the crop paid. The output figures show how quickly those arrangements spread. They tell us much less about how the owners, workers and people who controlled access to land divided the proceeds."
       }
     ],
     "timeline": [
       {
-        "date": "1885",
-        "text": "Mergenthaler receives a patent for the machine that would become the Linotype."
+        "date": "Early 1890s",
+        "text": "The Gold Coast exports negligible quantities of cocoa."
       },
       {
-        "date": "3 July 1886",
-        "text": "The New York Tribune uses the machine to compose its editorial page."
+        "date": "1911",
+        "text": "About 40,000 tonnes of annual exports put the Gold Coast ahead of Brazil."
       },
       {
-        "date": "6 July 1886",
-        "text": "The Tribune demonstrates the machine across an issue."
+        "date": "1923",
+        "text": "Output reaches approximately 200,000 tonnes."
       },
       {
-        "date": "1904",
-        "text": "The US Government Printing Office installs an improved version."
+        "date": "Mid-1930s",
+        "text": "In parts of South Asante, northern farm workers press for sharecropping as an alternative to annual wage contracts."
       }
     ],
     "sources": [
       {
-        "label": "Smithsonian · Mergenthaler and the Linotype company archives",
-        "url": "https://sova.si.edu/record/nmah.ac.0666"
+        "label": "Gareth Austin · the Ghanaian cocoa take-off",
+        "url": "https://repository.graduateinstitute.ch/record/15533/files/AEHN-WP-8.pdf#page=3"
       },
       {
-        "label": "US Government Printing Office · the New York Tribune trials and later adoption",
-        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-4938ab5a455054f8d34d9c153eba2bf1/pdf/GOVPUB-GP3-4938ab5a455054f8d34d9c153eba2bf1.pdf#page=78"
+        "label": "Gareth Austin · labour, land and changing contracts",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8446.2006.00198.x"
       },
       {
-        "label": "Amalgamated Printers’ Association · mechanism and the first installation",
-        "url": "https://apa-letterpress.com/?page_id=26329"
+        "label": "Kojo Sebastian Amanor · land, chiefs and migrant farmers in Ghana",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-16-4725-3_2"
+      },
+      {
+        "label": "Journal of African History · shares and wages in South Asante",
+        "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/emergence-of-capitalist-relations-in-south-asante-cocoafarming-c-1916331/CB9726434833C710092F35615A976FAD"
       }
     ],
-    "thesis": "The Linotype sped up a newspaper by changing the unit of work from a letter to a line and putting the reusable moulds back automatically."
+    "thesis": "Cocoa took years to yield, so the people who secured land, financed the wait and negotiated who would share the harvest determined how quickly the new export economy could grow."
   },
   "threads": [
     {
-      "status": "US and Vietnam sign a joint statement",
+      "status": "Florida talks bring no published extension",
       "title": "Trade agreements and tariff deadlines",
-      "text": "Follow the tariff schedules and entry into force for Vietnam alongside any formal extension of the US–China tariff truce.",
-      "progress": 51
+      "text": "The US–China extension remains open. Follow written terms and effective dates alongside the distinct US–Vietnam trade process.",
+      "progress": 52
     },
     {
-      "status": "A ship’s master reports a separate Monday strike",
+      "status": "Waiting for traffic and casualty data",
       "title": "What actually moves through Hormuz",
-      "text": "Keep identified incidents separate from changes in oil volumes. Monday’s report adds evidence of damage to one ship.",
+      "text": "Keep last edition’s incident report separate from changes in traffic or transported oil volumes.",
       "progress": 65
     },
     {
-      "status": "Policy meeting later this week",
+      "status": "Japan’s policy meeting comes later this week",
       "title": "Japan’s return to higher interest rates",
-      "text": "Watch the rate decision and what the central bank makes of the gap between current business conditions and company expectations.",
+      "text": "Watch what the decision and guidance say about how far policymakers think rates need to rise.",
       "progress": 44
     }
   ]
