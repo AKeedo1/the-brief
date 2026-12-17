@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Wednesday, 16 December 2026",
-    "edition": "110",
-    "updated": "7:05 AM"
+    "display": "Thursday, 17 December 2026",
+    "edition": "111",
+    "updated": "7:10 AM"
   },
-  "worldSentence": "China’s November data showed strong exports alongside weak retail growth, Qatar and India wrapped up investment talks, and Donatos pitched smaller ways to open a pizza shop.",
-  "standfirst": "What to take from China’s November numbers, where a restaurant can fit when a standard kitchen won’t, and how Ghanaian farmers built an export industry one plot at a time.",
+  "worldSentence": "Russia and Ukraine carried out their largest prisoner swap so far, eurozone business growth slowed, and Sysco brought a warehouse chain for independent restaurants into its distribution business.",
+  "standfirst": "Friday’s Corniche access hours, what a new AI jobs tracker can measure, and how Dutch investors built farmland out of a lake.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -17,7 +17,7 @@
       "label": "Qatar & Gulf"
     },
     {
-      "count": 2,
+      "count": 1,
       "label": "Economy & markets"
     },
     {
@@ -37,222 +37,220 @@
     "title": "Three numbers from today’s edition",
     "signals": [
       {
-        "label": "CHINA RETAIL SALES",
-        "value": "+0.5%",
-        "text": "November against the same month a year earlier."
+        "label": "PRISONERS RELEASED",
+        "value": "2,000+",
+        "text": "Across two days and both sides of the Russia–Ukraine exchange."
       },
       {
-        "label": "US PRODUCER SERVICES",
-        "value": "+0.5%",
-        "text": "November against October, seasonally adjusted."
+        "label": "CORNICHE ENTRY",
+        "value": "7:30 a.m.",
+        "text": "The announced Friday cutoff for public access before the parade."
       },
       {
-        "label": "VIENNA–PERTH",
-        "value": "3 weekly",
-        "text": "Planned departures from Vienna in the first season."
+        "label": "JETRO NETWORK",
+        "value": "172",
+        "text": "Warehouse stores in the business Sysco acquired."
       }
     ],
-    "note": "The two percentages look alike but measure different things over different periods."
+    "note": "Wednesday’s releases account for 1,004 of the prisoners returned over the two days."
   },
   "stories": [
     {
       "number": "01",
-      "id": "china-november-output-retail-investment",
-      "category": "Economy & markets",
-      "sourceNote": "China’s National Bureau of Statistics",
-      "title": "China’s factories keep growing as retail sales barely rise",
-      "changed": "Tuesday’s November release showed industrial output at larger firms rising 4.6% year on year, retail sales up 0.5% and goods exports up 23.4% by value.",
-      "matters": "Domestic shoppers gave businesses much less of a lift than the export figures suggest. Property development investment was down 22.1% over the first 11 months.",
-      "watch": "December retail sales and property investment will show whether domestic demand starts to catch up.",
+      "id": "ukraine-russia-december-prisoner-exchange",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · Al Jazeera",
+      "title": "Russia and Ukraine complete their largest prisoner exchange of the war",
+      "changed": "Each side released 502 people on Wednesday. Across the two days, just over 2,000 prisoners were returned in a US-mediated exchange.",
+      "matters": "For families, the agreement brought people home. It also showed that the two governments can carry out a limited deal while fighting continues.",
+      "watch": "Whether the further releases discussed by officials take place by year-end.",
       "background": {
-        "title": "Separate the measures before comparing them",
-        "text": "The industrial figure measures inflation-adjusted value added at larger firms. Retail sales and goods exports are reported in current yuan. Their growth rates give a broad read on where activity is stronger. Subtracting one from the other would give a misleading estimate of the domestic shortfall.",
-        "known": "Fixed-asset investment excluding rural households was down 8.9% in January–November. Excluding property development, it was down 6.0%.",
-        "new": "November catering revenue rose 0.8% from a year earlier, while retail sales of goods rose 0.4%.",
-        "unknown": "Whether stronger exports persist and whether households and businesses increase spending in December."
-      },
-      "evidence": {
-        "left": {
-          "label": "Consumer spending",
-          "text": "Services retail sales rose 4.9% in January–November in the bureau’s separate services series. The 0.5% headline is November’s goods-and-catering retail measure."
-        },
-        "right": {
-          "label": "Investment",
-          "text": "For January–November, the bureau reports manufacturing investment down 3.7%, infrastructure down 6.0% and property development down 22.1%."
-        }
+        "title": "An agreement with a countable result",
+        "text": "The AP traced the deal to November talks in Abu Dhabi. US envoys travelled to Belarus for the second day of the exchange. Al Jazeera reported deadly Russian attacks on Ukraine around the same time.",
+        "known": "Officials reported 502 people released from each side on Wednesday.",
+        "new": "The second handover brought the two-day total above 2,000.",
+        "unknown": "How many people will be freed in further exchanges and when."
       },
       "sources": [
         {
-          "label": "China’s National Bureau of Statistics · November activity release",
-          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html"
+          "label": "Associated Press via OPB · the completed swap",
+          "url": "https://www.opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys/"
+        },
+        {
+          "label": "Al Jazeera · the exchange and continued strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
         }
       ],
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "Two speeds in China’s November data",
-        "note": "Output and export growth are running ahead of the retail figures.",
+        "title": "What the two sides carried out",
+        "note": "The prisoner handover gives November’s Abu Dhabi talks a concrete outcome.",
         "break": false
       }
     },
     {
       "number": "02",
-      "id": "qatar-india-investment-agreement-talks",
+      "id": "doha-national-day-parade-access",
       "category": "Qatar & Gulf",
-      "sourceNote": "India’s Ministry of Finance · The Economic Times",
-      "title": "Qatar and India finish negotiating an investment agreement",
-      "changed": "The two sides confirmed the negotiations had concluded at their joint investment task force meeting in New Delhi on Tuesday.",
-      "matters": "The eventual text will show which investments qualify for protection and what recourse investors would have.",
-      "watch": "Publication of the text, formal signature and entry into force. The ministry’s readout gave no dates for those steps.",
+      "sourceNote": "The Peninsula · ILoveQatar",
+      "title": "Doha sets early access hours for Friday’s National Day parade",
+      "changed": "Organisers said the Corniche parade starts at 9 a.m. on 18 December, with public entry between 5 and 7:30 a.m.",
+      "matters": "The last entry is 90 minutes before the parade, and organisers plan shuttles from three designated parking areas.",
+      "watch": "Check for changes to access and transport notices before heading to the Corniche.",
       "sources": [
         {
-          "label": "India’s Ministry of Finance · New Delhi meeting readout",
-          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349878&lang=1&reg=3"
+          "label": "The Peninsula · organisers’ parade and shuttle timetable",
+          "url": "https://thepeninsulaqatar.com/article/16/12/2026/organising-committee-announces-qatar-national-day-parade-timings"
         },
         {
-          "label": "The Economic Times · talks and signing status",
-          "url": "https://m.economictimes.com/news/economy/foreign-trade/india-qatar-conclude-investment-pact-talks-to-deepen-bilateral-investment-ties/articleshow/136763466.cms"
+          "label": "ILoveQatar · Ministry of Transport notice",
+          "url": "https://www.iloveqatar.net/news/general/maritime-activities-suspended-17-19-december-qatar-national-day-2026"
         }
       ],
       "lead": false,
       "group": {
         "label": "Qatar & Gulf",
-        "title": "A milestone for cross-border investment",
-        "note": "The wording of the finished agreement will determine its practical reach.",
+        "title": "A practical note for Friday",
+        "note": "Organisers have announced access hours and shuttle parking.",
         "break": true
       }
     },
     {
       "number": "03",
-      "id": "us-november-producer-price-split",
+      "id": "eurozone-december-flash-pmi",
       "category": "Economy & markets",
-      "sourceNote": "US Bureau of Labor Statistics",
-      "title": "US producer prices dip while services get more expensive",
-      "changed": "November producer prices fell 0.1% from October as goods fell 1.4% and services rose 0.5%. The overall index was still up 5.7% from a year earlier.",
-      "matters": "The mix makes it hard to call the headline a broad easing in price pressure. The measure excluding food, energy and trade services rose 0.4% for a second month.",
-      "watch": "Whether the next consumer and producer readings show the pressure easing across more categories.",
+      "sourceNote": "S&P Global · European Central Bank",
+      "title": "Eurozone business activity grows at its slowest pace in six months",
+      "changed": "S&P Global’s preliminary December composite index fell from 51.9 to 51.3, while growth in new orders picked up.",
+      "matters": "Output is still expanding in the survey. Firms also raised selling prices at the slowest pace since March.",
+      "watch": "Thursday’s ECB decision and whether January output follows the improvement in orders.",
       "sources": [
         {
-          "label": "US Bureau of Labor Statistics · November producer prices",
-          "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
+          "label": "S&P Global · December flash eurozone PMI",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/eurozone-flash-pmi-slips-to-six-month-low-in-december-as-higher-interest-rates-take-a-growing-toll"
+        },
+        {
+          "label": "ECB · Governing Council calendar",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
         }
       ],
       "lead": false,
       "group": {
         "label": "Economy & markets",
-        "title": "A split in the US inflation data",
-        "note": "The headline reads differently once the goods and services figures are separated.",
+        "title": "A slower month for business",
+        "note": "The flash survey comes ahead of Thursday’s ECB decision.",
         "break": true
       }
     },
     {
       "number": "04",
-      "id": "google-gemini-live-background-errands",
+      "id": "us-ai-workforce-hub-launch",
       "category": "AI & technology",
-      "sourceNote": "Google Australia · Google",
-      "title": "Google lets Gemini carry on after a voice conversation ends",
-      "changed": "Google’s 15 December rollout note said Gemini Live can hand tasks to the agent to finish in the background. The standalone agent is rolling out free in four initial markets.",
-      "matters": "A spoken request can turn into a task that carries on while the user does something else. The result still depends on which apps and features the account can access.",
-      "watch": "Which tasks are available locally, what Gemini confirms before it acts and how it reports failures.",
+      "sourceNote": "US Department of Labor · Associated Press",
+      "title": "A US tracker will follow how AI changes jobs",
+      "changed": "The US Department of Labor launched a hub on Wednesday that combines federal data with information from businesses to track AI adoption, skills and employment.",
+      "matters": "A company can automate parts of a role while keeping its headcount steady. Measuring tasks and hiring separately can show where jobs are changing first.",
+      "watch": "Whether the hub publishes comparable evidence on entry-level hiring, wages and worker experience across industries.",
+      "background": {
+        "title": "What a jobs total leaves out",
+        "text": "A role can keep its title and still change substantially if staff spend less time drafting and more time reviewing. Job postings, worker surveys and payroll data each capture a different part of that shift.",
+        "known": "The hub says it tracks changes in demand for jobs and skills, technology adoption and workers’ experience.",
+        "new": "AP reports that the opening analysis includes a Microsoft study that found no statistical link between occupational AI exposure and employment levels.",
+        "unknown": "How much that finding generalises across employers or holds over time."
+      },
+      "evidence": {
+        "left": {
+          "label": "Employment levels",
+          "text": "An occupation’s total headcount can stay steady while hiring slows or the work assigned to each person changes."
+        },
+        "right": {
+          "label": "Tools and tasks",
+          "text": "Company data can help track which tools are used. Worker surveys can add information about how assignments and workloads change."
+        }
+      },
       "sources": [
         {
-          "label": "Google Australia · 15 December rollout details",
-          "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/"
+          "label": "US Department of Labor · SI Workforce Hub",
+          "url": "https://siworkforcehub.gov/"
         },
         {
-          "label": "Google · Gemini Live and background tasks",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+          "label": "Associated Press via ABC News · launch and early findings",
+          "url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458"
         }
       ],
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "Voice requests that outlast the call",
-        "note": "Gemini Live and the standalone agent have different rollout footprints.",
+        "title": "What AI changes at work",
+        "note": "Early findings will need to hold across sectors and over time.",
         "break": true
       }
     },
     {
       "number": "05",
-      "id": "donatos-pizza-venue-formats",
+      "id": "sysco-jetro-restaurant-depot-close",
       "category": "Business & consumer",
-      "sourceNote": "Donatos · company announcement",
-      "title": "Donatos wants to sell pizza where a full kitchen won’t fit",
-      "changed": "On Tuesday Donatos said it was seeking venue partners for compact sites and automated pizza kiosks in places such as hospitals, campuses and airports.",
-      "matters": "Sharing a venue’s utilities and using a shorter lease or a share of sales can change how many orders a small site needs to cover its costs.",
-      "watch": "Signed venues and repeat orders, plus what operators spend on rent, restocking, maintenance and downtime.",
+      "sourceNote": "Sysco · Federal Trade Commission",
+      "title": "Sysco buys the warehouses independent restaurants shop in",
+      "changed": "Sysco closed its purchase of Jetro Restaurant Depot on Wednesday, taking in 172 cash-and-carry warehouses across 36 US states.",
+      "matters": "A delivered-food wholesaler now also owns a large chain that lets restaurant operators shop for supplies themselves.",
+      "watch": "Whether the combined business changes case prices, pack sizes, delivery minimums or local assortment.",
       "background": {
-        "title": "One menu, several ways into a venue",
-        "text": "Donatos put an automated made-to-order unit at Columbus’s airport in 2025. Its new pitch also includes small modular counters that can use a host’s utilities, and adding Donatos pizza to an existing venue menu. Those formats ask the host to take on different amounts of equipment, labour and floor space.",
-        "known": "Donatos has operated an automated airport unit since 2025, according to the company.",
-        "new": "The chain is seeking new operators across multiple formats, with both shorter leases and revenue-sharing among the options it describes.",
-        "unknown": "The statement gives no comparable unit economics or new signed-site count."
+        "title": "Why the two ways of buying matter",
+        "text": "A delivery arrangement saves a trip and can simplify planned orders. Picking up goods gives a kitchen flexibility when it runs short. Each comes with a different mix of staff time, minimum orders and delivery costs. The merged company can spread some purchasing and logistics costs across both routes to market.",
+        "known": "Jetro will operate as a standalone segment within Sysco. The FTC split 1–1 on whether to bring a challenge, closing its investigation.",
+        "new": "Sysco targets roughly $250 million in annual net cost savings within three years, mainly in procurement and inbound supply.",
+        "unknown": "How much of any saving reaches a restaurant’s invoice."
       },
       "evidence": {
         "left": {
-          "label": "The airport example",
-          "text": "The company says the Columbus unit makes pizzas to order around the clock."
+          "label": "Sysco’s case",
+          "text": "The company says joint buying and a wider assortment can benefit customers. Its cost-saving estimate is a target."
         },
         "right": {
-          "label": "The modular example",
-          "text": "A host can share utilities with the counter. The economics depend on the agreement and the work the host still has to do."
+          "label": "The chair’s concern",
+          "text": "FTC chair Andrew Ferguson voted to challenge the acquisition and raised concerns about competition and food supply costs."
         }
       },
       "sources": [
         {
-          "label": "Donatos · expansion announcement",
-          "url": "https://www.prnewswire.com/news-releases/donatos-pizza-extends-new-growth-channels-with-non-traditional-locations-302967317.html"
+          "label": "Sysco · deal close and integration plans",
+          "url": "https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374"
+        },
+        {
+          "label": "FTC chair · the split vote and competition concerns",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/sysco-rd-chairman-ferguson-statement.pdf#page=1"
         }
       ],
       "lead": false,
       "group": {
         "label": "Business & consumer",
-        "title": "Opening a smaller site",
-        "note": "The venue and the operating contract matter as much as the equipment.",
+        "title": "Two ways to stock a kitchen",
+        "note": "Sysco adds collection to its distribution business.",
         "break": true
       }
     },
     {
       "number": "06",
-      "id": "austrian-seasonal-vienna-perth",
+      "id": "canada-northern-air-crew-fatigue-exemptions",
       "category": "Aviation & tourism",
-      "sourceNote": "Lufthansa Group · Western Australian Government",
-      "title": "Austrian Airlines plans a nonstop from Vienna to Perth",
-      "changed": "Lufthansa Group announced three weekly Boeing 787-9 flights beginning 2 December 2027, with the first season running through 28 February 2028.",
-      "matters": "It gives European travellers another way to reach Western Australia without changing planes and tests the demand during the Australian summer.",
-      "watch": "Whether demand is strong enough to bring the route back for a second season or extend it beyond summer.",
-      "background": {
-        "title": "Three departures a week for one season",
-        "text": "The Perth-bound flight is scheduled for about 15 hours and 10 minutes, and the return for 16 hours and 20 minutes. Each round trip ties up a widebody for more than 31 hours in the air. The seasonal timetable gives Austrian a chance to measure demand when Australia is warm and Europe is cold before committing more aircraft time.",
-        "known": "The published first season covers December 2027 through February 2028 and uses a 787-9.",
-        "new": "Lufthansa Group put the route on sale with Tuesday’s announcement.",
-        "unknown": "The airline has published no plan for a second season or year-round service."
-      },
-      "evidence": {
-        "left": {
-          "label": "The airline",
-          "text": "The proposed Vienna flight departs Mondays, Thursdays and Saturdays."
-        },
-        "right": {
-          "label": "The destination",
-          "text": "Western Australia’s government says it will market the link in Europe. It reports 128,000 visitors from continental Europe in the year to June 2026."
-        }
-      },
+      "sourceNote": "Governments of Nunavut, Northwest Territories and Yukon",
+      "title": "Canada gives northern air operators conditional crew-scheduling flexibility",
+      "changed": "The three territorial governments said Wednesday that Transport Canada approved limited exemptions from federal flight and duty rules for eligible northern carriers.",
+      "matters": "Small carriers serving remote communities face long distances, unpredictable weather and limited options for replacing crew, the governments said.",
+      "watch": "Which carriers take up the exemptions and how reliability and fatigue outcomes are monitored.",
       "sources": [
         {
-          "label": "Lufthansa Group · Vienna–Perth timetable",
-          "url": "https://newsroom.lufthansagroup.com/en/historic-premier-austrian-airlines-becomes-the-first-and-only-european-airline-to-connect-europe-non-stop-with-the-continent-of-australia/"
-        },
-        {
-          "label": "Western Australian Government · seasonal service and tourism plan",
-          "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/WA-lands-Vienna-flights-in-Australian-first-for-European-carrier-20261215"
+          "label": "Government of Nunavut · joint territorial statement",
+          "url": "https://www.gov.nu.ca/en/print/pdf/node/90822#page=1"
         }
       ],
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "A European carrier tests a long nonstop",
-        "note": "The first season starts in December 2027.",
+        "title": "Keeping northern flights running",
+        "note": "Participating carriers must have a fatigue risk management programme.",
         "break": true
       }
     }
@@ -260,113 +258,109 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "Why a gliding snake keeps wriggling in midair",
-      "text": "From the research archive. A paradise tree snake flattens its body to generate lift. Using motion capture from real glides, researchers modelled what would happen if it stopped undulating. In the simulation the wriggle helped keep the snake from rolling over and let it glide farther.",
-      "url": "https://news.vt.edu/articles/2020/06/eng-flying-snakes-2020-study.html"
+      "title": "A sea otter can read fine textures with its paws",
+      "text": "From the research archive. In a 2018 experiment, one sea otter distinguished between grooved surfaces with either her paws or whiskers. Her paws detected smaller differences, and she performed similarly in air and underwater. That helps explain how touch can be useful when prey is buried or hard to see.",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/d/804/files/2019/06/pub_192_2018.pdf#page=2"
     },
     {
-      "label": "World affairs",
-      "title": "The Florida G20 ends without new US–China truce terms",
-      "text": "Trump and Xi met over dinner on Tuesday. The AP reported no formal breakthrough, with the existing trade truce due to expire in January. Look for a written extension.",
-      "url": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150"
+      "label": "Trade",
+      "title": "Beijing says Washington is open to selling more chips",
+      "text": "China’s account of Tuesday’s meeting says Trump indicated willingness to export more chips. It specifies no chip models or licensing changes. The next useful evidence is published policy.",
+      "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
     },
     {
-      "label": "Gulf aviation",
-      "title": "Riyadh Air’s Milan service is scheduled to begin today",
-      "text": "The airline’s previously published timetable starts on 16 December, with four weekly flights to Malpensa. The schedule is the basis for the launch date.",
-      "url": "https://www.riyadhair.com/en-sa/media-hub/riyadh-air-milan-ticket-sales-europe-expansion"
+      "label": "US consumers",
+      "title": "November US retail sales were broadly flat from October",
+      "text": "The advance Census estimate puts retail and food-service sales at $748.7 billion, virtually unchanged month to month. The series is adjusted for seasonality and reported in current dollars.",
+      "url": "https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
     }
   ],
   "attention": {
-    "title": "Open China’s November activity tables",
-    "text": "The release puts consumption, investment and goods trade on one page. Start with section four for what shoppers bought, then check section five to see how far the investment decline extends beyond property.",
-    "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html"
+    "title": "Read the FTC chair’s account of the Sysco vote",
+    "text": "It explains why the investigation closed after a split vote and lays out the concern about competition. It is a short counterweight to the buyer’s published savings target.",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/sysco-rd-chairman-ferguson-statement.pdf#page=1"
   },
   "ignore": {
-    "title": "The US producer-price headline on its own",
-    "text": "The monthly index dipped. The same release says service prices rose and the measure excluding food, energy and trade services kept rising. Read the split before drawing a conclusion."
+    "title": "Wednesday’s stock rebound as a verdict on AI",
+    "text": "One session gives little evidence about whether AI spending will earn a return. Look to earnings, investment plans and cash flow for that."
   },
   "history": {
-    "id": "history-gold-coast-cocoa-farmers",
+    "id": "history-beemster-polder-lake-to-farmland",
     "number": "07",
     "readTime": "3 min",
-    "era": "1890s–1930s · Gold Coast, present-day Ghana",
-    "title": "The growers who made the Gold Coast a cocoa power",
-    "deck": "Farmers planted trees that took years to pay. Within two decades, the Gold Coast had overtaken Brazil as the world’s largest cocoa exporter. The boom changed how people got land and how workers got paid.",
+    "era": "1607–1612 · North Holland",
+    "title": "How the Dutch turned a lake into a grid of farms",
+    "deck": "At Beemster, draining the lake took windmills, a bank and a canal. Turning the exposed bed into farms took a survey, an agreement over who got which land and a way to keep the water out.",
     "sections": [
       {
-        "title": "A crop you had to wait for",
-        "text": "By 1911 the Gold Coast was exporting about 40,000 tonnes of cocoa a year. It had exported virtually none in the early 1890s. Economic historian Gareth Austin traces the rise to African farmers shifting effort and investment toward cocoa. Unlike an annual harvest, a plot of cocoa tied up money and labour for several years before the trees bore fruit. Farmers had to be confident they could keep using the land long enough to harvest what they planted."
+        "title": "A nearly empty lake fills again",
+        "text": "In 1607, investors received permission to drain the Beemster, a large lake in North Holland. Work began the following spring. The builders enclosed the basin with a ring dike and canal, then used windmills to lift water from the lake. Parts of the bed were visible by the end of 1609. A storm in January 1610 breached the Waterlandse sea dike and flooded the basin again. The investors raised more capital and resumed work."
       },
       {
-        "title": "Migrant growers bought a way in",
-        "text": "In Akyem Abuakwa, an early centre of production, many migrant farmers from the southeast bought large tracts of forest land. Some had capital to hire workers and wait for a harvest. Other migrants got access through agreements that gave landholders a share. As planting spread, the terms under which someone could work a plot became more consequential. British indirect rule also strengthened the position of chiefs as custodians of land, affecting who could negotiate those terms."
+        "title": "The plan was drawn before the land was dry",
+        "text": "In 1611, the investors began making decisions about roads, ditches and settlements. They chose a grid in which roads formed large squares and drainage ditches divided the land into smaller blocks. Within those blocks the surveyor laid out long plots. The geometry made it possible to plan access and parcel boundaries together, while reserving crossroads for villages and markets. Some of the planned villages never grew as envisaged."
       },
       {
-        "title": "Workers bargained for a stake",
-        "text": "The terms changed again in parts of South Asante. Austin found that larger growers had increasingly separated wage labour from control of a farm. By the mid-1930s, some northern workers pushed to replace annual wages with sharecropping arrangements in which they managed farms. A wage paid for work that year. A share gave a manager an interest in the harvest and put some of its risk on them too."
+        "title": "From lake bed to leases",
+        "text": "In May 1612 the lake bed was dry. Owners received their plots that July and rented farmland to farmers. The municipality records that Beemster farms were substantially larger than those around them. The people with land to let and the people who worked it occupied different positions in this new agricultural economy. A map could make clear who held which parcel and still leave the whole district dependent on shared waterworks."
       },
       {
-        "title": "What the export figures miss",
-        "text": "European demand opened a market and better transport helped get beans to port. The farms still had to be assembled plot by plot, with people willing to move and a way to finance the years before the crop paid. The output figures show how quickly those arrangements spread. They tell us much less about how the owners, workers and people who controlled access to land divided the proceeds."
+        "title": "The water still had to go somewhere",
+        "text": "The dike and drainage system let the land function as a polder, a low area where the water level is managed. That ongoing work sat underneath the straight roads and individual farms. The grid remains visible more than four centuries later, and UNESCO listed Beemster in 1999. Its history is a useful reminder that a piece of land can be owned privately and still owe its existence to infrastructure that serves many owners."
       }
     ],
     "timeline": [
       {
-        "date": "Early 1890s",
-        "text": "The Gold Coast exports negligible quantities of cocoa."
+        "date": "1607",
+        "text": "The investors obtain a concession to drain the lake."
       },
       {
-        "date": "1911",
-        "text": "About 40,000 tonnes of annual exports put the Gold Coast ahead of Brazil."
+        "date": "January 1610",
+        "text": "A storm breaches a sea dike and floods the nearly drained basin."
       },
       {
-        "date": "1923",
-        "text": "Output reaches approximately 200,000 tonnes."
+        "date": "1611",
+        "text": "The project’s backers agree on the grid of roads, ditches and plots."
       },
       {
-        "date": "Mid-1930s",
-        "text": "In parts of South Asante, northern farm workers press for sharecropping as an alternative to annual wage contracts."
+        "date": "May and July 1612",
+        "text": "The basin is dry in May. Plots are allocated to owners in July."
       }
     ],
     "sources": [
       {
-        "label": "Gareth Austin · the Ghanaian cocoa take-off",
-        "url": "https://repository.graduateinstitute.ch/record/15533/files/AEHN-WP-8.pdf#page=3"
+        "label": "Hollands Noorderkwartier Water Authority · engineering, finance and layout",
+        "url": "https://en.hhnk.nl/de-beemster"
       },
       {
-        "label": "Gareth Austin · labour, land and changing contracts",
-        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8446.2006.00198.x"
+        "label": "Municipality of Purmerend · land allocation, leases and farms",
+        "url": "https://purmerend.nl/over-purmerend/historie-en-erfgoed/geschiedenis-van-de-beemsterpolder"
       },
       {
-        "label": "Kojo Sebastian Amanor · land, chiefs and migrant farmers in Ghana",
-        "url": "https://link.springer.com/chapter/10.1007/978-981-16-4725-3_2"
-      },
-      {
-        "label": "Journal of African History · shares and wages in South Asante",
-        "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/emergence-of-capitalist-relations-in-south-asante-cocoafarming-c-1916331/CB9726434833C710092F35615A976FAD"
+        "label": "UNESCO · the Beemster Polder",
+        "url": "https://whc.unesco.org/en/list/899/"
       }
     ],
-    "thesis": "Cocoa took years to yield, so the people who secured land, financed the wait and negotiated who would share the harvest determined how quickly the new export economy could grow."
+    "thesis": "The investors could divide a lake bed into separate farms only after building a drainage system the whole district depended on."
   },
   "threads": [
     {
-      "status": "Florida talks bring no published extension",
+      "status": "Beijing describes chip cooperation",
       "title": "Trade agreements and tariff deadlines",
-      "text": "The US–China extension remains open. Follow written terms and effective dates alongside the distinct US–Vietnam trade process.",
-      "progress": 52
+      "text": "Look for US licensing terms and a written extension before January’s truce deadline.",
+      "progress": 54
     },
     {
-      "status": "Waiting for traffic and casualty data",
-      "title": "What actually moves through Hormuz",
-      "text": "Keep last edition’s incident report separate from changes in traffic or transported oil volumes.",
-      "progress": 65
+      "status": "Two days of handovers completed",
+      "title": "Prisoner exchanges between Russia and Ukraine",
+      "text": "Follow the number of people returned and the dates of any further handovers.",
+      "progress": 47
     },
     {
-      "status": "Japan’s policy meeting comes later this week",
-      "title": "Japan’s return to higher interest rates",
-      "text": "Watch what the decision and guidance say about how far policymakers think rates need to rise.",
-      "progress": 44
+      "status": "December flash survey shows slower growth",
+      "title": "Eurozone rates and business demand",
+      "text": "Compare the ECB’s guidance with business orders and prices once the final survey is out.",
+      "progress": 43
     }
   ]
 }
