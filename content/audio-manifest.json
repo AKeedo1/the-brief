@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "111",
-  "date": "Thursday, 17 December 2026",
-  "editionHash": "c9cebfc27f80bd9bd6e7e3616679df12f278ce83595c4c0cfa0df6dac4acb0fd",
-  "scriptHash": "665c12f6ab10d54a0e03c3a8fed6bfe2f5098985c76f7a6169e3421cb7c9bbca",
+  "edition": "112",
+  "date": "Friday, 18 December 2026",
+  "editionHash": "67953bb8b15bc1b31209e0abfcf28c3c47b4d1383127db6797a6ba390d5ffa31",
+  "scriptHash": "baca7b106a3e8b5f1f568235daa32112bebebcc1ec6fe9b454f205f966cccf42",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/111/am_michael-sample-0c4a2ad79339.mp3",
-        "duration": 11.38
+        "src": "audio/112/am_michael-sample-5ac7b131aa2a.mp3",
+        "duration": 13.22
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark · Thursday, 17 December 2026",
-      "text": "Good morning. It’s Thursday, December seventeenth, and this is Daymark.\n\nYesterday, Russia and Ukraine each handed over five hundred and two prisoners. The two sides had carried out another handover the day before, bringing the total for both days to a little over two thousand. The Associated Press says the agreement came out of talks in Abu Dhabi last month. That makes this an unusually large result from a narrow negotiation. Russian strikes on Ukraine continued around the exchange. The thing to watch now is whether the further releases that officials have discussed actually go ahead.\n\nHere in Doha, Friday’s National Day parade starts at nine in the morning on the Corniche. If you’re going, the time to remember is seven thirty. That’s when public entry is due to close. Organisers say parking and buses will be available from three designated areas. There’s also a separate notice from the transport ministry covering boats from the airport side of Doha up to the Pearl. That runs into Saturday night.\n\nIn the eurozone, the December business survey came in at fifty-one point three, down from fifty-one point nine in November. Fifty is the dividing line in this survey, so that’s slower growth. Firms reported some improvement in new orders, which gives us something to check against January output. They also raised selling prices at the slowest pace since March. The European Central Bank announces its decision today.\n\nThe US Labor Department has opened a tracker that pulls together government and company data on how AI is changing work. Think of a team whose job titles stay the same, even as its members spend less time drafting and more time checking. You won’t see that in a headcount. One study included in the opening report found no statistical link between how exposed an occupation was to AI and its employment level. I’d watch what happens to entry-level hiring and which tasks workers say have changed.\n\nOn the restaurant side, Sysco has closed its purchase of Jetro Restaurant Depot. That adds a hundred and seventy-two warehouses where restaurants can go and pick up stock. Sysco says buying and moving supplies together could save about two hundred and fifty million dollars a year within three years. The US competition regulator split on whether to challenge the deal, and its chair said he was concerned about competition and food supply costs. For a kitchen, the test is what happens to its own basket of supplies and how easy it is to get what it needs.\n\nAnd in northern Canada, eligible airlines can get some flexibility under federal crew duty rules. The territories say small operators often have few replacement crews available, and some communities depend on flights for basic access. A carrier taking up the exemption must have a plan to manage fatigue. That makes reliability and fatigue worth tracking together.\n\nFor Curiosity Corner, researchers gave a sea otter surfaces covered with grooves. She could tell them apart with her whiskers and could detect even finer differences with her paws. The paws worked about as well underwater as in the air. For an animal feeling around for prey on the seabed, that’s a handy bit of precision. That’s your Thursday briefing.",
+      "title": "Daymark · Friday, 18 December 2026",
+      "text": "Good morning. It’s Friday, December eighteenth. Happy Qatar National Day. This is Daymark.\n\nThe European Central Bank raised rates a quarter of a percentage point yesterday. Its deposit rate goes to two point seven five percent next Wednesday. Across the Channel, the Bank of England held at four percent. That decision came down to a single vote. Both central banks are watching what higher energy costs do to the rest of the economy. The ECB thinks the shock will keep feeding into other prices. In Britain, energy prices had fallen since the previous meeting, and November inflation was lower than the bank expected. The thing I’ll watch is whether services prices and wages start to reflect the shock.\n\nHere in Doha, the sports museum at Khalifa International Stadium has a new exhibition about the way stadiums are built. It follows Khalifa from its opening in nineteen seventy-six and looks at newer venues, including Al Janoub and Al Bayt. Architectural drawings and models help tell the story. The museum says it’s open for its regular Friday hours on National Day, from one thirty to seven.\n\nChina’s commerce ministry says it’s working with Washington to extend their trade truce. The existing terms are due to expire in January. The truce has held off the highest tariffs, and the next meaningful change will be a new date or a written agreement. Beijing didn’t give either yesterday.\n\nIn technology, Cohere has launched a coding platform called North Code. The company says a customer can approve models from different providers. There are two choices worth keeping separate here. One is the model that does the work. The other is where the coding platform runs. At launch the platform runs on dedicated Cohere infrastructure. Cohere plans to offer installation on a customer’s own premises next year. The concrete milestone will be when buyers can actually deploy it there.\n\nNike’s latest report shows quarterly sales down eleven percent, to eleven billion dollars. The drop ran through both sides of the business. Wholesale was down twelve percent, and Nike Direct was down nine. The margin on sales still rose a little. Nike says lower product costs and favourable currency changes helped, even with heavier discounting. The next sign I’d look for is whether wholesale and online sales can steady while the brand relies less on discounts.\n\nAnd four airport and airline groups have warned about holiday queues at Schengen borders. They say some locations still see waits of more than three hours. Their forecast is close to twenty-five thousand daily flights across the holiday period. They’re asking authorities for more flexibility to ease biometric processing during long queues. Check airport-specific guidance if your trip takes you through an external Schengen border. The industry statement has the waiting times and the changes the groups are asking for.\n\nFor Curiosity Corner, picture a droplet rolling over a lotus leaf. Microscopic bumps and wax crystals keep the water from spreading. As it rolls away, it can pick up loose dust and carry it off. You can see the effect in the pictures from today’s research link. That’s Daymark for Friday.",
       "recordings": {
         "am_michael": {
-          "src": "audio/111/am_michael-briefing-6120b70733ba.mp3",
-          "duration": 213.96
+          "src": "audio/112/am_michael-briefing-821e54dffae7.mp3",
+          "duration": 211.75
         }
       }
     },
-    "ukraine-russia-december-prisoner-exchange": {
-      "title": "Russia and Ukraine complete their largest prisoner exchange of the war",
-      "text": "Russia and Ukraine completed two days of prisoner handovers on Wednesday. Officials reported that each side released five hundred and two people on the second day. Taken together with Tuesday’s exchange, just over two thousand people were returned. The Associated Press calls it the largest exchange of the war and traces the deal to talks in Abu Dhabi in November. US envoys travelled to Belarus for the second day of the handover. For families who have been waiting, the important change is that people have actually returned. Al Jazeera also reported deadly Russian strikes on Ukraine around the time of the exchange. Taken together, those facts show how an agreement on one issue can proceed while the war carries on. Officials have discussed additional releases. The next milestones are a date for another handover and the number of people actually brought home. There’s still uncertainty about how many will return before the end of the year.",
+    "ecb-hikes-boe-holds-december": {
+      "title": "The ECB raises rates while the Bank of England holds",
+      "text": "Yesterday the European Central Bank raised all three of its policy rates by a quarter of a percentage point. Its deposit rate becomes two point seven five percent from December twenty-third. The Bank of England held its benchmark rate at four percent, with four of nine policymakers voting to raise it. Think of the energy shock in two stages. The first is a higher bill for fuel or power. The next happens if firms put up prices to cover costs, or workers bargain for higher wages to make up the difference. The ECB sees the first stage lasting longer and expects some of it to carry into the second. The Bank of England had seen wholesale energy prices fall since its previous meeting. The different decisions still leave both central banks watching how broadly price pressures spread. Look at services inflation and pay in the next data to see how that plays out.",
       "recordings": {
         "am_michael": {
-          "src": "audio/111/am_michael-ukraine-russia-december-prisoner-exchange-509aa006f9fb.mp3",
+          "src": "audio/112/am_michael-ecb-hikes-boe-holds-december-1b86d73e809e.mp3",
+          "duration": 57.34
+        }
+      }
+    },
+    "khalifa-stadium-architecture-exhibition": {
+      "title": "Doha puts 50 years of Khalifa Stadium design on display",
+      "text": "The sports museum at Khalifa International Stadium has opened an exhibition on how sporting venues have changed, with Khalifa as its Doha centrepiece. The stadium opened in nineteen seventy-six. The exhibition follows its evolution and sets it alongside newer venues such as Al Janoub and Al Bayt. Qatar Museums says the displays include drawings, models, photographs and historical objects. That makes it possible to look at the original design and how the building changed as the events and audiences it served grew. The route through the exhibition starts well before the modern stadium, with examples from ancient Greece and Rome, and finishes in Qatar. It runs until the end of March and is included with museum admission. For anyone looking to visit on National Day, the museum says its regular hours apply. On Fridays those are one thirty in the afternoon to seven in the evening. Check the exhibition page for admission and booking.",
+      "recordings": {
+        "am_michael": {
+          "src": "audio/112/am_michael-khalifa-stadium-architecture-exhibition-769e951c1db6.mp3",
+          "duration": 64.63
+        }
+      }
+    },
+    "china-confirms-truce-extension-work": {
+      "title": "Beijing confirms it is working to extend the US trade truce",
+      "text": "China’s commerce ministry said Thursday that officials are working with the United States to extend trade arrangements reached in Kuala Lumpur. The Associated Press says the current truce runs out in January. The US president had already said he expected an extension, so the change is that Beijing has publicly said it’s working on one as well. The existing arrangement has paused the highest tariffs, and Beijing pledged to buy more US agricultural products. For importers, a signed extension would buy more time to plan what goods cost when they arrive. A new expiry date would also tell them how far ahead to plan on the same terms. The Chinese ministry spokesperson gave no further details on Thursday. The milestones to look for are matching official announcements, a new date and any change to the written terms. Until those arrive, the January deadline still matters for anyone buying or selling under this arrangement.",
+      "recordings": {
+        "am_michael": {
+          "src": "audio/112/am_michael-china-confirms-truce-extension-work-b91d7ca18126.mp3",
+          "duration": 61.73
+        }
+      }
+    },
+    "cohere-north-code-enterprise-launch": {
+      "title": "Cohere launches a coding platform that lets companies choose the model",
+      "text": "Cohere launched an enterprise coding platform on Thursday called North Code. It brings together tools that can make and review software changes, with shared controls for the teams using them. A company can approve different models, including ones it already uses. The location of the platform is a separate question. Cohere says the service is available now on dedicated infrastructure it operates. Running the full stack in a customer’s cloud account or on its own premises is planned for next year. That distinction matters if a company has rules about where its code or internal records can be processed. It will have to check both the hosting arrangement and where its chosen model handles requests. This is the supplier’s launch description. The useful next evidence would be a firm release date for the additional hosting options and examples of how customers operate the system in their own environments, including what they can control day to day.",
+      "recordings": {
+        "am_michael": {
+          "src": "audio/112/am_michael-cohere-north-code-enterprise-launch-9bcf02213982.mp3",
           "duration": 62.45
         }
       }
     },
-    "doha-national-day-parade-access": {
-      "title": "Doha sets early access hours for Friday’s National Day parade",
-      "text": "The National Day organising committee has published the access plan for Friday morning on the Doha Corniche. The parade starts at nine. Public entry opens at five and is scheduled to close at seven thirty, so there’s an hour and a half between the last entry and the start. The Peninsula lists three designated parking areas. They’re Al Bidaa Al Gharbiyah, Al Messila, and the Imam Muhammad ibn Abd al-Wahab Mosque. Buses will take people from those parking areas to designated stops on the Corniche. After the parade, organisers say the buses will return to the same parking areas. There’s a separate Ministry of Transport notice for people using boats and jet skis. It covers the Doha waterfront between Hamad International Airport and the Pearl, and runs until eleven on Saturday night. The parade organisers’ announcement is the place to check the entry and shuttle details if you’re making plans for Friday.",
+    "nike-fiscal-quarter-direct-and-wholesale": {
+      "title": "Nike’s sales fall across wholesale and direct channels",
+      "text": "Nike reported eleven billion dollars of revenue for its fiscal second quarter, down eleven percent from a year earlier. That decline showed up in both distribution channels. Brand wholesale revenue, which is what Nike sells through other retailers, fell twelve percent. Nike Direct, which includes the company’s own stores and digital sales, fell nine percent. Digital sales declined faster than store sales. Meanwhile, gross margin edged up to forty point eight percent. Think of that margin as what’s left from a dollar of sales after covering the cost of the product. Nike says lower costs and favourable currency moves lifted the percentage, while heavier discounting held it back. A margin can rise when a company spends less on each unit and still leave the business with less money overall if sales fall enough. Over the next few quarters, watch whether orders from retailers and sales on Nike’s own sites start to recover, and how much discounting it takes.",
       "recordings": {
         "am_michael": {
-          "src": "audio/111/am_michael-doha-national-day-parade-access-c4645e9112cb.mp3",
-          "duration": 62.02
+          "src": "audio/112/am_michael-nike-fiscal-quarter-direct-and-wholesale-dc7eec09325c.mp3",
+          "duration": 64.3
         }
       }
     },
-    "eurozone-december-flash-pmi": {
-      "title": "Eurozone business activity grows at its slowest pace in six months",
-      "text": "In the eurozone, S and P Global’s early December survey says business output grew at its slowest pace in six months. The composite measure dropped from fifty-one point nine to fifty-one point three. A number above fifty signals expansion in this survey. It’s a reading from companies about how activity changed, so it can tell us something before the official output figures come in. One interesting detail is that new orders picked up a little even as output growth slowed. Some firms also said higher rates were weighing on demand, particularly in parts of the service sector. And companies’ selling prices rose at the slowest rate since March. The European Central Bank has a policy decision today. After that, I’d keep an eye on whether the increase in new orders leads to faster production or service activity in January. The December survey is preliminary, and the final numbers can still move.",
+    "schengen-holiday-border-queues": {
+      "title": "Airports warn of Schengen border queues before the holiday rush",
+      "text": "Four European airport and airline groups say holiday travellers could face long waits at Schengen border control. The entry and exit system applies to eligible short-stay travellers from outside the European Union when they cross an external Schengen border. For a first registration, a border officer normally takes a photo and scans fingerprints. At later crossings the officer can usually verify the record already on file. The airport groups say waits have eased since the summer, but some locations still see queues longer than three hours. They expect close to twenty-five thousand flights a day from December twenty-first through January tenth. They want member states to have more room to ease processing when queues become excessive. That request is a proposal from the industry. Which airports get the longest waits will depend on the flow of arrivals and the staff and equipment in place on the day. Local airport advice is the thing to check as your travel date approaches.",
       "recordings": {
         "am_michael": {
-          "src": "audio/111/am_michael-eurozone-december-flash-pmi-0bd2b82d2fa1.mp3",
-          "duration": 60.38
+          "src": "audio/112/am_michael-schengen-holiday-border-queues-70a84f7b117e.mp3",
+          "duration": 65.93
         }
       }
     },
-    "us-ai-workforce-hub-launch": {
-      "title": "A US tracker will follow how AI changes jobs",
-      "text": "The US Labor Department’s new workforce hub brings together government data and information from companies to track AI adoption and how it’s affecting work. Here’s one distinction that matters. A team can keep exactly the same number of people and still redesign a role. Staff might spend less time gathering information and more time checking it before a decision. You’d want to see changes in tasks, hiring and pay alongside the number of jobs. According to the Associated Press, the hub’s first report includes a Microsoft study that found no statistical link between how exposed an occupation was to AI and its employment level. That is a finding about the data examined. What would tell us more is repeated evidence across sectors, especially in entry-level hiring and in what workers report doing during the day. That’s how we could tell whether the early findings hold as more businesses use the technology.",
+    "history-caesarea-building-harbour-underwater": {
+      "title": "The harbour Herod’s builders cast underwater",
+      "text": "The harbour Herod’s builders cast underwater\n\nThe coast at Caesarea offered little natural shelter. To build a harbour there, Herod’s engineers had to move volcanic material across the Mediterranean and lower wooden forms into the sea.\n\nA port where the coast offered little shelter. Herod’s local and Roman builders worked on a site for his new harbour that the archaeologists Robert Hohlfelder, John Oleson and their colleagues describe as politically attractive and difficult for builders. On an exposed coastline, sheltered water for ships had to be created. The port, called Sebastos, took shape behind massive breakwaters. Their material made it possible to build large blocks in the water, close to where they would stay.\n\nThe ingredient came from across the sea. Mixing lime and volcanic ash with water produced a mortar that could harden underwater. Builders added pieces of stone to make concrete. Analysis of samples found that pozzolana, the volcanic ash, had been shipped east from the Bay of Naples. Using it on the scale of a harbour depended on the ability to load, transport and unload bulk material. The supply route was part of the construction method.\n\nThe mould could float before becoming a foundation. Divers found evidence for several ways to position the wooden forms. In one method, crews secured planks against the seabed and placed concrete inside. In another, they built a double-walled box on shore and towed it out. Mortar between its walls sank it into position. Workers could then fill the centre with concrete. The surviving wooden traces and cores give archaeologists clues to the sequence, although the reason for using several methods in one harbour is unresolved.\n\nWhat survived for the divers to find. Much of the harbour is now submerged. In 2005, the Roman Maritime Concrete Study recovered five cores from its structures, including from blocks in the southern breakwater and near the tip of the northern one. Those remains preserve evidence of how crews worked as much as what they built. A mortar that could set underwater mattered because builders also had a way to place whole blocks where waves would otherwise make construction difficult.",
       "recordings": {
         "am_michael": {
-          "src": "audio/111/am_michael-us-ai-workforce-hub-launch-1339c05ae71b.mp3",
-          "duration": 62.14
-        }
-      }
-    },
-    "sysco-jetro-restaurant-depot-close": {
-      "title": "Sysco buys the warehouses independent restaurants shop in",
-      "text": "Sysco’s purchase of Jetro Restaurant Depot puts two ways of buying food under the same owner. Picture a restaurant that plans its regular order for delivery and then runs short before a busy evening. Having a warehouse it can visit gives it another option. Jetro brings a hundred and seventy-two US stores to the deal, and Sysco says Jetro will operate as a separate segment. Sysco projects about two hundred and fifty million dollars in annual net savings within three years, mostly from procurement and getting goods into its network. That’s a target for what the combined business spends. What independent restaurants pay is still open. The Federal Trade Commission split on whether to challenge the deal, so the case did not go forward. Its chair voted to challenge it and raised competition concerns. For an operator, the useful comparison over time is the cost of the same case sizes, along with delivery minimums and which goods are reliably available.",
-      "recordings": {
-        "am_michael": {
-          "src": "audio/111/am_michael-sysco-jetro-restaurant-depot-close-79350fe7fd62.mp3",
-          "duration": 63.67
-        }
-      }
-    },
-    "canada-northern-air-crew-fatigue-exemptions": {
-      "title": "Canada gives northern air operators conditional crew-scheduling flexibility",
-      "text": "Think about a small air carrier in northern Canada that has to replace a crew member at short notice. The distances can be long, weather can change quickly and spare crews may be hours away. Meanwhile, the people waiting on the flight may be travelling for a medical appointment or may live somewhere with few alternatives. The governments of Nunavut, Yukon and the Northwest Territories say Transport Canada has approved limited exemptions from federal flight and duty time rules for eligible operators. The approved exemptions require a fatigue risk management programme. The territories say the process was developed with input from northern operators and scientific evidence. Giving a small operator more flexibility can help with scheduling. How well it works depends on the details of the operator’s programme and what happens in practice. I’d look for which carriers participate, whether cancellations fall and how fatigue is monitored when crews are needed at short notice.",
-      "recordings": {
-        "am_michael": {
-          "src": "audio/111/am_michael-canada-northern-air-crew-fatigue-exemptions-d9b9f1dee22b.mp3",
-          "duration": 64.06
-        }
-      }
-    },
-    "history-beemster-polder-lake-to-farmland": {
-      "title": "How the Dutch turned a lake into a grid of farms",
-      "text": "How the Dutch turned a lake into a grid of farms\n\nAt Beemster, draining the lake took windmills, a bank and a canal. Turning the exposed bed into farms took a survey, an agreement over who got which land and a way to keep the water out.\n\nA nearly empty lake fills again. In 1607, investors received permission to drain the Beemster, a large lake in North Holland. Work began the following spring. The builders enclosed the basin with a ring dike and canal, then used windmills to lift water from the lake. Parts of the bed were visible by the end of 1609. A storm in January 1610 breached the Waterlandse sea dike and flooded the basin again. The investors raised more capital and resumed work.\n\nThe plan was drawn before the land was dry. In 1611, the investors began making decisions about roads, ditches and settlements. They chose a grid in which roads formed large squares and drainage ditches divided the land into smaller blocks. Within those blocks the surveyor laid out long plots. The geometry made it possible to plan access and parcel boundaries together, while reserving crossroads for villages and markets. Some of the planned villages never grew as envisaged.\n\nFrom lake bed to leases. In May 1612 the lake bed was dry. Owners received their plots that July and rented farmland to farmers. The municipality records that Beemster farms were substantially larger than those around them. The people with land to let and the people who worked it occupied different positions in this new agricultural economy. A map could make clear who held which parcel and still leave the whole district dependent on shared waterworks.\n\nThe water still had to go somewhere. The dike and drainage system let the land function as a polder, a low area where the water level is managed. That ongoing work sat underneath the straight roads and individual farms. The grid remains visible more than four centuries later, and UNESCO listed Beemster in 1999. Its history is a useful reminder that a piece of land can be owned privately and still owe its existence to infrastructure that serves many owners.",
-      "recordings": {
-        "am_michael": {
-          "src": "audio/111/am_michael-history-beemster-polder-lake-to-farmland-469c259b1532.mp3",
-          "duration": 144.67
+          "src": "audio/112/am_michael-history-caesarea-building-harbour-underwater-82249f0e61d4.mp3",
+          "duration": 144.43
         }
       }
     }

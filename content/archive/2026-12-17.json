@@ -1,0 +1,366 @@
+{
+  "date": {
+    "display": "Thursday, 17 December 2026",
+    "edition": "111",
+    "updated": "7:10 AM"
+  },
+  "worldSentence": "Russia and Ukraine carried out their largest prisoner swap so far, eurozone business growth slowed, and Sysco brought a warehouse chain for independent restaurants into its distribution business.",
+  "standfirst": "Friday’s Corniche access hours, what a new AI jobs tracker can measure, and how Dutch investors built farmland out of a lake.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from today’s edition",
+    "signals": [
+      {
+        "label": "PRISONERS RELEASED",
+        "value": "2,000+",
+        "text": "Across two days and both sides of the Russia–Ukraine exchange."
+      },
+      {
+        "label": "CORNICHE ENTRY",
+        "value": "7:30 a.m.",
+        "text": "The announced Friday cutoff for public access before the parade."
+      },
+      {
+        "label": "JETRO NETWORK",
+        "value": "172",
+        "text": "Warehouse stores in the business Sysco acquired."
+      }
+    ],
+    "note": "Wednesday’s releases account for 1,004 of the prisoners returned over the two days."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "ukraine-russia-december-prisoner-exchange",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · Al Jazeera",
+      "title": "Russia and Ukraine complete their largest prisoner exchange of the war",
+      "changed": "Each side released 502 people on Wednesday. Across the two days, just over 2,000 prisoners were returned in a US-mediated exchange.",
+      "matters": "For families, the agreement brought people home. It also showed that the two governments can carry out a limited deal while fighting continues.",
+      "watch": "Whether the further releases discussed by officials take place by year-end.",
+      "background": {
+        "title": "An agreement with a countable result",
+        "text": "The AP traced the deal to November talks in Abu Dhabi. US envoys travelled to Belarus for the second day of the exchange. Al Jazeera reported deadly Russian attacks on Ukraine around the same time.",
+        "known": "Officials reported 502 people released from each side on Wednesday.",
+        "new": "The second handover brought the two-day total above 2,000.",
+        "unknown": "How many people will be freed in further exchanges and when."
+      },
+      "sources": [
+        {
+          "label": "Associated Press via OPB · the completed swap",
+          "url": "https://www.opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys/"
+        },
+        {
+          "label": "Al Jazeera · the exchange and continued strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ],
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "What the two sides carried out",
+        "note": "The prisoner handover gives November’s Abu Dhabi talks a concrete outcome.",
+        "break": false
+      }
+    },
+    {
+      "number": "02",
+      "id": "doha-national-day-parade-access",
+      "category": "Qatar & Gulf",
+      "sourceNote": "The Peninsula · ILoveQatar",
+      "title": "Doha sets early access hours for Friday’s National Day parade",
+      "changed": "Organisers said the Corniche parade starts at 9 a.m. on 18 December, with public entry between 5 and 7:30 a.m.",
+      "matters": "The last entry is 90 minutes before the parade, and organisers plan shuttles from three designated parking areas.",
+      "watch": "Check for changes to access and transport notices before heading to the Corniche.",
+      "sources": [
+        {
+          "label": "The Peninsula · organisers’ parade and shuttle timetable",
+          "url": "https://thepeninsulaqatar.com/article/16/12/2026/organising-committee-announces-qatar-national-day-parade-timings"
+        },
+        {
+          "label": "ILoveQatar · Ministry of Transport notice",
+          "url": "https://www.iloveqatar.net/news/general/maritime-activities-suspended-17-19-december-qatar-national-day-2026"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Qatar & Gulf",
+        "title": "A practical note for Friday",
+        "note": "Organisers have announced access hours and shuttle parking.",
+        "break": true
+      }
+    },
+    {
+      "number": "03",
+      "id": "eurozone-december-flash-pmi",
+      "category": "Economy & markets",
+      "sourceNote": "S&P Global · European Central Bank",
+      "title": "Eurozone business activity grows at its slowest pace in six months",
+      "changed": "S&P Global’s preliminary December composite index fell from 51.9 to 51.3, while growth in new orders picked up.",
+      "matters": "Output is still expanding in the survey. Firms also raised selling prices at the slowest pace since March.",
+      "watch": "Thursday’s ECB decision and whether January output follows the improvement in orders.",
+      "sources": [
+        {
+          "label": "S&P Global · December flash eurozone PMI",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/eurozone-flash-pmi-slips-to-six-month-low-in-december-as-higher-interest-rates-take-a-growing-toll"
+        },
+        {
+          "label": "ECB · Governing Council calendar",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Economy & markets",
+        "title": "A slower month for business",
+        "note": "The flash survey comes ahead of Thursday’s ECB decision.",
+        "break": true
+      }
+    },
+    {
+      "number": "04",
+      "id": "us-ai-workforce-hub-launch",
+      "category": "AI & technology",
+      "sourceNote": "US Department of Labor · Associated Press",
+      "title": "A US tracker will follow how AI changes jobs",
+      "changed": "The US Department of Labor launched a hub on Wednesday that combines federal data with information from businesses to track AI adoption, skills and employment.",
+      "matters": "A company can automate parts of a role while keeping its headcount steady. Measuring tasks and hiring separately can show where jobs are changing first.",
+      "watch": "Whether the hub publishes comparable evidence on entry-level hiring, wages and worker experience across industries.",
+      "background": {
+        "title": "What a jobs total leaves out",
+        "text": "A role can keep its title and still change substantially if staff spend less time drafting and more time reviewing. Job postings, worker surveys and payroll data each capture a different part of that shift.",
+        "known": "The hub says it tracks changes in demand for jobs and skills, technology adoption and workers’ experience.",
+        "new": "AP reports that the opening analysis includes a Microsoft study that found no statistical link between occupational AI exposure and employment levels.",
+        "unknown": "How much that finding generalises across employers or holds over time."
+      },
+      "evidence": {
+        "left": {
+          "label": "Employment levels",
+          "text": "An occupation’s total headcount can stay steady while hiring slows or the work assigned to each person changes."
+        },
+        "right": {
+          "label": "Tools and tasks",
+          "text": "Company data can help track which tools are used. Worker surveys can add information about how assignments and workloads change."
+        }
+      },
+      "sources": [
+        {
+          "label": "US Department of Labor · SI Workforce Hub",
+          "url": "https://siworkforcehub.gov/"
+        },
+        {
+          "label": "Associated Press via ABC News · launch and early findings",
+          "url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "What AI changes at work",
+        "note": "Early findings will need to hold across sectors and over time.",
+        "break": true
+      }
+    },
+    {
+      "number": "05",
+      "id": "sysco-jetro-restaurant-depot-close",
+      "category": "Business & consumer",
+      "sourceNote": "Sysco · Federal Trade Commission",
+      "title": "Sysco buys the warehouses independent restaurants shop in",
+      "changed": "Sysco closed its purchase of Jetro Restaurant Depot on Wednesday, taking in 172 cash-and-carry warehouses across 36 US states.",
+      "matters": "A delivered-food wholesaler now also owns a large chain that lets restaurant operators shop for supplies themselves.",
+      "watch": "Whether the combined business changes case prices, pack sizes, delivery minimums or local assortment.",
+      "background": {
+        "title": "Why the two ways of buying matter",
+        "text": "A delivery arrangement saves a trip and can simplify planned orders. Picking up goods gives a kitchen flexibility when it runs short. Each comes with a different mix of staff time, minimum orders and delivery costs. The merged company can spread some purchasing and logistics costs across both routes to market.",
+        "known": "Jetro will operate as a standalone segment within Sysco. The FTC split 1–1 on whether to bring a challenge, closing its investigation.",
+        "new": "Sysco targets roughly $250 million in annual net cost savings within three years, mainly in procurement and inbound supply.",
+        "unknown": "How much of any saving reaches a restaurant’s invoice."
+      },
+      "evidence": {
+        "left": {
+          "label": "Sysco’s case",
+          "text": "The company says joint buying and a wider assortment can benefit customers. Its cost-saving estimate is a target."
+        },
+        "right": {
+          "label": "The chair’s concern",
+          "text": "FTC chair Andrew Ferguson voted to challenge the acquisition and raised concerns about competition and food supply costs."
+        }
+      },
+      "sources": [
+        {
+          "label": "Sysco · deal close and integration plans",
+          "url": "https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374"
+        },
+        {
+          "label": "FTC chair · the split vote and competition concerns",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/sysco-rd-chairman-ferguson-statement.pdf#page=1"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Business & consumer",
+        "title": "Two ways to stock a kitchen",
+        "note": "Sysco adds collection to its distribution business.",
+        "break": true
+      }
+    },
+    {
+      "number": "06",
+      "id": "canada-northern-air-crew-fatigue-exemptions",
+      "category": "Aviation & tourism",
+      "sourceNote": "Governments of Nunavut, Northwest Territories and Yukon",
+      "title": "Canada gives northern air operators conditional crew-scheduling flexibility",
+      "changed": "The three territorial governments said Wednesday that Transport Canada approved limited exemptions from federal flight and duty rules for eligible northern carriers.",
+      "matters": "Small carriers serving remote communities face long distances, unpredictable weather and limited options for replacing crew, the governments said.",
+      "watch": "Which carriers take up the exemptions and how reliability and fatigue outcomes are monitored.",
+      "sources": [
+        {
+          "label": "Government of Nunavut · joint territorial statement",
+          "url": "https://www.gov.nu.ca/en/print/pdf/node/90822#page=1"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "Keeping northern flights running",
+        "note": "Participating carriers must have a fatigue risk management programme.",
+        "break": true
+      }
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A sea otter can read fine textures with its paws",
+      "text": "From the research archive. In a 2018 experiment, one sea otter distinguished between grooved surfaces with either her paws or whiskers. Her paws detected smaller differences, and she performed similarly in air and underwater. That helps explain how touch can be useful when prey is buried or hard to see.",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/d/804/files/2019/06/pub_192_2018.pdf#page=2"
+    },
+    {
+      "label": "Trade",
+      "title": "Beijing says Washington is open to selling more chips",
+      "text": "China’s account of Tuesday’s meeting says Trump indicated willingness to export more chips. It specifies no chip models or licensing changes. The next useful evidence is published policy.",
+      "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+    },
+    {
+      "label": "US consumers",
+      "title": "November US retail sales were broadly flat from October",
+      "text": "The advance Census estimate puts retail and food-service sales at $748.7 billion, virtually unchanged month to month. The series is adjusted for seasonality and reported in current dollars.",
+      "url": "https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+    }
+  ],
+  "attention": {
+    "title": "Read the FTC chair’s account of the Sysco vote",
+    "text": "It explains why the investigation closed after a split vote and lays out the concern about competition. It is a short counterweight to the buyer’s published savings target.",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/sysco-rd-chairman-ferguson-statement.pdf#page=1"
+  },
+  "ignore": {
+    "title": "Wednesday’s stock rebound as a verdict on AI",
+    "text": "One session gives little evidence about whether AI spending will earn a return. Look to earnings, investment plans and cash flow for that."
+  },
+  "history": {
+    "id": "history-beemster-polder-lake-to-farmland",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1607–1612 · North Holland",
+    "title": "How the Dutch turned a lake into a grid of farms",
+    "deck": "At Beemster, draining the lake took windmills, a bank and a canal. Turning the exposed bed into farms took a survey, an agreement over who got which land and a way to keep the water out.",
+    "sections": [
+      {
+        "title": "A nearly empty lake fills again",
+        "text": "In 1607, investors received permission to drain the Beemster, a large lake in North Holland. Work began the following spring. The builders enclosed the basin with a ring dike and canal, then used windmills to lift water from the lake. Parts of the bed were visible by the end of 1609. A storm in January 1610 breached the Waterlandse sea dike and flooded the basin again. The investors raised more capital and resumed work."
+      },
+      {
+        "title": "The plan was drawn before the land was dry",
+        "text": "In 1611, the investors began making decisions about roads, ditches and settlements. They chose a grid in which roads formed large squares and drainage ditches divided the land into smaller blocks. Within those blocks the surveyor laid out long plots. The geometry made it possible to plan access and parcel boundaries together, while reserving crossroads for villages and markets. Some of the planned villages never grew as envisaged."
+      },
+      {
+        "title": "From lake bed to leases",
+        "text": "In May 1612 the lake bed was dry. Owners received their plots that July and rented farmland to farmers. The municipality records that Beemster farms were substantially larger than those around them. The people with land to let and the people who worked it occupied different positions in this new agricultural economy. A map could make clear who held which parcel and still leave the whole district dependent on shared waterworks."
+      },
+      {
+        "title": "The water still had to go somewhere",
+        "text": "The dike and drainage system let the land function as a polder, a low area where the water level is managed. That ongoing work sat underneath the straight roads and individual farms. The grid remains visible more than four centuries later, and UNESCO listed Beemster in 1999. Its history is a useful reminder that a piece of land can be owned privately and still owe its existence to infrastructure that serves many owners."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1607",
+        "text": "The investors obtain a concession to drain the lake."
+      },
+      {
+        "date": "January 1610",
+        "text": "A storm breaches a sea dike and floods the nearly drained basin."
+      },
+      {
+        "date": "1611",
+        "text": "The project’s backers agree on the grid of roads, ditches and plots."
+      },
+      {
+        "date": "May and July 1612",
+        "text": "The basin is dry in May. Plots are allocated to owners in July."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hollands Noorderkwartier Water Authority · engineering, finance and layout",
+        "url": "https://en.hhnk.nl/de-beemster"
+      },
+      {
+        "label": "Municipality of Purmerend · land allocation, leases and farms",
+        "url": "https://purmerend.nl/over-purmerend/historie-en-erfgoed/geschiedenis-van-de-beemsterpolder"
+      },
+      {
+        "label": "UNESCO · the Beemster Polder",
+        "url": "https://whc.unesco.org/en/list/899/"
+      }
+    ],
+    "thesis": "The investors could divide a lake bed into separate farms only after building a drainage system the whole district depended on."
+  },
+  "threads": [
+    {
+      "status": "Beijing describes chip cooperation",
+      "title": "Trade agreements and tariff deadlines",
+      "text": "Look for US licensing terms and a written extension before January’s truce deadline.",
+      "progress": 54
+    },
+    {
+      "status": "Two days of handovers completed",
+      "title": "Prisoner exchanges between Russia and Ukraine",
+      "text": "Follow the number of people returned and the dates of any further handovers.",
+      "progress": 47
+    },
+    {
+      "status": "December flash survey shows slower growth",
+      "title": "Eurozone rates and business demand",
+      "text": "Compare the ECB’s guidance with business orders and prices once the final survey is out.",
+      "progress": 43
+    }
+  ]
+}

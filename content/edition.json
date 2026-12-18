@@ -1,16 +1,16 @@
 {
   "date": {
-    "display": "Thursday, 17 December 2026",
-    "edition": "111",
-    "updated": "7:10 AM"
+    "display": "Friday, 18 December 2026",
+    "edition": "112",
+    "updated": "7:08 AM"
   },
-  "worldSentence": "Russia and Ukraine carried out their largest prisoner swap so far, eurozone business growth slowed, and Sysco brought a warehouse chain for independent restaurants into its distribution business.",
-  "standfirst": "Friday’s Corniche access hours, what a new AI jobs tracker can measure, and how Dutch investors built farmland out of a lake.",
+  "worldSentence": "The European Central Bank raised its policy rates, China confirmed talks to extend its US trade truce, and European airports warned of holiday border delays.",
+  "standfirst": "Inside Doha’s new stadium exhibition, what Nike’s sales channels tell us about demand, and how a lotus leaf cleans itself with water.",
   "listenTime": "12 min",
   "coverage": [
     {
       "count": 1,
-      "label": "World affairs"
+      "label": "Economy & markets"
     },
     {
       "count": 1,
@@ -18,7 +18,7 @@
     },
     {
       "count": 1,
-      "label": "Economy & markets"
+      "label": "World affairs"
     },
     {
       "count": 1,
@@ -37,220 +37,226 @@
     "title": "Three numbers from today’s edition",
     "signals": [
       {
-        "label": "PRISONERS RELEASED",
-        "value": "2,000+",
-        "text": "Across two days and both sides of the Russia–Ukraine exchange."
+        "label": "ECB DEPOSIT RATE",
+        "value": "2.75%",
+        "text": "The new rate takes effect on 23 December."
       },
       {
-        "label": "CORNICHE ENTRY",
-        "value": "7:30 a.m.",
-        "text": "The announced Friday cutoff for public access before the parade."
+        "label": "NIKE QUARTERLY SALES",
+        "value": "−11%",
+        "text": "Year-on-year change in company revenue, to $11 billion."
       },
       {
-        "label": "JETRO NETWORK",
-        "value": "172",
-        "text": "Warehouse stores in the business Sysco acquired."
+        "label": "HOLIDAY FLIGHTS",
+        "value": "≈25,000",
+        "text": "Average daily flights expected by industry groups from 21 December to 10 January."
       }
     ],
-    "note": "Wednesday’s releases account for 1,004 of the prisoners returned over the two days."
+    "note": "The holiday traffic figure is a forecast from the groups calling for shorter border queues."
   },
   "stories": [
     {
       "number": "01",
-      "id": "ukraine-russia-december-prisoner-exchange",
-      "category": "World affairs",
-      "sourceNote": "Associated Press · Al Jazeera",
-      "title": "Russia and Ukraine complete their largest prisoner exchange of the war",
-      "changed": "Each side released 502 people on Wednesday. Across the two days, just over 2,000 prisoners were returned in a US-mediated exchange.",
-      "matters": "For families, the agreement brought people home. It also showed that the two governments can carry out a limited deal while fighting continues.",
-      "watch": "Whether the further releases discussed by officials take place by year-end.",
+      "id": "ecb-hikes-boe-holds-december",
+      "category": "Economy & markets",
+      "sourceNote": "European Central Bank · Bank of England",
+      "title": "The ECB raises rates while the Bank of England holds",
+      "changed": "The ECB raised its deposit rate by a quarter point to 2.75%, effective 23 December. The Bank of England held at 4% on a 5–4 vote.",
+      "matters": "Europe’s rate decisions are diverging as policymakers judge how much of the energy shock will carry into other prices.",
+      "watch": "Watch services inflation, pay growth and whether energy costs stay high through winter.",
       "background": {
-        "title": "An agreement with a countable result",
-        "text": "The AP traced the deal to November talks in Abu Dhabi. US envoys travelled to Belarus for the second day of the exchange. Al Jazeera reported deadly Russian attacks on Ukraine around the same time.",
-        "known": "Officials reported 502 people released from each side on Wednesday.",
-        "new": "The second handover brought the two-day total above 2,000.",
-        "unknown": "How many people will be freed in further exchanges and when."
+        "title": "What can spread beyond the fuel bill",
+        "text": "The ECB said a more persistent energy shock could gradually feed into underlying prices, even though it has had limited impact on underlying inflation and wages so far. In the UK, wholesale energy prices had fallen since the previous meeting, and November inflation came in below the Bank of England’s forecast.",
+        "known": "The ECB announced a 25-basis-point increase. Four UK policymakers backed the same size rise, and five voted to hold.",
+        "new": "Eurosystem staff now expect inflation excluding energy and food to average 2.8% in 2027. The Bank of England reduced its estimate of the UK headline inflation peak to around 4%.",
+        "unknown": "How much of the shock will feed through to European household prices and wages, and how long the effect will last."
+      },
+      "evidence": {
+        "left": {
+          "label": "Eurozone · forecast",
+          "text": "Eurosystem staff project headline inflation of 3.1% on average in 2027, against a 2% medium-term target."
+        },
+        "right": {
+          "label": "UK · latest reading",
+          "text": "November consumer inflation was 3.6%, 0.3 percentage points below the Bank of England’s prior forecast."
+        }
       },
       "sources": [
         {
-          "label": "Associated Press via OPB · the completed swap",
-          "url": "https://www.opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys/"
+          "label": "European Central Bank · decision and staff forecasts",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
         },
         {
-          "label": "Al Jazeera · the exchange and continued strikes",
-          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+          "label": "Bank of England · decision and minutes",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
         }
       ],
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "What the two sides carried out",
-        "note": "The prisoner handover gives November’s Abu Dhabi talks a concrete outcome.",
+        "title": "Two responses to higher energy prices",
+        "note": "Frankfurt tightened. Four of nine Bank of England voters wanted to do the same.",
         "break": false
       }
     },
     {
       "number": "02",
-      "id": "doha-national-day-parade-access",
+      "id": "khalifa-stadium-architecture-exhibition",
       "category": "Qatar & Gulf",
-      "sourceNote": "The Peninsula · ILoveQatar",
-      "title": "Doha sets early access hours for Friday’s National Day parade",
-      "changed": "Organisers said the Corniche parade starts at 9 a.m. on 18 December, with public entry between 5 and 7:30 a.m.",
-      "matters": "The last entry is 90 minutes before the parade, and organisers plan shuttles from three designated parking areas.",
-      "watch": "Check for changes to access and transport notices before heading to the Corniche.",
+      "sourceNote": "Qatar Museums · 3-2-1 Qatar Olympic and Sports Museum",
+      "title": "Doha puts 50 years of Khalifa Stadium design on display",
+      "changed": "A new exhibition at the 3-2-1 Qatar Olympic and Sports Museum traces how Khalifa International Stadium and other sporting venues have evolved.",
+      "matters": "Drawings and models let visitors compare the stadium that opened in 1976 with newer venues, including Al Janoub and Al Bayt.",
+      "watch": "The museum says it is open its regular Friday hours for National Day, 1:30–7 p.m. The exhibition runs through 31 March.",
       "sources": [
         {
-          "label": "The Peninsula · organisers’ parade and shuttle timetable",
-          "url": "https://thepeninsulaqatar.com/article/16/12/2026/organising-committee-announces-qatar-national-day-parade-timings"
+          "label": "Qatar Museums · exhibition and visitor information",
+          "url": "https://qm.org.qa/en/calendar/sports-and-architecture-khalifa-stadium/"
         },
         {
-          "label": "ILoveQatar · Ministry of Transport notice",
-          "url": "https://www.iloveqatar.net/news/general/maritime-activities-suspended-17-19-december-qatar-national-day-2026"
+          "label": "3-2-1 Qatar Olympic and Sports Museum · National Day opening",
+          "url": "https://321qosm.org.qa/en/"
         }
       ],
       "lead": false,
       "group": {
         "label": "Qatar & Gulf",
-        "title": "A practical note for Friday",
-        "note": "Organisers have announced access hours and shuttle parking.",
+        "title": "How Doha built places for sport",
+        "note": "The exhibition is included with museum admission.",
         "break": true
       }
     },
     {
       "number": "03",
-      "id": "eurozone-december-flash-pmi",
-      "category": "Economy & markets",
-      "sourceNote": "S&P Global · European Central Bank",
-      "title": "Eurozone business activity grows at its slowest pace in six months",
-      "changed": "S&P Global’s preliminary December composite index fell from 51.9 to 51.3, while growth in new orders picked up.",
-      "matters": "Output is still expanding in the survey. Firms also raised selling prices at the slowest pace since March.",
-      "watch": "Thursday’s ECB decision and whether January output follows the improvement in orders.",
+      "id": "china-confirms-truce-extension-work",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "Beijing confirms it is working to extend the US trade truce",
+      "changed": "China’s Commerce Ministry said on Thursday that teams from both countries will work to extend the arrangements negotiated in Kuala Lumpur.",
+      "matters": "The current truce expires in January. An extension would keep the highest tariffs at bay for longer.",
+      "watch": "Look for a revised expiry date and written terms. Beijing’s announcement gave neither.",
       "sources": [
         {
-          "label": "S&P Global · December flash eurozone PMI",
-          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/eurozone-flash-pmi-slips-to-six-month-low-in-december-as-higher-interest-rates-take-a-growing-toll"
-        },
-        {
-          "label": "ECB · Governing Council calendar",
-          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+          "label": "Associated Press · Beijing’s confirmation and the January deadline",
+          "url": "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936"
         }
       ],
       "lead": false,
       "group": {
-        "label": "Economy & markets",
-        "title": "A slower month for business",
-        "note": "The flash survey comes ahead of Thursday’s ECB decision.",
+        "label": "World affairs",
+        "title": "A tariff deadline approaches",
+        "note": "China has confirmed the talks. The extension remains to be agreed.",
         "break": true
       }
     },
     {
       "number": "04",
-      "id": "us-ai-workforce-hub-launch",
+      "id": "cohere-north-code-enterprise-launch",
       "category": "AI & technology",
-      "sourceNote": "US Department of Labor · Associated Press",
-      "title": "A US tracker will follow how AI changes jobs",
-      "changed": "The US Department of Labor launched a hub on Wednesday that combines federal data with information from businesses to track AI adoption, skills and employment.",
-      "matters": "A company can automate parts of a role while keeping its headcount steady. Measuring tasks and hiring separately can show where jobs are changing first.",
-      "watch": "Whether the hub publishes comparable evidence on entry-level hiring, wages and worker experience across industries.",
-      "background": {
-        "title": "What a jobs total leaves out",
-        "text": "A role can keep its title and still change substantially if staff spend less time drafting and more time reviewing. Job postings, worker surveys and payroll data each capture a different part of that shift.",
-        "known": "The hub says it tracks changes in demand for jobs and skills, technology adoption and workers’ experience.",
-        "new": "AP reports that the opening analysis includes a Microsoft study that found no statistical link between occupational AI exposure and employment levels.",
-        "unknown": "How much that finding generalises across employers or holds over time."
-      },
-      "evidence": {
-        "left": {
-          "label": "Employment levels",
-          "text": "An occupation’s total headcount can stay steady while hiring slows or the work assigned to each person changes."
-        },
-        "right": {
-          "label": "Tools and tasks",
-          "text": "Company data can help track which tools are used. Worker surveys can add information about how assignments and workloads change."
-        }
-      },
+      "sourceNote": "Cohere · FlowSynt",
+      "title": "Cohere launches a coding platform that lets companies choose the model",
+      "changed": "Cohere launched North Code for enterprises on Thursday, with dedicated Cohere hosting at launch and installation on customers’ premises planned for 2027.",
+      "matters": "A buyer can choose which model its teams use for coding and review. Where the platform itself runs is a separate purchasing decision.",
+      "watch": "Watch for delivery dates and customer evidence for the on-premises option.",
       "sources": [
         {
-          "label": "US Department of Labor · SI Workforce Hub",
-          "url": "https://siworkforcehub.gov/"
+          "label": "Cohere · North Code launch and deployment options",
+          "url": "https://cohere.com/blog/introducing-north-code"
         },
         {
-          "label": "Associated Press via ABC News · launch and early findings",
-          "url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458"
+          "label": "FlowSynt · hosted and on-premises deployment plans",
+          "url": "https://news.flowsynt.com/cohere-north-code-sovereign-coding-platform-2026-12-17/"
         }
       ],
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "What AI changes at work",
-        "note": "Early findings will need to hold across sectors and over time.",
+        "title": "A choice of models and hosting",
+        "note": "The first release runs on dedicated Cohere infrastructure.",
         "break": true
       }
     },
     {
       "number": "05",
-      "id": "sysco-jetro-restaurant-depot-close",
+      "id": "nike-fiscal-quarter-direct-and-wholesale",
       "category": "Business & consumer",
-      "sourceNote": "Sysco · Federal Trade Commission",
-      "title": "Sysco buys the warehouses independent restaurants shop in",
-      "changed": "Sysco closed its purchase of Jetro Restaurant Depot on Wednesday, taking in 172 cash-and-carry warehouses across 36 US states.",
-      "matters": "A delivered-food wholesaler now also owns a large chain that lets restaurant operators shop for supplies themselves.",
-      "watch": "Whether the combined business changes case prices, pack sizes, delivery minimums or local assortment.",
+      "sourceNote": "Nike · US Securities and Exchange Commission",
+      "title": "Nike’s sales fall across wholesale and direct channels",
+      "changed": "Nike reported an 11% year-on-year drop in quarterly revenue to $11 billion. Nike Brand wholesale fell 12%, Nike Direct fell 9%, and gross margin edged up to 40.8%.",
+      "matters": "The channel breakdown shows a sales problem across the business, even as lower product costs helped protect margin.",
+      "watch": "Watch whether wholesale orders and online sales stabilise, and whether the company can sell through stock with fewer discounts.",
       "background": {
-        "title": "Why the two ways of buying matter",
-        "text": "A delivery arrangement saves a trip and can simplify planned orders. Picking up goods gives a kitchen flexibility when it runs short. Each comes with a different mix of staff time, minimum orders and delivery costs. The merged company can spread some purchasing and logistics costs across both routes to market.",
-        "known": "Jetro will operate as a standalone segment within Sysco. The FTC split 1–1 on whether to bring a challenge, closing its investigation.",
-        "new": "Sysco targets roughly $250 million in annual net cost savings within three years, mainly in procurement and inbound supply.",
-        "unknown": "How much of any saving reaches a restaurant’s invoice."
+        "title": "Why falling sales and a higher margin can coexist",
+        "text": "Gross margin measures the share of each sales dollar left after the cost of products sold. Nike said lower tariffs in North America, supply-chain changes and favourable currency movements helped its margin, while heavier discounting offset part of the gain. The improvement in that percentage came alongside an 11% decline in revenue.",
+        "known": "Nike’s own brand digital sales fell 13%, while sales at Nike-owned stores fell 4%.",
+        "new": "Nike reported a 20-basis-point rise in gross margin, to 40.8%.",
+        "unknown": "Whether newer products can build demand and reduce the need for discounting over the next few quarters."
       },
       "evidence": {
         "left": {
-          "label": "Sysco’s case",
-          "text": "The company says joint buying and a wider assortment can benefit customers. Its cost-saving estimate is a target."
+          "label": "Through other retailers",
+          "text": "Nike Brand wholesale revenue was $6.6 billion, with declines led by North America, Greater China and Europe, the Middle East and Africa."
         },
         "right": {
-          "label": "The chair’s concern",
-          "text": "FTC chair Andrew Ferguson voted to challenge the acquisition and raised concerns about competition and food supply costs."
+          "label": "Through Nike’s own channels",
+          "text": "Nike Direct revenue was $4.2 billion. Digital sales fell faster than sales at the brand’s own stores."
         }
       },
       "sources": [
         {
-          "label": "Sysco · deal close and integration plans",
-          "url": "https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374"
-        },
-        {
-          "label": "FTC chair · the split vote and competition concerns",
-          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/sysco-rd-chairman-ferguson-statement.pdf#page=1"
+          "label": "Nike’s SEC filing · quarterly results",
+          "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm"
         }
       ],
       "lead": false,
       "group": {
         "label": "Business & consumer",
-        "title": "Two ways to stock a kitchen",
-        "note": "Sysco adds collection to its distribution business.",
+        "title": "What changed across Nike’s sales channels",
+        "note": "Margin improved slightly while both wholesale and direct sales contracted.",
         "break": true
       }
     },
     {
       "number": "06",
-      "id": "canada-northern-air-crew-fatigue-exemptions",
+      "id": "schengen-holiday-border-queues",
       "category": "Aviation & tourism",
-      "sourceNote": "Governments of Nunavut, Northwest Territories and Yukon",
-      "title": "Canada gives northern air operators conditional crew-scheduling flexibility",
-      "changed": "The three territorial governments said Wednesday that Transport Canada approved limited exemptions from federal flight and duty rules for eligible northern carriers.",
-      "matters": "Small carriers serving remote communities face long distances, unpredictable weather and limited options for replacing crew, the governments said.",
-      "watch": "Which carriers take up the exemptions and how reliability and fatigue outcomes are monitored.",
+      "sourceNote": "ACI Europe · Council of the EU",
+      "title": "Airports warn of Schengen border queues before the holiday rush",
+      "changed": "Four airport and airline groups asked authorities on Thursday for more flexibility to ease queues under the Schengen Entry/Exit System.",
+      "matters": "The groups report waits routinely above an hour at many major airports. Border processing can become a bottleneck for connections and departures.",
+      "watch": "Watch for airport-specific advice and whether authorities add staff or ease processing at busy times.",
+      "background": {
+        "title": "Which travellers go through the new checks",
+        "text": "The system records eligible short-stay travellers from outside the EU at Schengen’s external borders. A first registration normally captures a photo and fingerprints. At later crossings, border staff generally verify the existing record. The available equipment and staffing matter when several flights reach the border at once.",
+        "known": "The trade groups say some locations still exceed three hours, even after waiting times eased from peak summer.",
+        "new": "They are asking for lasting flexibility to partially suspend processing when waits become excessive, plus changes to staffing and technology.",
+        "unknown": "Whether authorities will adopt the proposals and which airports will see the longest waits over the holidays."
+      },
+      "evidence": {
+        "left": {
+          "label": "The EU’s system",
+          "text": "The system was fully operational in April 2026 and replaces manual passport stamps for travellers in scope."
+        },
+        "right": {
+          "label": "The airport groups’ outlook",
+          "text": "They forecast close to 25,000 daily flights from 21 December through 10 January, up 3.5% from the prior holiday period."
+        }
+      },
       "sources": [
         {
-          "label": "Government of Nunavut · joint territorial statement",
-          "url": "https://www.gov.nu.ca/en/print/pdf/node/90822#page=1"
+          "label": "ACI Europe and airline groups · reported delays and requested changes",
+          "url": "https://www.aci-europe.org/downloads/mediaroom/26-12-17%20Urgent%20action%20needed%20to%20address%20Schengen%20border%20control%20delays%20and%20avert%20further%20economic%20and%20reputational%20damage%20PRESS%20RELEASE.pdf#page=1"
+        },
+        {
+          "label": "Council of the EU · how the entry and exit checks work",
+          "url": "https://www.consilium.europa.eu/en/policies/entryexit-system/"
         }
       ],
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "Keeping northern flights running",
-        "note": "Participating carriers must have a fatigue risk management programme.",
+        "title": "A bottleneck beyond the runway",
+        "note": "The groups expect close to 25,000 flights a day across the holiday period.",
         "break": true
       }
     }
@@ -258,109 +264,103 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A sea otter can read fine textures with its paws",
-      "text": "From the research archive. In a 2018 experiment, one sea otter distinguished between grooved surfaces with either her paws or whiskers. Her paws detected smaller differences, and she performed similarly in air and underwater. That helps explain how touch can be useful when prey is buried or hard to see.",
-      "url": "https://bpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/d/804/files/2019/06/pub_192_2018.pdf#page=2"
+      "title": "Why rolling water cleans a lotus leaf",
+      "text": "From the research archive. Tiny bumps coated with wax crystals make a lotus leaf hard for water to wet. Droplets barely touch the surface, so they can roll away and pick up loose particles as they go. The same roughness that keeps water from spreading also makes it easy for a droplet to carry dirt away.",
+      "url": "https://link.springer.com/article/10.1007/s00425-026-04937-9"
     },
     {
-      "label": "Trade",
-      "title": "Beijing says Washington is open to selling more chips",
-      "text": "China’s account of Tuesday’s meeting says Trump indicated willingness to export more chips. It specifies no chip models or licensing changes. The next useful evidence is published policy.",
-      "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
-    },
-    {
-      "label": "US consumers",
-      "title": "November US retail sales were broadly flat from October",
-      "text": "The advance Census estimate puts retail and food-service sales at $748.7 billion, virtually unchanged month to month. The series is adjusted for seasonality and reported in current dollars.",
-      "url": "https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+      "label": "Doha retail",
+      "title": "Printemps puts Qatari menswear and fragrance in its National Day showcase",
+      "text": "The majlis-themed event took place on Tuesday and was reported Thursday. The retailer says visitors can still see the fashion, accessories and fragrances on Level M2.",
+      "url": "https://www.qatar-tribune.com/article/270144/nation/majlis-al-haiba-at-printemps-doha-celebrates-mens-style-qatari-creativity"
     }
   ],
   "attention": {
-    "title": "Read the FTC chair’s account of the Sysco vote",
-    "text": "It explains why the investigation closed after a split vote and lays out the concern about competition. It is a short counterweight to the buyer’s published savings target.",
-    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/sysco-rd-chairman-ferguson-statement.pdf#page=1"
+    "title": "Read the airport and airline groups’ statement on the Schengen queues",
+    "text": "It gives reported waiting times, the holiday traffic forecast and the changes airports and airlines want. It is the industry’s account of where the system is struggling.",
+    "url": "https://www.aci-europe.org/downloads/mediaroom/26-12-17%20Urgent%20action%20needed%20to%20address%20Schengen%20border%20control%20delays%20and%20avert%20further%20economic%20and%20reputational%20damage%20PRESS%20RELEASE.pdf#page=1"
   },
   "ignore": {
-    "title": "Wednesday’s stock rebound as a verdict on AI",
-    "text": "One session gives little evidence about whether AI spending will earn a return. Look to earnings, investment plans and cash flow for that."
+    "title": "The daily leaderboard for AI shares",
+    "text": "A rebound says little about whether buyers will renew contracts or whether providers can earn back their investment."
   },
   "history": {
-    "id": "history-beemster-polder-lake-to-farmland",
+    "id": "history-caesarea-building-harbour-underwater",
     "number": "07",
     "readTime": "3 min",
-    "era": "1607–1612 · North Holland",
-    "title": "How the Dutch turned a lake into a grid of farms",
-    "deck": "At Beemster, draining the lake took windmills, a bank and a canal. Turning the exposed bed into farms took a survey, an agreement over who got which land and a way to keep the water out.",
+    "era": "Late first century BCE · Eastern Mediterranean",
+    "title": "The harbour Herod’s builders cast underwater",
+    "deck": "The coast at Caesarea offered little natural shelter. To build a harbour there, Herod’s engineers had to move volcanic material across the Mediterranean and lower wooden forms into the sea.",
     "sections": [
       {
-        "title": "A nearly empty lake fills again",
-        "text": "In 1607, investors received permission to drain the Beemster, a large lake in North Holland. Work began the following spring. The builders enclosed the basin with a ring dike and canal, then used windmills to lift water from the lake. Parts of the bed were visible by the end of 1609. A storm in January 1610 breached the Waterlandse sea dike and flooded the basin again. The investors raised more capital and resumed work."
+        "title": "A port where the coast offered little shelter",
+        "text": "Herod’s local and Roman builders worked on a site for his new harbour that the archaeologists Robert Hohlfelder, John Oleson and their colleagues describe as politically attractive and difficult for builders. On an exposed coastline, sheltered water for ships had to be created. The port, called Sebastos, took shape behind massive breakwaters. Their material made it possible to build large blocks in the water, close to where they would stay."
       },
       {
-        "title": "The plan was drawn before the land was dry",
-        "text": "In 1611, the investors began making decisions about roads, ditches and settlements. They chose a grid in which roads formed large squares and drainage ditches divided the land into smaller blocks. Within those blocks the surveyor laid out long plots. The geometry made it possible to plan access and parcel boundaries together, while reserving crossroads for villages and markets. Some of the planned villages never grew as envisaged."
+        "title": "The ingredient came from across the sea",
+        "text": "Mixing lime and volcanic ash with water produced a mortar that could harden underwater. Builders added pieces of stone to make concrete. Analysis of samples found that pozzolana, the volcanic ash, had been shipped east from the Bay of Naples. Using it on the scale of a harbour depended on the ability to load, transport and unload bulk material. The supply route was part of the construction method."
       },
       {
-        "title": "From lake bed to leases",
-        "text": "In May 1612 the lake bed was dry. Owners received their plots that July and rented farmland to farmers. The municipality records that Beemster farms were substantially larger than those around them. The people with land to let and the people who worked it occupied different positions in this new agricultural economy. A map could make clear who held which parcel and still leave the whole district dependent on shared waterworks."
+        "title": "The mould could float before becoming a foundation",
+        "text": "Divers found evidence for several ways to position the wooden forms. In one method, crews secured planks against the seabed and placed concrete inside. In another, they built a double-walled box on shore and towed it out. Mortar between its walls sank it into position. Workers could then fill the centre with concrete. The surviving wooden traces and cores give archaeologists clues to the sequence, although the reason for using several methods in one harbour is unresolved."
       },
       {
-        "title": "The water still had to go somewhere",
-        "text": "The dike and drainage system let the land function as a polder, a low area where the water level is managed. That ongoing work sat underneath the straight roads and individual farms. The grid remains visible more than four centuries later, and UNESCO listed Beemster in 1999. Its history is a useful reminder that a piece of land can be owned privately and still owe its existence to infrastructure that serves many owners."
+        "title": "What survived for the divers to find",
+        "text": "Much of the harbour is now submerged. In 2005, the Roman Maritime Concrete Study recovered five cores from its structures, including from blocks in the southern breakwater and near the tip of the northern one. Those remains preserve evidence of how crews worked as much as what they built. A mortar that could set underwater mattered because builders also had a way to place whole blocks where waves would otherwise make construction difficult."
       }
     ],
     "timeline": [
       {
-        "date": "1607",
-        "text": "The investors obtain a concession to drain the lake."
+        "date": "c. 25 BCE",
+        "text": "Vitruvius describes a method for placing concrete inside wooden forms in maritime works."
       },
       {
-        "date": "January 1610",
-        "text": "A storm breaches a sea dike and floods the nearly drained basin."
+        "date": "Late first century BCE",
+        "text": "Herod’s builders use marine concrete to form the breakwaters of Sebastos."
       },
       {
-        "date": "1611",
-        "text": "The project’s backers agree on the grid of roads, ditches and plots."
+        "date": "1980s",
+        "text": "Underwater excavation documents large blocks and traces of wooden forms."
       },
       {
-        "date": "May and July 1612",
-        "text": "The basin is dry in May. Plots are allocated to owners in July."
+        "date": "2005",
+        "text": "The ROMACONS team drills five cores from submerged structures at Caesarea."
       }
     ],
     "sources": [
       {
-        "label": "Hollands Noorderkwartier Water Authority · engineering, finance and layout",
-        "url": "https://en.hhnk.nl/de-beemster"
+        "label": "University of Victoria · ROMACONS field report and formwork reconstructions",
+        "url": "https://web.uvic.ca/~jpoleson/ROMACONS/Caesarea2005.htm"
       },
       {
-        "label": "Municipality of Purmerend · land allocation, leases and farms",
-        "url": "https://purmerend.nl/over-purmerend/historie-en-erfgoed/geschiedenis-van-de-beemsterpolder"
+        "label": "University of Victoria · analysis of ash shipped from the Bay of Naples",
+        "url": "https://web.uvic.ca/~jpoleson/New%20Material/Chersonissos%202007/Chersonissos%202001-7%20Web.htm"
       },
       {
-        "label": "UNESCO · the Beemster Polder",
-        "url": "https://whc.unesco.org/en/list/899/"
+        "label": "Bryn Mawr Classical Review · archaeological evidence across the Mediterranean",
+        "url": "https://bmcr.brynmawr.edu/2015/2015.12.15/"
       }
     ],
-    "thesis": "The investors could divide a lake bed into separate farms only after building a drainage system the whole district depended on."
+    "thesis": "Sebastos took shape because builders could ship volcanic ash in bulk and place concrete in large wooden forms at sea."
   },
   "threads": [
     {
-      "status": "Beijing describes chip cooperation",
+      "status": "Beijing confirms efforts to extend the truce",
       "title": "Trade agreements and tariff deadlines",
-      "text": "Look for US licensing terms and a written extension before January’s truce deadline.",
-      "progress": 54
+      "text": "A January deadline remains. Watch for written terms and a new date.",
+      "progress": 58
+    },
+    {
+      "status": "ECB increases rates after the December survey",
+      "title": "Eurozone rates and business demand",
+      "text": "Watch final business surveys, wage growth and the ECB’s next round of inflation projections.",
+      "progress": 49
     },
     {
       "status": "Two days of handovers completed",
       "title": "Prisoner exchanges between Russia and Ukraine",
       "text": "Follow the number of people returned and the dates of any further handovers.",
       "progress": 47
-    },
-    {
-      "status": "December flash survey shows slower growth",
-      "title": "Eurozone rates and business demand",
-      "text": "Compare the ECB’s guidance with business orders and prices once the final survey is out.",
-      "progress": 43
     }
   ]
 }
