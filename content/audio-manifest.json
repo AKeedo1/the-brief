@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "112",
-  "date": "Friday, 18 December 2026",
-  "editionHash": "67953bb8b15bc1b31209e0abfcf28c3c47b4d1383127db6797a6ba390d5ffa31",
-  "scriptHash": "baca7b106a3e8b5f1f568235daa32112bebebcc1ec6fe9b454f205f966cccf42",
+  "edition": "113",
+  "date": "Saturday, 19 December 2026",
+  "editionHash": "6f8b59e2d0d3fccce5c9da85c0194d9eb62dd37c2dd8d7415d162a9335a1ca79",
+  "scriptHash": "5153f7b0277be94907ae2c3d272c51c4ed48f8ea77f78f9aa012f7cdc334bc84",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/112/am_michael-sample-5ac7b131aa2a.mp3",
-        "duration": 13.22
+        "src": "audio/113/am_michael-sample-29b70da45e37.mp3",
+        "duration": 11.71
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark · Friday, 18 December 2026",
-      "text": "Good morning. It’s Friday, December eighteenth. Happy Qatar National Day. This is Daymark.\n\nThe European Central Bank raised rates a quarter of a percentage point yesterday. Its deposit rate goes to two point seven five percent next Wednesday. Across the Channel, the Bank of England held at four percent. That decision came down to a single vote. Both central banks are watching what higher energy costs do to the rest of the economy. The ECB thinks the shock will keep feeding into other prices. In Britain, energy prices had fallen since the previous meeting, and November inflation was lower than the bank expected. The thing I’ll watch is whether services prices and wages start to reflect the shock.\n\nHere in Doha, the sports museum at Khalifa International Stadium has a new exhibition about the way stadiums are built. It follows Khalifa from its opening in nineteen seventy-six and looks at newer venues, including Al Janoub and Al Bayt. Architectural drawings and models help tell the story. The museum says it’s open for its regular Friday hours on National Day, from one thirty to seven.\n\nChina’s commerce ministry says it’s working with Washington to extend their trade truce. The existing terms are due to expire in January. The truce has held off the highest tariffs, and the next meaningful change will be a new date or a written agreement. Beijing didn’t give either yesterday.\n\nIn technology, Cohere has launched a coding platform called North Code. The company says a customer can approve models from different providers. There are two choices worth keeping separate here. One is the model that does the work. The other is where the coding platform runs. At launch the platform runs on dedicated Cohere infrastructure. Cohere plans to offer installation on a customer’s own premises next year. The concrete milestone will be when buyers can actually deploy it there.\n\nNike’s latest report shows quarterly sales down eleven percent, to eleven billion dollars. The drop ran through both sides of the business. Wholesale was down twelve percent, and Nike Direct was down nine. The margin on sales still rose a little. Nike says lower product costs and favourable currency changes helped, even with heavier discounting. The next sign I’d look for is whether wholesale and online sales can steady while the brand relies less on discounts.\n\nAnd four airport and airline groups have warned about holiday queues at Schengen borders. They say some locations still see waits of more than three hours. Their forecast is close to twenty-five thousand daily flights across the holiday period. They’re asking authorities for more flexibility to ease biometric processing during long queues. Check airport-specific guidance if your trip takes you through an external Schengen border. The industry statement has the waiting times and the changes the groups are asking for.\n\nFor Curiosity Corner, picture a droplet rolling over a lotus leaf. Microscopic bumps and wax crystals keep the water from spreading. As it rolls away, it can pick up loose dust and carry it off. You can see the effect in the pictures from today’s research link. That’s Daymark for Friday.",
+      "title": "Daymark · Saturday, 19 December 2026",
+      "text": "Good morning. It’s Saturday, December nineteenth. This is Daymark.\n\nJapan’s central bank has raised its overnight rate target to one and a half percent. Reuters says that’s the highest in thirty-one years. The new rate takes effect on Monday. Think about what happens when a Japanese business pays for imported oil in a weaker yen. Its costs go up in yen terms, and some of that can show up in the prices its customers pay. The central bank says that pass-through is already happening, including from higher wages. Two members voted to hold, preferring to give earlier hikes more time to work through the economy.\n\nQatar’s foreign ministry says the United Nations General Assembly adopted its resolution on protecting mediators by consensus. The text urges steps to make mediation safer, including in places where talks take place during armed conflict. It also encourages the Secretary-General to keep supporting mediation. The practical question is what governments and envoys do with those commitments.\n\nIn Brussels, the European Union opened the final sets of membership talks with both Ukraine and Moldova. That means negotiations are now open across all thirty-three chapters for each country. The new areas include energy, transport, agriculture and food safety. Opening those chapters starts the work of demonstrating that domestic rules and institutions can meet European standards. The next milestone is seeing which chapters can be provisionally closed.\n\nThere’s an unusual piece of hardware getting ready to leave Louisiana. A startup called Aikido Technologies has built a floating wind platform with servers in one of its outer columns. The Associated Press says the team plans to test it off Norway early next year. Fresh water circulating through a closed system carries heat away from the servers, and the sea absorbs it from the tank. The wind will sometimes fall short, so the design includes batteries and a grid connection. Keeping the servers running and getting engineers out to service them will be part of the test.\n\nIn Britain, the statistics office says shops sold slightly more in November. The headline gain was three tenths of a percent from October, with fuel and non-food stores helping. Over three months, the gain shrinks to one tenth. Take out fuel and the three-month figure turns slightly negative. The release says some retailers benefited from promotions. December’s figures will help show whether that lift lasted.\n\nEtihad has started flying between Abu Dhabi and Gothenburg, four times a week. It originally planned a winter service and made it year-round before the first flight. It’s using a single-aisle Airbus with one hundred and sixty seats. The smaller plane means fewer seats to fill per departure, and Abu Dhabi gives passengers ways to connect beyond the Gulf. The first summer will give a better read on demand across seasons.\n\nAnd for Curiosity Corner, a Vanderbilt experiment found that an electric eel can deliver a stronger shock by climbing out of the water against an object. As the eel rises, the path of the current changes, so more can flow through what it touches. There’s a video on the site. That’s Daymark for Saturday.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-briefing-821e54dffae7.mp3",
-          "duration": 211.75
+          "src": "audio/113/am_michael-briefing-6ac06f501d19.mp3",
+          "duration": 210.84
         }
       }
     },
-    "ecb-hikes-boe-holds-december": {
-      "title": "The ECB raises rates while the Bank of England holds",
-      "text": "Yesterday the European Central Bank raised all three of its policy rates by a quarter of a percentage point. Its deposit rate becomes two point seven five percent from December twenty-third. The Bank of England held its benchmark rate at four percent, with four of nine policymakers voting to raise it. Think of the energy shock in two stages. The first is a higher bill for fuel or power. The next happens if firms put up prices to cover costs, or workers bargain for higher wages to make up the difference. The ECB sees the first stage lasting longer and expects some of it to carry into the second. The Bank of England had seen wholesale energy prices fall since its previous meeting. The different decisions still leave both central banks watching how broadly price pressures spread. Look at services inflation and pay in the next data to see how that plays out.",
+    "boj-december-overnight-rate-150": {
+      "title": "Japan raises its policy rate to a 31-year high",
+      "text": "The Bank of Japan raised its overnight rate target to one and a half percent on Friday, and the new setting starts on Monday. Reuters says it is Japan’s highest policy rate in thirty-one years. The official decision describes three forces pushing up the prices companies pay. These are high oil prices, a weaker yen and rising demand linked to artificial intelligence. When an importer pays a dollar-denominated bill, a weaker yen can make the very same shipment more expensive. The central bank says business costs are now feeding into consumer prices, and some companies are raising prices as wages rise. Seven board members backed the move. The two who dissented wanted more time to see what earlier rate increases were doing. The bank expects to raise rates further if the economy and prices evolve as it expects. Useful evidence will come from wage settlements and whether higher costs appear in consumer prices across more categories.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-ecb-hikes-boe-holds-december-1b86d73e809e.mp3",
-          "duration": 57.34
+          "src": "audio/113/am_michael-boj-december-overnight-rate-150-65d64aac1fb3.mp3",
+          "duration": 63.7
         }
       }
     },
-    "khalifa-stadium-architecture-exhibition": {
-      "title": "Doha puts 50 years of Khalifa Stadium design on display",
-      "text": "The sports museum at Khalifa International Stadium has opened an exhibition on how sporting venues have changed, with Khalifa as its Doha centrepiece. The stadium opened in nineteen seventy-six. The exhibition follows its evolution and sets it alongside newer venues such as Al Janoub and Al Bayt. Qatar Museums says the displays include drawings, models, photographs and historical objects. That makes it possible to look at the original design and how the building changed as the events and audiences it served grew. The route through the exhibition starts well before the modern stadium, with examples from ancient Greece and Rome, and finishes in Qatar. It runs until the end of March and is included with museum admission. For anyone looking to visit on National Day, the museum says its regular hours apply. On Fridays those are one thirty in the afternoon to seven in the evening. Check the exhibition page for admission and booking.",
+    "qatar-un-mediation-protection-consensus": {
+      "title": "The UN adopts Qatar’s resolution on protecting mediators",
+      "text": "Qatar’s foreign ministry said Friday that the United Nations General Assembly had adopted the country’s proposal on protecting mediators and the people who support them. It was adopted by consensus, so the Assembly did not take a vote. Qatar’s representative introduced the text after consultations over several weeks. The ministry says it builds on previous resolutions about mediation, with more attention to what happens when people trying to broker talks face threats or violence. It urges measures that allow mediation to take place safely, and encourages the Secretary-General to support envoys, governments and regional organisations. Some of that work happens in places where fighting is still going on or tensions are already high. The resolution gives diplomats language they can cite in future negotiations over how talks take place. The next thing to watch is whether the United Nations or individual governments describe specific changes to their procedures for protecting mediators.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-khalifa-stadium-architecture-exhibition-769e951c1db6.mp3",
-          "duration": 64.63
+          "src": "audio/113/am_michael-qatar-un-mediation-protection-consensus-ef79bd46088a.mp3",
+          "duration": 66.79
         }
       }
     },
-    "china-confirms-truce-extension-work": {
-      "title": "Beijing confirms it is working to extend the US trade truce",
-      "text": "China’s commerce ministry said Thursday that officials are working with the United States to extend trade arrangements reached in Kuala Lumpur. The Associated Press says the current truce runs out in January. The US president had already said he expected an extension, so the change is that Beijing has publicly said it’s working on one as well. The existing arrangement has paused the highest tariffs, and Beijing pledged to buy more US agricultural products. For importers, a signed extension would buy more time to plan what goods cost when they arrive. A new expiry date would also tell them how far ahead to plan on the same terms. The Chinese ministry spokesperson gave no further details on Thursday. The milestones to look for are matching official announcements, a new date and any change to the written terms. Until those arrive, the January deadline still matters for anyone buying or selling under this arrangement.",
+    "eu-ukraine-moldova-final-accession-clusters": {
+      "title": "The EU opens the final sets of membership talks with Ukraine and Moldova",
+      "text": "The European Union opened talks Friday in the last two groups of policy areas for Ukraine and Moldova. Negotiations are now open across all thirty-three chapters for each country. A chapter is an area of European rules, such as energy policy, food safety or fisheries. Grouping the chapters lets officials work on related rules at the same time. The two new groups include transport and the environment, along with agriculture, food safety and regional funding. For Ukraine, for example, the Council says it has set benchmarks to meet before these chapters can be provisionally closed. In practice, that means the EU will look at how rules are adopted and how institutions implement them. Friday’s meetings give both governments a formal path to work through every area. The next developments to look for are concrete reforms and formal decisions on the first chapters ready to close. The Council’s announcement gives no accession date for either country.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-china-confirms-truce-extension-work-b91d7ca18126.mp3",
-          "duration": 61.73
+          "src": "audio/113/am_michael-eu-ukraine-moldova-final-accession-clusters-23979be072bd.mp3",
+          "duration": 65.16
         }
       }
     },
-    "cohere-north-code-enterprise-launch": {
-      "title": "Cohere launches a coding platform that lets companies choose the model",
-      "text": "Cohere launched an enterprise coding platform on Thursday called North Code. It brings together tools that can make and review software changes, with shared controls for the teams using them. A company can approve different models, including ones it already uses. The location of the platform is a separate question. Cohere says the service is available now on dedicated infrastructure it operates. Running the full stack in a customer’s cloud account or on its own premises is planned for next year. That distinction matters if a company has rules about where its code or internal records can be processed. It will have to check both the hosting arrangement and where its chosen model handles requests. This is the supplier’s launch description. The useful next evidence would be a firm release date for the additional hosting options and examples of how customers operate the system in their own environments, including what they can control day to day.",
+    "aikido-norway-floating-datacentre-trial": {
+      "title": "A floating data centre heads for an offshore test in Norway",
+      "text": "A startup called Aikido Technologies has built a floating wind platform in Louisiana and placed a rack of servers inside one of its outer columns. The Associated Press reports it is due to ship to Norway this month for a trial near Stavanger early next year. The servers warm water that circulates through a closed loop. When that water returns to its tank, heat can pass into the surrounding sea. A wind turbine supplies electricity. Batteries and a grid connection are built into the plan so the equipment can keep running when output from the turbine falls. The platform is small enough to test practical questions before anyone scales it up. The operator will have to find out how often it needs power from shore, what it costs to get a crew out when something breaks, and what happens to the water immediately around the platform. The installation itself is the next milestone.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-cohere-north-code-enterprise-launch-9bcf02213982.mp3",
-          "duration": 62.45
+          "src": "audio/113/am_michael-aikido-norway-floating-datacentre-trial-47e6b5dbe983.mp3",
+          "duration": 57.74
         }
       }
     },
-    "nike-fiscal-quarter-direct-and-wholesale": {
-      "title": "Nike’s sales fall across wholesale and direct channels",
-      "text": "Nike reported eleven billion dollars of revenue for its fiscal second quarter, down eleven percent from a year earlier. That decline showed up in both distribution channels. Brand wholesale revenue, which is what Nike sells through other retailers, fell twelve percent. Nike Direct, which includes the company’s own stores and digital sales, fell nine percent. Digital sales declined faster than store sales. Meanwhile, gross margin edged up to forty point eight percent. Think of that margin as what’s left from a dollar of sales after covering the cost of the product. Nike says lower costs and favourable currency moves lifted the percentage, while heavier discounting held it back. A margin can rise when a company spends less on each unit and still leave the business with less money overall if sales fall enough. Over the next few quarters, watch whether orders from retailers and sales on Nike’s own sites start to recover, and how much discounting it takes.",
+    "britain-november-retail-volumes-fuel": {
+      "title": "British retail volumes rise in November as fuel and non-food stores gain",
+      "text": "Friday’s retail report for Great Britain is about how much shops sold after accounting for changing prices. The Office for National Statistics estimates that sales volumes rose three tenths of a percent from October to November. Fuel sales rose, and some department and furniture stores said promotions helped. Food stores sold less after October, when supermarkets reported shoppers stocking up on things like tinned goods. The small monthly gain is worth reading alongside the three-month measure. Across the three months to November, volumes rose one tenth of a percent against the previous three months. Without automotive fuel, they fell one tenth. That tells you the underlying mix of demand was weaker than the headline increase suggests. The next report is due January twenty-second. It will cover December, and should help show whether the gain in non-food shops held after November promotions and whether food stores recovered from their November decline.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-nike-fiscal-quarter-direct-and-wholesale-dc7eec09325c.mp3",
-          "duration": 64.3
+          "src": "audio/113/am_michael-britain-november-retail-volumes-fuel-321bd607bfbb.mp3",
+          "duration": 64.37
         }
       }
     },
-    "schengen-holiday-border-queues": {
-      "title": "Airports warn of Schengen border queues before the holiday rush",
-      "text": "Four European airport and airline groups say holiday travellers could face long waits at Schengen border control. The entry and exit system applies to eligible short-stay travellers from outside the European Union when they cross an external Schengen border. For a first registration, a border officer normally takes a photo and scans fingerprints. At later crossings the officer can usually verify the record already on file. The airport groups say waits have eased since the summer, but some locations still see queues longer than three hours. They expect close to twenty-five thousand flights a day from December twenty-first through January tenth. They want member states to have more room to ease processing when queues become excessive. That request is a proposal from the industry. Which airports get the longest waits will depend on the flow of arrivals and the staff and equipment in place on the day. Local airport advice is the thing to check as your travel date approaches.",
+    "etihad-gothenburg-year-round-a321lr": {
+      "title": "Etihad opens a year-round link from Abu Dhabi to Gothenburg",
+      "text": "Etihad opened its first nonstop flight between Abu Dhabi and Gothenburg on Thursday. The airline and the Swedish airport operator say it will fly four times a week, year-round. Etihad originally announced a winter season and upgraded the schedule before the inaugural flight, citing demand. The aircraft is a single-aisle Airbus A three twenty-one long range, with a hundred and sixty seats. The numbers help explain how an airline can try a long route without putting a large number of seats on every departure. Some travellers will be heading to Abu Dhabi itself, while others can change planes there for destinations in Asia, Africa or Australia. That lets Etihad serve more final destinations from the same flight out of Gothenburg. The launch is confirmed and the rest is a commercial test. The first summer schedule should give a better feel for how the route performs after the winter season for which it was originally planned.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-schengen-holiday-border-queues-70a84f7b117e.mp3",
-          "duration": 65.93
+          "src": "audio/113/am_michael-etihad-gothenburg-year-round-a321lr-954a62865ff5.mp3",
+          "duration": 61.18
         }
       }
     },
-    "history-caesarea-building-harbour-underwater": {
-      "title": "The harbour Herod’s builders cast underwater",
-      "text": "The harbour Herod’s builders cast underwater\n\nThe coast at Caesarea offered little natural shelter. To build a harbour there, Herod’s engineers had to move volcanic material across the Mediterranean and lower wooden forms into the sea.\n\nA port where the coast offered little shelter. Herod’s local and Roman builders worked on a site for his new harbour that the archaeologists Robert Hohlfelder, John Oleson and their colleagues describe as politically attractive and difficult for builders. On an exposed coastline, sheltered water for ships had to be created. The port, called Sebastos, took shape behind massive breakwaters. Their material made it possible to build large blocks in the water, close to where they would stay.\n\nThe ingredient came from across the sea. Mixing lime and volcanic ash with water produced a mortar that could harden underwater. Builders added pieces of stone to make concrete. Analysis of samples found that pozzolana, the volcanic ash, had been shipped east from the Bay of Naples. Using it on the scale of a harbour depended on the ability to load, transport and unload bulk material. The supply route was part of the construction method.\n\nThe mould could float before becoming a foundation. Divers found evidence for several ways to position the wooden forms. In one method, crews secured planks against the seabed and placed concrete inside. In another, they built a double-walled box on shore and towed it out. Mortar between its walls sank it into position. Workers could then fill the centre with concrete. The surviving wooden traces and cores give archaeologists clues to the sequence, although the reason for using several methods in one harbour is unresolved.\n\nWhat survived for the divers to find. Much of the harbour is now submerged. In 2005, the Roman Maritime Concrete Study recovered five cores from its structures, including from blocks in the southern breakwater and near the tip of the northern one. Those remains preserve evidence of how crews worked as much as what they built. A mortar that could set underwater mattered because builders also had a way to place whole blocks where waves would otherwise make construction difficult.",
+    "history-bali-subak-water-temples": {
+      "title": "How Bali’s rice farmers shared water and planting time",
+      "text": "How Bali’s rice farmers shared water and planting time\n\nFields that need water at the same time can exhaust a canal. Fields that grow rice without a shared break give pests somewhere to move. Bali’s water temples helped farmers keep both problems in view.\n\nA canal made neighbours of people on different slopes. Bali’s rice terraces use channels, weirs and tunnels to move water downhill. Farmers who draw on the same supply form an association called a subak. Its members share water, care for the works and settle disputes. The custom is documented back at least to the twelfth century. Water temples and their rituals belong to the religious life of the island and give farming communities a place to organise the work they share.\n\nPlanting together can help and hurt. If fields within reach of one another rest together, pests lose their supply of growing rice. If too many fields fed by one canal need to be flooded at once, farmers downstream can go short. Anthropologist Stephen Lansing and his colleagues found patterns in satellite images consistent with coordination among groups of fields. Their model showed how neighbouring groups could align their planting where pests were the bigger problem and stagger it where water was scarce.\n\nA drive for more harvests disrupted the calendar. In the 1970s, an agricultural intensification programme introduced new rice varieties and encouraged farmers to plant more often. Harvests initially rose. Within two years, local workers reported difficulty scheduling water and serious pest outbreaks. Lansing and colleagues trace the recovery to a return to coordinated planting. The new varieties could produce more rice, but obtaining that benefit across a watershed still depended on when neighbouring fields were planted.\n\nA landscape people have to keep working. UNESCO put selected terraces and water temples on the World Heritage List in 2012. Researchers who interviewed communities after inscription found concerns about the cost of maintaining canals, land conversion and competition for water from tourism. A visitor can see the terraces from the road. The upkeep that makes them productive also happens in meetings, at temples and along stretches of canal that a single farmer depends on others to maintain.",
       "recordings": {
         "am_michael": {
-          "src": "audio/112/am_michael-history-caesarea-building-harbour-underwater-82249f0e61d4.mp3",
-          "duration": 144.43
+          "src": "audio/113/am_michael-history-bali-subak-water-temples-917884fffafb.mp3",
+          "duration": 153.36
         }
       }
     }

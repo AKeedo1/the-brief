@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Friday, 18 December 2026",
-    "edition": "112",
-    "updated": "7:08 AM"
+    "display": "Saturday, 19 December 2026",
+    "edition": "113",
+    "updated": "7:07 AM"
   },
-  "worldSentence": "The European Central Bank raised its policy rates, China confirmed talks to extend its US trade truce, and European airports warned of holiday border delays.",
-  "standfirst": "Inside Doha’s new stadium exhibition, what Nike’s sales channels tell us about demand, and how a lotus leaf cleans itself with water.",
+  "worldSentence": "Japan raised its policy rate to a 31-year high, the EU opened the last sets of membership talks with Ukraine and Moldova, and a floating data centre prepared for a trial off Norway.",
+  "standfirst": "Why a Gulf airline went year-round to western Sweden, what happens when an electric eel leaves the water, and how Bali’s farmers shared a river and a planting calendar.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -37,226 +37,222 @@
     "title": "Three numbers from today’s edition",
     "signals": [
       {
-        "label": "ECB DEPOSIT RATE",
-        "value": "2.75%",
-        "text": "The new rate takes effect on 23 December."
+        "label": "JAPAN POLICY RATE",
+        "value": "1.5%",
+        "text": "The new overnight target takes effect on Monday."
       },
       {
-        "label": "NIKE QUARTERLY SALES",
-        "value": "−11%",
-        "text": "Year-on-year change in company revenue, to $11 billion."
+        "label": "EU NEGOTIATING CHAPTERS",
+        "value": "33",
+        "text": "Talks are open across all chapters for both Ukraine and Moldova."
       },
       {
-        "label": "HOLIDAY FLIGHTS",
-        "value": "≈25,000",
-        "text": "Average daily flights expected by industry groups from 21 December to 10 January."
+        "label": "GOTHENBURG FLIGHTS",
+        "value": "4 a week",
+        "text": "Etihad schedules the new Abu Dhabi route year-round."
       }
     ],
-    "note": "The holiday traffic figure is a forecast from the groups calling for shorter border queues."
+    "note": "The central bank sets the rate target. Etihad’s frequency is the airline’s schedule."
   },
   "stories": [
     {
       "number": "01",
-      "id": "ecb-hikes-boe-holds-december",
+      "id": "boj-december-overnight-rate-150",
       "category": "Economy & markets",
-      "sourceNote": "European Central Bank · Bank of England",
-      "title": "The ECB raises rates while the Bank of England holds",
-      "changed": "The ECB raised its deposit rate by a quarter point to 2.75%, effective 23 December. The Bank of England held at 4% on a 5–4 vote.",
-      "matters": "Europe’s rate decisions are diverging as policymakers judge how much of the energy shock will carry into other prices.",
-      "watch": "Watch services inflation, pay growth and whether energy costs stay high through winter.",
+      "sourceNote": "Bank of Japan · Reuters",
+      "title": "Japan raises its policy rate to a 31-year high",
+      "changed": "The Bank of Japan voted 7–2 on Friday to lift its overnight rate target to around 1.5%, effective Monday, 21 December.",
+      "matters": "The bank says rising costs between businesses are reaching consumers and some companies are passing on higher wages through prices.",
+      "watch": "Watch spring wage settlements, consumer prices excluding fresh food and whether yen weakness keeps pushing up import costs.",
       "background": {
-        "title": "What can spread beyond the fuel bill",
-        "text": "The ECB said a more persistent energy shock could gradually feed into underlying prices, even though it has had limited impact on underlying inflation and wages so far. In the UK, wholesale energy prices had fallen since the previous meeting, and November inflation came in below the Bank of England’s forecast.",
-        "known": "The ECB announced a 25-basis-point increase. Four UK policymakers backed the same size rise, and five voted to hold.",
-        "new": "Eurosystem staff now expect inflation excluding energy and food to average 2.8% in 2027. The Bank of England reduced its estimate of the UK headline inflation peak to around 4%.",
-        "unknown": "How much of the shock will feed through to European household prices and wages, and how long the effect will last."
+        "title": "How import costs reach domestic prices",
+        "text": "Oil and a weaker yen make imported inputs costlier in local currency. The central bank says firms are already passing on some of their higher costs, including wages. It sees underlying inflation near its 2% target and says the timing of any further increases depends on prices, activity and financial conditions.",
+        "known": "Seven members backed the increase. The two dissenters wanted more time to assess the effects of previous moves.",
+        "new": "Reuters reports that 1.5% is the highest policy rate in 31 years.",
+        "unknown": "How much more businesses can charge before demand softens, and how quickly the bank will raise rates again."
       },
       "evidence": {
         "left": {
-          "label": "Eurozone · forecast",
-          "text": "Eurosystem staff project headline inflation of 3.1% on average in 2027, against a 2% medium-term target."
+          "label": "Bank of Japan · diagnosis",
+          "text": "The bank cited oil, yen depreciation and AI-related demand as factors behind higher producer prices."
         },
         "right": {
-          "label": "UK · latest reading",
-          "text": "November consumer inflation was 3.6%, 0.3 percentage points below the Bank of England’s prior forecast."
+          "label": "Bank of Japan · dissent",
+          "text": "Both dissenters favoured keeping the previous setting while the effects of earlier increases work through the economy."
         }
       },
       "sources": [
         {
-          "label": "European Central Bank · decision and staff forecasts",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+          "label": "Bank of Japan · decision, reasoning and dissent",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
         },
         {
-          "label": "Bank of England · decision and minutes",
-          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
+          "label": "Reuters · historical rate comparison and market response",
+          "url": "https://uk.marketscreener.com/news/stocks-mixed-as-ai-concerns-persist-ecb-boj-briefly-lift-euro-yen-ce7850d2d980f227"
         }
       ],
       "lead": true,
       "group": {
         "label": "The lead",
-        "title": "Two responses to higher energy prices",
-        "note": "Frankfurt tightened. Four of nine Bank of England voters wanted to do the same.",
+        "title": "Japan raises the cost of overnight money",
+        "note": "The new target takes effect on Monday.",
         "break": false
       }
     },
     {
       "number": "02",
-      "id": "khalifa-stadium-architecture-exhibition",
+      "id": "qatar-un-mediation-protection-consensus",
       "category": "Qatar & Gulf",
-      "sourceNote": "Qatar Museums · 3-2-1 Qatar Olympic and Sports Museum",
-      "title": "Doha puts 50 years of Khalifa Stadium design on display",
-      "changed": "A new exhibition at the 3-2-1 Qatar Olympic and Sports Museum traces how Khalifa International Stadium and other sporting venues have evolved.",
-      "matters": "Drawings and models let visitors compare the stadium that opened in 1976 with newer venues, including Al Janoub and Al Bayt.",
-      "watch": "The museum says it is open its regular Friday hours for National Day, 1:30–7 p.m. The exhibition runs through 31 March.",
+      "sourceNote": "Qatar Ministry of Foreign Affairs",
+      "title": "The UN adopts Qatar’s resolution on protecting mediators",
+      "changed": "Qatar’s foreign ministry announced Friday that the General Assembly had adopted its draft by consensus, calling for safer conditions for mediators and their work.",
+      "matters": "The text gives governments and the UN common language for responding to threats against people conducting peace talks.",
+      "watch": "Watch for practical steps by governments, UN envoys and regional organisations. Qatar’s announcement gives no timetable.",
       "sources": [
         {
-          "label": "Qatar Museums · exhibition and visitor information",
-          "url": "https://qm.org.qa/en/calendar/sports-and-architecture-khalifa-stadium/"
-        },
-        {
-          "label": "3-2-1 Qatar Olympic and Sports Museum · National Day opening",
-          "url": "https://321qosm.org.qa/en/"
+          "label": "Qatar Ministry of Foreign Affairs · adoption and provisions",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/18/un-adopts-by-consensus-draft-resolution-by-qatar-on-protection-of-mediation-and-those-engaged-in-mediation"
         }
       ],
       "lead": false,
       "group": {
         "label": "Qatar & Gulf",
-        "title": "How Doha built places for sport",
-        "note": "The exhibition is included with museum admission.",
+        "title": "Protecting the people who broker talks",
+        "note": "The General Assembly adopted the resolution without a vote.",
         "break": true
       }
     },
     {
       "number": "03",
-      "id": "china-confirms-truce-extension-work",
+      "id": "eu-ukraine-moldova-final-accession-clusters",
       "category": "World affairs",
-      "sourceNote": "Associated Press",
-      "title": "Beijing confirms it is working to extend the US trade truce",
-      "changed": "China’s Commerce Ministry said on Thursday that teams from both countries will work to extend the arrangements negotiated in Kuala Lumpur.",
-      "matters": "The current truce expires in January. An extension would keep the highest tariffs at bay for longer.",
-      "watch": "Look for a revised expiry date and written terms. Beijing’s announcement gave neither.",
+      "sourceNote": "Council of the European Union",
+      "title": "The EU opens the final sets of membership talks with Ukraine and Moldova",
+      "changed": "On Friday the EU opened talks in the last two policy groups for both countries, taking negotiations across all 33 chapters.",
+      "matters": "Energy, transport, agriculture, food safety and budget rules are now formally on the table.",
+      "watch": "Follow which reforms clear EU benchmarks and which chapters can be provisionally closed. Both accession timetables remain open.",
       "sources": [
         {
-          "label": "Associated Press · Beijing’s confirmation and the January deadline",
-          "url": "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936"
+          "label": "Council of the EU · both accession conferences",
+          "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+        },
+        {
+          "label": "Council of the EU · Ukraine chapter list and benchmarks",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/pdf/"
         }
       ],
       "lead": false,
       "group": {
         "label": "World affairs",
-        "title": "A tariff deadline approaches",
-        "note": "China has confirmed the talks. The extension remains to be agreed.",
+        "title": "Every negotiating chapter is now open",
+        "note": "The next milestones are the benchmarks for provisionally closing chapters.",
         "break": true
       }
     },
     {
       "number": "04",
-      "id": "cohere-north-code-enterprise-launch",
+      "id": "aikido-norway-floating-datacentre-trial",
       "category": "AI & technology",
-      "sourceNote": "Cohere · FlowSynt",
-      "title": "Cohere launches a coding platform that lets companies choose the model",
-      "changed": "Cohere launched North Code for enterprises on Thursday, with dedicated Cohere hosting at launch and installation on customers’ premises planned for 2027.",
-      "matters": "A buyer can choose which model its teams use for coding and review. Where the platform itself runs is a separate purchasing decision.",
-      "watch": "Watch for delivery dates and customer evidence for the on-premises option.",
+      "sourceNote": "Associated Press",
+      "title": "A floating data centre heads for an offshore test in Norway",
+      "changed": "AP reported Friday that Aikido Technologies plans to ship its Louisiana-built prototype this month for a trial near Stavanger early next year.",
+      "matters": "The design puts servers and a wind turbine on the same platform, with the surrounding sea absorbing heat from the cooling system.",
+      "watch": "Watch how often the platform draws grid power and how crews maintain servers at sea.",
+      "background": {
+        "title": "How the platform powers and cools the servers",
+        "text": "In one of the platform’s outer columns, water circulates between a tank and a rack of servers. Heat moves from the tank to the surrounding sea. A wind turbine supplies power, with an onboard battery and a grid connection for periods when the turbine falls short.",
+        "known": "The prototype was built in Louisiana. Norway’s Enova awarded the project close to 10 million kroner, with a particular interest in the floating platform.",
+        "new": "AP reports that the team plans to install it early next year and run the offshore test for about two years.",
+        "unknown": "How reliably and cheaply the design can run over a full year at sea, and what measurements show about local environmental effects."
+      },
+      "evidence": {
+        "left": {
+          "label": "Power",
+          "text": "The trial design includes a wind turbine, batteries and a connection to the grid."
+        },
+        "right": {
+          "label": "Cooling",
+          "text": "Fresh water circulates inside a closed loop. The surrounding sea receives heat from the tank."
+        }
+      },
       "sources": [
         {
-          "label": "Cohere · North Code launch and deployment options",
-          "url": "https://cohere.com/blog/introducing-north-code"
-        },
-        {
-          "label": "FlowSynt · hosted and on-premises deployment plans",
-          "url": "https://news.flowsynt.com/cohere-north-code-sovereign-coding-platform-2026-12-17/"
+          "label": "Associated Press · photographs, trial plan and backup power",
+          "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82"
         }
       ],
       "lead": false,
       "group": {
         "label": "AI & technology",
-        "title": "A choice of models and hosting",
-        "note": "The first release runs on dedicated Cohere infrastructure.",
+        "title": "One platform for wind power and computing",
+        "note": "The test site is off Norway’s west coast.",
         "break": true
       }
     },
     {
       "number": "05",
-      "id": "nike-fiscal-quarter-direct-and-wholesale",
+      "id": "britain-november-retail-volumes-fuel",
       "category": "Business & consumer",
-      "sourceNote": "Nike · US Securities and Exchange Commission",
-      "title": "Nike’s sales fall across wholesale and direct channels",
-      "changed": "Nike reported an 11% year-on-year drop in quarterly revenue to $11 billion. Nike Brand wholesale fell 12%, Nike Direct fell 9%, and gross margin edged up to 40.8%.",
-      "matters": "The channel breakdown shows a sales problem across the business, even as lower product costs helped protect margin.",
-      "watch": "Watch whether wholesale orders and online sales stabilise, and whether the company can sell through stock with fewer discounts.",
-      "background": {
-        "title": "Why falling sales and a higher margin can coexist",
-        "text": "Gross margin measures the share of each sales dollar left after the cost of products sold. Nike said lower tariffs in North America, supply-chain changes and favourable currency movements helped its margin, while heavier discounting offset part of the gain. The improvement in that percentage came alongside an 11% decline in revenue.",
-        "known": "Nike’s own brand digital sales fell 13%, while sales at Nike-owned stores fell 4%.",
-        "new": "Nike reported a 20-basis-point rise in gross margin, to 40.8%.",
-        "unknown": "Whether newer products can build demand and reduce the need for discounting over the next few quarters."
-      },
-      "evidence": {
-        "left": {
-          "label": "Through other retailers",
-          "text": "Nike Brand wholesale revenue was $6.6 billion, with declines led by North America, Greater China and Europe, the Middle East and Africa."
-        },
-        "right": {
-          "label": "Through Nike’s own channels",
-          "text": "Nike Direct revenue was $4.2 billion. Digital sales fell faster than sales at the brand’s own stores."
-        }
-      },
+      "sourceNote": "Office for National Statistics",
+      "title": "British retail volumes rise in November as fuel and non-food stores gain",
+      "changed": "Friday’s first estimate showed retail volumes up 0.3% on the month. Over three months they rose 0.1%, compared with a 0.1% fall when fuel was excluded.",
+      "matters": "The three-month breakdown gives a more subdued picture of demand for goods other than fuel. November promotions helped some non-food shops.",
+      "watch": "The December figures, due 22 January, will show whether non-food volumes hold after November’s promotions.",
       "sources": [
         {
-          "label": "Nike’s SEC filing · quarterly results",
-          "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm"
+          "label": "Office for National Statistics · volumes by period and sector",
+          "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
         }
       ],
       "lead": false,
       "group": {
         "label": "Business & consumer",
-        "title": "What changed across Nike’s sales channels",
-        "note": "Margin improved slightly while both wholesale and direct sales contracted.",
+        "title": "What the November sales figure adds up to",
+        "note": "These figures measure the volume of goods sold.",
         "break": true
       }
     },
     {
       "number": "06",
-      "id": "schengen-holiday-border-queues",
+      "id": "etihad-gothenburg-year-round-a321lr",
       "category": "Aviation & tourism",
-      "sourceNote": "ACI Europe · Council of the EU",
-      "title": "Airports warn of Schengen border queues before the holiday rush",
-      "changed": "Four airport and airline groups asked authorities on Thursday for more flexibility to ease queues under the Schengen Entry/Exit System.",
-      "matters": "The groups report waits routinely above an hour at many major airports. Border processing can become a bottleneck for connections and departures.",
-      "watch": "Watch for airport-specific advice and whether authorities add staff or ease processing at busy times.",
+      "sourceNote": "Etihad Airways · Swedavia",
+      "title": "Etihad opens a year-round link from Abu Dhabi to Gothenburg",
+      "changed": "Etihad inaugurated the first nonstop service between the UAE and Gothenburg on Thursday, with four flights a week on a 160-seat Airbus A321LR.",
+      "matters": "A single-aisle aircraft lets Etihad open a long route with fewer seats to fill than a widebody, while Abu Dhabi connections broaden the pool of travellers.",
+      "watch": "The first summer of service will test how much demand carries beyond the originally planned winter season.",
       "background": {
-        "title": "Which travellers go through the new checks",
-        "text": "The system records eligible short-stay travellers from outside the EU at Schengen’s external borders. A first registration normally captures a photo and fingerprints. At later crossings, border staff generally verify the existing record. The available equipment and staffing matter when several flights reach the border at once.",
-        "known": "The trade groups say some locations still exceed three hours, even after waiting times eased from peak summer.",
-        "new": "They are asking for lasting flexibility to partially suspend processing when waits become excessive, plus changes to staffing and technology.",
-        "unknown": "Whether authorities will adopt the proposals and which airports will see the longest waits over the holidays."
+        "title": "The economics of starting with 160 seats",
+        "text": "Etihad originally announced the route for the winter and upgraded it to year-round before the first flight, citing demand. Four departures a week on a smaller aircraft mean a lower seat commitment per departure. Travellers with different final destinations can share the same flight as far as Abu Dhabi.",
+        "known": "The airline and airport operator confirm the 17 December inauguration, four weekly departures and year-round timetable.",
+        "new": "The Gothenburg launch followed Etihad’s inauguration of a four-weekly Bucharest route on 16 December.",
+        "unknown": "How fares, the mix of connecting and local passengers, and demand across seasons will affect the route’s economics."
       },
       "evidence": {
         "left": {
-          "label": "The EU’s system",
-          "text": "The system was fully operational in April 2026 and replaces manual passport stamps for travellers in scope."
+          "label": "Etihad · cabin",
+          "text": "Two First suites, 14 Business seats and 144 Economy seats."
         },
         "right": {
-          "label": "The airport groups’ outlook",
-          "text": "They forecast close to 25,000 daily flights from 21 December through 10 January, up 3.5% from the prior holiday period."
+          "label": "Swedavia · connections",
+          "text": "The airport operator highlights onward options to India, Thailand, Indonesia, South Africa and Australia."
         }
       },
       "sources": [
         {
-          "label": "ACI Europe and airline groups · reported delays and requested changes",
-          "url": "https://www.aci-europe.org/downloads/mediaroom/26-12-17%20Urgent%20action%20needed%20to%20address%20Schengen%20border%20control%20delays%20and%20avert%20further%20economic%20and%20reputational%20damage%20PRESS%20RELEASE.pdf#page=1"
+          "label": "Etihad Airways · inaugural flights and aircraft",
+          "url": "https://www.etihad.com/en-us/news/bucharest-and-gothenburg-take-off-etihad-launches-two-new-european-routes-in-two-days"
         },
         {
-          "label": "Council of the EU · how the entry and exit checks work",
-          "url": "https://www.consilium.europa.eu/en/policies/entryexit-system/"
+          "label": "Swedavia · schedule, capacity and connections",
+          "url": "https://www.swedavia.com/about-swedavia/swedaviasnewsroom/2026/etihad-airways-launches-direct-flights-from-goteborg-landvetter-airport-to-abu-dhabi-international-airport-on-17-december/"
         }
       ],
       "lead": false,
       "group": {
         "label": "Aviation & tourism",
-        "title": "A bottleneck beyond the runway",
-        "note": "The groups expect close to 25,000 flights a day across the holiday period.",
+        "title": "A Gulf hub adds western Sweden",
+        "note": "The route went year-round before the inaugural flight.",
         "break": true
       }
     }
@@ -264,103 +260,103 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "Why rolling water cleans a lotus leaf",
-      "text": "From the research archive. Tiny bumps coated with wax crystals make a lotus leaf hard for water to wet. Droplets barely touch the surface, so they can roll away and pick up loose particles as they go. The same roughness that keeps water from spreading also makes it easy for a droplet to carry dirt away.",
-      "url": "https://link.springer.com/article/10.1007/s00425-026-04937-9"
+      "title": "Why an electric eel can deliver a stronger shock by leaping",
+      "text": "From the research archive. When an eel pressed its chin against a metal plate and rose out of the water, the measured shock to the plate grew. The climb changes the path electricity takes. With less of the eel in the water, more of the current can pass through the object it touches.",
+      "url": "https://news.vanderbilt.edu/2016/06/06/electric-eels-make-leaping-attacks/"
     },
     {
-      "label": "Doha retail",
-      "title": "Printemps puts Qatari menswear and fragrance in its National Day showcase",
-      "text": "The majlis-themed event took place on Tuesday and was reported Thursday. The retailer says visitors can still see the fashion, accessories and fragrances on Level M2.",
-      "url": "https://www.qatar-tribune.com/article/270144/nation/majlis-al-haiba-at-printemps-doha-celebrates-mens-style-qatari-creativity"
+      "label": "Around Doha",
+      "title": "The final day at Darb Al Saai and Old Doha Port",
+      "text": "National Day programmes at both sites continue through Saturday. Darb Al Saai in Umm Salal Mohammed has heritage performances and exhibitions, while Old Doha Port has waterfront activities.",
+      "url": "https://thepeninsulaqatar.com/article/18/12/2026/qatar-set-for-grand-national-day-celebrations-today"
     }
   ],
   "attention": {
-    "title": "Read the airport and airline groups’ statement on the Schengen queues",
-    "text": "It gives reported waiting times, the holiday traffic forecast and the changes airports and airlines want. It is the industry’s account of where the system is struggling.",
-    "url": "https://www.aci-europe.org/downloads/mediaroom/26-12-17%20Urgent%20action%20needed%20to%20address%20Schengen%20border%20control%20delays%20and%20avert%20further%20economic%20and%20reputational%20damage%20PRESS%20RELEASE.pdf#page=1"
+    "title": "See where the servers sit inside the floating platform",
+    "text": "AP’s photos show the scale of the Louisiana-built prototype. The report explains how the team plans to supply backup power and get maintenance crews aboard.",
+    "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82"
   },
   "ignore": {
-    "title": "The daily leaderboard for AI shares",
-    "text": "A rebound says little about whether buyers will renew contracts or whether providers can earn back their investment."
+    "title": "The yen’s first move after the rate decision",
+    "text": "Reuters reported that the early lift faded. The bank’s account of how import costs and wages reach consumer prices tells you more about its next decision."
   },
   "history": {
-    "id": "history-caesarea-building-harbour-underwater",
+    "id": "history-bali-subak-water-temples",
     "number": "07",
     "readTime": "3 min",
-    "era": "Late first century BCE · Eastern Mediterranean",
-    "title": "The harbour Herod’s builders cast underwater",
-    "deck": "The coast at Caesarea offered little natural shelter. To build a harbour there, Herod’s engineers had to move volcanic material across the Mediterranean and lower wooden forms into the sea.",
+    "era": "Medieval era to the late twentieth century · Bali",
+    "title": "How Bali’s rice farmers shared water and planting time",
+    "deck": "Fields that need water at the same time can exhaust a canal. Fields that grow rice without a shared break give pests somewhere to move. Bali’s water temples helped farmers keep both problems in view.",
     "sections": [
       {
-        "title": "A port where the coast offered little shelter",
-        "text": "Herod’s local and Roman builders worked on a site for his new harbour that the archaeologists Robert Hohlfelder, John Oleson and their colleagues describe as politically attractive and difficult for builders. On an exposed coastline, sheltered water for ships had to be created. The port, called Sebastos, took shape behind massive breakwaters. Their material made it possible to build large blocks in the water, close to where they would stay."
+        "title": "A canal made neighbours of people on different slopes",
+        "text": "Bali’s rice terraces use channels, weirs and tunnels to move water downhill. Farmers who draw on the same supply form an association called a subak. Its members share water, care for the works and settle disputes. The custom is documented back at least to the twelfth century. Water temples and their rituals belong to the religious life of the island and give farming communities a place to organise the work they share."
       },
       {
-        "title": "The ingredient came from across the sea",
-        "text": "Mixing lime and volcanic ash with water produced a mortar that could harden underwater. Builders added pieces of stone to make concrete. Analysis of samples found that pozzolana, the volcanic ash, had been shipped east from the Bay of Naples. Using it on the scale of a harbour depended on the ability to load, transport and unload bulk material. The supply route was part of the construction method."
+        "title": "Planting together can help and hurt",
+        "text": "If fields within reach of one another rest together, pests lose their supply of growing rice. If too many fields fed by one canal need to be flooded at once, farmers downstream can go short. Anthropologist Stephen Lansing and his colleagues found patterns in satellite images consistent with coordination among groups of fields. Their model showed how neighbouring groups could align their planting where pests were the bigger problem and stagger it where water was scarce."
       },
       {
-        "title": "The mould could float before becoming a foundation",
-        "text": "Divers found evidence for several ways to position the wooden forms. In one method, crews secured planks against the seabed and placed concrete inside. In another, they built a double-walled box on shore and towed it out. Mortar between its walls sank it into position. Workers could then fill the centre with concrete. The surviving wooden traces and cores give archaeologists clues to the sequence, although the reason for using several methods in one harbour is unresolved."
+        "title": "A drive for more harvests disrupted the calendar",
+        "text": "In the 1970s, an agricultural intensification programme introduced new rice varieties and encouraged farmers to plant more often. Harvests initially rose. Within two years, local workers reported difficulty scheduling water and serious pest outbreaks. Lansing and colleagues trace the recovery to a return to coordinated planting. The new varieties could produce more rice, but obtaining that benefit across a watershed still depended on when neighbouring fields were planted."
       },
       {
-        "title": "What survived for the divers to find",
-        "text": "Much of the harbour is now submerged. In 2005, the Roman Maritime Concrete Study recovered five cores from its structures, including from blocks in the southern breakwater and near the tip of the northern one. Those remains preserve evidence of how crews worked as much as what they built. A mortar that could set underwater mattered because builders also had a way to place whole blocks where waves would otherwise make construction difficult."
+        "title": "A landscape people have to keep working",
+        "text": "UNESCO put selected terraces and water temples on the World Heritage List in 2012. Researchers who interviewed communities after inscription found concerns about the cost of maintaining canals, land conversion and competition for water from tourism. A visitor can see the terraces from the road. The upkeep that makes them productive also happens in meetings, at temples and along stretches of canal that a single farmer depends on others to maintain."
       }
     ],
     "timeline": [
       {
-        "date": "c. 25 BCE",
-        "text": "Vitruvius describes a method for placing concrete inside wooden forms in maritime works."
+        "date": "By the 12th century",
+        "text": "Evidence documents the subak system in Bali."
       },
       {
-        "date": "Late first century BCE",
-        "text": "Herod’s builders use marine concrete to form the breakwaters of Sebastos."
+        "date": "1970s",
+        "text": "New rice varieties spread and more frequent planting upends established calendars."
       },
       {
-        "date": "1980s",
-        "text": "Underwater excavation documents large blocks and traces of wooden forms."
+        "date": "1985",
+        "text": "Tabanan’s public works department reports severe pest and disease outbreaks."
       },
       {
-        "date": "2005",
-        "text": "The ROMACONS team drills five cores from submerged structures at Caesarea."
+        "date": "2012",
+        "text": "UNESCO inscribes selected rice terraces and water temples on the World Heritage List."
       }
     ],
     "sources": [
       {
-        "label": "University of Victoria · ROMACONS field report and formwork reconstructions",
-        "url": "https://web.uvic.ca/~jpoleson/ROMACONS/Caesarea2005.htm"
+        "label": "UNESCO · canals, farmer associations and water temple rituals",
+        "url": "https://www.unesco.org/en/virtual-science-museum/voices-water/indonesia"
       },
       {
-        "label": "University of Victoria · analysis of ash shipped from the Bay of Naples",
-        "url": "https://web.uvic.ca/~jpoleson/New%20Material/Chersonissos%202007/Chersonissos%202001-7%20Web.htm"
+        "label": "Lansing and colleagues in PNAS · planting coordination and the Green Revolution",
+        "url": "https://pure.iiasa.ac.at/id/eprint/14654/1/PNAS-2017-Lansing-1605369114.pdf"
       },
       {
-        "label": "Bryn Mawr Classical Review · archaeological evidence across the Mediterranean",
-        "url": "https://bmcr.brynmawr.edu/2015/2015.12.15/"
+        "label": "Stockholm Environment Institute · history and interviews with farmers",
+        "url": "https://www.sei.org/mediamanager/documents/Publications/SEI-PB-2015-Bali-cultural-landscape.pdf#page=1"
       }
     ],
-    "thesis": "Sebastos took shape because builders could ship volcanic ash in bulk and place concrete in large wooden forms at sea."
+    "thesis": "The terraces worked across whole slopes because farmers shared a calendar as well as a water supply."
   },
   "threads": [
     {
-      "status": "Beijing confirms efforts to extend the truce",
-      "title": "Trade agreements and tariff deadlines",
-      "text": "A January deadline remains. Watch for written terms and a new date.",
-      "progress": 58
+      "status": "Japan raises its overnight target to 1.5%",
+      "title": "How higher costs reach consumer prices",
+      "text": "Following the ECB and Bank of England decisions, Japan adds another test of whether pay, energy and exchange rates keep inflation high.",
+      "progress": 54
     },
     {
-      "status": "ECB increases rates after the December survey",
-      "title": "Eurozone rates and business demand",
-      "text": "Watch final business surveys, wage growth and the ECB’s next round of inflation projections.",
-      "progress": 49
+      "status": "All 33 chapters open for each country",
+      "title": "The EU accession talks with Ukraine and Moldova",
+      "text": "Follow the first chapters to clear their benchmarks for provisional closure.",
+      "progress": 52
     },
     {
-      "status": "Two days of handovers completed",
-      "title": "Prisoner exchanges between Russia and Ukraine",
-      "text": "Follow the number of people returned and the dates of any further handovers.",
-      "progress": 47
+      "status": "Offshore trial set for early 2027",
+      "title": "Power and cooling for AI infrastructure",
+      "text": "Watch the practical evidence from the trial, including how much power comes from the turbine and how crews service the platform.",
+      "progress": 33
     }
   ]
 }
