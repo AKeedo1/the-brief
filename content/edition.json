@@ -1,362 +1,378 @@
 {
   "date": {
-    "display": "Saturday, 19 December 2026",
-    "edition": "113",
-    "updated": "7:07 AM"
+    "display": "Sunday, 20 December 2026",
+    "edition": "114",
+    "updated": "7:06 AM"
   },
-  "worldSentence": "Japan raised its policy rate to a 31-year high, the EU opened the last sets of membership talks with Ukraine and Moldova, and a floating data centre prepared for a trial off Norway.",
-  "standfirst": "Why a Gulf airline went year-round to western Sweden, what happens when an electric eel leaves the water, and how Bali’s farmers shared a river and a planting calendar.",
+  "worldSentence": "Taiwan announced an export review after a wider U.S. chip crackdown, the WHO called for safe passage in eastern Congo, and Qatar Airways opened bookings for a second Sydney gateway.",
+  "standfirst": "How a one-week shift changed what a restaurant group’s numbers said, where a sea star keeps its head, and how Valparaíso turned steep hills into connected neighbourhoods.",
   "listenTime": "12 min",
   "coverage": [
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 2,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
     {
       "count": 1,
       "label": "Economy & markets"
     },
     {
       "count": 1,
-      "label": "Qatar & Gulf"
-    },
-    {
-      "count": 1,
-      "label": "World affairs"
-    },
-    {
-      "count": 1,
-      "label": "AI & technology"
-    },
-    {
-      "count": 1,
       "label": "Business & consumer"
-    },
-    {
-      "count": 1,
-      "label": "Aviation & tourism"
     }
   ],
   "connected": {
     "title": "Three numbers from today’s edition",
     "signals": [
       {
-        "label": "JAPAN POLICY RATE",
-        "value": "1.5%",
-        "text": "The new overnight target takes effect on Monday."
+        "label": "NEW U.S. ENTITY LIST ENTRIES",
+        "value": "47",
+        "text": "Companies and people across 12 countries and territories."
       },
       {
-        "label": "EU NEGOTIATING CHAPTERS",
-        "value": "33",
-        "text": "Talks are open across all chapters for both Ukraine and Moldova."
+        "label": "WESTERN SYDNEY",
+        "value": "3 a week",
+        "text": "Qatar Airways’ initial frequency from December 2027."
       },
       {
-        "label": "GOTHENBURG FLIGHTS",
-        "value": "4 a week",
-        "text": "Etihad schedules the new Abu Dhabi route year-round."
+        "label": "DARDEN EXISTING RESTAURANTS",
+        "value": "+3.6%",
+        "text": "Quarterly sales growth against comparable calendar dates."
       }
     ],
-    "note": "The central bank sets the rate target. Etihad’s frequency is the airline’s schedule."
+    "note": "The flights are scheduled. Darden’s result measures past sales."
   },
   "stories": [
     {
       "number": "01",
-      "id": "boj-december-overnight-rate-150",
-      "category": "Economy & markets",
-      "sourceNote": "Bank of Japan · Reuters",
-      "title": "Japan raises its policy rate to a 31-year high",
-      "changed": "The Bank of Japan voted 7–2 on Friday to lift its overnight rate target to around 1.5%, effective Monday, 21 December.",
-      "matters": "The bank says rising costs between businesses are reaching consumers and some companies are passing on higher wages through prices.",
-      "watch": "Watch spring wage settlements, consumer prices excluding fresh food and whether yen weakness keeps pushing up import costs.",
+      "id": "taiwan-chip-export-list-review",
+      "category": "AI & technology",
+      "sourceNote": "U.S. Bureau of Industry and Security · Reuters · CNA",
+      "title": "Taiwan announces an export review after the U.S. lists 47 companies and people",
+      "changed": "Taiwan’s economy ministry said Saturday it would examine export records and visit listed companies after a U.S. trade rule took effect Friday.",
+      "matters": "The action puts distributors and logistics firms in the same compliance chain as chip suppliers. Ten Taiwanese companies and two individuals were listed.",
+      "watch": "Watch what the Taiwanese review finds and whether authorities announce additional cases.",
       "background": {
-        "title": "How import costs reach domestic prices",
-        "text": "Oil and a weaker yen make imported inputs costlier in local currency. The central bank says firms are already passing on some of their higher costs, including wages. It sees underlying inflation near its 2% target and says the timing of any further increases depends on prices, activity and financial conditions.",
-        "known": "Seven members backed the increase. The two dissenters wanted more time to assess the effects of previous moves.",
-        "new": "Reuters reports that 1.5% is the highest policy rate in 31 years.",
-        "unknown": "How much more businesses can charge before demand softens, and how quickly the bank will raise rates again."
+        "title": "Who is on the other end of a chip order?",
+        "text": "The U.S. Commerce Department added companies and people across 12 countries and territories, including the UAE. The rule adds licensing requirements for covered transactions involving a listed party. The Taiwan entries include logistics providers as well as technology companies, so a supplier may need to check more than the company that placed the order.",
+        "known": "The U.S. rule is in effect. Taiwan’s economy ministry says it will review export records and continue working with U.S. authorities.",
+        "new": "Taiwan says local prosecutors have already indicted some of the listed parties in related cases.",
+        "unknown": "What the wider review finds and which additional cases, if any, will be brought."
       },
       "evidence": {
         "left": {
-          "label": "Bank of Japan · diagnosis",
-          "text": "The bank cited oil, yen depreciation and AI-related demand as factors behind higher producer prices."
+          "label": "Washington · the rule",
+          "text": "The Commerce Department lists 47 companies and individuals across 12 destinations."
         },
         "right": {
-          "label": "Bank of Japan · dissent",
-          "text": "Both dissenters favoured keeping the previous setting while the effects of earlier increases work through the economy."
+          "label": "Taipei · the response",
+          "text": "Taiwan’s economy ministry says it will examine export records and visit companies named in the U.S. action."
         }
       },
       "sources": [
         {
-          "label": "Bank of Japan · decision, reasoning and dissent",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+          "label": "U.S. Commerce Department · final rule and licensing scope",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf#page=1"
         },
         {
-          "label": "Reuters · historical rate comparison and market response",
-          "url": "https://uk.marketscreener.com/news/stocks-mixed-as-ai-concerns-persist-ecb-boj-briefly-lift-euro-yen-ce7850d2d980f227"
+          "label": "Reuters · Taiwan’s investigation announcement",
+          "url": "https://uk.marketscreener.com/news/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-ce7850d2dc81f027"
+        },
+        {
+          "label": "CNA · Taiwan entries and ministry response",
+          "url": "https://focustaiwan.tw/business/202612190006"
         }
       ],
-      "lead": true,
       "group": {
         "label": "The lead",
-        "title": "Japan raises the cost of overnight money",
-        "note": "The new target takes effect on Monday.",
+        "title": "Export controls reach beyond chipmakers",
+        "note": "The new restrictions took effect on 18 December.",
         "break": false
-      }
+      },
+      "lead": true
     },
     {
       "number": "02",
-      "id": "qatar-un-mediation-protection-consensus",
-      "category": "Qatar & Gulf",
-      "sourceNote": "Qatar Ministry of Foreign Affairs",
-      "title": "The UN adopts Qatar’s resolution on protecting mediators",
-      "changed": "Qatar’s foreign ministry announced Friday that the General Assembly had adopted its draft by consensus, calling for safer conditions for mediators and their work.",
-      "matters": "The text gives governments and the UN common language for responding to threats against people conducting peace talks.",
-      "watch": "Watch for practical steps by governments, UN envoys and regional organisations. Qatar’s announcement gives no timetable.",
+      "id": "who-bunia-ebola-access-truce",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · Doctors Without Borders",
+      "title": "WHO calls for a pause in fighting to reach Ebola-hit communities in Congo",
+      "changed": "WHO Director-General Tedros Adhanom Ghebreyesus arrived in Bunia on Saturday and called on armed parties to pause fighting and open humanitarian corridors.",
+      "matters": "Tedros said the outbreak persists in conflict zones. Doctors Without Borders reported three attacks on health facilities in Beni on Wednesday.",
+      "watch": "Watch for a concrete access agreement and whether health teams can sustain visits to affected communities.",
       "sources": [
         {
-          "label": "Qatar Ministry of Foreign Affairs · adoption and provisions",
-          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/18/un-adopts-by-consensus-draft-resolution-by-qatar-on-protection-of-mediation-and-those-engaged-in-mediation"
+          "label": "Associated Press · Tedros’s remarks in Bunia",
+          "url": "https://apnews.com/article/congo-ebola-tedros-78031a8d2f121a06f79c811125fe2cee"
+        },
+        {
+          "label": "Doctors Without Borders · report from Beni",
+          "url": "https://www.doctorswithoutborders.org/latest/dr-congo-ebola-treatment-center-attacked-north-kivu"
         }
       ],
-      "lead": false,
       "group": {
-        "label": "Qatar & Gulf",
-        "title": "Protecting the people who broker talks",
-        "note": "The General Assembly adopted the resolution without a vote.",
+        "label": "World affairs",
+        "title": "A request for safe passage",
+        "note": "Tedros made the appeal on arrival in Bunia.",
         "break": true
-      }
+      },
+      "lead": false
     },
     {
       "number": "03",
-      "id": "eu-ukraine-moldova-final-accession-clusters",
-      "category": "World affairs",
-      "sourceNote": "Council of the European Union",
-      "title": "The EU opens the final sets of membership talks with Ukraine and Moldova",
-      "changed": "On Friday the EU opened talks in the last two policy groups for both countries, taking negotiations across all 33 chapters.",
-      "matters": "Energy, transport, agriculture, food safety and budget rules are now formally on the table.",
-      "watch": "Follow which reforms clear EU benchmarks and which chapters can be provisionally closed. Both accession timetables remain open.",
+      "id": "qatar-airways-western-sydney-bookings",
+      "category": "Aviation & tourism",
+      "sourceNote": "Qatar Airways · New South Wales Government",
+      "title": "Qatar Airways opens bookings for its second Sydney airport",
+      "changed": "The airline opened sales Saturday for its inaugural Doha–Western Sydney flight on 15 December 2027. The route starts with three flights a week.",
+      "matters": "The new airport gives travellers in western Sydney another way into Qatar Airways’ network and gives exporters a new direct cargo option to Doha.",
+      "watch": "Watch how tickets roll out beyond the first flight and whether demand supports the airline’s stated ambition to fly daily.",
+      "background": {
+        "title": "What a second gateway adds",
+        "text": "Qatar Airways already serves Sydney’s existing international airport. The Western Sydney schedule adds a new airport catchment with three departures a week from Doha. For local travellers, airport access and departure days shape the choice. For the airline, the mix of local passengers, Doha connections and cargo will help determine whether the route can sustain more flights.",
+        "known": "The airline opened reservations for the inaugural flight and says it will make later flights available gradually.",
+        "new": "The published Doha departures are Mondays, Wednesdays and Fridays, arriving in Western Sydney at 11:45 p.m. local time.",
+        "unknown": "How much demand the second airport generates and how much shifts from the existing gateway."
+      },
+      "evidence": {
+        "left": {
+          "label": "Qatar Airways · aircraft and seats",
+          "text": "The initial aircraft is a Boeing 777-300ER with 42 business-class seats and 312 economy seats."
+        },
+        "right": {
+          "label": "NSW Government · tourism policy",
+          "text": "The route received support through the state’s Take-Off Fund, which also backed other new international services."
+        }
+      },
       "sources": [
         {
-          "label": "Council of the EU · both accession conferences",
-          "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+          "label": "Qatar Airways · booking opening, aircraft and schedule",
+          "url": "https://www.qatarairways.com/press-releases/en-WW/278646-qatar-airways-brings-western-sydney-wsi-closer-to-the-world-as-bookings-open-for-2027-flights/"
         },
         {
-          "label": "Council of the EU · Ukraine chapter list and benchmarks",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/pdf/"
+          "label": "Qatar Airways · cabin capacity and ambition for daily service",
+          "url": "https://www.qatarairways.com/press-releases/en-WW/273619-qatar-airways-to-increase-connectivity-to-australia-with-flights-to-western-sydney-international-airport-in-2027/"
+        },
+        {
+          "label": "New South Wales Government · Take-Off Fund support",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/dciths/ministerial-media-releases/wheels-up-for-destination-doha"
         }
       ],
-      "lead": false,
       "group": {
-        "label": "World affairs",
-        "title": "Every negotiating chapter is now open",
-        "note": "The next milestones are the benchmarks for provisionally closing chapters.",
+        "label": "Aviation & tourism",
+        "title": "One city, two arrival airports",
+        "note": "The launch starts with three weekly flights on Boeing 777s.",
         "break": true
-      }
+      },
+      "lead": false
     },
     {
       "number": "04",
-      "id": "aikido-norway-floating-datacentre-trial",
-      "category": "AI & technology",
-      "sourceNote": "Associated Press",
-      "title": "A floating data centre heads for an offshore test in Norway",
-      "changed": "AP reported Friday that Aikido Technologies plans to ship its Louisiana-built prototype this month for a trial near Stavanger early next year.",
-      "matters": "The design puts servers and a wind turbine on the same platform, with the surrounding sea absorbing heat from the cooling system.",
-      "watch": "Watch how often the platform draws grid power and how crews maintain servers at sea.",
-      "background": {
-        "title": "How the platform powers and cools the servers",
-        "text": "In one of the platform’s outer columns, water circulates between a tank and a rack of servers. Heat moves from the tank to the surrounding sea. A wind turbine supplies power, with an onboard battery and a grid connection for periods when the turbine falls short.",
-        "known": "The prototype was built in Louisiana. Norway’s Enova awarded the project close to 10 million kroner, with a particular interest in the floating platform.",
-        "new": "AP reports that the team plans to install it early next year and run the offshore test for about two years.",
-        "unknown": "How reliably and cheaply the design can run over a full year at sea, and what measurements show about local environmental effects."
-      },
-      "evidence": {
-        "left": {
-          "label": "Power",
-          "text": "The trial design includes a wind turbine, batteries and a connection to the grid."
-        },
-        "right": {
-          "label": "Cooling",
-          "text": "Fresh water circulates inside a closed loop. The surrounding sea receives heat from the tank."
-        }
-      },
+      "id": "colombia-fiscal-reform-reconciliation",
+      "category": "Economy & markets",
+      "sourceNote": "Reuters · Bloomberg Línea",
+      "title": "Colombia’s tax package clears both chambers with a smaller fiscal adjustment",
+      "changed": "Colombia’s two chambers passed versions of a tax-and-spending bill. Reuters reports that projected savings and revenue are roughly half the government’s initial aim.",
+      "matters": "The package matters for Colombia’s push for an IMF credit line and leaves the size of the final adjustment uncertain.",
+      "watch": "Watch Monday’s scheduled reconciliation and any subsequent IMF announcement.",
       "sources": [
         {
-          "label": "Associated Press · photographs, trial plan and backup power",
-          "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82"
+          "label": "Reuters · fiscal estimates, IMF talks and reconciliation timetable",
+          "url": "https://www.investing.com/news/economy-news/colombias-congress-passes-watereddown-tax-reform-bill-5096517"
+        },
+        {
+          "label": "Bloomberg Línea · differences between the chambers",
+          "url": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/"
         }
       ],
-      "lead": false,
       "group": {
-        "label": "AI & technology",
-        "title": "One platform for wind power and computing",
-        "note": "The test site is off Norway’s west coast.",
+        "label": "Economy & markets",
+        "title": "A smaller package heads to reconciliation",
+        "note": "The two chambers still have to agree on one text.",
         "break": true
-      }
+      },
+      "lead": false
     },
     {
       "number": "05",
-      "id": "britain-november-retail-volumes-fuel",
+      "id": "darden-calendar-adjusted-sales-gap",
       "category": "Business & consumer",
-      "sourceNote": "Office for National Statistics",
-      "title": "British retail volumes rise in November as fuel and non-food stores gain",
-      "changed": "Friday’s first estimate showed retail volumes up 0.3% on the month. Over three months they rose 0.1%, compared with a 0.1% fall when fuel was excluded.",
-      "matters": "The three-month breakdown gives a more subdued picture of demand for goods other than fuel. November promotions helped some non-food shops.",
-      "watch": "The December figures, due 22 January, will show whether non-food volumes hold after November’s promotions.",
-      "sources": [
-        {
-          "label": "Office for National Statistics · volumes by period and sector",
-          "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
-        }
-      ],
-      "lead": false,
-      "group": {
-        "label": "Business & consumer",
-        "title": "What the November sales figure adds up to",
-        "note": "These figures measure the volume of goods sold.",
-        "break": true
-      }
-    },
-    {
-      "number": "06",
-      "id": "etihad-gothenburg-year-round-a321lr",
-      "category": "Aviation & tourism",
-      "sourceNote": "Etihad Airways · Swedavia",
-      "title": "Etihad opens a year-round link from Abu Dhabi to Gothenburg",
-      "changed": "Etihad inaugurated the first nonstop service between the UAE and Gothenburg on Thursday, with four flights a week on a 160-seat Airbus A321LR.",
-      "matters": "A single-aisle aircraft lets Etihad open a long route with fewer seats to fill than a widebody, while Abu Dhabi connections broaden the pool of travellers.",
-      "watch": "The first summer of service will test how much demand carries beyond the originally planned winter season.",
+      "sourceNote": "Darden Restaurants",
+      "title": "Darden’s calendar adjustment reveals a gap between Olive Garden and fine dining",
+      "changed": "Darden’s Friday results showed sales at existing restaurants up 3.6% on comparable calendar dates. Olive Garden rose 5.2% and fine dining fell 0.6%.",
+      "matters": "On the company’s fiscal calendar, fine dining showed a gain. Aligning dates changed the sign and made the gap between formats easier to see.",
+      "watch": "Watch whether the gap persists next quarter and whether management explains how much comes from guest visits and average checks.",
       "background": {
-        "title": "The economics of starting with 160 seats",
-        "text": "Etihad originally announced the route for the winter and upgraded it to year-round before the first flight, citing demand. Four departures a week on a smaller aircraft mean a lower seat commitment per departure. Travellers with different final destinations can share the same flight as far as Abu Dhabi.",
-        "known": "The airline and airport operator confirm the 17 December inauguration, four weekly departures and year-round timetable.",
-        "new": "The Gothenburg launch followed Etihad’s inauguration of a four-weekly Bucharest route on 16 December.",
-        "unknown": "How fares, the mix of connecting and local passengers, and demand across seasons will affect the route’s economics."
+        "title": "Which weeks are being compared?",
+        "text": "Darden moved from a 53-week fiscal year to a 52-week year. The fiscal comparison pairs the quarter ending 29 November 2026 with one ending 23 November 2025. Darden’s comparable calendar moves last year’s window one week later, ending 30 November, so the dates line up more closely.",
+        "known": "On the matched calendar, Olive Garden, LongHorn Steakhouse and the other-business segment posted gains, while fine dining slipped.",
+        "new": "Fine dining showed a 2.2% gain on the fiscal calendar and a 0.6% decline on the comparable calendar.",
+        "unknown": "How much of the difference between formats reflects traffic, price or what guests ordered."
       },
       "evidence": {
         "left": {
-          "label": "Etihad · cabin",
-          "text": "Two First suites, 14 Business seats and 144 Economy seats."
+          "label": "Olive Garden · existing restaurants",
+          "text": "Up 3.7% on the fiscal calendar and 5.2% on comparable dates."
         },
         "right": {
-          "label": "Swedavia · connections",
-          "text": "The airport operator highlights onward options to India, Thailand, Indonesia, South Africa and Australia."
+          "label": "Fine dining · existing restaurants",
+          "text": "Up 2.2% on the fiscal calendar and down 0.6% on comparable dates."
         }
       },
       "sources": [
         {
-          "label": "Etihad Airways · inaugural flights and aircraft",
-          "url": "https://www.etihad.com/en-us/news/bucharest-and-gothenburg-take-off-etihad-launches-two-new-european-routes-in-two-days"
-        },
-        {
-          "label": "Swedavia · schedule, capacity and connections",
-          "url": "https://www.swedavia.com/about-swedavia/swedaviasnewsroom/2026/etihad-airways-launches-direct-flights-from-goteborg-landvetter-airport-to-abu-dhabi-international-airport-on-17-december/"
+          "label": "Darden Restaurants · quarter, both calendar bases and segment results",
+          "url": "https://investor.darden.com/node/30066/pdf#page=1"
         }
       ],
-      "lead": false,
       "group": {
-        "label": "Aviation & tourism",
-        "title": "A Gulf hub adds western Sweden",
-        "note": "The route went year-round before the inaugural flight.",
+        "label": "Business & consumer",
+        "title": "When a calendar shift flips the sign",
+        "note": "The fiscal periods in the headline release are offset by one week.",
         "break": true
-      }
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "japan-hokkaido-followup-earthquake-advisory",
+      "category": "World affairs",
+      "sourceNote": "Japan Meteorological Agency · Associated Press",
+      "title": "Japan issues a follow-up earthquake advisory after the Hokkaido quake",
+      "changed": "Japan’s meteorological agency issued the advisory early Saturday after Friday night’s offshore earthquake. AP reported that it covers 182 municipalities.",
+      "matters": "Authorities say the near-term chance of a larger quake is elevated and have asked residents to review their preparations.",
+      "watch": "Follow the agency’s updates over the advisory period. The timing or occurrence of another large quake remains uncertain.",
+      "sources": [
+        {
+          "label": "Japan Meteorological Agency · Saturday advisory",
+          "url": "https://www.jma.go.jp/jma/press/2612/19b/202612190045.html"
+        },
+        {
+          "label": "Associated Press · affected municipalities and official risk estimate",
+          "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "An advisory for the northeastern coast",
+        "note": "The agency says Friday’s earthquake met the threshold for issuing an advisory.",
+        "break": true
+      },
+      "lead": false
     }
   ],
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "Why an electric eel can deliver a stronger shock by leaping",
-      "text": "From the research archive. When an eel pressed its chin against a metal plate and rose out of the water, the measured shock to the plate grew. The climb changes the path electricity takes. With less of the eel in the water, more of the current can pass through the object it touches.",
-      "url": "https://news.vanderbilt.edu/2016/06/06/electric-eels-make-leaping-attacks/"
+      "title": "Where is a sea star’s head?",
+      "text": "From the research archive. Researchers mapped which genes were active across a bat star. Different sets of genes associated with the head in other animals lined the middle and edges of each arm. They found only one of the usual trunk markers, at the very edge. The result suggests that much of the sea star’s five-part surface is patterned like a head.",
+      "url": "https://biohub.org/news/long-presumed-to-have-no-heads-at-all-sea-stars-may-be-nothing-but/"
     },
     {
       "label": "Around Doha",
-      "title": "The final day at Darb Al Saai and Old Doha Port",
-      "text": "National Day programmes at both sites continue through Saturday. Darb Al Saai in Umm Salal Mohammed has heritage performances and exhibitions, while Old Doha Port has waterfront activities.",
-      "url": "https://thepeninsulaqatar.com/article/18/12/2026/qatar-set-for-grand-national-day-celebrations-today"
+      "title": "Side Quest brings games and live events to DECC Park",
+      "text": "Qatar Tourism lists gaming, sports and food pop-ups from Saudi Arabia and Egypt. The festival runs every evening through 2 January, from 5 p.m. to 1 a.m.",
+      "url": "https://www.qatartourism.com/en/news-and-media/press-releases/side-quest-multi-fandom-event-doha-winter"
     }
   ],
   "attention": {
-    "title": "See where the servers sit inside the floating platform",
-    "text": "AP’s photos show the scale of the Louisiana-built prototype. The report explains how the team plans to supply backup power and get maintenance crews aboard.",
-    "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82"
+    "title": "See the gene map that made researchers rethink the sea star",
+    "text": "The research team’s account shows how they mapped gene activity from the centre to the tips, from top to bottom, and across each arm.",
+    "url": "https://biohub.org/news/long-presumed-to-have-no-heads-at-all-sea-stars-may-be-nothing-but/"
   },
   "ignore": {
-    "title": "The yen’s first move after the rate decision",
-    "text": "Reuters reported that the early lift faded. The bank’s account of how import costs and wages reach consumer prices tells you more about its next decision."
+    "title": "The pre-Christmas foot-traffic rankings",
+    "text": "AP’s report includes a forecast for the second-busiest U.S. shopping day of the season. Foot traffic alone cannot tell you what shoppers bought or how deeply the goods were discounted."
   },
   "history": {
-    "id": "history-bali-subak-water-temples",
+    "id": "history-valparaiso-funiculars-port",
     "number": "07",
     "readTime": "3 min",
-    "era": "Medieval era to the late twentieth century · Bali",
-    "title": "How Bali’s rice farmers shared water and planting time",
-    "deck": "Fields that need water at the same time can exhaust a canal. Fields that grow rice without a shared break give pests somewhere to move. Bali’s water temples helped farmers keep both problems in view.",
+    "era": "1880s to 1910s · Chile",
+    "title": "How Valparaíso made its hills part of the port",
+    "deck": "Ships could carry cargo between oceans. For the people who worked in Valparaíso, the steep climb home was a problem of its own. Short railway lines changed what living uphill meant.",
     "sections": [
       {
-        "title": "A canal made neighbours of people on different slopes",
-        "text": "Bali’s rice terraces use channels, weirs and tunnels to move water downhill. Farmers who draw on the same supply form an association called a subak. Its members share water, care for the works and settle disputes. The custom is documented back at least to the twelfth century. Water temples and their rituals belong to the religious life of the island and give farming communities a place to organise the work they share."
+        "title": "A port squeezed against its hills",
+        "text": "Before the Panama Canal, ships travelling between the Atlantic and Pacific could use the Strait of Magellan, and Valparaíso became the leading commercial port on South America’s Pacific coast. There was little room on the narrow shore near the piers. Homes spread uphill onto steep ground cut by ravines. The city that handled long sea voyages had a daily problem carrying people just a few dozen metres upwards."
       },
       {
-        "title": "Planting together can help and hurt",
-        "text": "If fields within reach of one another rest together, pests lose their supply of growing rice. If too many fields fed by one canal need to be flooded at once, farmers downstream can go short. Anthropologist Stephen Lansing and his colleagues found patterns in satellite images consistent with coordination among groups of fields. Their model showed how neighbouring groups could align their planting where pests were the bigger problem and stagger it where water was scarce."
+        "title": "Two cars and a cable",
+        "text": "On 1 December 1883, the first ascensor began carrying people between the lower city and what is now the Gervasoni promenade on Cerro Concepción. Its two cars travelled on an incline, linked by a cable. Water loaded into the upper car made it heavy enough to pull the lower car uphill as it descended. The route gave people living above the port another way to make the daily trip. A historical study cites more than 234,000 rides in the first year, in a city of roughly 100,000 people."
       },
       {
-        "title": "A drive for more harvests disrupted the calendar",
-        "text": "In the 1970s, an agricultural intensification programme introduced new rice varieties and encouraged farmers to plant more often. Harvests initially rose. Within two years, local workers reported difficulty scheduling water and serious pest outbreaks. Lansing and colleagues trace the recovery to a return to coordinated planting. The new varieties could produce more rice, but obtaining that benefit across a watershed still depended on when neighbouring fields were planted."
+        "title": "A station could serve a whole neighbourhood",
+        "text": "The Cordillera line served a hill where many workers lived. After a fire destroyed its first installation, the line was rebuilt nearby with a staircase running alongside it. By 1906, the Barón line used an electric motor and linked to tram services. Where stations met streets and other lines mattered: riders could leave the cable car and continue through the city."
       },
       {
-        "title": "A landscape people have to keep working",
-        "text": "UNESCO put selected terraces and water temples on the World Heritage List in 2012. Researchers who interviewed communities after inscription found concerns about the cost of maintaining canals, land conversion and competition for water from tourism. A visitor can see the terraces from the road. The upkeep that makes them productive also happens in meetings, at temples and along stretches of canal that a single farmer depends on others to maintain."
+        "title": "Ocean trade moved, but the hillside stayed",
+        "text": "Trade routes shifted after the Panama Canal opened in 1914 and Valparaíso’s growth slowed. The tracks and stations remained part of the shape of the city. UNESCO inscribed the historic quarter in 2003, recognising the funiculars together with the wharves, markets and hillside neighbourhoods they connected. The city’s natural harbour explains why ships stopped there. Its rail lines help explain how a port that narrow could become a city that steep."
       }
     ],
     "timeline": [
       {
-        "date": "By the 12th century",
-        "text": "Evidence documents the subak system in Bali."
+        "date": "1883",
+        "text": "The Concepción funicular opens from the lower city to the hillside promenade."
       },
       {
-        "date": "1970s",
-        "text": "New rice varieties spread and more frequent planting upends established calendars."
+        "date": "1906",
+        "text": "The Barón funicular opens with electric power and tram connections."
       },
       {
-        "date": "1985",
-        "text": "Tabanan’s public works department reports severe pest and disease outbreaks."
+        "date": "1914",
+        "text": "The Panama Canal opens and Valparaíso’s growth slows."
       },
       {
-        "date": "2012",
-        "text": "UNESCO inscribes selected rice terraces and water temples on the World Heritage List."
+        "date": "2003",
+        "text": "UNESCO inscribes the historic quarter."
       }
     ],
     "sources": [
       {
-        "label": "UNESCO · canals, farmer associations and water temple rituals",
-        "url": "https://www.unesco.org/en/virtual-science-museum/voices-water/indonesia"
+        "label": "UNESCO · maritime trade, topography and historic quarter",
+        "url": "https://whc.unesco.org/en/list/959/"
       },
       {
-        "label": "Lansing and colleagues in PNAS · planting coordination and the Green Revolution",
-        "url": "https://pure.iiasa.ac.at/id/eprint/14654/1/PNAS-2017-Lansing-1605369114.pdf"
+        "label": "Valparaíso Natural History Museum · Concepción and water balance",
+        "url": "https://www.mhnv.gob.cl/noticias/pensar-sonar-debatir-y-proyectar-los-ascensores-de-valparaiso-en-pleno-siglo-xxi"
       },
       {
-        "label": "Stockholm Environment Institute · history and interviews with farmers",
-        "url": "https://www.sei.org/mediamanager/documents/Publications/SEI-PB-2015-Bali-cultural-landscape.pdf#page=1"
+        "label": "Chile’s National Tourism Service · Concepción, Cordillera and Barón lines",
+        "url": "https://www.sernatur.cl/manualdestino/valparaiso.pdf#page=76"
+      },
+      {
+        "label": "Revista 180 · early ridership and the spread to other hills",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-669X2019000100087&script=sci_arttext"
       }
     ],
-    "thesis": "The terraces worked across whole slopes because farmers shared a calendar as well as a water supply."
+    "thesis": "Valparaíso’s funiculars let people move between hillside homes and the commercial streets below, allowing a port with little flat land to grow upwards."
   },
   "threads": [
     {
-      "status": "Japan raises its overnight target to 1.5%",
-      "title": "How higher costs reach consumer prices",
-      "text": "Following the ECB and Bank of England decisions, Japan adds another test of whether pay, energy and exchange rates keep inflation high.",
-      "progress": 54
+      "status": "Taiwan says it will review export records",
+      "title": "Who gets access to advanced AI computing?",
+      "text": "Track domestic investigations and how suppliers respond to licensing rules when intermediaries are involved.",
+      "progress": 42
     },
     {
-      "status": "All 33 chapters open for each country",
-      "title": "The EU accession talks with Ukraine and Moldova",
-      "text": "Follow the first chapters to clear their benchmarks for provisional closure.",
-      "progress": 52
+      "status": "Western Sydney bookings open",
+      "title": "How Gulf carriers size new routes",
+      "text": "Etihad’s Gothenburg service went year-round. Qatar Airways’ Australian expansion adds a different airport in a city it already serves.",
+      "progress": 39
     },
     {
-      "status": "Offshore trial set for early 2027",
-      "title": "Power and cooling for AI infrastructure",
-      "text": "Watch the practical evidence from the trial, including how much power comes from the turbine and how crews service the platform.",
-      "progress": 33
+      "status": "Two versions await reconciliation",
+      "title": "Colombia’s fiscal adjustment and IMF financing",
+      "text": "Compare the final text with the original revenue and savings ambitions, then follow the IMF discussions.",
+      "progress": 46
     }
   ]
 }

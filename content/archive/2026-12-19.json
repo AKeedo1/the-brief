@@ -1,0 +1,362 @@
+{
+  "date": {
+    "display": "Saturday, 19 December 2026",
+    "edition": "113",
+    "updated": "7:07 AM"
+  },
+  "worldSentence": "Japan raised its policy rate to a 31-year high, the EU opened the last sets of membership talks with Ukraine and Moldova, and a floating data centre prepared for a trial off Norway.",
+  "standfirst": "Why a Gulf airline went year-round to western Sweden, what happens when an electric eel leaves the water, and how Bali’s farmers shared a river and a planting calendar.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from today’s edition",
+    "signals": [
+      {
+        "label": "JAPAN POLICY RATE",
+        "value": "1.5%",
+        "text": "The new overnight target takes effect on Monday."
+      },
+      {
+        "label": "EU NEGOTIATING CHAPTERS",
+        "value": "33",
+        "text": "Talks are open across all chapters for both Ukraine and Moldova."
+      },
+      {
+        "label": "GOTHENBURG FLIGHTS",
+        "value": "4 a week",
+        "text": "Etihad schedules the new Abu Dhabi route year-round."
+      }
+    ],
+    "note": "The central bank sets the rate target. Etihad’s frequency is the airline’s schedule."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "boj-december-overnight-rate-150",
+      "category": "Economy & markets",
+      "sourceNote": "Bank of Japan · Reuters",
+      "title": "Japan raises its policy rate to a 31-year high",
+      "changed": "The Bank of Japan voted 7–2 on Friday to lift its overnight rate target to around 1.5%, effective Monday, 21 December.",
+      "matters": "The bank says rising costs between businesses are reaching consumers and some companies are passing on higher wages through prices.",
+      "watch": "Watch spring wage settlements, consumer prices excluding fresh food and whether yen weakness keeps pushing up import costs.",
+      "background": {
+        "title": "How import costs reach domestic prices",
+        "text": "Oil and a weaker yen make imported inputs costlier in local currency. The central bank says firms are already passing on some of their higher costs, including wages. It sees underlying inflation near its 2% target and says the timing of any further increases depends on prices, activity and financial conditions.",
+        "known": "Seven members backed the increase. The two dissenters wanted more time to assess the effects of previous moves.",
+        "new": "Reuters reports that 1.5% is the highest policy rate in 31 years.",
+        "unknown": "How much more businesses can charge before demand softens, and how quickly the bank will raise rates again."
+      },
+      "evidence": {
+        "left": {
+          "label": "Bank of Japan · diagnosis",
+          "text": "The bank cited oil, yen depreciation and AI-related demand as factors behind higher producer prices."
+        },
+        "right": {
+          "label": "Bank of Japan · dissent",
+          "text": "Both dissenters favoured keeping the previous setting while the effects of earlier increases work through the economy."
+        }
+      },
+      "sources": [
+        {
+          "label": "Bank of Japan · decision, reasoning and dissent",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+        },
+        {
+          "label": "Reuters · historical rate comparison and market response",
+          "url": "https://uk.marketscreener.com/news/stocks-mixed-as-ai-concerns-persist-ecb-boj-briefly-lift-euro-yen-ce7850d2d980f227"
+        }
+      ],
+      "lead": true,
+      "group": {
+        "label": "The lead",
+        "title": "Japan raises the cost of overnight money",
+        "note": "The new target takes effect on Monday.",
+        "break": false
+      }
+    },
+    {
+      "number": "02",
+      "id": "qatar-un-mediation-protection-consensus",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Qatar Ministry of Foreign Affairs",
+      "title": "The UN adopts Qatar’s resolution on protecting mediators",
+      "changed": "Qatar’s foreign ministry announced Friday that the General Assembly had adopted its draft by consensus, calling for safer conditions for mediators and their work.",
+      "matters": "The text gives governments and the UN common language for responding to threats against people conducting peace talks.",
+      "watch": "Watch for practical steps by governments, UN envoys and regional organisations. Qatar’s announcement gives no timetable.",
+      "sources": [
+        {
+          "label": "Qatar Ministry of Foreign Affairs · adoption and provisions",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/18/un-adopts-by-consensus-draft-resolution-by-qatar-on-protection-of-mediation-and-those-engaged-in-mediation"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Qatar & Gulf",
+        "title": "Protecting the people who broker talks",
+        "note": "The General Assembly adopted the resolution without a vote.",
+        "break": true
+      }
+    },
+    {
+      "number": "03",
+      "id": "eu-ukraine-moldova-final-accession-clusters",
+      "category": "World affairs",
+      "sourceNote": "Council of the European Union",
+      "title": "The EU opens the final sets of membership talks with Ukraine and Moldova",
+      "changed": "On Friday the EU opened talks in the last two policy groups for both countries, taking negotiations across all 33 chapters.",
+      "matters": "Energy, transport, agriculture, food safety and budget rules are now formally on the table.",
+      "watch": "Follow which reforms clear EU benchmarks and which chapters can be provisionally closed. Both accession timetables remain open.",
+      "sources": [
+        {
+          "label": "Council of the EU · both accession conferences",
+          "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+        },
+        {
+          "label": "Council of the EU · Ukraine chapter list and benchmarks",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/pdf/"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "World affairs",
+        "title": "Every negotiating chapter is now open",
+        "note": "The next milestones are the benchmarks for provisionally closing chapters.",
+        "break": true
+      }
+    },
+    {
+      "number": "04",
+      "id": "aikido-norway-floating-datacentre-trial",
+      "category": "AI & technology",
+      "sourceNote": "Associated Press",
+      "title": "A floating data centre heads for an offshore test in Norway",
+      "changed": "AP reported Friday that Aikido Technologies plans to ship its Louisiana-built prototype this month for a trial near Stavanger early next year.",
+      "matters": "The design puts servers and a wind turbine on the same platform, with the surrounding sea absorbing heat from the cooling system.",
+      "watch": "Watch how often the platform draws grid power and how crews maintain servers at sea.",
+      "background": {
+        "title": "How the platform powers and cools the servers",
+        "text": "In one of the platform’s outer columns, water circulates between a tank and a rack of servers. Heat moves from the tank to the surrounding sea. A wind turbine supplies power, with an onboard battery and a grid connection for periods when the turbine falls short.",
+        "known": "The prototype was built in Louisiana. Norway’s Enova awarded the project close to 10 million kroner, with a particular interest in the floating platform.",
+        "new": "AP reports that the team plans to install it early next year and run the offshore test for about two years.",
+        "unknown": "How reliably and cheaply the design can run over a full year at sea, and what measurements show about local environmental effects."
+      },
+      "evidence": {
+        "left": {
+          "label": "Power",
+          "text": "The trial design includes a wind turbine, batteries and a connection to the grid."
+        },
+        "right": {
+          "label": "Cooling",
+          "text": "Fresh water circulates inside a closed loop. The surrounding sea receives heat from the tank."
+        }
+      },
+      "sources": [
+        {
+          "label": "Associated Press · photographs, trial plan and backup power",
+          "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "AI & technology",
+        "title": "One platform for wind power and computing",
+        "note": "The test site is off Norway’s west coast.",
+        "break": true
+      }
+    },
+    {
+      "number": "05",
+      "id": "britain-november-retail-volumes-fuel",
+      "category": "Business & consumer",
+      "sourceNote": "Office for National Statistics",
+      "title": "British retail volumes rise in November as fuel and non-food stores gain",
+      "changed": "Friday’s first estimate showed retail volumes up 0.3% on the month. Over three months they rose 0.1%, compared with a 0.1% fall when fuel was excluded.",
+      "matters": "The three-month breakdown gives a more subdued picture of demand for goods other than fuel. November promotions helped some non-food shops.",
+      "watch": "The December figures, due 22 January, will show whether non-food volumes hold after November’s promotions.",
+      "sources": [
+        {
+          "label": "Office for National Statistics · volumes by period and sector",
+          "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Business & consumer",
+        "title": "What the November sales figure adds up to",
+        "note": "These figures measure the volume of goods sold.",
+        "break": true
+      }
+    },
+    {
+      "number": "06",
+      "id": "etihad-gothenburg-year-round-a321lr",
+      "category": "Aviation & tourism",
+      "sourceNote": "Etihad Airways · Swedavia",
+      "title": "Etihad opens a year-round link from Abu Dhabi to Gothenburg",
+      "changed": "Etihad inaugurated the first nonstop service between the UAE and Gothenburg on Thursday, with four flights a week on a 160-seat Airbus A321LR.",
+      "matters": "A single-aisle aircraft lets Etihad open a long route with fewer seats to fill than a widebody, while Abu Dhabi connections broaden the pool of travellers.",
+      "watch": "The first summer of service will test how much demand carries beyond the originally planned winter season.",
+      "background": {
+        "title": "The economics of starting with 160 seats",
+        "text": "Etihad originally announced the route for the winter and upgraded it to year-round before the first flight, citing demand. Four departures a week on a smaller aircraft mean a lower seat commitment per departure. Travellers with different final destinations can share the same flight as far as Abu Dhabi.",
+        "known": "The airline and airport operator confirm the 17 December inauguration, four weekly departures and year-round timetable.",
+        "new": "The Gothenburg launch followed Etihad’s inauguration of a four-weekly Bucharest route on 16 December.",
+        "unknown": "How fares, the mix of connecting and local passengers, and demand across seasons will affect the route’s economics."
+      },
+      "evidence": {
+        "left": {
+          "label": "Etihad · cabin",
+          "text": "Two First suites, 14 Business seats and 144 Economy seats."
+        },
+        "right": {
+          "label": "Swedavia · connections",
+          "text": "The airport operator highlights onward options to India, Thailand, Indonesia, South Africa and Australia."
+        }
+      },
+      "sources": [
+        {
+          "label": "Etihad Airways · inaugural flights and aircraft",
+          "url": "https://www.etihad.com/en-us/news/bucharest-and-gothenburg-take-off-etihad-launches-two-new-european-routes-in-two-days"
+        },
+        {
+          "label": "Swedavia · schedule, capacity and connections",
+          "url": "https://www.swedavia.com/about-swedavia/swedaviasnewsroom/2026/etihad-airways-launches-direct-flights-from-goteborg-landvetter-airport-to-abu-dhabi-international-airport-on-17-december/"
+        }
+      ],
+      "lead": false,
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "A Gulf hub adds western Sweden",
+        "note": "The route went year-round before the inaugural flight.",
+        "break": true
+      }
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Why an electric eel can deliver a stronger shock by leaping",
+      "text": "From the research archive. When an eel pressed its chin against a metal plate and rose out of the water, the measured shock to the plate grew. The climb changes the path electricity takes. With less of the eel in the water, more of the current can pass through the object it touches.",
+      "url": "https://news.vanderbilt.edu/2016/06/06/electric-eels-make-leaping-attacks/"
+    },
+    {
+      "label": "Around Doha",
+      "title": "The final day at Darb Al Saai and Old Doha Port",
+      "text": "National Day programmes at both sites continue through Saturday. Darb Al Saai in Umm Salal Mohammed has heritage performances and exhibitions, while Old Doha Port has waterfront activities.",
+      "url": "https://thepeninsulaqatar.com/article/18/12/2026/qatar-set-for-grand-national-day-celebrations-today"
+    }
+  ],
+  "attention": {
+    "title": "See where the servers sit inside the floating platform",
+    "text": "AP’s photos show the scale of the Louisiana-built prototype. The report explains how the team plans to supply backup power and get maintenance crews aboard.",
+    "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82"
+  },
+  "ignore": {
+    "title": "The yen’s first move after the rate decision",
+    "text": "Reuters reported that the early lift faded. The bank’s account of how import costs and wages reach consumer prices tells you more about its next decision."
+  },
+  "history": {
+    "id": "history-bali-subak-water-temples",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "Medieval era to the late twentieth century · Bali",
+    "title": "How Bali’s rice farmers shared water and planting time",
+    "deck": "Fields that need water at the same time can exhaust a canal. Fields that grow rice without a shared break give pests somewhere to move. Bali’s water temples helped farmers keep both problems in view.",
+    "sections": [
+      {
+        "title": "A canal made neighbours of people on different slopes",
+        "text": "Bali’s rice terraces use channels, weirs and tunnels to move water downhill. Farmers who draw on the same supply form an association called a subak. Its members share water, care for the works and settle disputes. The custom is documented back at least to the twelfth century. Water temples and their rituals belong to the religious life of the island and give farming communities a place to organise the work they share."
+      },
+      {
+        "title": "Planting together can help and hurt",
+        "text": "If fields within reach of one another rest together, pests lose their supply of growing rice. If too many fields fed by one canal need to be flooded at once, farmers downstream can go short. Anthropologist Stephen Lansing and his colleagues found patterns in satellite images consistent with coordination among groups of fields. Their model showed how neighbouring groups could align their planting where pests were the bigger problem and stagger it where water was scarce."
+      },
+      {
+        "title": "A drive for more harvests disrupted the calendar",
+        "text": "In the 1970s, an agricultural intensification programme introduced new rice varieties and encouraged farmers to plant more often. Harvests initially rose. Within two years, local workers reported difficulty scheduling water and serious pest outbreaks. Lansing and colleagues trace the recovery to a return to coordinated planting. The new varieties could produce more rice, but obtaining that benefit across a watershed still depended on when neighbouring fields were planted."
+      },
+      {
+        "title": "A landscape people have to keep working",
+        "text": "UNESCO put selected terraces and water temples on the World Heritage List in 2012. Researchers who interviewed communities after inscription found concerns about the cost of maintaining canals, land conversion and competition for water from tourism. A visitor can see the terraces from the road. The upkeep that makes them productive also happens in meetings, at temples and along stretches of canal that a single farmer depends on others to maintain."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "By the 12th century",
+        "text": "Evidence documents the subak system in Bali."
+      },
+      {
+        "date": "1970s",
+        "text": "New rice varieties spread and more frequent planting upends established calendars."
+      },
+      {
+        "date": "1985",
+        "text": "Tabanan’s public works department reports severe pest and disease outbreaks."
+      },
+      {
+        "date": "2012",
+        "text": "UNESCO inscribes selected rice terraces and water temples on the World Heritage List."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNESCO · canals, farmer associations and water temple rituals",
+        "url": "https://www.unesco.org/en/virtual-science-museum/voices-water/indonesia"
+      },
+      {
+        "label": "Lansing and colleagues in PNAS · planting coordination and the Green Revolution",
+        "url": "https://pure.iiasa.ac.at/id/eprint/14654/1/PNAS-2017-Lansing-1605369114.pdf"
+      },
+      {
+        "label": "Stockholm Environment Institute · history and interviews with farmers",
+        "url": "https://www.sei.org/mediamanager/documents/Publications/SEI-PB-2015-Bali-cultural-landscape.pdf#page=1"
+      }
+    ],
+    "thesis": "The terraces worked across whole slopes because farmers shared a calendar as well as a water supply."
+  },
+  "threads": [
+    {
+      "status": "Japan raises its overnight target to 1.5%",
+      "title": "How higher costs reach consumer prices",
+      "text": "Following the ECB and Bank of England decisions, Japan adds another test of whether pay, energy and exchange rates keep inflation high.",
+      "progress": 54
+    },
+    {
+      "status": "All 33 chapters open for each country",
+      "title": "The EU accession talks with Ukraine and Moldova",
+      "text": "Follow the first chapters to clear their benchmarks for provisional closure.",
+      "progress": 52
+    },
+    {
+      "status": "Offshore trial set for early 2027",
+      "title": "Power and cooling for AI infrastructure",
+      "text": "Watch the practical evidence from the trial, including how much power comes from the turbine and how crews service the platform.",
+      "progress": 33
+    }
+  ]
+}
