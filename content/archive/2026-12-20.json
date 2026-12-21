@@ -1,0 +1,378 @@
+{
+  "date": {
+    "display": "Sunday, 20 December 2026",
+    "edition": "114",
+    "updated": "7:06 AM"
+  },
+  "worldSentence": "Taiwan announced an export review after a wider U.S. chip crackdown, the WHO called for safe passage in eastern Congo, and Qatar Airways opened bookings for a second Sydney gateway.",
+  "standfirst": "How a one-week shift changed what a restaurant group’s numbers said, where a sea star keeps its head, and how Valparaíso turned steep hills into connected neighbourhoods.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 2,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers from today’s edition",
+    "signals": [
+      {
+        "label": "NEW U.S. ENTITY LIST ENTRIES",
+        "value": "47",
+        "text": "Companies and people across 12 countries and territories."
+      },
+      {
+        "label": "WESTERN SYDNEY",
+        "value": "3 a week",
+        "text": "Qatar Airways’ initial frequency from December 2027."
+      },
+      {
+        "label": "DARDEN EXISTING RESTAURANTS",
+        "value": "+3.6%",
+        "text": "Quarterly sales growth against comparable calendar dates."
+      }
+    ],
+    "note": "The flights are scheduled. Darden’s result measures past sales."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "taiwan-chip-export-list-review",
+      "category": "AI & technology",
+      "sourceNote": "U.S. Bureau of Industry and Security · Reuters · CNA",
+      "title": "Taiwan announces an export review after the U.S. lists 47 companies and people",
+      "changed": "Taiwan’s economy ministry said Saturday it would examine export records and visit listed companies after a U.S. trade rule took effect Friday.",
+      "matters": "The action puts distributors and logistics firms in the same compliance chain as chip suppliers. Ten Taiwanese companies and two individuals were listed.",
+      "watch": "Watch what the Taiwanese review finds and whether authorities announce additional cases.",
+      "background": {
+        "title": "Who is on the other end of a chip order?",
+        "text": "The U.S. Commerce Department added companies and people across 12 countries and territories, including the UAE. The rule adds licensing requirements for covered transactions involving a listed party. The Taiwan entries include logistics providers as well as technology companies, so a supplier may need to check more than the company that placed the order.",
+        "known": "The U.S. rule is in effect. Taiwan’s economy ministry says it will review export records and continue working with U.S. authorities.",
+        "new": "Taiwan says local prosecutors have already indicted some of the listed parties in related cases.",
+        "unknown": "What the wider review finds and which additional cases, if any, will be brought."
+      },
+      "evidence": {
+        "left": {
+          "label": "Washington · the rule",
+          "text": "The Commerce Department lists 47 companies and individuals across 12 destinations."
+        },
+        "right": {
+          "label": "Taipei · the response",
+          "text": "Taiwan’s economy ministry says it will examine export records and visit companies named in the U.S. action."
+        }
+      },
+      "sources": [
+        {
+          "label": "U.S. Commerce Department · final rule and licensing scope",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf#page=1"
+        },
+        {
+          "label": "Reuters · Taiwan’s investigation announcement",
+          "url": "https://uk.marketscreener.com/news/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-ce7850d2dc81f027"
+        },
+        {
+          "label": "CNA · Taiwan entries and ministry response",
+          "url": "https://focustaiwan.tw/business/202612190006"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "Export controls reach beyond chipmakers",
+        "note": "The new restrictions took effect on 18 December.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "who-bunia-ebola-access-truce",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · Doctors Without Borders",
+      "title": "WHO calls for a pause in fighting to reach Ebola-hit communities in Congo",
+      "changed": "WHO Director-General Tedros Adhanom Ghebreyesus arrived in Bunia on Saturday and called on armed parties to pause fighting and open humanitarian corridors.",
+      "matters": "Tedros said the outbreak persists in conflict zones. Doctors Without Borders reported three attacks on health facilities in Beni on Wednesday.",
+      "watch": "Watch for a concrete access agreement and whether health teams can sustain visits to affected communities.",
+      "sources": [
+        {
+          "label": "Associated Press · Tedros’s remarks in Bunia",
+          "url": "https://apnews.com/article/congo-ebola-tedros-78031a8d2f121a06f79c811125fe2cee"
+        },
+        {
+          "label": "Doctors Without Borders · report from Beni",
+          "url": "https://www.doctorswithoutborders.org/latest/dr-congo-ebola-treatment-center-attacked-north-kivu"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "A request for safe passage",
+        "note": "Tedros made the appeal on arrival in Bunia.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "qatar-airways-western-sydney-bookings",
+      "category": "Aviation & tourism",
+      "sourceNote": "Qatar Airways · New South Wales Government",
+      "title": "Qatar Airways opens bookings for its second Sydney airport",
+      "changed": "The airline opened sales Saturday for its inaugural Doha–Western Sydney flight on 15 December 2027. The route starts with three flights a week.",
+      "matters": "The new airport gives travellers in western Sydney another way into Qatar Airways’ network and gives exporters a new direct cargo option to Doha.",
+      "watch": "Watch how tickets roll out beyond the first flight and whether demand supports the airline’s stated ambition to fly daily.",
+      "background": {
+        "title": "What a second gateway adds",
+        "text": "Qatar Airways already serves Sydney’s existing international airport. The Western Sydney schedule adds a new airport catchment with three departures a week from Doha. For local travellers, airport access and departure days shape the choice. For the airline, the mix of local passengers, Doha connections and cargo will help determine whether the route can sustain more flights.",
+        "known": "The airline opened reservations for the inaugural flight and says it will make later flights available gradually.",
+        "new": "The published Doha departures are Mondays, Wednesdays and Fridays, arriving in Western Sydney at 11:45 p.m. local time.",
+        "unknown": "How much demand the second airport generates and how much shifts from the existing gateway."
+      },
+      "evidence": {
+        "left": {
+          "label": "Qatar Airways · aircraft and seats",
+          "text": "The initial aircraft is a Boeing 777-300ER with 42 business-class seats and 312 economy seats."
+        },
+        "right": {
+          "label": "NSW Government · tourism policy",
+          "text": "The route received support through the state’s Take-Off Fund, which also backed other new international services."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar Airways · booking opening, aircraft and schedule",
+          "url": "https://www.qatarairways.com/press-releases/en-WW/278646-qatar-airways-brings-western-sydney-wsi-closer-to-the-world-as-bookings-open-for-2027-flights/"
+        },
+        {
+          "label": "Qatar Airways · cabin capacity and ambition for daily service",
+          "url": "https://www.qatarairways.com/press-releases/en-WW/273619-qatar-airways-to-increase-connectivity-to-australia-with-flights-to-western-sydney-international-airport-in-2027/"
+        },
+        {
+          "label": "New South Wales Government · Take-Off Fund support",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/dciths/ministerial-media-releases/wheels-up-for-destination-doha"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "One city, two arrival airports",
+        "note": "The launch starts with three weekly flights on Boeing 777s.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "colombia-fiscal-reform-reconciliation",
+      "category": "Economy & markets",
+      "sourceNote": "Reuters · Bloomberg Línea",
+      "title": "Colombia’s tax package clears both chambers with a smaller fiscal adjustment",
+      "changed": "Colombia’s two chambers passed versions of a tax-and-spending bill. Reuters reports that projected savings and revenue are roughly half the government’s initial aim.",
+      "matters": "The package matters for Colombia’s push for an IMF credit line and leaves the size of the final adjustment uncertain.",
+      "watch": "Watch Monday’s scheduled reconciliation and any subsequent IMF announcement.",
+      "sources": [
+        {
+          "label": "Reuters · fiscal estimates, IMF talks and reconciliation timetable",
+          "url": "https://www.investing.com/news/economy-news/colombias-congress-passes-watereddown-tax-reform-bill-5096517"
+        },
+        {
+          "label": "Bloomberg Línea · differences between the chambers",
+          "url": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "A smaller package heads to reconciliation",
+        "note": "The two chambers still have to agree on one text.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "darden-calendar-adjusted-sales-gap",
+      "category": "Business & consumer",
+      "sourceNote": "Darden Restaurants",
+      "title": "Darden’s calendar adjustment reveals a gap between Olive Garden and fine dining",
+      "changed": "Darden’s Friday results showed sales at existing restaurants up 3.6% on comparable calendar dates. Olive Garden rose 5.2% and fine dining fell 0.6%.",
+      "matters": "On the company’s fiscal calendar, fine dining showed a gain. Aligning dates changed the sign and made the gap between formats easier to see.",
+      "watch": "Watch whether the gap persists next quarter and whether management explains how much comes from guest visits and average checks.",
+      "background": {
+        "title": "Which weeks are being compared?",
+        "text": "Darden moved from a 53-week fiscal year to a 52-week year. The fiscal comparison pairs the quarter ending 29 November 2026 with one ending 23 November 2025. Darden’s comparable calendar moves last year’s window one week later, ending 30 November, so the dates line up more closely.",
+        "known": "On the matched calendar, Olive Garden, LongHorn Steakhouse and the other-business segment posted gains, while fine dining slipped.",
+        "new": "Fine dining showed a 2.2% gain on the fiscal calendar and a 0.6% decline on the comparable calendar.",
+        "unknown": "How much of the difference between formats reflects traffic, price or what guests ordered."
+      },
+      "evidence": {
+        "left": {
+          "label": "Olive Garden · existing restaurants",
+          "text": "Up 3.7% on the fiscal calendar and 5.2% on comparable dates."
+        },
+        "right": {
+          "label": "Fine dining · existing restaurants",
+          "text": "Up 2.2% on the fiscal calendar and down 0.6% on comparable dates."
+        }
+      },
+      "sources": [
+        {
+          "label": "Darden Restaurants · quarter, both calendar bases and segment results",
+          "url": "https://investor.darden.com/node/30066/pdf#page=1"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "When a calendar shift flips the sign",
+        "note": "The fiscal periods in the headline release are offset by one week.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "japan-hokkaido-followup-earthquake-advisory",
+      "category": "World affairs",
+      "sourceNote": "Japan Meteorological Agency · Associated Press",
+      "title": "Japan issues a follow-up earthquake advisory after the Hokkaido quake",
+      "changed": "Japan’s meteorological agency issued the advisory early Saturday after Friday night’s offshore earthquake. AP reported that it covers 182 municipalities.",
+      "matters": "Authorities say the near-term chance of a larger quake is elevated and have asked residents to review their preparations.",
+      "watch": "Follow the agency’s updates over the advisory period. The timing or occurrence of another large quake remains uncertain.",
+      "sources": [
+        {
+          "label": "Japan Meteorological Agency · Saturday advisory",
+          "url": "https://www.jma.go.jp/jma/press/2612/19b/202612190045.html"
+        },
+        {
+          "label": "Associated Press · affected municipalities and official risk estimate",
+          "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "An advisory for the northeastern coast",
+        "note": "The agency says Friday’s earthquake met the threshold for issuing an advisory.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Where is a sea star’s head?",
+      "text": "From the research archive. Researchers mapped which genes were active across a bat star. Different sets of genes associated with the head in other animals lined the middle and edges of each arm. They found only one of the usual trunk markers, at the very edge. The result suggests that much of the sea star’s five-part surface is patterned like a head.",
+      "url": "https://biohub.org/news/long-presumed-to-have-no-heads-at-all-sea-stars-may-be-nothing-but/"
+    },
+    {
+      "label": "Around Doha",
+      "title": "Side Quest brings games and live events to DECC Park",
+      "text": "Qatar Tourism lists gaming, sports and food pop-ups from Saudi Arabia and Egypt. The festival runs every evening through 2 January, from 5 p.m. to 1 a.m.",
+      "url": "https://www.qatartourism.com/en/news-and-media/press-releases/side-quest-multi-fandom-event-doha-winter"
+    }
+  ],
+  "attention": {
+    "title": "See the gene map that made researchers rethink the sea star",
+    "text": "The research team’s account shows how they mapped gene activity from the centre to the tips, from top to bottom, and across each arm.",
+    "url": "https://biohub.org/news/long-presumed-to-have-no-heads-at-all-sea-stars-may-be-nothing-but/"
+  },
+  "ignore": {
+    "title": "The pre-Christmas foot-traffic rankings",
+    "text": "AP’s report includes a forecast for the second-busiest U.S. shopping day of the season. Foot traffic alone cannot tell you what shoppers bought or how deeply the goods were discounted."
+  },
+  "history": {
+    "id": "history-valparaiso-funiculars-port",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1880s to 1910s · Chile",
+    "title": "How Valparaíso made its hills part of the port",
+    "deck": "Ships could carry cargo between oceans. For the people who worked in Valparaíso, the steep climb home was a problem of its own. Short railway lines changed what living uphill meant.",
+    "sections": [
+      {
+        "title": "A port squeezed against its hills",
+        "text": "Before the Panama Canal, ships travelling between the Atlantic and Pacific could use the Strait of Magellan, and Valparaíso became the leading commercial port on South America’s Pacific coast. There was little room on the narrow shore near the piers. Homes spread uphill onto steep ground cut by ravines. The city that handled long sea voyages had a daily problem carrying people just a few dozen metres upwards."
+      },
+      {
+        "title": "Two cars and a cable",
+        "text": "On 1 December 1883, the first ascensor began carrying people between the lower city and what is now the Gervasoni promenade on Cerro Concepción. Its two cars travelled on an incline, linked by a cable. Water loaded into the upper car made it heavy enough to pull the lower car uphill as it descended. The route gave people living above the port another way to make the daily trip. A historical study cites more than 234,000 rides in the first year, in a city of roughly 100,000 people."
+      },
+      {
+        "title": "A station could serve a whole neighbourhood",
+        "text": "The Cordillera line served a hill where many workers lived. After a fire destroyed its first installation, the line was rebuilt nearby with a staircase running alongside it. By 1906, the Barón line used an electric motor and linked to tram services. Where stations met streets and other lines mattered: riders could leave the cable car and continue through the city."
+      },
+      {
+        "title": "Ocean trade moved, but the hillside stayed",
+        "text": "Trade routes shifted after the Panama Canal opened in 1914 and Valparaíso’s growth slowed. The tracks and stations remained part of the shape of the city. UNESCO inscribed the historic quarter in 2003, recognising the funiculars together with the wharves, markets and hillside neighbourhoods they connected. The city’s natural harbour explains why ships stopped there. Its rail lines help explain how a port that narrow could become a city that steep."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1883",
+        "text": "The Concepción funicular opens from the lower city to the hillside promenade."
+      },
+      {
+        "date": "1906",
+        "text": "The Barón funicular opens with electric power and tram connections."
+      },
+      {
+        "date": "1914",
+        "text": "The Panama Canal opens and Valparaíso’s growth slows."
+      },
+      {
+        "date": "2003",
+        "text": "UNESCO inscribes the historic quarter."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNESCO · maritime trade, topography and historic quarter",
+        "url": "https://whc.unesco.org/en/list/959/"
+      },
+      {
+        "label": "Valparaíso Natural History Museum · Concepción and water balance",
+        "url": "https://www.mhnv.gob.cl/noticias/pensar-sonar-debatir-y-proyectar-los-ascensores-de-valparaiso-en-pleno-siglo-xxi"
+      },
+      {
+        "label": "Chile’s National Tourism Service · Concepción, Cordillera and Barón lines",
+        "url": "https://www.sernatur.cl/manualdestino/valparaiso.pdf#page=76"
+      },
+      {
+        "label": "Revista 180 · early ridership and the spread to other hills",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-669X2019000100087&script=sci_arttext"
+      }
+    ],
+    "thesis": "Valparaíso’s funiculars let people move between hillside homes and the commercial streets below, allowing a port with little flat land to grow upwards."
+  },
+  "threads": [
+    {
+      "status": "Taiwan says it will review export records",
+      "title": "Who gets access to advanced AI computing?",
+      "text": "Track domestic investigations and how suppliers respond to licensing rules when intermediaries are involved.",
+      "progress": 42
+    },
+    {
+      "status": "Western Sydney bookings open",
+      "title": "How Gulf carriers size new routes",
+      "text": "Etihad’s Gothenburg service went year-round. Qatar Airways’ Australian expansion adds a different airport in a city it already serves.",
+      "progress": 39
+    },
+    {
+      "status": "Two versions await reconciliation",
+      "title": "Colombia’s fiscal adjustment and IMF financing",
+      "text": "Compare the final text with the original revenue and savings ambitions, then follow the IMF discussions.",
+      "progress": 46
+    }
+  ]
+}

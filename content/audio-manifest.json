@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "114",
-  "date": "Sunday, 20 December 2026",
-  "editionHash": "6c4654f798e1f993ba9b653614babf6a557c19510a0d2a108b58cc03e2a9824d",
-  "scriptHash": "b8e0a60da85a38155d0eb6f99de17c7f0543269f42f06827efcf46a8d4069515",
+  "edition": "115",
+  "date": "Monday, 21 December 2026",
+  "editionHash": "e8536a7248603177e77bc79912c92e9bb2df3e3243fc3a4f099dde99d3a11181",
+  "scriptHash": "cf0ec7f9318193c7af6c4596234082cc7192b4a5e4a6217487ca323540b100d6",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/114/am_michael-sample-394a8ab6fa0f.mp3",
-        "duration": 15.26
+        "src": "audio/115/am_michael-sample-9efaee0acedb.mp3",
+        "duration": 13.18
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark · Sunday, 20 December 2026",
-      "text": "Good morning. It’s Sunday, December twentieth. This is Daymark.\n\nTaiwan says it will check the export records of local companies on a new American trade list. The United States added forty-seven companies and individuals across twelve countries and territories, including the Emirates. Ten Taiwanese companies and two people are among them. The list reaches beyond the firms that make chips. It includes companies that handle logistics as well. The new licensing requirements apply when a listed party is involved in a covered transaction. Taipei says it will visit companies and keep working with Washington. What the local review turns up is still open.\n\nIn eastern Congo, the head of the World Health Organization arrived in Bunia on Saturday. He called for a pause in fighting so staff can reach communities affected by Ebola. He says the outbreak still persists in conflict zones. Doctors Without Borders says two attacks targeted its treatment centre in Beni on Wednesday. A third targeted another clinic. The treatment centre kept working. Watch whether the appeal in Bunia translates into safe access for health teams.\n\nQatar Airways has opened bookings for its first flight to Western Sydney. The route starts in December of next year, with three flights a week, on a Boeing triple seven. The airline already serves Sydney’s established international airport. For someone living in the west of the city, the new airport could change how long it takes to get to a flight. For the airline, the question is how much demand the second gateway brings in and how much it draws from the existing one. Sales for later flights will open gradually.\n\nIn Colombia, both chambers have approved versions of a fiscal package. There’s still a step to go because the two texts differ. Reuters puts the projected tax increases and spending reductions at roughly half the government’s original ask. That matters for Colombia’s talks with the International Monetary Fund over a line of financing. The two chambers are due to reconcile their versions on Monday.\n\nAnd if you look at Darden’s restaurant results, compare the weeks before you compare the brands. The group switched from a fifty-three-week fiscal year to a fifty-two-week year. On the regular fiscal comparison, fine dining sales at existing restaurants were up. Move last year’s comparison window one week later and fine dining is down slightly. Olive Garden is up five point two percent on that same basis. That’s a cleaner look at how the two formats performed around the same dates.\n\nJapan’s weather agency issued a follow-up earthquake advisory early Saturday, after Friday’s quake off Hokkaido. It covers a stretch of the northeastern coast. Officials say the chance of a larger quake is elevated for about a week. The advisory asks people to review their preparations.\n\nIn Curiosity Corner, picture a sea star and try to point to its head. Researchers mapped where different genes were active across a bat star. Markers that identify head regions in many animals followed the length of its arms. They found almost none of the familiar trunk markers. There’s a picture and an account of the experiment on the site. That’s Daymark for Sunday.",
+      "title": "Daymark Monday briefing",
+      "text": "Good morning. It’s Monday, December twenty-first. This is Daymark.\n\nStart with the ships waiting outside the Strait of Hormuz. On Sunday, the Joint Maritime Information Center counted about a hundred and forty-seven commercial vessels stationary at four anchorages east of the strait. It still rates the threat as severe. Here’s something to look for when you read the numbers. The report counted a hundred crossings facilitated by the United States over three days. The commercial tracking series in the same report covers a different set of vessels. It leaves out ships that the American series counts, and it relies on qualifying cargo vessels broadcasting their position. For signs that the pressure is easing, watch both the queue and the traffic through the strait over several days.\n\nIn Doha, Qatar’s central bank set a target for Qatari nationals to hold half the jobs in banking by twenty thirty. It calls on banks to bring in more graduates, keep them and prepare staff for leadership and other critical roles. Hiring can move the number quickly. Developing enough people to step into senior jobs takes longer. The next clues will come from how individual banks set out their plans.\n\nIn Ukraine, rail traffic across the Kerch Bridge has stopped. Russia says it will keep trains suspended pending an inspection after a Ukrainian strike. The road section was already out of service. Ukraine reported damage to the rail section. The Associated Press could not independently verify that account.\n\nJapan’s central bank puts its higher overnight interest rate into effect today. It’s now aiming for around one and a half percent. The governor has been watching the yen because a weaker currency can make energy and other imports more expensive. A single rate rise can help restrain prices over time. The currency also depends on what other central banks are doing. The Bank of Japan left the timing of any further move open.\n\nIn Washington, the Senate passed three chip export measures after the broader defence bill stalled. One would add oversight of certain export approvals, another would address whether advanced chips go where they’re supposed to go, and the third would push for closer cooperation with allies on equipment used to make chips. The House is expected to take up similar measures today. That’s the next vote to watch.\n\nAnd in Germany, seven in ten retailers who answered a weekend survey were unhappy with Christmas trading so far. The German Retail Federation still expects the total number of euros spent in November and December to rise by two percent. Those figures can go together. Online sellers can capture more spending while many individual shops struggle. And the same basket can cost more even if shoppers take fewer things home. The actual totals will come after the final days of trading.\n\nOne small thing to picture before you go. A ladybird lands and closes its hard spotted covers before it puts away its flight wings. Researchers used a clear replacement cover to see how the abdomen pushes a wing into a fold. The wing has curved veins that support it in the air and bend like a tape measure for storage. The paper’s illustrations show the folds from start to finish. That’s Daymark for Monday.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-briefing-856d46356019.mp3",
-          "duration": 211.61
+          "src": "audio/115/am_michael-briefing-41d1858b152a.mp3",
+          "duration": 211.78
         }
       }
     },
-    "taiwan-chip-export-list-review": {
-      "title": "Taiwan announces an export review after the U.S. lists 47 companies and people",
-      "text": "Taiwan’s economy ministry says it will visit companies and examine their export records after a new United States trade rule took effect on Friday. The United States added forty-seven companies and people to its Entity List across twelve countries and territories. Central News Agency says that includes ten Taiwanese companies and two individuals. Some of the companies work in logistics. Think of a server order with a buyer, a supplier and a freight company. Each can play a role in getting the equipment to its final destination. The American rule adds licensing requirements to covered transactions involving listed parties. Taiwan says local prosecutors have already indicted some of the named parties in related cases. Those cases and the broader review are at different stages. The next thing to watch is whether investigators find violations of Taiwanese rules in more cases, and whether the authorities announce further action once they have reviewed the records.",
+    "hormuz-sunday-anchorage-count": {
+      "title": "Hormuz remains severely constrained as ships queue on the Gulf of Oman side",
+      "text": "Sunday’s maritime advisory offers two different ways of looking at the Strait of Hormuz. First, there is the queue. The Joint Maritime Information Center could see about a hundred and forty-seven commercial vessels sitting at four anchorages east of the strait. That’s the count at a point in time, and it only includes vessels visible to the tracking system. Then there is the flow through the strait. The advisory reports a hundred passages facilitated by the United States over three days. A separate commercial series counts a different group of cargo ships and includes only those whose signals were recorded. Read the terms of that series before drawing a conclusion from a day with very few ships. For companies waiting on the cargo, the immediate question is delivery time. More crossings over several consecutive days and fewer vessels waiting would give a clearer sign that the backlog is beginning to ease.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-taiwan-chip-export-list-review-adec5e67c2f4.mp3",
-          "duration": 65.54
+          "src": "audio/115/am_michael-hormuz-sunday-anchorage-count-edb1905c7f56.mp3",
+          "duration": 59.66
         }
       }
     },
-    "who-bunia-ebola-access-truce": {
-      "title": "WHO calls for a pause in fighting to reach Ebola-hit communities in Congo",
-      "text": "The head of the World Health Organization arrived in Bunia, in the Democratic Republic of Congo, on Saturday. Speaking there, he called on armed parties to pause fighting and open routes for medical workers. He says the Ebola outbreak is under control in areas spared by violence and continues in conflict zones. Earlier in the week, Doctors Without Borders reported three attacks on health facilities in Beni, farther south. Two targeted its treatment centre. The charity says nobody was injured and care continued. What gets harder when a clinic is threatened is reaching people early and sustaining regular contact with communities. Health workers told the Associated Press that mistrust, as well as violence, has complicated their work. The proposed corridors would address one part of that problem. Watch for an agreement with specific commitments and for evidence that staff can use those routes consistently. The Associated Press report from Bunia describes the appeal.",
+    "qatar-banking-national-employment-2030": {
+      "title": "Qatar sets a 50% national employment target for banking by 2030",
+      "text": "Qatar Central Bank issued instructions on Sunday aimed at bringing the share of banking jobs held by Qatari nationals to fifty percent by twenty thirty. The framework phases in the target across the sector. The Peninsula reports that the central bank wants banks to recruit graduates and offer opportunities that help them stay and progress. It also calls for developing people who can step into leadership and other critical roles. That last part changes what it takes to carry out the policy. A bank can hire several people into a graduate intake all at once. It takes longer for those people to build the experience to supervise a credit team or move into an operations role with more responsibility. How each institution measures its progress will be worth watching. The reports published on Sunday describe the sector-wide target and goals. They give no detailed schedule for when each bank is expected to get there.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-who-bunia-ebola-access-truce-afff4833ff7b.mp3",
-          "duration": 65.4
+          "src": "audio/115/am_michael-qatar-banking-national-employment-2030-dd74df032a87.mp3",
+          "duration": 61.03
         }
       }
     },
-    "qatar-airways-western-sydney-bookings": {
-      "title": "Qatar Airways opens bookings for its second Sydney airport",
-      "text": "Qatar Airways opened bookings on Saturday for its first flight to Western Sydney. The service is scheduled to begin in December of next year. It starts with three flights a week using a Boeing triple seven. Qatar Airways already flies to Sydney, so the interesting change is where people can start or finish their trip. Someone near the new airport could save time on the ground, depending on where they are coming from. The airport can also give exporters another direct cargo route to Doha. The airline plans forty-three weekly flights across seven Australian gateways once this route is added, compared with forty this winter. The first steps to watch are the release of seats beyond the inaugural flight and the mix of passengers once the service starts. An eventual daily departure is an ambition the airline set out when it announced the route. The initial schedule commits to three a week.",
+    "kerch-rail-suspension-december": {
+      "title": "Russia suspends trains across the Kerch Bridge pending inspection",
+      "text": "Russia’s transport ministry says it is keeping trains off the Kerch Bridge until inspectors have finished checking it. That follows a Ukrainian strike reported on Sunday. The crossing links Russia to Crimea, which Russia annexed from Ukraine. It has separate sections for roads and rail. The Associated Press says that the road section had already collapsed after an attack last month. Trains continued using the crossing after that earlier attack. With those trains now suspended, the bridge’s remaining route is out of use. Ukraine’s military described damage to the rail section, an account the Associated Press could not independently verify. Russia’s announcement confirms the suspension pending the inspection. Sunday’s report also describes Russian shelling in Ukraine’s Zaporizhzhia region, where Ukraine’s emergency service reported four people killed. For the bridge itself, the next evidence will come from the inspection and whatever timetable the authorities give for restoring service. No such timetable had been given in the report.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-qatar-airways-western-sydney-bookings-b64d5f504453.mp3",
-          "duration": 57.98
+          "src": "audio/115/am_michael-kerch-rail-suspension-december-1ac6199b0c1b.mp3",
+          "duration": 69.84
         }
       }
     },
-    "colombia-fiscal-reform-reconciliation": {
-      "title": "Colombia’s tax package clears both chambers with a smaller fiscal adjustment",
-      "text": "Colombia’s House and Senate have each passed a version of a package intended to raise revenue and cut government spending. Both versions still need to be reconciled. Reuters says projections from the finance ministry and lawmakers put the package at about fifty trillion Colombian pesos, around half what the government originally sought. The bill’s size matters because the government is also seeking a credit line from the International Monetary Fund. Some proposed tax and spending changes survived the votes. Others were cut back. Bloomberg Línea says one of the differences the two chambers have to work through is a wealth tax provision the House put back into its version. Reconciliation was scheduled for Monday. After that, watch the size of the adjustment in the final text and what the IMF says about its discussions with Colombia. The estimate published over the weekend comes from projections, so the actual impact will depend on the final measures and how they are implemented.",
+    "japan-overnight-rate-effective-december": {
+      "title": "Japan’s higher overnight rate takes effect",
+      "text": "The Bank of Japan’s latest interest rate decision takes effect today. Policy makers voted seven to two on Friday to guide the overnight rate to around one and a half percent, up from one and a quarter. Reuters says that’s the highest in thirty-one years. The bank says that higher prices for some supplies are reaching customers, while businesses have continued to pass along wage increases. It also points to high oil costs and the weaker yen. Think about a company buying the same cargo of oil priced in dollars. When the yen buys fewer dollars, that cargo becomes more expensive in yen terms even if its dollar price stays put. Higher interest rates can limit some of the pressure on prices. The currency also reacts to changes in interest rates abroad. For the next Japanese decision, watch wages, inflation and the yen alongside each other. Friday’s statement gives no firm schedule for another rate increase.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-colombia-fiscal-reform-reconciliation-534fa7b5c59a.mp3",
-          "duration": 64.51
+          "src": "audio/115/am_michael-japan-overnight-rate-effective-december-a1d45b8971aa.mp3",
+          "duration": 61.03
         }
       }
     },
-    "darden-calendar-adjusted-sales-gap": {
-      "title": "Darden’s calendar adjustment reveals a gap between Olive Garden and fine dining",
-      "text": "Darden owns Olive Garden and LongHorn Steakhouse, along with several fine dining chains. Its latest release offers two comparisons for sales at existing restaurants. Darden changed from a fifty-three-week fiscal year to a fifty-two-week year. That made the fiscal quarter end about a week later in November than the previous year’s quarter. Darden also ran the numbers using a base period that ends a week later, to line up the calendar more closely. On that basis, sales at existing restaurants rose three point six percent across the group. Olive Garden was up five point two percent. Fine dining was down six tenths of a percent. Look at the fiscal comparison and fine dining is up two point two percent. One shift in the comparison period can change the sign of the result. Next quarter, the useful read is whether that gap holds and whether guest visits or the average bill explain it.",
+    "senate-chip-controls-three-bills": {
+      "title": "U.S. Senate passes three chip-export measures after the defence bill stalls",
+      "text": "The United States Senate passed three chip export measures without objection early Sunday, the Associated Press reports. They had been tied to a larger defence package that stalled. One measure is aimed at adding safeguards so that advanced chips can be checked for diversion after export. Another would put more restrictions and oversight around licensing advanced chips for certain destinations, including China. The third calls for closer work with allies on controls covering the machinery used to make semiconductors. Together, they give lawmakers a role at more than one point in the supply chain. This is a different action from the Commerce Department rule reported in the previous edition, which took effect on Friday and named specific people and companies. Sunday’s action is a Senate vote. The House is expected to consider similar legislation on Monday. Watch how the two chambers align the texts and whether the final measures reach the president.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-darden-calendar-adjusted-sales-gap-ef42cd3bc5a3.mp3",
-          "duration": 60.7
+          "src": "audio/115/am_michael-senate-chip-controls-three-bills-aed3fd1aed9f.mp3",
+          "duration": 62.4
         }
       }
     },
-    "japan-hokkaido-followup-earthquake-advisory": {
-      "title": "Japan issues a follow-up earthquake advisory after the Hokkaido quake",
-      "text": "A large earthquake struck offshore east of Hokkaido late on Friday, Japan time. Early Saturday, the Japan Meteorological Agency issued a follow-up earthquake advisory for part of the country’s northeastern coast. The Associated Press says it covers a hundred and eighty-two municipalities. The key distinction here is between a change in probability and a forecast of a specific event. Officials told the Associated Press that the estimated chance of a magnitude eight earthquake within about a week rose from about one in a thousand to about one in a hundred. A larger quake remains unlikely on that estimate, and the authorities are asking people to review their readiness while continuing their routines. The agency issued a similar advisory in April, and it ended after a week without incident. Watch the agency’s updates for any change in the areas covered or the advice. The direct link to its announcement is with the story.",
+    "germany-retail-fourth-advent-survey": {
+      "title": "Seven in ten German retailers surveyed are unhappy with Christmas trading",
+      "text": "In a Sunday survey from the German Retail Federation, seventy-one percent of respondents said they were dissatisfied with Christmas trading so far. About three hundred firms took part. The same federation still expects the total value of November and December retail sales to be two percent above last year. One number counts businesses with a particular view of their season. The other measures how much money is expected to pass through the tills and online checkouts. Imagine a big online shop gaining sales while several smaller shops lose them. A forecast for the whole market can go up even as more shops report poor trading. The federation’s November forecast expected online sales to grow faster than the overall market. Higher prices also mean that a euro total can rise for reasons besides people buying more. Check the results after New Year, when it should be easier to see how shops and online sellers fared.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-japan-hokkaido-followup-earthquake-advisory-5fcbeabdcbc0.mp3",
-          "duration": 63.72
+          "src": "audio/115/am_michael-germany-retail-fourth-advent-survey-edc6b85e6cb4.mp3",
+          "duration": 61.51
         }
       }
     },
-    "history-valparaiso-funiculars-port": {
-      "title": "How Valparaíso made its hills part of the port",
-      "text": "How Valparaíso made its hills part of the port\n\nShips could carry cargo between oceans. For the people who worked in Valparaíso, the steep climb home was a problem of its own. Short railway lines changed what living uphill meant.\n\nA port squeezed against its hills. Before the Panama Canal, ships travelling between the Atlantic and Pacific could use the Strait of Magellan, and Valparaíso became the leading commercial port on South America’s Pacific coast. There was little room on the narrow shore near the piers. Homes spread uphill onto steep ground cut by ravines. The city that handled long sea voyages had a daily problem carrying people just a few dozen metres upwards.\n\nTwo cars and a cable. On 1 December 1883, the first ascensor began carrying people between the lower city and what is now the Gervasoni promenade on Cerro Concepción. Its two cars travelled on an incline, linked by a cable. Water loaded into the upper car made it heavy enough to pull the lower car uphill as it descended. The route gave people living above the port another way to make the daily trip. A historical study cites more than 234,000 rides in the first year, in a city of roughly 100,000 people.\n\nA station could serve a whole neighbourhood. The Cordillera line served a hill where many workers lived. After a fire destroyed its first installation, the line was rebuilt nearby with a staircase running alongside it. By 1906, the Barón line used an electric motor and linked to tram services. Where stations met streets and other lines mattered: riders could leave the cable car and continue through the city.\n\nOcean trade moved, but the hillside stayed. Trade routes shifted after the Panama Canal opened in 1914 and Valparaíso’s growth slowed. The tracks and stations remained part of the shape of the city. UNESCO inscribed the historic quarter in 2003, recognising the funiculars together with the wharves, markets and hillside neighbourhoods they connected. The city’s natural harbour explains why ships stopped there. Its rail lines help explain how a port that narrow could become a city that steep.",
+    "history-pullman-company-town-strike": {
+      "title": "How the Pullman company town turned a rent dispute into a national strike",
+      "text": "How the Pullman company town turned a rent dispute into a national strike\n\nThe company built elegant sleeping cars and an orderly town for the people who made them. A depression exposed what could happen when one firm set the pay and the rent.\n\nThe railway got a hotel on wheels. Pullman built sleeping and dining cars that made long-distance rail travel more comfortable. The cars were expensive, so the company leased them to railroads and supplied staff to serve passengers. In 1880 it bought land south of Chicago for a new factory and a town with houses, shops, parks, a theatre and a hotel. The company owned the buildings and charged rents designed to yield a return.\n\nAn old rent on a smaller wage. Orders declined after the financial panic of 1893. The company cut wages and jobs while keeping rents at their existing levels. Families in company housing had less coming in and faced the same rent bill. Workers formed a grievance committee and tried to negotiate. When talks went nowhere, they walked out in May 1894. Income from existing leases meant the business could hold out against a stoppage at the factory.\n\nWorkers took the dispute onto the rails. The American Railway Union broadened the dispute by asking railway workers around the country to refuse to handle trains carrying Pullman cars. The boycott spread across the network because so many railroads used the company’s equipment. Railroad managers organised against it. A federal injunction cited interference with interstate commerce and the mail, and President Grover Cleveland sent troops. Violence followed and the boycott collapsed by mid-July.\n\nThe factory and the town part ways. A federal commission investigated the dispute, and Pullman faced public criticism for refusing to arbitrate. In 1898 the Illinois Supreme Court ordered the company to sell non-industrial property. Most of the town changed hands in 1907, with residents given the first option to buy. Pullman kept making railcars. The business survived the separation of the factory from the housing that had once seemed essential to its success.",
       "recordings": {
         "am_michael": {
-          "src": "audio/114/am_michael-history-valparaiso-funiculars-port-54060b922e88.mp3",
-          "duration": 144.96
+          "src": "audio/115/am_michael-history-pullman-company-town-strike-ad4a02805184.mp3",
+          "duration": 143.04
         }
       }
     }
