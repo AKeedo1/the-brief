@@ -1,0 +1,358 @@
+{
+  "date": {
+    "display": "Monday, 21 December 2026",
+    "edition": "115",
+    "updated": "7:03 AM"
+  },
+  "worldSentence": "Ships are still queuing near Hormuz, Qatar has set a 2030 staffing target for banks, and U.S. chip-export measures are headed to the House.",
+  "standfirst": "What two shipping counts tell you about Hormuz, why German retailers can struggle in a growing market, and how a beetle tucks its wings away.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 2,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three figures and what they measure",
+    "signals": [
+      {
+        "label": "EAST OF HORMUZ",
+        "value": "≈147",
+        "text": "Stationary commercial vessels visible at four anchorages on Sunday."
+      },
+      {
+        "label": "QATAR BANKING",
+        "value": "50%",
+        "text": "Target share of jobs held by Qatari nationals in 2030."
+      },
+      {
+        "label": "GERMAN RETAIL",
+        "value": "71%",
+        "text": "Share of surveyed retailers dissatisfied with Christmas trading so far."
+      }
+    ],
+    "note": "The first is a tracking snapshot, the second a policy target and the third a survey response."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "hormuz-sunday-anchorage-count",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Joint Maritime Information Center",
+      "title": "Hormuz remains severely constrained as ships queue on the Gulf of Oman side",
+      "changed": "In its Sunday advisory, the Joint Maritime Information Center counted roughly 147 stationary commercial vessels at four main anchorages east of the strait and kept its threat rating at severe.",
+      "matters": "A ship waiting to move ties up carrying capacity and makes delivery dates harder to plan. Two tracking series in the advisory cover different kinds of crossings.",
+      "watch": "Look for several days of higher crossings alongside falling queues. The advisory counts ships it can see and gives no date for a sustained recovery.",
+      "background": {
+        "title": "Why two crossing counts tell different stories",
+        "text": "The advisory separates transits facilitated by the United States from a commercial tracking series for qualifying cargo vessels. The commercial series counts ships over a size threshold with a transmitting identification signal. It excludes facilitated transits and some port calls. An empty day in that series says little about crossings it never set out to count.",
+        "known": "The advisory reported 100 U.S.-facilitated transits across 17–19 December.",
+        "new": "Sunday’s update put the eastern anchorage count at about 147 commercial vessels and described congestion as high.",
+        "unknown": "The report does not give a complete tally of vessels moving or waiting, or a timetable for clearing the backlog."
+      },
+      "evidence": {
+        "left": {
+          "label": "Facilitated transits · 17–19 December",
+          "text": "100 crossings in the U.S.-facilitated series."
+        },
+        "right": {
+          "label": "Eastern anchorages · 20 December",
+          "text": "Roughly 147 stationary commercial vessels visible to JMIC tracking."
+        }
+      },
+      "sources": [
+        {
+          "label": "JMIC · Sunday advisory, transit counts and anchorage methodology",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf?rev=0321fe754fb542b4aebfd400f0023743#page=5"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "Counting the queue at Hormuz",
+        "note": "Sunday’s anchorage count is a snapshot of tracked ships.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "qatar-banking-national-employment-2030",
+      "category": "Qatar & Gulf",
+      "sourceNote": "The Peninsula · Arab News",
+      "title": "Qatar sets a 50% national employment target for banking by 2030",
+      "changed": "Qatar Central Bank issued a phased framework on Sunday to bring the sector-wide share of jobs held by Qatari nationals to 50% by 2030.",
+      "matters": "The framework calls for graduate recruitment, retention and preparation for leadership and critical roles. Banks will have to develop staff through several career stages.",
+      "watch": "Watch how banks translate the target into hiring and promotion plans. The coverage gives no bank-by-bank timetable.",
+      "background": {
+        "title": "A headcount target and a succession programme",
+        "text": "Hiring graduates can expand the pool of national staff quickly. Preparing people for risk, operations or management roles takes experience and time in the job. The regulator’s emphasis on retention and career progression makes hiring only the first step.",
+        "known": "The instructions call for a phased increase and explicitly address leadership and critical roles.",
+        "new": "The central bank has now published the banking-sector framework, with a 2030 target.",
+        "unknown": "The published coverage leaves current staffing shares and individual bank milestones open."
+      },
+      "sources": [
+        {
+          "label": "The Peninsula · framework, graduate hiring and critical roles",
+          "url": "https://thepeninsulaqatar.com/article/20/12/2026/qcb-sets-50-percent-qatarization-target-for-banking-sector-by-2030"
+        },
+        {
+          "label": "Arab News · QNA’s account of the phased framework",
+          "url": "https://www.arabnews.pk/business/qatar-sets-50-national-employment-target-for-banking-sector-by-2030-3010568"
+        }
+      ],
+      "group": {
+        "label": "Qatar & Gulf",
+        "title": "A four-year staffing horizon",
+        "note": "The 50% figure applies across the banking sector.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "kerch-rail-suspension-december",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "Russia suspends trains across the Kerch Bridge pending inspection",
+      "changed": "Russia’s transport ministry said Sunday that trains would remain suspended after a Ukrainian strike on the bridge linking Russia with occupied Crimea.",
+      "matters": "The bridge’s road section was already out of service. The rail suspension interrupts the last traffic using the crossing.",
+      "watch": "Watch for inspection findings and a reopening date. The Associated Press could not independently verify Ukraine’s account of the damage.",
+      "sources": [
+        {
+          "label": "Associated Press · rail suspension and Ukrainian statements",
+          "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "Rail service stops at Kerch",
+        "note": "The Russian transport ministry is awaiting a full inspection.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "japan-overnight-rate-effective-december",
+      "category": "Economy & markets",
+      "sourceNote": "Bank of Japan · Reuters",
+      "title": "Japan’s higher overnight rate takes effect",
+      "changed": "The Bank of Japan’s new target of around 1.5% takes effect Monday after a 7–2 vote on Friday. The previous target was around 1.25%.",
+      "matters": "The central bank cited rising underlying inflation and warned that energy prices and a weaker yen can keep import costs high.",
+      "watch": "Watch wages, inflation and the yen together. The bank has left the timing and size of any further move open.",
+      "sources": [
+        {
+          "label": "Bank of Japan · full statement and 21 December effective date",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+        },
+        {
+          "label": "Reuters · governor’s remarks and market context",
+          "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "A higher floor for overnight yen funding",
+        "note": "The decision was announced on Friday and takes effect today.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "senate-chip-controls-three-bills",
+      "category": "AI & technology",
+      "sourceNote": "Associated Press · Senate Banking Committee",
+      "title": "U.S. Senate passes three chip-export measures after the defence bill stalls",
+      "changed": "The Senate passed the measures without objection early Sunday. The House is expected to consider similar legislation on Monday, AP reports.",
+      "matters": "The proposals address three different points in the supply chain: chip diversion, export approvals and semiconductor manufacturing equipment.",
+      "watch": "Watch the House vote and the final language. The Senate action alone has yet to change export rules.",
+      "sources": [
+        {
+          "label": "Associated Press · Senate action and what each measure covers",
+          "url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac"
+        },
+        {
+          "label": "Senate Banking Committee · sponsors’ descriptions of the bills",
+          "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-xi-state-visit-warren-schumer-kim-and-slotkin-call-for-ai-safety-regulations-export-controls/"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "The chip measures get their own vote",
+        "note": "The Senate acted after the broader defence package stalled.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "germany-retail-fourth-advent-survey",
+      "category": "Business & consumer",
+      "sourceNote": "German Retail Federation · Tagesschau",
+      "title": "Seven in ten German retailers surveyed are unhappy with Christmas trading",
+      "changed": "In Sunday’s German Retail Federation survey of around 300 retailers, 71% said they were dissatisfied with the season so far and 13% were satisfied.",
+      "matters": "The federation still forecasts 2% growth in the value of retail sales for November and December. Its survey captures how widely the benefits are being felt.",
+      "watch": "Watch the season’s final sales, including online, and whether any rise in spending holds after adjusting for prices.",
+      "background": {
+        "title": "The typical shop and the total market",
+        "text": "The November forecast expected online sales to grow faster than the market as a whole. Spending can concentrate in a channel or at larger operators while many other shops struggle. And when prices rise, sales measured in euros can grow even if shoppers take home fewer goods.",
+        "known": "Two-thirds of surveyed shops were unhappy with the latest week, and 71% were unhappy with the season to date.",
+        "new": "More than half expect weaker trading through the remaining days and the period between Christmas and New Year.",
+        "unknown": "How national sales actually came in, and how growth was distributed between channels and categories."
+      },
+      "evidence": {
+        "left": {
+          "label": "Retailer survey · season to date",
+          "text": "71% dissatisfied among around 300 retailers."
+        },
+        "right": {
+          "label": "Federation forecast · November and December",
+          "text": "€129.2 billion of retail sales, 2% more in nominal terms than a year earlier."
+        }
+      },
+      "sources": [
+        {
+          "label": "German Retail Federation · Sunday’s survey and sales forecast",
+          "url": "https://einzelhandel.de/presse/aktuellemeldungen/15484-aktuelle-hde-unternehmensumfrage-vor-viertem-advent-weihnachtsgeschaeft-bleibt-schwach-mehr-als-70-prozent-der-haendler-unzufrieden"
+        },
+        {
+          "label": "German Retail Federation · November forecast and online breakdown",
+          "url": "https://einzelhandel.de/images/presse/weihnachten/2026/PM-Weihnachtsgeschaeft.pdf#page=1"
+        },
+        {
+          "label": "Tagesschau · retailer expectations for the final days",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "What a sales forecast can hide",
+        "note": "Retailers were polled from Friday through Sunday.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "How a ladybird folds a wing after closing its shell",
+      "text": "From the research archive. Scientists replaced part of a ladybird’s spotted wing cover with clear resin. Filming through it showed how the cover guides the fold as the abdomen pushes the flight wing into place. Curved veins stiffen the wings in flight and bend like a metal tape measure when they are tucked away.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28507159/"
+    },
+    {
+      "label": "Aviation & tourism",
+      "title": "Qatar Airways’ new Manila schedule is in effect",
+      "text": "The December change takes the airline from 18 to 21 weekly flights between Doha and Manila. Three every day gives connecting passengers more departure choices.",
+      "url": "https://www.qatarairways.com/press-releases/en-WW/278008-qatar-airways-enhances-manila-connectivity-with-triple-daily-flights/"
+    },
+    {
+      "label": "Around Doha",
+      "title": "New Metrolink connections from Souq Waqif and Katara",
+      "text": "The M104 serves Al Corniche Street and Onaiza 63 from Souq Waqif Exit 4. The M137 serves Legtaifiya from Katara Exit 1. Both run at 30-minute intervals.",
+      "url": "https://thepeninsulaqatar.com/article/20/12/2026/two-new-metrolink-bus-routes-to-operate-from-souq-waqif-katara-stations-on-sunday"
+    }
+  ],
+  "attention": {
+    "title": "See what the Hormuz counts actually include",
+    "text": "The maritime centre sets out its transit series and anchorage estimates side by side. Read the note beneath the transit figures before comparing them.",
+    "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf?rev=0321fe754fb542b4aebfd400f0023743#page=5"
+  },
+  "ignore": {
+    "title": "The yen’s first move after Friday’s rate decision",
+    "text": "Reuters reported an initial bounce that partly reversed during the governor’s press conference. Future policy and the rate gap with the United States will matter more than that first quote."
+  },
+  "history": {
+    "id": "history-pullman-company-town-strike",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1880–1907 · United States",
+    "title": "How the Pullman company town turned a rent dispute into a national strike",
+    "deck": "The company built elegant sleeping cars and an orderly town for the people who made them. A depression exposed what could happen when one firm set the pay and the rent.",
+    "sections": [
+      {
+        "title": "The railway got a hotel on wheels",
+        "text": "Pullman built sleeping and dining cars that made long-distance rail travel more comfortable. The cars were expensive, so the company leased them to railroads and supplied staff to serve passengers. In 1880 it bought land south of Chicago for a new factory and a town with houses, shops, parks, a theatre and a hotel. The company owned the buildings and charged rents designed to yield a return."
+      },
+      {
+        "title": "An old rent on a smaller wage",
+        "text": "Orders declined after the financial panic of 1893. The company cut wages and jobs while keeping rents at their existing levels. Families in company housing had less coming in and faced the same rent bill. Workers formed a grievance committee and tried to negotiate. When talks went nowhere, they walked out in May 1894. Income from existing leases meant the business could hold out against a stoppage at the factory."
+      },
+      {
+        "title": "Workers took the dispute onto the rails",
+        "text": "The American Railway Union broadened the dispute by asking railway workers around the country to refuse to handle trains carrying Pullman cars. The boycott spread across the network because so many railroads used the company’s equipment. Railroad managers organised against it. A federal injunction cited interference with interstate commerce and the mail, and President Grover Cleveland sent troops. Violence followed and the boycott collapsed by mid-July."
+      },
+      {
+        "title": "The factory and the town part ways",
+        "text": "A federal commission investigated the dispute, and Pullman faced public criticism for refusing to arbitrate. In 1898 the Illinois Supreme Court ordered the company to sell non-industrial property. Most of the town changed hands in 1907, with residents given the first option to buy. Pullman kept making railcars. The business survived the separation of the factory from the housing that had once seemed essential to its success."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1880",
+        "text": "Pullman buys land near Chicago for the factory and company town."
+      },
+      {
+        "date": "May 1894",
+        "text": "Factory workers walk out after unsuccessful talks."
+      },
+      {
+        "date": "June–July 1894",
+        "text": "The railway boycott spreads and then collapses after federal intervention."
+      },
+      {
+        "date": "1898–1907",
+        "text": "Illinois orders divestment and most of the town changes hands."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Park Service · company town and railcar leasing model",
+        "url": "https://www.nps.gov/pull/learn/historyculture/a-brief-overview-of-the-pullman-story.htm"
+      },
+      {
+        "label": "National Park Service · boycott, injunction and property sale",
+        "url": "https://www.nps.gov/pull/learn/historyculture/the-strike-of-1894.htm?app=true"
+      }
+    ],
+    "thesis": "The same company set wages and rents in Pullman. When one fell and the other held, a factory dispute spread through the national rail network."
+  },
+  "threads": [
+    {
+      "status": "Sunday advisory records persistent congestion",
+      "title": "How much shipping can clear Hormuz?",
+      "text": "Follow comparable crossing counts and the direction of the anchorage queue over several days.",
+      "progress": 58
+    },
+    {
+      "status": "U.S. Senate passes three measures",
+      "title": "Who gets access to advanced AI computing?",
+      "text": "Taiwan is reviewing exports after a separate U.S. listing action. In Washington, watch whether separate legislation clears the House.",
+      "progress": 48
+    },
+    {
+      "status": "Manila’s higher frequency takes effect",
+      "title": "How Gulf carriers size new routes",
+      "text": "Manila gets three daily flights on an existing route. Western Sydney opens with three a week at a second airport in December 2027.",
+      "progress": 43
+    }
+  ]
+}

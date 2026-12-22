@@ -1,16 +1,16 @@
 {
   "date": {
-    "display": "Monday, 21 December 2026",
-    "edition": "115",
-    "updated": "7:03 AM"
+    "display": "Tuesday, 22 December 2026",
+    "edition": "116",
+    "updated": "7:06 AM"
   },
-  "worldSentence": "Ships are still queuing near Hormuz, Qatar has set a 2030 staffing target for banks, and U.S. chip-export measures are headed to the House.",
-  "standfirst": "What two shipping counts tell you about Hormuz, why German retailers can struggle in a growing market, and how a beetle tucks its wings away.",
+  "worldSentence": "Kering is writing down its Valentino stake, food monitors are warning of famine in South Sudan, and Washington’s chip-export bill has cleared Congress.",
+  "standfirst": "Why the Valentino write-down leaves a bigger question open, what’s behind Qatar’s rebound forecast, and what a bumblebee feels before it lands.",
   "listenTime": "12 min",
   "coverage": [
     {
       "count": 2,
-      "label": "Qatar & Gulf"
+      "label": "Business & consumer"
     },
     {
       "count": 1,
@@ -18,7 +18,7 @@
     },
     {
       "count": 1,
-      "label": "Economy & markets"
+      "label": "Qatar & Gulf"
     },
     {
       "count": 1,
@@ -26,226 +26,234 @@
     },
     {
       "count": 1,
-      "label": "Business & consumer"
+      "label": "Aviation & tourism"
     }
   ],
   "connected": {
-    "title": "Three figures and what they measure",
+    "title": "Three numbers to read in context",
     "signals": [
       {
-        "label": "EAST OF HORMUZ",
-        "value": "≈147",
-        "text": "Stationary commercial vessels visible at four anchorages on Sunday."
+        "label": "VALENTINO",
+        "value": "€1.2bn",
+        "text": "The non-cash charge on Kering’s existing 30% stake."
       },
       {
-        "label": "QATAR BANKING",
-        "value": "50%",
-        "text": "Target share of jobs held by Qatari nationals in 2030."
+        "label": "QATAR",
+        "value": "+18.8%",
+        "text": "IMF staff’s real GDP growth forecast for 2027, after a projected 15.6% fall."
       },
       {
-        "label": "GERMAN RETAIL",
-        "value": "71%",
-        "text": "Share of surveyed retailers dissatisfied with Christmas trading so far."
+        "label": "U.S. FLIGHTS",
+        "value": "≈49,300",
+        "text": "Domestic and international flights forecast for Wednesday."
       }
     ],
-    "note": "The first is a tracking snapshot, the second a policy target and the third a survey response."
+    "note": "The figures describe an accounting charge, an economic outlook and a flight schedule."
   },
   "stories": [
     {
       "number": "01",
-      "id": "hormuz-sunday-anchorage-count",
-      "category": "Qatar & Gulf",
-      "sourceNote": "Joint Maritime Information Center",
-      "title": "Hormuz remains severely constrained as ships queue on the Gulf of Oman side",
-      "changed": "In its Sunday advisory, the Joint Maritime Information Center counted roughly 147 stationary commercial vessels at four main anchorages east of the strait and kept its threat rating at severe.",
-      "matters": "A ship waiting to move ties up carrying capacity and makes delivery dates harder to plan. Two tracking series in the advisory cover different kinds of crossings.",
-      "watch": "Look for several days of higher crossings alongside falling queues. The advisory counts ships it can see and gives no date for a sustained recovery.",
+      "id": "kering-valentino-impairment",
+      "category": "Business & consumer",
+      "sourceNote": "Kering · Reuters",
+      "title": "Kering cuts the value of its Valentino stake by €1.2 billion",
+      "changed": "Kering said Monday that it will take a roughly €1.2 billion write-down on the 30% of Valentino it bought from Qatar’s Mayhoola in 2023.",
+      "matters": "The charge reduces the value Kering carries on its books. A separate set of options still gives Mayhoola the right to sell the rest in 2028 and 2029.",
+      "watch": "Read Kering’s 10 February results for its updated valuation of the options. The company has yet to disclose the revised figure.",
       "background": {
-        "title": "Why two crossing counts tell different stories",
-        "text": "The advisory separates transits facilitated by the United States from a commercial tracking series for qualifying cargo vessels. The commercial series counts ships over a size threshold with a transmitting identification signal. It excludes facilitated transits and some port calls. An empty day in that series says little about crossings it never set out to count.",
-        "known": "The advisory reported 100 U.S.-facilitated transits across 17–19 December.",
-        "new": "Sunday’s update put the eastern anchorage count at about 147 commercial vessels and described congestion as high.",
-        "unknown": "The report does not give a complete tally of vessels moving or waiting, or a timetable for clearing the backlog."
+        "title": "The stake and the options are two different things",
+        "text": "Kering paid €1.7 billion for its minority stake during the luxury boom. Monday’s impairment reflects a lower assessment of that stake and leaves the company’s cash and net debt where they were. The options on the other 70% create a separate exposure. Reuters reports that the eventual price, if exercised, depends on Valentino’s performance and outlook, but the pricing formula has not been disclosed.",
+        "known": "Kering will record the charge in its 2026 accounts. The options can be exercised in 2028 and 2029.",
+        "new": "Kering has also said it will reassess the value of those options at year-end.",
+        "unknown": "What the revised option valuation will be, and what Kering would ultimately pay if the options are exercised."
       },
       "evidence": {
         "left": {
-          "label": "Facilitated transits · 17–19 December",
-          "text": "100 crossings in the U.S.-facilitated series."
+          "label": "30% already owned",
+          "text": "Bought for €1.7 billion in 2023. Kering expects a roughly €1.2 billion non-cash charge."
         },
         "right": {
-          "label": "Eastern anchorages · 20 December",
-          "text": "Roughly 147 stationary commercial vessels visible to JMIC tracking."
+          "label": "70% still held by Mayhoola",
+          "text": "Separate put options can be exercised in 2028 and 2029. Kering will show the updated valuation in February."
         }
       },
       "sources": [
         {
-          "label": "JMIC · Sunday advisory, transit counts and anchorage methodology",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf?rev=0321fe754fb542b4aebfd400f0023743#page=5"
+          "label": "Kering · the impairment and the options review",
+          "url": "https://www.kering.com/api/download-file/?path=20261221_Kering_Press_Release_Kering_updates_the_valuation_of_its_Valentino_investment_4fbde15739.pdf#page=1"
+        },
+        {
+          "label": "Reuters · the purchase price and Mayhoola’s deferred options",
+          "url": "https://www.marketscreener.com/news/gucci-owner-kering-books-eur1-2-billion-impairment-on-valentino-stake-ce7850d2d181f424"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "Counting the queue at Hormuz",
-        "note": "Sunday’s anchorage count is a snapshot of tracked ships.",
+        "title": "What the Valentino write-down changes",
+        "note": "The remaining 70% sits under separate options.",
         "break": false
       },
       "lead": true
     },
     {
       "number": "02",
-      "id": "qatar-banking-national-employment-2030",
-      "category": "Qatar & Gulf",
-      "sourceNote": "The Peninsula · Arab News",
-      "title": "Qatar sets a 50% national employment target for banking by 2030",
-      "changed": "Qatar Central Bank issued a phased framework on Sunday to bring the sector-wide share of jobs held by Qatari nationals to 50% by 2030.",
-      "matters": "The framework calls for graduate recruitment, retention and preparation for leadership and critical roles. Banks will have to develop staff through several career stages.",
-      "watch": "Watch how banks translate the target into hiring and promotion plans. The coverage gives no bank-by-bank timetable.",
-      "background": {
-        "title": "A headcount target and a succession programme",
-        "text": "Hiring graduates can expand the pool of national staff quickly. Preparing people for risk, operations or management roles takes experience and time in the job. The regulator’s emphasis on retention and career progression makes hiring only the first step.",
-        "known": "The instructions call for a phased increase and explicitly address leadership and critical roles.",
-        "new": "The central bank has now published the banking-sector framework, with a 2030 target.",
-        "unknown": "The published coverage leaves current staffing shares and individual bank milestones open."
-      },
+      "id": "south-sudan-jonglei-famine-projection",
+      "category": "World affairs",
+      "sourceNote": "IPC · Associated Press",
+      "title": "Food monitors project famine in three South Sudan counties by March",
+      "changed": "Monday’s IPC assessment projects famine before the end of March in Nyirol, Uror and Akobo West in Jonglei state.",
+      "matters": "Conflict and displacement are cutting people off from food and aid. Across South Sudan, the IPC expects nearly 7.3 million people to face crisis-level hunger or worse between December and March.",
+      "watch": "Watch whether aid can reach the three counties ahead of the lean season. The assessment projects famine there and separately identifies other areas at risk.",
       "sources": [
         {
-          "label": "The Peninsula · framework, graduate hiring and critical roles",
-          "url": "https://thepeninsulaqatar.com/article/20/12/2026/qcb-sets-50-percent-qatarization-target-for-banking-sector-by-2030"
+          "label": "IPC · county projections and national figures",
+          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/fi/c/1165514/"
         },
         {
-          "label": "Arab News · QNA’s account of the phased framework",
-          "url": "https://www.arabnews.pk/business/qatar-sets-50-national-employment-target-for-banking-sector-by-2030-3010568"
+          "label": "Associated Press · conflict and humanitarian access",
+          "url": "https://apnews.com/article/south-sudan-famine-ipc-898dec56712d0e53019284ee2389dc8a"
         }
       ],
       "group": {
-        "label": "Qatar & Gulf",
-        "title": "A four-year staffing horizon",
-        "note": "The 50% figure applies across the banking sector.",
+        "label": "World affairs",
+        "title": "Hunger in South Sudan",
+        "note": "The three projected famine areas are all in Jonglei.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "kerch-rail-suspension-december",
-      "category": "World affairs",
-      "sourceNote": "Associated Press",
-      "title": "Russia suspends trains across the Kerch Bridge pending inspection",
-      "changed": "Russia’s transport ministry said Sunday that trains would remain suspended after a Ukrainian strike on the bridge linking Russia with occupied Crimea.",
-      "matters": "The bridge’s road section was already out of service. The rail suspension interrupts the last traffic using the crossing.",
-      "watch": "Watch for inspection findings and a reopening date. The Associated Press could not independently verify Ukraine’s account of the damage.",
+      "id": "qatar-growth-forecast-baseline",
+      "category": "Qatar & Gulf",
+      "sourceNote": "IMF staff · Gulf Times · Fitch",
+      "title": "Qatar’s projected rebound hinges on shipping and energy output",
+      "changed": "A December IMF staff report covered locally on Monday puts Qatar’s 2027 real GDP growth at 18.8% after a projected 15.6% contraction this year.",
+      "matters": "The headline is mostly an energy rebound from a depressed base. IMF staff see hydrocarbon output rising 61.3% and the rest of the economy growing 5.6% in 2027.",
+      "watch": "Watch sustained Hormuz traffic and export volumes in the first quarter. The IMF staff forecast assumes navigation and trade disruptions ease then.",
+      "background": {
+        "title": "How a fall and a rebound can almost cancel",
+        "text": "Set the 2025 economy at 100. A fall of 15.6% takes it to 84.4, and a rebound of 18.8% from there puts it at about 100.3. That is what the two projections imply when compounded. Fitch’s regional outlook likewise puts higher export volumes at the centre of a Gulf recovery, even with lower oil prices in its baseline.",
+        "known": "The 18.8% figure is a forecast for 2027 from IMF staff, with energy doing most of the work.",
+        "new": "The December report is now in local coverage, including a breakdown of the energy and non-energy projections.",
+        "unknown": "How quickly shipping, production and non-energy demand will actually recover."
+      },
+      "evidence": {
+        "left": {
+          "label": "2026 · IMF staff projection",
+          "text": "Real GDP contracts by 15.6%."
+        },
+        "right": {
+          "label": "2027 · IMF staff projection",
+          "text": "Real GDP grows by 18.8%, taking it just above 2025’s level if both projections hold."
+        }
+      },
       "sources": [
         {
-          "label": "Associated Press · rail suspension and Ukrainian statements",
-          "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
+          "label": "IMF staff · real-sector projections, Table 1",
+          "url": "https://ent.news/2026/12/986.pdf#page=45"
+        },
+        {
+          "label": "Gulf Times · Monday’s report and the first-quarter assumption",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/21/business-20261221-1-1797803123.pdf?ts=1797803123#page=1"
+        },
+        {
+          "label": "Fitch Ratings · the role of export volumes in its Gulf outlook",
+          "url": "https://www.fitchratings.com/research/corporate-finance/middle-east-de-escalation-to-support-2027-economic-growth-18-12-2026"
         }
       ],
       "group": {
-        "label": "World affairs",
-        "title": "Rail service stops at Kerch",
-        "note": "The Russian transport ministry is awaiting a full inspection.",
+        "label": "Qatar & Gulf",
+        "title": "The recovery in the forecast",
+        "note": "The two percentages apply to different starting levels.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "japan-overnight-rate-effective-december",
-      "category": "Economy & markets",
-      "sourceNote": "Bank of Japan · Reuters",
-      "title": "Japan’s higher overnight rate takes effect",
-      "changed": "The Bank of Japan’s new target of around 1.5% takes effect Monday after a 7–2 vote on Friday. The previous target was around 1.25%.",
-      "matters": "The central bank cited rising underlying inflation and warned that energy prices and a weaker yen can keep import costs high.",
-      "watch": "Watch wages, inflation and the yen together. The bank has left the timing and size of any further move open.",
+      "id": "house-chip-export-package",
+      "category": "AI & technology",
+      "sourceNote": "Associated Press · Axios",
+      "title": "The U.S. House sends the chip-export package to the president",
+      "changed": "The House backed the package 331–0 on Monday after the Senate cleared it early Sunday.",
+      "matters": "The measures give Congress more oversight of some chip-export decisions and address diversion of advanced semiconductors and controls on chipmaking equipment.",
+      "watch": "Watch for presidential action and how agencies turn the measures into rules. Monday’s vote settled the congressional stage.",
       "sources": [
         {
-          "label": "Bank of Japan · full statement and 21 December effective date",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+          "label": "Associated Press · the House vote and scope of the package",
+          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
         },
         {
-          "label": "Reuters · governor’s remarks and market context",
-          "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+          "label": "Axios · vote tally and the three measures",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
         }
       ],
       "group": {
-        "label": "Economy & markets",
-        "title": "A higher floor for overnight yen funding",
-        "note": "The decision was announced on Friday and takes effect today.",
+        "label": "AI & technology",
+        "title": "Chip export controls clear Congress",
+        "note": "The package advances three distinct measures.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "senate-chip-controls-three-bills",
-      "category": "AI & technology",
-      "sourceNote": "Associated Press · Senate Banking Committee",
-      "title": "U.S. Senate passes three chip-export measures after the defence bill stalls",
-      "changed": "The Senate passed the measures without objection early Sunday. The House is expected to consider similar legislation on Monday, AP reports.",
-      "matters": "The proposals address three different points in the supply chain: chip diversion, export approvals and semiconductor manufacturing equipment.",
-      "watch": "Watch the House vote and the final language. The Senate action alone has yet to change export rules.",
+      "id": "singapore-one-group-catering",
+      "category": "Business & consumer",
+      "sourceNote": "The Straits Times",
+      "title": "A Singapore restaurant group is taking its menus into catering",
+      "changed": "The Straits Times reported Monday that Singapore’s 1-Group is developing a catering arm for 2027, drawing on its 12 restaurant brands.",
+      "matters": "The move lets the group sell dishes from its existing brands beyond their dining rooms. Singapore’s catering sales were up 4.9% in the first ten months of 2026 compared with a year earlier.",
+      "watch": "Watch how the group handles off-site service and whether it reports repeat business and margins after launch.",
+      "background": {
+        "title": "One catalogue, a different service model",
+        "text": "The group can draw on menus its restaurants already know how to produce. Off-site catering still changes the job. Teams have to choose what travels well, time deliveries around a fixed event window and hold food at the right temperature on arrival. A dish that sells in a dining room can have a very different cost to serve at an event.",
+        "known": "The group intends to launch in 2027 and bring together dishes from its portfolio, including Spanish and Italian restaurants.",
+        "new": "The Monday report gives an early look at how the group plans to assemble the offer.",
+        "unknown": "How much volume the group can attract and whether the economics hold once transport and event labour are counted."
+      },
       "sources": [
         {
-          "label": "Associated Press · Senate action and what each measure covers",
-          "url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac"
-        },
-        {
-          "label": "Senate Banking Committee · sponsors’ descriptions of the bills",
-          "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-xi-state-visit-warren-schumer-kim-and-slotkin-call-for-ai-safety-regulations-export-controls/"
+          "label": "The Straits Times · 1-Group’s plans and sector sales",
+          "url": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion"
         }
       ],
       "group": {
-        "label": "AI & technology",
-        "title": "The chip measures get their own vote",
-        "note": "The Senate acted after the broader defence package stalled.",
+        "label": "Business & consumer",
+        "title": "From dining room to event venue",
+        "note": "One operator’s expansion in a difficult restaurant market.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "germany-retail-fourth-advent-survey",
-      "category": "Business & consumer",
-      "sourceNote": "German Retail Federation · Tagesschau",
-      "title": "Seven in ten German retailers surveyed are unhappy with Christmas trading",
-      "changed": "In Sunday’s German Retail Federation survey of around 300 retailers, 71% said they were dissatisfied with the season so far and 13% were satisfied.",
-      "matters": "The federation still forecasts 2% growth in the value of retail sales for November and December. Its survey captures how widely the benefits are being felt.",
-      "watch": "Watch the season’s final sales, including online, and whether any rise in spending holds after adjusting for prices.",
-      "background": {
-        "title": "The typical shop and the total market",
-        "text": "The November forecast expected online sales to grow faster than the market as a whole. Spending can concentrate in a channel or at larger operators while many other shops struggle. And when prices rise, sales measured in euros can grow even if shoppers take home fewer goods.",
-        "known": "Two-thirds of surveyed shops were unhappy with the latest week, and 71% were unhappy with the season to date.",
-        "new": "More than half expect weaker trading through the remaining days and the period between Christmas and New Year.",
-        "unknown": "How national sales actually came in, and how growth was distributed between channels and categories."
-      },
-      "evidence": {
-        "left": {
-          "label": "Retailer survey · season to date",
-          "text": "71% dissatisfied among around 300 retailers."
-        },
-        "right": {
-          "label": "Federation forecast · November and December",
-          "text": "€129.2 billion of retail sales, 2% more in nominal terms than a year earlier."
-        }
-      },
+      "id": "us-holiday-travel-demand-operations",
+      "category": "Aviation & tourism",
+      "sourceNote": "Associated Press · FAA · AAA",
+      "title": "U.S. holiday travel demand holds up as airlines face a busy Wednesday",
+      "changed": "Monday’s Associated Press report puts nearly flat holiday travel demand alongside the FAA’s forecast of about 49,300 U.S. domestic and international flights on Wednesday.",
+      "matters": "The busiest scheduled day this week coincides with a storm forecast across parts of the country. Delays at one airport can affect later flights using the same aircraft and crews.",
+      "watch": "Watch actual cancellations and recovery after Wednesday. The flight total is a schedule-based forecast.",
       "sources": [
         {
-          "label": "German Retail Federation · Sunday’s survey and sales forecast",
-          "url": "https://einzelhandel.de/presse/aktuellemeldungen/15484-aktuelle-hde-unternehmensumfrage-vor-viertem-advent-weihnachtsgeschaeft-bleibt-schwach-mehr-als-70-prozent-der-haendler-unzufrieden"
+          "label": "Associated Press · travel demand, flight schedule and weather forecast",
+          "url": "https://apnews.com/article/holidays-travel-costs-airports-flights-ca88d441e98c88d4df925e8826545fec"
         },
         {
-          "label": "German Retail Federation · November forecast and online breakdown",
-          "url": "https://einzelhandel.de/images/presse/weihnachten/2026/PM-Weihnachtsgeschaeft.pdf#page=1"
+          "label": "FAA · Christmas-week flight forecast and operating guidance",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-highlights-busiest-holiday-air-travel-season"
         },
         {
-          "label": "Tagesschau · retailer expectations for the final days",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
+          "label": "AAA · trip forecast by mode",
+          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/"
         }
       ],
       "group": {
-        "label": "Business & consumer",
-        "title": "What a sales forecast can hide",
-        "note": "Retailers were polled from Friday through Sunday.",
+        "label": "Aviation & tourism",
+        "title": "The week’s busiest flight schedule",
+        "note": "The FAA projects a Wednesday peak.",
         "break": true
       },
       "lead": false
@@ -254,104 +262,102 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "How a ladybird folds a wing after closing its shell",
-      "text": "From the research archive. Scientists replaced part of a ladybird’s spotted wing cover with clear resin. Filming through it showed how the cover guides the fold as the abdomen pushes the flight wing into place. Curved veins stiffen the wings in flight and bend like a metal tape measure when they are tucked away.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/28507159/"
+      "title": "Bumblebees can feel electricity with their hairs",
+      "text": "From the research archive. Researchers put bumblebees in weak electric fields and measured tiny movements with a laser. The field moved hairs and antennae, but the movements produced detectable nerve activity in the hairs in this experiment. It offers a physical explanation for how a bee can pick up the electrical cues around a flower before it lands.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27247399/"
     },
     {
-      "label": "Aviation & tourism",
-      "title": "Qatar Airways’ new Manila schedule is in effect",
-      "text": "The December change takes the airline from 18 to 21 weekly flights between Doha and Manila. Three every day gives connecting passengers more departure choices.",
-      "url": "https://www.qatarairways.com/press-releases/en-WW/278008-qatar-airways-enhances-manila-connectivity-with-triple-daily-flights/"
-    },
-    {
-      "label": "Around Doha",
-      "title": "New Metrolink connections from Souq Waqif and Katara",
-      "text": "The M104 serves Al Corniche Street and Onaiza 63 from Souq Waqif Exit 4. The M137 serves Legtaifiya from Katara Exit 1. Both run at 30-minute intervals.",
-      "url": "https://thepeninsulaqatar.com/article/20/12/2026/two-new-metrolink-bus-routes-to-operate-from-souq-waqif-katara-stations-on-sunday"
+      "label": "Economy & markets",
+      "title": "A bigger year for bond issuance is on the calendar",
+      "text": "Reuters reported on Monday that Debtwire estimates global governments and companies could issue $22 trillion of bonds next year, up from $21 trillion this year. The estimate covers gross issuance, including borrowing that replaces maturing debt.",
+      "url": "https://www.investing.com/news/economy-news/analysisanother-record-wave-of-borrowing-could-shake-global-markets-in-2027-5097460"
     }
   ],
   "attention": {
-    "title": "See what the Hormuz counts actually include",
-    "text": "The maritime centre sets out its transit series and anchorage estimates side by side. Read the note beneath the transit figures before comparing them.",
-    "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf?rev=0321fe754fb542b4aebfd400f0023743#page=5"
+    "title": "Read Kering’s single-page Valentino announcement",
+    "text": "The second half sets out the review of the options on the remaining stake and the date Kering expects to show the impact.",
+    "url": "https://www.kering.com/api/download-file/?path=20261221_Kering_Press_Release_Kering_updates_the_valuation_of_its_Valentino_investment_4fbde15739.pdf#page=1"
   },
   "ignore": {
-    "title": "The yen’s first move after Friday’s rate decision",
-    "text": "Reuters reported an initial bounce that partly reversed during the governor’s press conference. Future policy and the rate gap with the United States will matter more than that first quote."
+    "title": "Kering’s first share-price move after the write-down",
+    "text": "Reuters reported that the shares rose on Monday even as Kering cut the stake’s carrying value. The February disclosure on the remaining options will tell you more about the deal."
   },
   "history": {
-    "id": "history-pullman-company-town-strike",
+    "id": "history-amul-anand-milk-cooperatives",
     "number": "07",
     "readTime": "3 min",
-    "era": "1880–1907 · United States",
-    "title": "How the Pullman company town turned a rent dispute into a national strike",
-    "deck": "The company built elegant sleeping cars and an orderly town for the people who made them. A depression exposed what could happen when one firm set the pay and the rent.",
+    "era": "1945–1996 · India",
+    "title": "How Amul gave India’s dairy farmers a way to sell the winter surplus",
+    "deck": "A strike won farmers in Gujarat the right to sell milk through their own cooperative. They still had to find a buyer for the milk that Bombay could not use.",
     "sections": [
       {
-        "title": "The railway got a hotel on wheels",
-        "text": "Pullman built sleeping and dining cars that made long-distance rail travel more comfortable. The cars were expensive, so the company leased them to railroads and supplied staff to serve passengers. In 1880 it bought land south of Chicago for a new factory and a town with houses, shops, parks, a theatre and a hotel. The company owned the buildings and charged rents designed to yield a return."
+        "title": "Fresh milk gave the middlemen leverage",
+        "text": "In the 1940s, the Bombay Milk Scheme bought milk from Gujarat through a private processor in Anand. Farmers sold to contractors, who set what they paid. Milk spoiled quickly, so farmers had little time to find another buyer. In 1946, producers withheld supplies and pressed to sell directly through a cooperative. The government relented, and the Kaira district union registered that December."
       },
       {
-        "title": "An old rent on a smaller wage",
-        "text": "Orders declined after the financial panic of 1893. The company cut wages and jobs while keeping rents at their existing levels. Families in company housing had less coming in and faced the same rent bill. Workers formed a grievance committee and tried to negotiate. When talks went nowhere, they walked out in May 1894. Income from existing leases meant the business could hold out against a stoppage at the factory."
+        "title": "A good winter brought a new problem",
+        "text": "The union began pasteurising milk for the Bombay scheme in 1948. It gave producers a regular buyer, but buffaloes produced more milk in winter and Bombay could only take so much. The union’s answer was a new dairy, opened in 1955, that could turn the excess into butter and milk powder. Processing stretched the time in which it could sell what farmers brought in."
       },
       {
-        "title": "Workers took the dispute onto the rails",
-        "text": "The American Railway Union broadened the dispute by asking railway workers around the country to refuse to handle trains carrying Pullman cars. The boycott spread across the network because so many railroads used the company’s equipment. Railroad managers organised against it. A federal injunction cited interference with interstate commerce and the mail, and President Grover Cleveland sent troops. Violence followed and the boycott collapsed by mid-July."
+        "title": "The village collected. The district processed.",
+        "text": "Producers joined village societies that collected and tested milk. The district union pooled the supply for processing and marketing. A single village could rarely justify a dairy plant or serve a distant city on its own. By sharing those costs, village societies could reach a larger market while keeping collection close to farmers."
       },
       {
-        "title": "The factory and the town part ways",
-        "text": "A federal commission investigated the dispute, and Pullman faced public criticism for refusing to arbitrate. In 1898 the Illinois Supreme Court ordered the company to sell non-industrial property. Most of the town changed hands in 1907, with residents given the first option to buy. Pullman kept making railcars. The business survived the separation of the factory from the housing that had once seemed essential to its success."
+        "title": "The national network had to link the two ends",
+        "text": "India’s National Dairy Development Board began Operation Flood in 1970. The early programme sold donated skimmed milk powder and butter oil to help finance the domestic network. It linked milk-producing areas with city markets and built collection and processing capacity in phases through 1996. Its origins in Anand show why the organisation of the supply chain mattered as much as the amount of milk produced."
       }
     ],
     "timeline": [
       {
-        "date": "1880",
-        "text": "Pullman buys land near Chicago for the factory and company town."
+        "date": "1946",
+        "text": "Kaira farmers withhold milk and register their district cooperative."
       },
       {
-        "date": "May 1894",
-        "text": "Factory workers walk out after unsuccessful talks."
+        "date": "1948",
+        "text": "The union starts pasteurising milk for Bombay."
       },
       {
-        "date": "June–July 1894",
-        "text": "The railway boycott spreads and then collapses after federal intervention."
+        "date": "1955",
+        "text": "The new dairy opens in Anand and processes surplus buffalo milk."
       },
       {
-        "date": "1898–1907",
-        "text": "Illinois orders divestment and most of the town changes hands."
+        "date": "1970–1996",
+        "text": "Operation Flood links more dairying regions with cities across India."
       }
     ],
     "sources": [
       {
-        "label": "National Park Service · company town and railcar leasing model",
-        "url": "https://www.nps.gov/pull/learn/historyculture/a-brief-overview-of-the-pullman-story.htm"
+        "label": "Amul Dairy · the milk strike, winter surplus and 1955 plant",
+        "url": "https://amuldairy.com/history.php"
       },
       {
-        "label": "National Park Service · boycott, injunction and property sale",
-        "url": "https://www.nps.gov/pull/learn/historyculture/the-strike-of-1894.htm?app=true"
+        "label": "National Dairy Development Board · the roles of village societies and district unions",
+        "url": "https://www.nddb.coop/farmer/dairying/movement"
+      },
+      {
+        "label": "National Dairy Development Board · Operation Flood’s funding and phases",
+        "url": "https://www.nddb.coop/about/genesis/flood"
       }
     ],
-    "thesis": "The same company set wages and rents in Pullman. When one fell and the other held, a factory dispute spread through the national rail network."
+    "thesis": "Farmer ownership shifted bargaining power in Anand. Shared processing and access to city markets made that shift work for a perishable product."
   },
   "threads": [
     {
-      "status": "Sunday advisory records persistent congestion",
+      "status": "IMF staff outlook assumes disruptions ease in the first quarter",
       "title": "How much shipping can clear Hormuz?",
-      "text": "Follow comparable crossing counts and the direction of the anchorage queue over several days.",
+      "text": "The queue and the flow measure different things. A lasting increase in crossings and higher energy export volumes would support the recovery forecast.",
       "progress": 58
     },
     {
-      "status": "U.S. Senate passes three measures",
+      "status": "Congress clears the legislation",
       "title": "Who gets access to advanced AI computing?",
-      "text": "Taiwan is reviewing exports after a separate U.S. listing action. In Washington, watch whether separate legislation clears the House.",
-      "progress": 48
+      "text": "The House followed the Senate on Monday. Next come presidential action and the rules that will determine how the measures work.",
+      "progress": 54
     },
     {
-      "status": "Manila’s higher frequency takes effect",
+      "status": "Manila’s higher frequency is in effect",
       "title": "How Gulf carriers size new routes",
-      "text": "Manila gets three daily flights on an existing route. Western Sydney opens with three a week at a second airport in December 2027.",
+      "text": "Manila gets three daily flights on an existing route. Western Sydney is due to open with three a week at a second airport in December 2027.",
       "progress": 43
     }
   ]
