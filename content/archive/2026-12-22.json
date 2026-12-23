@@ -1,0 +1,364 @@
+{
+  "date": {
+    "display": "Tuesday, 22 December 2026",
+    "edition": "116",
+    "updated": "7:06 AM"
+  },
+  "worldSentence": "Kering is writing down its Valentino stake, food monitors are warning of famine in South Sudan, and Washington’s chip-export bill has cleared Congress.",
+  "standfirst": "Why the Valentino write-down leaves a bigger question open, what’s behind Qatar’s rebound forecast, and what a bumblebee feels before it lands.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 2,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers to read in context",
+    "signals": [
+      {
+        "label": "VALENTINO",
+        "value": "€1.2bn",
+        "text": "The non-cash charge on Kering’s existing 30% stake."
+      },
+      {
+        "label": "QATAR",
+        "value": "+18.8%",
+        "text": "IMF staff’s real GDP growth forecast for 2027, after a projected 15.6% fall."
+      },
+      {
+        "label": "U.S. FLIGHTS",
+        "value": "≈49,300",
+        "text": "Domestic and international flights forecast for Wednesday."
+      }
+    ],
+    "note": "The figures describe an accounting charge, an economic outlook and a flight schedule."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "kering-valentino-impairment",
+      "category": "Business & consumer",
+      "sourceNote": "Kering · Reuters",
+      "title": "Kering cuts the value of its Valentino stake by €1.2 billion",
+      "changed": "Kering said Monday that it will take a roughly €1.2 billion write-down on the 30% of Valentino it bought from Qatar’s Mayhoola in 2023.",
+      "matters": "The charge reduces the value Kering carries on its books. A separate set of options still gives Mayhoola the right to sell the rest in 2028 and 2029.",
+      "watch": "Read Kering’s 10 February results for its updated valuation of the options. The company has yet to disclose the revised figure.",
+      "background": {
+        "title": "The stake and the options are two different things",
+        "text": "Kering paid €1.7 billion for its minority stake during the luxury boom. Monday’s impairment reflects a lower assessment of that stake and leaves the company’s cash and net debt where they were. The options on the other 70% create a separate exposure. Reuters reports that the eventual price, if exercised, depends on Valentino’s performance and outlook, but the pricing formula has not been disclosed.",
+        "known": "Kering will record the charge in its 2026 accounts. The options can be exercised in 2028 and 2029.",
+        "new": "Kering has also said it will reassess the value of those options at year-end.",
+        "unknown": "What the revised option valuation will be, and what Kering would ultimately pay if the options are exercised."
+      },
+      "evidence": {
+        "left": {
+          "label": "30% already owned",
+          "text": "Bought for €1.7 billion in 2023. Kering expects a roughly €1.2 billion non-cash charge."
+        },
+        "right": {
+          "label": "70% still held by Mayhoola",
+          "text": "Separate put options can be exercised in 2028 and 2029. Kering will show the updated valuation in February."
+        }
+      },
+      "sources": [
+        {
+          "label": "Kering · the impairment and the options review",
+          "url": "https://www.kering.com/api/download-file/?path=20261221_Kering_Press_Release_Kering_updates_the_valuation_of_its_Valentino_investment_4fbde15739.pdf#page=1"
+        },
+        {
+          "label": "Reuters · the purchase price and Mayhoola’s deferred options",
+          "url": "https://www.marketscreener.com/news/gucci-owner-kering-books-eur1-2-billion-impairment-on-valentino-stake-ce7850d2d181f424"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "What the Valentino write-down changes",
+        "note": "The remaining 70% sits under separate options.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "south-sudan-jonglei-famine-projection",
+      "category": "World affairs",
+      "sourceNote": "IPC · Associated Press",
+      "title": "Food monitors project famine in three South Sudan counties by March",
+      "changed": "Monday’s IPC assessment projects famine before the end of March in Nyirol, Uror and Akobo West in Jonglei state.",
+      "matters": "Conflict and displacement are cutting people off from food and aid. Across South Sudan, the IPC expects nearly 7.3 million people to face crisis-level hunger or worse between December and March.",
+      "watch": "Watch whether aid can reach the three counties ahead of the lean season. The assessment projects famine there and separately identifies other areas at risk.",
+      "sources": [
+        {
+          "label": "IPC · county projections and national figures",
+          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/fi/c/1165514/"
+        },
+        {
+          "label": "Associated Press · conflict and humanitarian access",
+          "url": "https://apnews.com/article/south-sudan-famine-ipc-898dec56712d0e53019284ee2389dc8a"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "Hunger in South Sudan",
+        "note": "The three projected famine areas are all in Jonglei.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "qatar-growth-forecast-baseline",
+      "category": "Qatar & Gulf",
+      "sourceNote": "IMF staff · Gulf Times · Fitch",
+      "title": "Qatar’s projected rebound hinges on shipping and energy output",
+      "changed": "A December IMF staff report covered locally on Monday puts Qatar’s 2027 real GDP growth at 18.8% after a projected 15.6% contraction this year.",
+      "matters": "The headline is mostly an energy rebound from a depressed base. IMF staff see hydrocarbon output rising 61.3% and the rest of the economy growing 5.6% in 2027.",
+      "watch": "Watch sustained Hormuz traffic and export volumes in the first quarter. The IMF staff forecast assumes navigation and trade disruptions ease then.",
+      "background": {
+        "title": "How a fall and a rebound can almost cancel",
+        "text": "Set the 2025 economy at 100. A fall of 15.6% takes it to 84.4, and a rebound of 18.8% from there puts it at about 100.3. That is what the two projections imply when compounded. Fitch’s regional outlook likewise puts higher export volumes at the centre of a Gulf recovery, even with lower oil prices in its baseline.",
+        "known": "The 18.8% figure is a forecast for 2027 from IMF staff, with energy doing most of the work.",
+        "new": "The December report is now in local coverage, including a breakdown of the energy and non-energy projections.",
+        "unknown": "How quickly shipping, production and non-energy demand will actually recover."
+      },
+      "evidence": {
+        "left": {
+          "label": "2026 · IMF staff projection",
+          "text": "Real GDP contracts by 15.6%."
+        },
+        "right": {
+          "label": "2027 · IMF staff projection",
+          "text": "Real GDP grows by 18.8%, taking it just above 2025’s level if both projections hold."
+        }
+      },
+      "sources": [
+        {
+          "label": "IMF staff · real-sector projections, Table 1",
+          "url": "https://ent.news/2026/12/986.pdf#page=45"
+        },
+        {
+          "label": "Gulf Times · Monday’s report and the first-quarter assumption",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/21/business-20261221-1-1797803123.pdf?ts=1797803123#page=1"
+        },
+        {
+          "label": "Fitch Ratings · the role of export volumes in its Gulf outlook",
+          "url": "https://www.fitchratings.com/research/corporate-finance/middle-east-de-escalation-to-support-2027-economic-growth-18-12-2026"
+        }
+      ],
+      "group": {
+        "label": "Qatar & Gulf",
+        "title": "The recovery in the forecast",
+        "note": "The two percentages apply to different starting levels.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "house-chip-export-package",
+      "category": "AI & technology",
+      "sourceNote": "Associated Press · Axios",
+      "title": "The U.S. House sends the chip-export package to the president",
+      "changed": "The House backed the package 331–0 on Monday after the Senate cleared it early Sunday.",
+      "matters": "The measures give Congress more oversight of some chip-export decisions and address diversion of advanced semiconductors and controls on chipmaking equipment.",
+      "watch": "Watch for presidential action and how agencies turn the measures into rules. Monday’s vote settled the congressional stage.",
+      "sources": [
+        {
+          "label": "Associated Press · the House vote and scope of the package",
+          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+        },
+        {
+          "label": "Axios · vote tally and the three measures",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "Chip export controls clear Congress",
+        "note": "The package advances three distinct measures.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "singapore-one-group-catering",
+      "category": "Business & consumer",
+      "sourceNote": "The Straits Times",
+      "title": "A Singapore restaurant group is taking its menus into catering",
+      "changed": "The Straits Times reported Monday that Singapore’s 1-Group is developing a catering arm for 2027, drawing on its 12 restaurant brands.",
+      "matters": "The move lets the group sell dishes from its existing brands beyond their dining rooms. Singapore’s catering sales were up 4.9% in the first ten months of 2026 compared with a year earlier.",
+      "watch": "Watch how the group handles off-site service and whether it reports repeat business and margins after launch.",
+      "background": {
+        "title": "One catalogue, a different service model",
+        "text": "The group can draw on menus its restaurants already know how to produce. Off-site catering still changes the job. Teams have to choose what travels well, time deliveries around a fixed event window and hold food at the right temperature on arrival. A dish that sells in a dining room can have a very different cost to serve at an event.",
+        "known": "The group intends to launch in 2027 and bring together dishes from its portfolio, including Spanish and Italian restaurants.",
+        "new": "The Monday report gives an early look at how the group plans to assemble the offer.",
+        "unknown": "How much volume the group can attract and whether the economics hold once transport and event labour are counted."
+      },
+      "sources": [
+        {
+          "label": "The Straits Times · 1-Group’s plans and sector sales",
+          "url": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "From dining room to event venue",
+        "note": "One operator’s expansion in a difficult restaurant market.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "us-holiday-travel-demand-operations",
+      "category": "Aviation & tourism",
+      "sourceNote": "Associated Press · FAA · AAA",
+      "title": "U.S. holiday travel demand holds up as airlines face a busy Wednesday",
+      "changed": "Monday’s Associated Press report puts nearly flat holiday travel demand alongside the FAA’s forecast of about 49,300 U.S. domestic and international flights on Wednesday.",
+      "matters": "The busiest scheduled day this week coincides with a storm forecast across parts of the country. Delays at one airport can affect later flights using the same aircraft and crews.",
+      "watch": "Watch actual cancellations and recovery after Wednesday. The flight total is a schedule-based forecast.",
+      "sources": [
+        {
+          "label": "Associated Press · travel demand, flight schedule and weather forecast",
+          "url": "https://apnews.com/article/holidays-travel-costs-airports-flights-ca88d441e98c88d4df925e8826545fec"
+        },
+        {
+          "label": "FAA · Christmas-week flight forecast and operating guidance",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-highlights-busiest-holiday-air-travel-season"
+        },
+        {
+          "label": "AAA · trip forecast by mode",
+          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "The week’s busiest flight schedule",
+        "note": "The FAA projects a Wednesday peak.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "Bumblebees can feel electricity with their hairs",
+      "text": "From the research archive. Researchers put bumblebees in weak electric fields and measured tiny movements with a laser. The field moved hairs and antennae, but the movements produced detectable nerve activity in the hairs in this experiment. It offers a physical explanation for how a bee can pick up the electrical cues around a flower before it lands.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27247399/"
+    },
+    {
+      "label": "Economy & markets",
+      "title": "A bigger year for bond issuance is on the calendar",
+      "text": "Reuters reported on Monday that Debtwire estimates global governments and companies could issue $22 trillion of bonds next year, up from $21 trillion this year. The estimate covers gross issuance, including borrowing that replaces maturing debt.",
+      "url": "https://www.investing.com/news/economy-news/analysisanother-record-wave-of-borrowing-could-shake-global-markets-in-2027-5097460"
+    }
+  ],
+  "attention": {
+    "title": "Read Kering’s single-page Valentino announcement",
+    "text": "The second half sets out the review of the options on the remaining stake and the date Kering expects to show the impact.",
+    "url": "https://www.kering.com/api/download-file/?path=20261221_Kering_Press_Release_Kering_updates_the_valuation_of_its_Valentino_investment_4fbde15739.pdf#page=1"
+  },
+  "ignore": {
+    "title": "Kering’s first share-price move after the write-down",
+    "text": "Reuters reported that the shares rose on Monday even as Kering cut the stake’s carrying value. The February disclosure on the remaining options will tell you more about the deal."
+  },
+  "history": {
+    "id": "history-amul-anand-milk-cooperatives",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1945–1996 · India",
+    "title": "How Amul gave India’s dairy farmers a way to sell the winter surplus",
+    "deck": "A strike won farmers in Gujarat the right to sell milk through their own cooperative. They still had to find a buyer for the milk that Bombay could not use.",
+    "sections": [
+      {
+        "title": "Fresh milk gave the middlemen leverage",
+        "text": "In the 1940s, the Bombay Milk Scheme bought milk from Gujarat through a private processor in Anand. Farmers sold to contractors, who set what they paid. Milk spoiled quickly, so farmers had little time to find another buyer. In 1946, producers withheld supplies and pressed to sell directly through a cooperative. The government relented, and the Kaira district union registered that December."
+      },
+      {
+        "title": "A good winter brought a new problem",
+        "text": "The union began pasteurising milk for the Bombay scheme in 1948. It gave producers a regular buyer, but buffaloes produced more milk in winter and Bombay could only take so much. The union’s answer was a new dairy, opened in 1955, that could turn the excess into butter and milk powder. Processing stretched the time in which it could sell what farmers brought in."
+      },
+      {
+        "title": "The village collected. The district processed.",
+        "text": "Producers joined village societies that collected and tested milk. The district union pooled the supply for processing and marketing. A single village could rarely justify a dairy plant or serve a distant city on its own. By sharing those costs, village societies could reach a larger market while keeping collection close to farmers."
+      },
+      {
+        "title": "The national network had to link the two ends",
+        "text": "India’s National Dairy Development Board began Operation Flood in 1970. The early programme sold donated skimmed milk powder and butter oil to help finance the domestic network. It linked milk-producing areas with city markets and built collection and processing capacity in phases through 1996. Its origins in Anand show why the organisation of the supply chain mattered as much as the amount of milk produced."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1946",
+        "text": "Kaira farmers withhold milk and register their district cooperative."
+      },
+      {
+        "date": "1948",
+        "text": "The union starts pasteurising milk for Bombay."
+      },
+      {
+        "date": "1955",
+        "text": "The new dairy opens in Anand and processes surplus buffalo milk."
+      },
+      {
+        "date": "1970–1996",
+        "text": "Operation Flood links more dairying regions with cities across India."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amul Dairy · the milk strike, winter surplus and 1955 plant",
+        "url": "https://amuldairy.com/history.php"
+      },
+      {
+        "label": "National Dairy Development Board · the roles of village societies and district unions",
+        "url": "https://www.nddb.coop/farmer/dairying/movement"
+      },
+      {
+        "label": "National Dairy Development Board · Operation Flood’s funding and phases",
+        "url": "https://www.nddb.coop/about/genesis/flood"
+      }
+    ],
+    "thesis": "Farmer ownership shifted bargaining power in Anand. Shared processing and access to city markets made that shift work for a perishable product."
+  },
+  "threads": [
+    {
+      "status": "IMF staff outlook assumes disruptions ease in the first quarter",
+      "title": "How much shipping can clear Hormuz?",
+      "text": "The queue and the flow measure different things. A lasting increase in crossings and higher energy export volumes would support the recovery forecast.",
+      "progress": 58
+    },
+    {
+      "status": "Congress clears the legislation",
+      "title": "Who gets access to advanced AI computing?",
+      "text": "The House followed the Senate on Monday. Next come presidential action and the rules that will determine how the measures work.",
+      "progress": 54
+    },
+    {
+      "status": "Manila’s higher frequency is in effect",
+      "title": "How Gulf carriers size new routes",
+      "text": "Manila gets three daily flights on an existing route. Western Sydney is due to open with three a week at a second airport in December 2027.",
+      "progress": 43
+    }
+  ]
+}

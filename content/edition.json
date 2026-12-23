@@ -1,16 +1,16 @@
 {
   "date": {
-    "display": "Tuesday, 22 December 2026",
-    "edition": "116",
-    "updated": "7:06 AM"
+    "display": "Wednesday, 23 December 2026",
+    "edition": "117",
+    "updated": "7:14 AM"
   },
-  "worldSentence": "Kering is writing down its Valentino stake, food monitors are warning of famine in South Sudan, and Washington’s chip-export bill has cleared Congress.",
-  "standfirst": "Why the Valentino write-down leaves a bigger question open, what’s behind Qatar’s rebound forecast, and what a bumblebee feels before it lands.",
+  "worldSentence": "QatarEnergy will draw on its global gas portfolio to supply South Korea, China is defending its duties on European dairy, and Reuters reports that Intel has drawn interest from Chinese AI chip buyers.",
+  "standfirst": "What a gas trader can promise across borders, how two Japanese hotels can join a global booking system, and why a glass cup changes colour when lit from behind.",
   "listenTime": "12 min",
   "coverage": [
     {
-      "count": 2,
-      "label": "Business & consumer"
+      "count": 1,
+      "label": "Qatar & Gulf"
     },
     {
       "count": 1,
@@ -18,7 +18,7 @@
     },
     {
       "count": 1,
-      "label": "Qatar & Gulf"
+      "label": "Economy & markets"
     },
     {
       "count": 1,
@@ -26,234 +26,230 @@
     },
     {
       "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
       "label": "Aviation & tourism"
     }
   ],
   "connected": {
-    "title": "Three numbers to read in context",
+    "title": "Three figures to put in context",
     "signals": [
       {
-        "label": "VALENTINO",
-        "value": "€1.2bn",
-        "text": "The non-cash charge on Kering’s existing 30% stake."
+        "label": "QATAR LNG",
+        "value": "≤2m tonnes",
+        "text": "The annual ceiling on the new supply agreement with Korea Gas."
       },
       {
-        "label": "QATAR",
-        "value": "+18.8%",
-        "text": "IMF staff’s real GDP growth forecast for 2027, after a projected 15.6% fall."
+        "label": "UK OUTPUT",
+        "value": "+0.6%",
+        "text": "Revised third-quarter growth in real GDP from the previous quarter."
       },
       {
-        "label": "U.S. FLIGHTS",
-        "value": "≈49,300",
-        "text": "Domestic and international flights forecast for Wednesday."
+        "label": "U.S. RETAIL",
+        "value": "+5.7%",
+        "text": "Mastercard’s preliminary year-on-year holiday sales estimate through 20 December, excluding fuel and autos."
       }
     ],
-    "note": "The figures describe an accounting charge, an economic outlook and a flight schedule."
+    "note": "The gas figure is a contractual ceiling. The other two measure output and spending over different periods."
   },
   "stories": [
     {
       "number": "01",
-      "id": "kering-valentino-impairment",
-      "category": "Business & consumer",
-      "sourceNote": "Kering · Reuters",
-      "title": "Kering cuts the value of its Valentino stake by €1.2 billion",
-      "changed": "Kering said Monday that it will take a roughly €1.2 billion write-down on the 30% of Valentino it bought from Qatar’s Mayhoola in 2023.",
-      "matters": "The charge reduces the value Kering carries on its books. A separate set of options still gives Mayhoola the right to sell the rest in 2028 and 2029.",
-      "watch": "Read Kering’s 10 February results for its updated valuation of the options. The company has yet to disclose the revised figure.",
+      "id": "qatarenergy-kogas-global-lng",
+      "category": "Qatar & Gulf",
+      "sourceNote": "The National · Rigzone",
+      "title": "QatarEnergy will supply South Korea from its global LNG portfolio",
+      "changed": "QatarEnergy announced Tuesday that its trading arm will supply Korea Gas with up to two million tonnes of liquefied natural gas annually for three years from 2028.",
+      "matters": "Korea Gas gains another supply commitment. QatarEnergy can draw on cargoes from its global portfolio while repairs continue at Ras Laffan.",
+      "watch": "Watch for disclosures on where the cargoes will load. Tuesday’s announcement left prices and origins open.",
       "background": {
-        "title": "The stake and the options are two different things",
-        "text": "Kering paid €1.7 billion for its minority stake during the luxury boom. Monday’s impairment reflects a lower assessment of that stake and leaves the company’s cash and net debt where they were. The options on the other 70% create a separate exposure. Reuters reports that the eventual price, if exercised, depends on Valentino’s performance and outlook, but the pricing formula has not been disclosed.",
-        "known": "Kering will record the charge in its 2026 accounts. The options can be exercised in 2028 and 2029.",
-        "new": "Kering has also said it will reassess the value of those options at year-end.",
-        "unknown": "What the revised option valuation will be, and what Kering would ultimately pay if the options are exercised."
+        "title": "A producer can also be a trader",
+        "text": "QatarEnergy has a stake in Golden Pass in Texas and has bought supply from other producers. That gives its trading arm more ways to cover a contract amid uncertainty over repairs and shipping. For Qatar’s economic outlook, physical volumes leaving Ras Laffan remain a separate measure.",
+        "known": "Korea Gas has an existing long-term supply relationship with QatarEnergy.",
+        "new": "The trading arm will supply up to two million tonnes annually for three years from 2028.",
+        "unknown": "Which terminals will load the cargoes, how much Korea Gas will take under the ceiling, and what it will pay."
       },
       "evidence": {
         "left": {
-          "label": "30% already owned",
-          "text": "Bought for €1.7 billion in 2023. Kering expects a roughly €1.2 billion non-cash charge."
+          "label": "Contracted supply",
+          "text": "QatarEnergy Trading can draw on cargoes from outside Qatar."
         },
         "right": {
-          "label": "70% still held by Mayhoola",
-          "text": "Separate put options can be exercised in 2028 and 2029. Kering will show the updated valuation in February."
+          "label": "Domestic output",
+          "text": "Repairs at Ras Laffan and physical export volumes will show how much Qatar itself is producing."
         }
       },
       "sources": [
         {
-          "label": "Kering · the impairment and the options review",
-          "url": "https://www.kering.com/api/download-file/?path=20261221_Kering_Press_Release_Kering_updates_the_valuation_of_its_Valentino_investment_4fbde15739.pdf#page=1"
+          "label": "The National · the global portfolio and deal terms",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/22/qatarenergy-to-supply-south-koreas-kogas-with-lng-in-three-year-deal/"
         },
         {
-          "label": "Reuters · the purchase price and Mayhoola’s deferred options",
-          "url": "https://www.marketscreener.com/news/gucci-owner-kering-books-eur1-2-billion-impairment-on-valentino-stake-ce7850d2d181f424"
+          "label": "Rigzone · Ras Laffan repairs and QatarEnergy’s overseas supply",
+          "url": "https://www.rigzone.com/news/qatarenergy_inks_new_deal_to_supply_lng_to_south_korea-22-dec-2026-185370-article/"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "What the Valentino write-down changes",
-        "note": "The remaining 70% sits under separate options.",
+        "title": "A gas contract with room to source globally",
+        "note": "Watch for disclosures on where the cargoes will load. Tuesday’s announcement left prices and origins open.",
         "break": false
       },
       "lead": true
     },
     {
       "number": "02",
-      "id": "south-sudan-jonglei-famine-projection",
+      "id": "china-eu-dairy-wto-consultations",
       "category": "World affairs",
-      "sourceNote": "IPC · Associated Press",
-      "title": "Food monitors project famine in three South Sudan counties by March",
-      "changed": "Monday’s IPC assessment projects famine before the end of March in Nyirol, Uror and Akobo West in Jonglei state.",
-      "matters": "Conflict and displacement are cutting people off from food and aid. Across South Sudan, the IPC expects nearly 7.3 million people to face crisis-level hunger or worse between December and March.",
-      "watch": "Watch whether aid can reach the three counties ahead of the lean season. The assessment projects famine there and separately identifies other areas at risk.",
+      "sourceNote": "European Commission · AFP",
+      "title": "China defends its dairy duties after the EU takes them to the WTO",
+      "changed": "Beijing defended its duties on some EU dairy imports on Tuesday, a day after the European Commission requested World Trade Organization consultations.",
+      "matters": "The duties range from 7.4% to 11.7% and cover products including some cheeses. The EU disputes the basis for the duties, while China says its subsidy investigation followed WTO rules.",
+      "watch": "Watch for a settlement. If consultations fail, the EU can ask for a dispute panel.",
       "sources": [
         {
-          "label": "IPC · county projections and national figures",
-          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/fi/c/1165514/"
+          "label": "European Commission · products, rates and the WTO process",
+          "url": "https://policy.trade.ec.europa.eu/news/commission-launches-wto-dispute-against-chinas-imposition-definitive-countervailing-duties-dairy-2026-12-21_en"
         },
         {
-          "label": "Associated Press · conflict and humanitarian access",
-          "url": "https://apnews.com/article/south-sudan-famine-ipc-898dec56712d0e53019284ee2389dc8a"
+          "label": "AFP · Beijing’s Tuesday response",
+          "url": "https://www.malaymail.com/news/money/2026/12/22/china-vows-to-defend-rights-after-eu-challenges-dairy-tariffs-at-wto/248110"
         }
       ],
       "group": {
         "label": "World affairs",
-        "title": "Hunger in South Sudan",
-        "note": "The three projected famine areas are all in Jonglei.",
+        "title": "A trade dispute over dairy",
+        "note": "Watch for a settlement. If consultations fail, the EU can ask for a dispute panel.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "qatar-growth-forecast-baseline",
-      "category": "Qatar & Gulf",
-      "sourceNote": "IMF staff · Gulf Times · Fitch",
-      "title": "Qatar’s projected rebound hinges on shipping and energy output",
-      "changed": "A December IMF staff report covered locally on Monday puts Qatar’s 2027 real GDP growth at 18.8% after a projected 15.6% contraction this year.",
-      "matters": "The headline is mostly an energy rebound from a depressed base. IMF staff see hydrocarbon output rising 61.3% and the rest of the economy growing 5.6% in 2027.",
-      "watch": "Watch sustained Hormuz traffic and export volumes in the first quarter. The IMF staff forecast assumes navigation and trade disruptions ease then.",
-      "background": {
-        "title": "How a fall and a rebound can almost cancel",
-        "text": "Set the 2025 economy at 100. A fall of 15.6% takes it to 84.4, and a rebound of 18.8% from there puts it at about 100.3. That is what the two projections imply when compounded. Fitch’s regional outlook likewise puts higher export volumes at the centre of a Gulf recovery, even with lower oil prices in its baseline.",
-        "known": "The 18.8% figure is a forecast for 2027 from IMF staff, with energy doing most of the work.",
-        "new": "The December report is now in local coverage, including a breakdown of the energy and non-energy projections.",
-        "unknown": "How quickly shipping, production and non-energy demand will actually recover."
-      },
-      "evidence": {
-        "left": {
-          "label": "2026 · IMF staff projection",
-          "text": "Real GDP contracts by 15.6%."
-        },
-        "right": {
-          "label": "2027 · IMF staff projection",
-          "text": "Real GDP grows by 18.8%, taking it just above 2025’s level if both projections hold."
-        }
-      },
+      "id": "uk-q3-gdp-disposable-income",
+      "category": "Economy & markets",
+      "sourceNote": "Office for National Statistics · Reuters",
+      "title": "UK growth was revised to 0.6% as spending power per person stalled",
+      "changed": "The Office for National Statistics cut its estimate of third-quarter GDP growth from 0.7% to 0.6% on Tuesday. Real disposable income per person was flat from the previous quarter.",
+      "matters": "The UK produced more, while the money households had to spend or save per person was unchanged after inflation.",
+      "watch": "Watch fourth-quarter data for signs of a broader slowdown. Tuesday’s release revises July through September.",
       "sources": [
         {
-          "label": "IMF staff · real-sector projections, Table 1",
-          "url": "https://ent.news/2026/12/986.pdf#page=45"
+          "label": "Office for National Statistics · GDP and household income",
+          "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/JulytoSeptember2026"
         },
         {
-          "label": "Gulf Times · Monday’s report and the first-quarter assumption",
-          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/21/business-20261221-1-1797803123.pdf?ts=1797803123#page=1"
-        },
-        {
-          "label": "Fitch Ratings · the role of export volumes in its Gulf outlook",
-          "url": "https://www.fitchratings.com/research/corporate-finance/middle-east-de-escalation-to-support-2027-economic-growth-18-12-2026"
+          "label": "Reuters · the revision in context",
+          "url": "https://www.lse.co.uk/news/uk-economic-growth-revised-down-in-q3-as-slowdown-signs-mount-b7bpx5lb65yz9eq.html"
         }
       ],
       "group": {
-        "label": "Qatar & Gulf",
-        "title": "The recovery in the forecast",
-        "note": "The two percentages apply to different starting levels.",
+        "label": "Economy & markets",
+        "title": "The household numbers behind UK growth",
+        "note": "Watch fourth-quarter data for signs of a broader slowdown. Tuesday’s release revises July through September.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "house-chip-export-package",
+      "id": "intel-crescent-island-china-commitments",
       "category": "AI & technology",
-      "sourceNote": "Associated Press · Axios",
-      "title": "The U.S. House sends the chip-export package to the president",
-      "changed": "The House backed the package 331–0 on Monday after the Senate cleared it early Sunday.",
-      "matters": "The measures give Congress more oversight of some chip-export decisions and address diversion of advanced semiconductors and controls on chipmaking equipment.",
-      "watch": "Watch for presidential action and how agencies turn the measures into rules. Monday’s vote settled the congressional stage.",
+      "sourceNote": "Reuters · Associated Press",
+      "title": "Reuters reports Chinese buyers are lining up for Intel’s AI chips",
+      "changed": "Reuters reported Tuesday that ByteDance, Alibaba and Tencent are among companies committing to buy Intel’s Crescent Island accelerator. One source put the total above two million chips and said there were no firm orders yet.",
+      "matters": "Intel has an opening as Nvidia pauses shipments of a competing chip to China. Firm orders would show how much of that interest can become business.",
+      "watch": "Watch for signed orders, production volume and export eligibility under any new rules.",
+      "background": {
+        "title": "A chip still has to ship",
+        "text": "Reuters says Intel is pitching the accelerator’s memory capacity and its ability to run alongside Intel server processors. Two sources said Intel told customers it could supply more than half a million chips a year and was targeting a million. Even at that higher target, meeting the reported demand would take more than two years of output if it all turned into orders and every chip went to those buyers.",
+        "known": "Intel has unveiled the accelerator and says customer sampling is underway.",
+        "new": "Reuters reports commitments from named companies in China.",
+        "unknown": "How much interest converts, what Intel can build, and which exports regulators will allow."
+      },
+      "evidence": {
+        "left": {
+          "label": "Buyer interest",
+          "text": "More than two million chips, according to one Reuters source."
+        },
+        "right": {
+          "label": "Supply target",
+          "text": "One million chips a year, according to two Reuters sources."
+        }
+      },
       "sources": [
         {
-          "label": "Associated Press · the House vote and scope of the package",
-          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+          "label": "Reuters · the commitments and production plans",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
         },
         {
-          "label": "Axios · vote tally and the three measures",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+          "label": "Associated Press · China’s response to the U.S. export bill",
+          "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e"
         }
       ],
       "group": {
         "label": "AI & technology",
-        "title": "Chip export controls clear Congress",
-        "note": "The package advances three distinct measures.",
+        "title": "The gap between demand and deliveries",
+        "note": "Watch for signed orders, production volume and export eligibility under any new rules.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "singapore-one-group-catering",
+      "id": "us-holiday-retail-restaurants",
       "category": "Business & consumer",
-      "sourceNote": "The Straits Times",
-      "title": "A Singapore restaurant group is taking its menus into catering",
-      "changed": "The Straits Times reported Monday that Singapore’s 1-Group is developing a catering arm for 2027, drawing on its 12 restaurant brands.",
-      "matters": "The move lets the group sell dishes from its existing brands beyond their dining rooms. Singapore’s catering sales were up 4.9% in the first ten months of 2026 compared with a year earlier.",
-      "watch": "Watch how the group handles off-site service and whether it reports repeat business and margins after launch.",
-      "background": {
-        "title": "One catalogue, a different service model",
-        "text": "The group can draw on menus its restaurants already know how to produce. Off-site catering still changes the job. Teams have to choose what travels well, time deliveries around a fixed event window and hold food at the right temperature on arrival. A dish that sells in a dining room can have a very different cost to serve at an event.",
-        "known": "The group intends to launch in 2027 and bring together dishes from its portfolio, including Spanish and Italian restaurants.",
-        "new": "The Monday report gives an early look at how the group plans to assemble the offer.",
-        "unknown": "How much volume the group can attract and whether the economics hold once transport and event labour are counted."
-      },
+      "sourceNote": "Mastercard SpendingPulse · Associated Press",
+      "title": "U.S. holiday retail spending rose 5.7% through 20 December",
+      "changed": "Mastercard’s preliminary report on Tuesday put U.S. holiday retail sales 5.7% above a year ago, excluding fuel and autos. Restaurant spending rose 6%.",
+      "matters": "Electronics and software led retail growth, while jewelry barely rose. The split shows where shoppers put their money.",
+      "watch": "Watch the full-season tally and inflation-adjusted figures. Mastercard’s early numbers measure dollars spent.",
       "sources": [
         {
-          "label": "The Straits Times · 1-Group’s plans and sector sales",
-          "url": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion"
+          "label": "Mastercard SpendingPulse · sales estimates and methodology",
+          "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-SpendingPulse-U-S--Holiday-Retail-Sales-Rise-5-7-Fueled-by-Strong-Tech-Spending/default.aspx"
+        },
+        {
+          "label": "Associated Press · comparison with Visa’s estimates",
+          "url": "https://apnews.com/article/holiday-sales-inflation-92b5e74a89c5ac9f01c9c49f797cea67"
         }
       ],
       "group": {
         "label": "Business & consumer",
-        "title": "From dining room to event venue",
-        "note": "One operator’s expansion in a difficult restaurant market.",
+        "title": "Where U.S. holiday shoppers spent",
+        "note": "Watch the full-season tally and inflation-adjusted figures. Mastercard’s early numbers measure dollars spent.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "us-holiday-travel-demand-operations",
+      "id": "hyatt-unscripted-japan-franchise",
       "category": "Aviation & tourism",
-      "sourceNote": "Associated Press · FAA · AAA",
-      "title": "U.S. holiday travel demand holds up as airlines face a busy Wednesday",
-      "changed": "Monday’s Associated Press report puts nearly flat holiday travel demand alongside the FAA’s forecast of about 49,300 U.S. domestic and international flights on Wednesday.",
-      "matters": "The busiest scheduled day this week coincides with a storm forecast across parts of the country. Delays at one airport can affect later flights using the same aircraft and crews.",
-      "watch": "Watch actual cancellations and recovery after Wednesday. The flight total is a schedule-based forecast.",
+      "sourceNote": "Hyatt",
+      "title": "Two Japanese hotels join Hyatt’s booking network and keep their names",
+      "changed": "Hyatt announced Tuesday that two existing Hotel Keihan properties in Tokyo and Osaka will join its Unscripted collection on 1 April 2027. Hyatt opened reservations on Tuesday.",
+      "matters": "The franchise agreements give the hotels access to Hyatt’s reservation system while keeping their local names. Hyatt adds two properties to its network without opening hotels.",
+      "watch": "Watch for the loyalty launch and whether Hyatt bookings bring new guests. The companies gave no date for loyalty participation.",
+      "background": {
+        "title": "A booking system can be the product",
+        "text": "Hotel Keihan’s two properties offer different stays. The Tokyo hotel is near Tsukiji and Ginza, while some rooms at the Osaka hotel have kitchens and washer-dryers. A collection lets both keep those differences while appearing on Hyatt’s booking site. The question for Keihan is how many bookings the channel adds after fees and after allowing for guests who would have booked anyway.",
+        "known": "Both hotels already operate under the names shown on Hyatt.",
+        "new": "Hyatt reservations are open ahead of the April affiliation.",
+        "unknown": "The franchise fees, the date for earning or redeeming points, and how much demand the channel adds."
+      },
       "sources": [
         {
-          "label": "Associated Press · travel demand, flight schedule and weather forecast",
-          "url": "https://apnews.com/article/holidays-travel-costs-airports-flights-ca88d441e98c88d4df925e8826545fec"
-        },
-        {
-          "label": "FAA · Christmas-week flight forecast and operating guidance",
-          "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-highlights-busiest-holiday-air-travel-season"
-        },
-        {
-          "label": "AAA · trip forecast by mode",
-          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/"
+          "label": "Hyatt · franchise agreements and booking timelines",
+          "url": "https://newsroom.hyatt.com/Unscripted_by_Hyatt_Brand_to_Debut_in_Japan_with_Hotels_in_Tokyo_and_Osaka"
         }
       ],
       "group": {
         "label": "Aviation & tourism",
-        "title": "The week’s busiest flight schedule",
-        "note": "The FAA projects a Wednesday peak.",
+        "title": "A hotel brand that sells existing rooms",
+        "note": "Watch for the loyalty launch and whether Hyatt bookings bring new guests. The companies gave no date for loyalty participation.",
         "break": true
       },
       "lead": false
@@ -262,103 +258,105 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "Bumblebees can feel electricity with their hairs",
-      "text": "From the research archive. Researchers put bumblebees in weak electric fields and measured tiny movements with a laser. The field moved hairs and antennae, but the movements produced detectable nerve activity in the hairs in this experiment. It offers a physical explanation for how a bee can pick up the electrical cues around a flower before it lands.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/27247399/"
+      "title": "A Roman cup turns from green to red when light passes through it",
+      "text": "From the research archive. Shine light onto the fourth-century Lycurgus Cup and it looks opaque green. Put the light behind it and it glows red. Tiny metal particles containing gold and silver change which wavelengths get scattered back and which make it through the glass. The study shows both views of the same cup.",
+      "url": "https://link.springer.com/article/10.1007/s00339-026-09579-y"
     },
     {
       "label": "Economy & markets",
-      "title": "A bigger year for bond issuance is on the calendar",
-      "text": "Reuters reported on Monday that Debtwire estimates global governments and companies could issue $22 trillion of bonds next year, up from $21 trillion this year. The estimate covers gross issuance, including borrowing that replaces maturing debt.",
-      "url": "https://www.investing.com/news/economy-news/analysisanother-record-wave-of-borrowing-could-shake-global-markets-in-2027-5097460"
+      "title": "Two U.S. data releases are due at 4:30 p.m. Doha time",
+      "text": "The Bureau of Economic Analysis schedules its third estimate of third-quarter GDP alongside November’s personal income and outlays, which includes the personal consumption expenditures price index.",
+      "url": "https://www.bea.gov/news/schedule/full"
+    },
+    {
+      "label": "Aviation",
+      "title": "Wizz Air adds a Naples aircraft for four routes to Spain",
+      "text": "Aviation Week reports that Wizz Air added a third Airbus A321neo at Naples and launched service to Barcelona, Bilbao, Madrid and Valencia. Frequencies range from twice weekly to daily.",
+      "url": "https://aviationweek.com/air-transport/airports-networks/routes-networks-latest-rolling-daily-updates-wc-december-21-2026"
     }
   ],
   "attention": {
-    "title": "Read Kering’s single-page Valentino announcement",
-    "text": "The second half sets out the review of the options on the remaining stake and the date Kering expects to show the impact.",
-    "url": "https://www.kering.com/api/download-file/?path=20261221_Kering_Press_Release_Kering_updates_the_valuation_of_its_Valentino_investment_4fbde15739.pdf#page=1"
+    "title": "Read the Reuters reporting behind Intel’s headline number",
+    "text": "Read through to the sources’ account of annual production and Intel’s own public disclosures. The numbers show how much has to happen before an interested buyer can take delivery.",
+    "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
   },
   "ignore": {
-    "title": "Kering’s first share-price move after the write-down",
-    "text": "Reuters reported that the shares rose on Monday even as Kering cut the stake’s carrying value. The February disclosure on the remaining options will tell you more about the deal."
+    "title": "Tuesday’s one-day move in chip shares",
+    "text": "Chip stocks pulled the Nasdaq lower on Tuesday. Signed orders, export rules and the number of chips that ship will tell you more about whether the industry is changing."
   },
   "history": {
-    "id": "history-amul-anand-milk-cooperatives",
+    "id": "history-tokyo-ginza-bricktown",
     "number": "07",
     "readTime": "3 min",
-    "era": "1945–1996 · India",
-    "title": "How Amul gave India’s dairy farmers a way to sell the winter surplus",
-    "deck": "A strike won farmers in Gujarat the right to sell milk through their own cooperative. They still had to find a buyer for the milk that Bombay could not use.",
+    "era": "1872–1877 · Japan",
+    "title": "The fire that gave Ginza a new main street",
+    "deck": "The Meiji government planned a district of fire-resistant buildings. The broad street it laid out made room for a new kind of shopping.",
     "sections": [
       {
-        "title": "Fresh milk gave the middlemen leverage",
-        "text": "In the 1940s, the Bombay Milk Scheme bought milk from Gujarat through a private processor in Anand. Farmers sold to contractors, who set what they paid. Milk spoiled quickly, so farmers had little time to find another buyer. In 1946, producers withheld supplies and pressed to sell directly through a cooperative. The government relented, and the Kaira district union registered that December."
+        "title": "A fire clears the ground",
+        "text": "In February 1872, a fire swept through central Tokyo, where narrow streets and wooden buildings gave flames an easy path. The Tokyo Metropolitan Government records nearly three thousand houses destroyed. The Meiji government chose Ginza as a district where it could try wider streets and fire-resistant construction. The site sat close to Shinbashi, the Tokyo end of the railway to Yokohama that opened that year."
       },
       {
-        "title": "A good winter brought a new problem",
-        "text": "The union began pasteurising milk for the Bombay scheme in 1948. It gave producers a regular buyer, but buffaloes produced more milk in winter and Bombay could only take so much. The union’s answer was a new dairy, opened in 1955, that could turn the excess into butter and milk powder. Processing stretched the time in which it could sell what farmers brought in."
+        "title": "The pavement gets its own space",
+        "text": "Under architect Thomas James Waters, the main avenue grew to about twenty-seven metres wide. The plan gave horse-drawn vehicles and pedestrians their own space. Columns carried balconies over portions of the pavement, sheltering people as they walked past the shopfronts. The larger gap between buildings addressed fire spread and made the same street easier to walk."
       },
       {
-        "title": "The village collected. The district processed.",
-        "text": "Producers joined village societies that collected and tested milk. The district union pooled the supply for processing and marketing. A single village could rarely justify a dairy plant or serve a distant city on its own. By sharing those costs, village societies could reach a larger market while keeping collection close to farmers."
+        "title": "The budget redraws Bricktown",
+        "text": "The government originally wanted brick throughout the district. Brick was expensive, and Tokyo’s account puts brick and stone buildings at roughly forty percent of the total. Some of the rest used plastered walls or the thick walls of traditional storehouses, and some remained wooden. Buildings stood empty at first. The district’s reputation took time to catch up with the plans."
       },
       {
-        "title": "The national network had to link the two ends",
-        "text": "India’s National Dairy Development Board began Operation Flood in 1970. The early programme sold donated skimmed milk powder and butter oil to help finance the domestic network. It linked milk-producing areas with city markets and built collection and processing capacity in phases through 1996. Its origins in Anand show why the organisation of the supply chain mattered as much as the amount of milk produced."
+        "title": "Merchants give the avenue a reason to visit",
+        "text": "Near the railway terminus, shops began selling clocks, clothes, furniture and imported goods. Bakeries and restaurants opened alongside them. The local merchants’ association traces the habit of strolling and window-shopping in Ginza to this period. Fire prevention had supplied the street and its pavement. The station brought people nearby, and the variety of shops gave them reasons to stay."
       }
     ],
     "timeline": [
       {
-        "date": "1946",
-        "text": "Kaira farmers withhold milk and register their district cooperative."
+        "date": "1872",
+        "text": "Fire devastates the district. Rebuilding begins and the railway opens at nearby Shinbashi."
       },
       {
-        "date": "1948",
-        "text": "The union starts pasteurising milk for Bombay."
+        "date": "1873",
+        "text": "The rebuilt main avenue, Ginza-dori, is completed."
       },
       {
-        "date": "1955",
-        "text": "The new dairy opens in Anand and processes surplus buffalo milk."
-      },
-      {
-        "date": "1970–1996",
-        "text": "Operation Flood links more dairying regions with cities across India."
+        "date": "1877",
+        "text": "The wider Bricktown project is completed."
       }
     ],
     "sources": [
       {
-        "label": "Amul Dairy · the milk strike, winter surplus and 1955 plant",
-        "url": "https://amuldairy.com/history.php"
+        "label": "Tokyo Metropolitan Government · fire losses, street design and materials",
+        "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/pdf_keikaku_chousa_singikai_pdf_tokyotoshizukuri_en_1_03#page=1"
       },
       {
-        "label": "National Dairy Development Board · the roles of village societies and district unions",
-        "url": "https://www.nddb.coop/farmer/dairying/movement"
+        "label": "Tokyo Metropolitan Library · the 1873 and 1877 milestones",
+        "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/bunmeikaika/page3-1.html"
       },
       {
-        "label": "National Dairy Development Board · Operation Flood’s funding and phases",
-        "url": "https://www.nddb.coop/about/genesis/flood"
+        "label": "Ginza Street Association · the avenue, shops and habit of strolling",
+        "url": "https://www.ginza.jp/en/history"
       }
     ],
-    "thesis": "Farmer ownership shifted bargaining power in Anand. Shared processing and access to city markets made that shift work for a perishable product."
+    "thesis": "The fire plan gave Ginza a wider, walkable avenue. Rail access and a mix of shops turned it into somewhere people went by choice."
   },
   "threads": [
     {
-      "status": "IMF staff outlook assumes disruptions ease in the first quarter",
-      "title": "How much shipping can clear Hormuz?",
-      "text": "The queue and the flow measure different things. A lasting increase in crossings and higher energy export volumes would support the recovery forecast.",
-      "progress": 58
+      "status": "Korea Gas gains a three-year supply agreement",
+      "title": "How QatarEnergy can cover long-term gas demand",
+      "text": "Tuesday’s deal draws on a global portfolio. Cargo origins and actual export volumes from Ras Laffan will tell us how much the trading business and Qatar’s physical recovery contribute.",
+      "progress": 59
     },
     {
-      "status": "Congress clears the legislation",
+      "status": "Reuters reports interest in Intel’s alternative",
       "title": "Who gets access to advanced AI computing?",
-      "text": "The House followed the Senate on Monday. Next come presidential action and the rules that will determine how the measures work.",
-      "progress": 54
+      "text": "Congress cleared a chip-export package Monday. The Intel talks give a concrete test of buyer demand, factory output and export eligibility.",
+      "progress": 56
     },
     {
-      "status": "Manila’s higher frequency is in effect",
-      "title": "How Gulf carriers size new routes",
-      "text": "Manila gets three daily flights on an existing route. Western Sydney is due to open with three a week at a second airport in December 2027.",
-      "progress": 43
+      "status": "Four Spanish routes launch from Naples",
+      "title": "How airlines size new routes",
+      "text": "Wizz Air’s extra Naples aircraft supports four new Spanish services with different frequencies. The size of each schedule is a decision to revisit once demand is visible.",
+      "progress": 45
     }
   ]
 }

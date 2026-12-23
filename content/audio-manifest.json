@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "116",
-  "date": "Tuesday, 22 December 2026",
-  "editionHash": "67e8d08a83134f5a69e953094518b978d6e0845534ce2c7ab47f82020c108bce",
-  "scriptHash": "9501978afa2343c9d85858e9a1734a008c95f4b138fa76d3e4d0bf2ede8bc450",
+  "edition": "117",
+  "date": "Wednesday, 23 December 2026",
+  "editionHash": "2a5d2b03fb385b95050928725a0970b2c019c935eab28d0ac4c0a0e675158669",
+  "scriptHash": "c4ecda6126a719ac54e05e83cd547d5285ecaeb49c6d120ffa3ab97c05c7603e",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/116/am_michael-sample-3a8a7dddbf84.mp3",
-        "duration": 13.1
+        "src": "audio/117/am_michael-sample-84a036d28846.mp3",
+        "duration": 12.6
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Tuesday briefing",
-      "text": "Good morning. It’s Tuesday, December twenty-second. This is Daymark.\n\nStart with a deal between a French luxury group and a Qatari investor. Kering says it will write down its stake in Valentino by about one point two billion euros. That charge applies to the thirty percent it bought in twenty twenty-three and leaves its cash unchanged. The other seventy percent belongs to Qatar’s Mayhoola. It has options to sell that part in twenty twenty-eight and twenty twenty-nine. Kering says it will revalue those options as it closes its books. We’ll see the effect when it reports on February tenth.\n\nIn South Sudan, food security experts project famine in three counties in Jonglei state before the end of March. Conflict has forced people from their homes. The assessment says a dry spell and restrictions on movement are adding to the strain. It expects nearly seven point three million people across the country to face crisis levels of hunger or worse through March. Whether aid reaches the hardest hit communities ahead of the lean season is the immediate question.\n\nBack in Doha, you may have seen a projection that Qatar’s economy could grow by eighteen point eight percent next year. That’s from staff at the International Monetary Fund. Start the calculation a year earlier and you get a clearer picture. The same report projects a fifteen point six percent fall this year. Put those two changes together and the economy ends up barely larger than it was last year. A lot depends on how soon the shipping disruption eases and energy exports pick up.\n\nIn Washington, the House passed the chip export package on Monday without a vote against it. It follows the Senate’s approval and goes to the president. The package adds oversight of certain sales, seeks to check where advanced chips actually go, and pushes for closer cooperation with allies on exports of chipmaking equipment.\n\nIn Singapore, the company behind a dozen restaurant brands is working on a catering arm. It can offer customers a wider menu by drawing from kitchens in its own group. The work changes when the same dish has to travel to a venue, sit briefly and arrive hot at a particular hour. The group is aiming to launch next year. Across Singapore, caterers took in nearly five percent more in sales in the first ten months of this year than they did a year earlier.\n\nIn the United States, Wednesday is shaping up to be the busiest flight day of Christmas week, with just over forty-nine thousand flights on the schedule. Holiday demand is still close to last year’s level, the Associated Press reports. A storm is forecast as that traffic peaks. Watch how long it takes carriers to get aircraft and crews back in place if the weather disrupts the schedule.\n\nAnd here’s something to picture next time you see a bumblebee approach a flower. Researchers used a laser to see what happens when they expose a bee to a weak electric field. Tiny hairs moved, and the researchers detected a response in the nerves. Those hairs give the bee a way to feel an electrical cue before it lands. That’s Daymark for Tuesday.",
+      "title": "Daymark Wednesday briefing",
+      "text": "Good morning. It’s Wednesday, December twenty-third. This is Daymark.\n\nLet’s start with a gas deal that tells you something about how QatarEnergy does business. Its trading arm will supply Korea Gas with as much as two million tonnes of liquefied natural gas a year, for three years starting in twenty twenty-eight. It says it can draw on its global portfolio. That means it has more than one possible source for a cargo. QatarEnergy has supply arrangements outside Qatar, and repairs are still underway at Ras Laffan. From Doha, two things to watch are where the contracted cargoes come from and how much gas Qatar itself puts on ships. Tuesday’s announcement leaves the origin of the cargoes open.\n\nIn another trade story, China defended its duties on some European dairy products after Brussels went to the World Trade Organization. Think certain cheeses and other dairy products, with duties between seven point four and eleven point seven percent. The European Commission challenges the basis for the duties. Beijing says its subsidy investigation followed the rules. They start with consultations that could lead to a settlement or a request for a panel.\n\nIn Britain, the statistics office put third-quarter growth at point six percent, a tenth of a point below its earlier estimate. Real household disposable income per person was flat from the previous quarter. So there was growth in output, while households had the same spending power per person after inflation. In the United States, the next inflation and income figures are due at four thirty this afternoon Doha time, alongside a revised look at third-quarter output.\n\nNow to chips. Reuters reports that Chinese companies including ByteDance, Alibaba and Tencent are lining up for Intel’s new accelerator. One person put the potential demand at more than two million chips. That scale is striking, but Reuters says the commitments have yet to turn into firm orders. The other number to keep in mind is one million. That’s the annual production Intel is targeting, according to two people who spoke to Reuters. Getting the chips made and being allowed to ship them are questions of their own.\n\nThen there’s the holiday checkout. Mastercard estimates American retail spending was up five point seven percent through Sunday, excluding petrol and cars. Restaurant spending rose six percent in its estimate. Electronics and software did well, and jewellery rose just one percent. These are preliminary estimates in dollars, so the report gives a picture of where money went more directly than how many things people bought.\n\nFinally, two Hotel Keihan properties in Tokyo and Osaka are taking bookings through Hyatt ahead of their April affiliation. Both keep their names. That makes this a useful example of what a global hotel group can sell to an existing operator. It can put those rooms in front of travellers using its booking site. The hotel owner then has to work out how many of those guests are genuinely new, and what it costs to reach them.\n\nToday’s Curiosity Corner has two pictures of a Roman glass cup. It’s green lit from the front and red when the light goes through it. You can see both views in the source.\n\nThat’s Daymark for Wednesday.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-briefing-aac42895baeb.mp3",
-          "duration": 202.34
+          "src": "audio/117/am_michael-briefing-ca8a9999adc6.mp3",
+          "duration": 213.48
         }
       }
     },
-    "kering-valentino-impairment": {
-      "title": "Kering cuts the value of its Valentino stake by €1.2 billion",
-      "text": "Kering says it will take a charge of about one point two billion euros on the stake it already owns in Valentino. It paid one point seven billion euros in twenty twenty-three for thirty percent of the house, buying it from Qatar’s Mayhoola. The charge will reduce the value on Kering’s books without changing its cash or net debt. The bigger question is what happens to the rest of Valentino. Mayhoola holds the remaining seventy percent, with options that give it the right to sell to Kering in twenty twenty-eight and twenty twenty-nine. Reuters reports that the eventual price depends on how the fashion house performs and on its outlook. The formula has not been made public. Kering says it will reassess the value of those options as part of its year-end accounts. The next date worth putting beside the original deal is February tenth, when Kering publishes its full-year results.",
+    "qatarenergy-kogas-global-lng": {
+      "title": "QatarEnergy will supply South Korea from its global LNG portfolio",
+      "text": "QatarEnergy has a new agreement with Korea Gas. Starting in twenty twenty-eight, it will supply up to two million tonnes of liquefied natural gas a year for three years. The detail worth reading twice is who signed. It was QatarEnergy Trading, and the company said the gas would come from its global portfolio. A trader with several supply sources can choose among them as it plans deliveries. QatarEnergy has a stake in Golden Pass in Texas and has also signed deals with other suppliers. Ras Laffan, meanwhile, is still undergoing repairs. QatarEnergy can take on a new delivery commitment while the country’s own export volumes are still recovering. If you’re following the company’s trading business, the contracts tell you something about the demand it can serve. If you’re following Qatar’s economy, watch physical loads out of Ras Laffan as well. Tuesday’s announcement gave a ceiling for the annual tonnage and left the price and loading terminals open.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-kering-valentino-impairment-7853ed799278.mp3",
-          "duration": 56.64
+          "src": "audio/117/am_michael-qatarenergy-kogas-global-lng-030a9ced49bf.mp3",
+          "duration": 65.11
         }
       }
     },
-    "south-sudan-jonglei-famine-projection": {
-      "title": "Food monitors project famine in three South Sudan counties by March",
-      "text": "Food security analysts are projecting famine before the end of March in three counties in the eastern state of Jonglei, in South Sudan. Monday’s assessment names Nyirol, Uror and Akobo West. It identifies a separate risk in Akobo East. For the country as a whole, the assessment puts nearly seven point three million people at crisis levels of hunger or worse from December through March. That nationwide figure covers several degrees of severity. The famine projection applies to particular places. People have been displaced by fighting, and the assessment says restricted movement, a dry spell and falling aid are making the food shortage worse. Conditions could deteriorate further when the lean season starts in April. Watch for reports that aid teams can reach the affected areas consistently. Getting food and treatment to people before that seasonal squeeze matters, because the assessment already projects famine in the three counties during the post-harvest months.",
+    "china-eu-dairy-wto-consultations": {
+      "title": "China defends its dairy duties after the EU takes them to the WTO",
+      "text": "China has defended the duties it put on a range of European dairy products after Brussels went to the World Trade Organization. The duties include some cheeses and range from seven point four to eleven point seven percent. The European Commission argues the measures breach international trade rules. China says it opened a subsidy investigation at the request of domestic producers and that its findings were consistent with those rules. The two sides are at the consultation stage, a chance to explain their positions and possibly settle the dispute. If consultations fail, the European Union can request a panel. For the businesses involved, that process can run alongside an immediate commercial decision. Exporters and importers still have to decide what to ship and how to price it while the existing duties apply. The next sign of movement would be a deal between the sides or a formal request for adjudication.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-south-sudan-jonglei-famine-projection-0eec54f15cac.mp3",
-          "duration": 64.7
+          "src": "audio/117/am_michael-china-eu-dairy-wto-consultations-d7d5396cc0b8.mp3",
+          "duration": 62.14
         }
       }
     },
-    "qatar-growth-forecast-baseline": {
-      "title": "Qatar’s projected rebound hinges on shipping and energy output",
-      "text": "A December report by economists at the International Monetary Fund projects a big year for Qatar. It puts real growth next year at eighteen point eight percent, after a drop of fifteen point six percent this year. Suppose you call the size of the economy last year a hundred. The drop takes it to a little more than eighty-four. Growing from that smaller base puts it back just above a hundred, if both numbers hold. The report expects hydrocarbon output to rise by sixty-one point three percent next year and the rest of the economy by five point six percent. That gives you a sense of where the big swing comes from. The staff assume that disruptions to navigation and trade ease in the first quarter. So when the forecast gets quoted, put it next to the shipping data. Sustained crossings and recovering export volumes would give more information than any one day’s reading.",
+    "uk-q3-gdp-disposable-income": {
+      "title": "UK growth was revised to 0.6% as spending power per person stalled",
+      "text": "Britain’s statistics office revised its estimate of third-quarter growth on Tuesday. It was point six percent from the previous quarter, down from a first estimate of point seven. The household numbers tell you why an expanding economy can still feel tight. Real household disposable income per person was flat. That measure asks how much households had available to spend or save, after inflation and accounting for the population. Gross domestic product measures how much the whole economy produced. Firms, workers and households can experience those changes differently in the same quarter. Reuters reported that business investment rose over the summer even as household spending power per person stalled. The revision tells us a little more about the months from July to September. A fresh set of figures will tell us whether growth has slowed further since then and whether household income has caught up.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-qatar-growth-forecast-baseline-012a2b1cb084.mp3",
-          "duration": 57.43
+          "src": "audio/117/am_michael-uk-q3-gdp-disposable-income-888cdbf2fff4.mp3",
+          "duration": 59.47
         }
       }
     },
-    "house-chip-export-package": {
-      "title": "The U.S. House sends the chip-export package to the president",
-      "text": "On Monday the United States House approved a package aimed at tightening controls on advanced chip exports. The vote was three hundred and thirty-one to zero. The Senate had already cleared the legislation, so the package heads to the president. There are three different jobs in it. One is to give Congress more oversight of certain chip sales. Another is to verify where exported chips end up, with provisions to prevent improper diversion. A third is about working with allies on the tools used to make semiconductors. That matters because a licensing decision covers one stage of a much longer supply chain. Buyers, shipments and manufacturing equipment all come under different parts of the proposal. The legislation follows hearings on whether existing controls were being enforced. Watch the president’s response and the agency rules that follow, since those will determine what exporters and equipment makers actually have to change.",
+    "intel-crescent-island-china-commitments": {
+      "title": "Reuters reports Chinese buyers are lining up for Intel’s AI chips",
+      "text": "Reuters reports that Intel has drawn substantial interest for its Crescent Island chip from some of China’s largest cloud companies. ByteDance, Alibaba and Tencent were among the names. One person familiar with the talks put the total above two million chips, with no firm orders yet. Intel has been pitching the card’s memory capacity and the way it can work alongside Intel’s server processors. It has an opening because Nvidia has paused China shipments of a competing product, Reuters says. The next thing to look at is supply. Two people told Reuters that Intel is targeting annual output of one million of the chips. Compare that with the reported interest before treating the volume as near-term sales. The buyers still need to place orders, Intel needs to make the chips at scale, and export rules could affect which deliveries can go ahead. The reporting gives an early sense of demand, while the timetable and sales remain open.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-house-chip-export-package-cc0ef3dbd623.mp3",
-          "duration": 62.21
+          "src": "audio/117/am_michael-intel-crescent-island-china-commitments-934099d84609.mp3",
+          "duration": 63.84
         }
       }
     },
-    "singapore-one-group-catering": {
-      "title": "A Singapore restaurant group is taking its menus into catering",
-      "text": "Singapore’s One Group is developing a catering arm for next year, the Straits Times reports. The plan draws on twelve restaurant brands, including a Spanish restaurant and a contemporary Italian one. Think about what that gives the operator on day one. It has dishes, recipes and customers who may already know some of the brands. For an event, the kitchen also has to decide which dishes hold up off-site, get them to the venue on time and staff a service away from its dining room. Those expenses determine whether an appealing menu is a good catering business. The same report says sales for Singapore’s caterers rose by four point nine percent across the first ten months of this year. That figure is for the sector. For this operator, the useful numbers will come after the launch, when you can see whether it draws repeat event bookings and can serve them at a healthy margin.",
+    "us-holiday-retail-restaurants": {
+      "title": "U.S. holiday retail spending rose 5.7% through 20 December",
+      "text": "Mastercard estimates that American holiday retail spending rose five point seven percent from the first of November through the twentieth of December, compared with the same stretch last year. That figure excludes cars and fuel. In the same release, restaurant spending was up six percent. Electronics and software grew much faster than apparel and jewellery. This is a preliminary spending estimate, so it measures what people paid. That can move because people took home more, because the mix of products shifted, or because prices rose. It’s also worth noting that Cyber Monday fell in November this year, boosting the retail numbers in that month. There are still a few days left in the holiday tally. A full-season report will show how much of the early pace survived the final week. Inflation-adjusted figures can then help tell how big the rise in real purchases was.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-singapore-one-group-catering-92f9150fd990.mp3",
-          "duration": 58.06
+          "src": "audio/117/am_michael-us-holiday-retail-restaurants-4207c5264485.mp3",
+          "duration": 57.98
         }
       }
     },
-    "us-holiday-travel-demand-operations": {
-      "title": "U.S. holiday travel demand holds up as airlines face a busy Wednesday",
-      "text": "The Associated Press reports that Americans are still expected to travel this holiday season at almost the same rate as last year. The travel group Triple A forecasts nearly a hundred and twenty-one and a half million people making trips of at least fifty miles from home between Wednesday and January third. Most will go by car. Separately, the Federal Aviation Administration projects around forty-nine thousand three hundred domestic and international flights on Wednesday. That would make it the busiest day on the flight schedule this week. The figures measure different things, because one counts people making trips and the other counts aircraft movements on a single day. Forecasters are watching a storm that could disrupt travel in parts of the country around that peak. When a flight is late, the same aircraft and crew may be needed elsewhere. That makes the pace of recovery after the storm worth watching alongside the cancellation totals.",
+    "hyatt-unscripted-japan-franchise": {
+      "title": "Two Japanese hotels join Hyatt’s booking network and keep their names",
+      "text": "Hyatt is bringing its Unscripted collection to Japan through two hotels that already exist. One is in Tokyo near Tsukiji and Ginza. The other is in Osaka’s Namba district, where some rooms have kitchens and washer-dryers. The hotels retain their Hotel Keihan names. Rooms can already be booked through Hyatt, the formal affiliation begins in April, and loyalty participation is expected later. There’s a business idea here beyond adding two dots to a hotel map. An operator can keep a distinctive property and pay for access to a larger system that sells it to travellers. For Hyatt, the deal adds rooms to its network through a franchise agreement. For Keihan, the practical test is how many of those rooms go to people who would otherwise have booked somewhere else. The announcement gives no figure for that gain, and it leaves the start date for earning or redeeming points open.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-us-holiday-travel-demand-operations-8d5f5b6be196.mp3",
-          "duration": 61.3
+          "src": "audio/117/am_michael-hyatt-unscripted-japan-franchise-47006f18cb35.mp3",
+          "duration": 58.42
         }
       }
     },
-    "history-amul-anand-milk-cooperatives": {
-      "title": "How Amul gave India’s dairy farmers a way to sell the winter surplus",
-      "text": "How Amul gave India’s dairy farmers a way to sell the winter surplus\n\nA strike won farmers in Gujarat the right to sell milk through their own cooperative. They still had to find a buyer for the milk that Bombay could not use.\n\nFresh milk gave the middlemen leverage. In the 1940s, the Bombay Milk Scheme bought milk from Gujarat through a private processor in Anand. Farmers sold to contractors, who set what they paid. Milk spoiled quickly, so farmers had little time to find another buyer. In 1946, producers withheld supplies and pressed to sell directly through a cooperative. The government relented, and the Kaira district union registered that December.\n\nA good winter brought a new problem. The union began pasteurising milk for the Bombay scheme in 1948. It gave producers a regular buyer, but buffaloes produced more milk in winter and Bombay could only take so much. The union’s answer was a new dairy, opened in 1955, that could turn the excess into butter and milk powder. Processing stretched the time in which it could sell what farmers brought in.\n\nThe village collected. The district processed.. Producers joined village societies that collected and tested milk. The district union pooled the supply for processing and marketing. A single village could rarely justify a dairy plant or serve a distant city on its own. By sharing those costs, village societies could reach a larger market while keeping collection close to farmers.\n\nThe national network had to link the two ends. India’s National Dairy Development Board began Operation Flood in 1970. The early programme sold donated skimmed milk powder and butter oil to help finance the domestic network. It linked milk-producing areas with city markets and built collection and processing capacity in phases through 1996. Its origins in Anand show why the organisation of the supply chain mattered as much as the amount of milk produced.",
+    "history-tokyo-ginza-bricktown": {
+      "title": "The fire that gave Ginza a new main street",
+      "text": "The fire that gave Ginza a new main street\n\nThe Meiji government planned a district of fire-resistant buildings. The broad street it laid out made room for a new kind of shopping.\n\nA fire clears the ground. In February 1872, a fire swept through central Tokyo, where narrow streets and wooden buildings gave flames an easy path. The Tokyo Metropolitan Government records nearly three thousand houses destroyed. The Meiji government chose Ginza as a district where it could try wider streets and fire-resistant construction. The site sat close to Shinbashi, the Tokyo end of the railway to Yokohama that opened that year.\n\nThe pavement gets its own space. Under architect Thomas James Waters, the main avenue grew to about twenty-seven metres wide. The plan gave horse-drawn vehicles and pedestrians their own space. Columns carried balconies over portions of the pavement, sheltering people as they walked past the shopfronts. The larger gap between buildings addressed fire spread and made the same street easier to walk.\n\nThe budget redraws Bricktown. The government originally wanted brick throughout the district. Brick was expensive, and Tokyo’s account puts brick and stone buildings at roughly forty percent of the total. Some of the rest used plastered walls or the thick walls of traditional storehouses, and some remained wooden. Buildings stood empty at first. The district’s reputation took time to catch up with the plans.\n\nMerchants give the avenue a reason to visit. Near the railway terminus, shops began selling clocks, clothes, furniture and imported goods. Bakeries and restaurants opened alongside them. The local merchants’ association traces the habit of strolling and window-shopping in Ginza to this period. Fire prevention had supplied the street and its pavement. The station brought people nearby, and the variety of shops gave them reasons to stay.",
       "recordings": {
         "am_michael": {
-          "src": "audio/116/am_michael-history-amul-anand-milk-cooperatives-cfab63710c26.mp3",
-          "duration": 132.31
+          "src": "audio/117/am_michael-history-tokyo-ginza-bricktown-1ff8549caf13.mp3",
+          "duration": 124.61
         }
       }
     }
