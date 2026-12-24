@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Wednesday, 23 December 2026",
-    "edition": "117",
-    "updated": "7:14 AM"
+    "display": "Thursday, 24 December 2026",
+    "edition": "118",
+    "updated": "7:03 AM"
   },
-  "worldSentence": "QatarEnergy will draw on its global gas portfolio to supply South Korea, China is defending its duties on European dairy, and Reuters reports that Intel has drawn interest from Chinese AI chip buyers.",
-  "standfirst": "What a gas trader can promise across borders, how two Japanese hotels can join a global booking system, and why a glass cup changes colour when lit from behind.",
+  "worldSentence": "Doha blamed Iran for the strike on a Qatari LNG carrier, Washington said its trade truce with China would run through July, and U.S. households spent more after inflation in November.",
+  "standfirst": "The latest on a gas carrier hit in Gulf waters, a £1.5 billion airport rebuild, and a deep-sea sponge whose glass skeleton changes the current.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -37,219 +37,237 @@
     "title": "Three figures to put in context",
     "signals": [
       {
-        "label": "QATAR LNG",
-        "value": "≤2m tonnes",
-        "text": "The annual ceiling on the new supply agreement with Korea Gas."
+        "label": "TRADE TRUCE",
+        "value": "10 July",
+        "text": "The new 2027 expiry date announced by Washington for the U.S.–China truce."
       },
       {
-        "label": "UK OUTPUT",
-        "value": "+0.6%",
-        "text": "Revised third-quarter growth in real GDP from the previous quarter."
+        "label": "U.S. PRICES",
+        "value": "+3.8%",
+        "text": "November’s annual rise in the U.S. personal consumption expenditures price index."
       },
       {
-        "label": "U.S. RETAIL",
-        "value": "+5.7%",
-        "text": "Mastercard’s preliminary year-on-year holiday sales estimate through 20 December, excluding fuel and autos."
+        "label": "MANCHESTER",
+        "value": "£1.5bn",
+        "text": "The cost of the decade-long programme that expanded Terminal 2 and upgraded the airfield."
       }
     ],
-    "note": "The gas figure is a contractual ceiling. The other two measure output and spending over different periods."
+    "note": "The trade date comes from U.S. officials. The prices and airport cost come from the agencies that published them."
   },
   "stories": [
     {
       "number": "01",
-      "id": "qatarenergy-kogas-global-lng",
+      "id": "qatar-al-shamal-attribution",
       "category": "Qatar & Gulf",
-      "sourceNote": "The National · Rigzone",
-      "title": "QatarEnergy will supply South Korea from its global LNG portfolio",
-      "changed": "QatarEnergy announced Tuesday that its trading arm will supply Korea Gas with up to two million tonnes of liquefied natural gas annually for three years from 2028.",
-      "matters": "Korea Gas gains another supply commitment. QatarEnergy can draw on cargoes from its global portfolio while repairs continue at Ras Laffan.",
-      "watch": "Watch for disclosures on where the cargoes will load. Tuesday’s announcement left prices and origins open.",
+      "sourceNote": "Qatar Ministry of Foreign Affairs · Nakilat",
+      "title": "Qatar blames Iran for the strike on an LNG carrier",
+      "changed": "Qatar’s foreign ministry on Wednesday blamed Iran for targeting the Al Shamal in Gulf waters. Nakilat, a joint owner, said an unidentified object hit the carrier on Tuesday and no crew were injured.",
+      "matters": "An incident involving a gas carrier raises the question of whether other scheduled cargoes can keep moving through the Gulf.",
+      "watch": "Watch for Nakilat’s assessment of the ship, any environmental impact and any word on the sailing schedule.",
       "background": {
-        "title": "A producer can also be a trader",
-        "text": "QatarEnergy has a stake in Golden Pass in Texas and has bought supply from other producers. That gives its trading arm more ways to cover a contract amid uncertainty over repairs and shipping. For Qatar’s economic outlook, physical volumes leaving Ras Laffan remain a separate measure.",
-        "known": "Korea Gas has an existing long-term supply relationship with QatarEnergy.",
-        "new": "The trading arm will supply up to two million tonnes annually for three years from 2028.",
-        "unknown": "Which terminals will load the cargoes, how much Korea Gas will take under the ceiling, and what it will pay."
+        "title": "A contract and a sailing are separate milestones",
+        "text": "Tuesday’s QatarEnergy Trading deal with Korea Gas starts in 2028 and can draw on a global portfolio. This week’s shipping incident raises a more immediate question about reliability in Gulf waters. An operator’s vessel condition and itinerary are more useful for judging physical disruption than a diplomatic statement alone.",
+        "known": "Nakilat confirmed a hit on Tuesday, with no crew injuries, and said it was assessing potential environmental impact.",
+        "new": "Doha’s foreign ministry attributed the strike to Iran on Wednesday.",
+        "unknown": "The cited statements leave the extent of damage and any effect on the itinerary open."
       },
       "evidence": {
         "left": {
-          "label": "Contracted supply",
-          "text": "QatarEnergy Trading can draw on cargoes from outside Qatar."
+          "label": "The operator",
+          "text": "Nakilat’s initial release identifies neither the object nor who was responsible."
         },
         "right": {
-          "label": "Domestic output",
-          "text": "Repairs at Ras Laffan and physical export volumes will show how much Qatar itself is producing."
+          "label": "The government",
+          "text": "Qatar’s foreign ministry publicly attributed the incident to Iran the following day."
         }
       },
       "sources": [
         {
-          "label": "The National · the global portfolio and deal terms",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/22/qatarenergy-to-supply-south-koreas-kogas-with-lng-in-three-year-deal/"
+          "label": "Qatar foreign ministry · Wednesday’s attribution",
+          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
         },
         {
-          "label": "Rigzone · Ras Laffan repairs and QatarEnergy’s overseas supply",
-          "url": "https://www.rigzone.com/news/qatarenergy_inks_new_deal_to_supply_lng_to_south_korea-22-dec-2026-185370-article/"
+          "label": "Nakilat · Tuesday’s incident report",
+          "url": "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/"
+        },
+        {
+          "label": "The National · the separate Korea Gas supply deal",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/22/qatarenergy-to-supply-south-koreas-kogas-with-lng-in-three-year-deal/"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "A gas contract with room to source globally",
-        "note": "Watch for disclosures on where the cargoes will load. Tuesday’s announcement left prices and origins open.",
+        "title": "What is known about the Al Shamal",
+        "note": "Watch for Nakilat’s assessment of the ship, any environmental impact and any word on the sailing schedule.",
         "break": false
       },
       "lead": true
     },
     {
       "number": "02",
-      "id": "china-eu-dairy-wto-consultations",
+      "id": "us-china-trade-truce-july",
       "category": "World affairs",
-      "sourceNote": "European Commission · AFP",
-      "title": "China defends its dairy duties after the EU takes them to the WTO",
-      "changed": "Beijing defended its duties on some EU dairy imports on Tuesday, a day after the European Commission requested World Trade Organization consultations.",
-      "matters": "The duties range from 7.4% to 11.7% and cover products including some cheeses. The EU disputes the basis for the duties, while China says its subsidy investigation followed WTO rules.",
-      "watch": "Watch for a settlement. If consultations fail, the EU can ask for a dispute panel.",
+      "sourceNote": "Reuters · Axios",
+      "title": "Washington says the U.S.–China trade truce will run through July",
+      "changed": "U.S. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said Wednesday that the two countries had extended the truce through 10 July 2027.",
+      "matters": "The extension keeps a lid on tariffs under the existing deal. A separate bill passed by Congress could still tighten China’s access to advanced chips and chipmaking tools.",
+      "watch": "Watch whether President Trump signs the chip bill and whether Beijing changes its rare-earth export rules.",
       "sources": [
         {
-          "label": "European Commission · products, rates and the WTO process",
-          "url": "https://policy.trade.ec.europa.eu/news/commission-launches-wto-dispute-against-chinas-imposition-definitive-countervailing-duties-dairy-2026-12-21_en"
+          "label": "Reuters · truce terms and separate chip legislation",
+          "url": "https://ae.marketscreener.com/news/us-china-to-extend-trade-truce-for-six-months-despite-chip-tensions-ce7959dad18df62d"
         },
         {
-          "label": "AFP · Beijing’s Tuesday response",
-          "url": "https://www.malaymail.com/news/money/2026/12/22/china-vows-to-defend-rights-after-eu-challenges-dairy-tariffs-at-wto/248110"
+          "label": "Axios · the U.S. announcement",
+          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
         }
       ],
       "group": {
         "label": "World affairs",
-        "title": "A trade dispute over dairy",
-        "note": "Watch for a settlement. If consultations fail, the EU can ask for a dispute panel.",
+        "title": "Six more months for the trade truce",
+        "note": "Watch whether President Trump signs the chip bill and whether Beijing changes its rare-earth export rules.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "uk-q3-gdp-disposable-income",
+      "id": "us-november-pce-spending",
       "category": "Economy & markets",
-      "sourceNote": "Office for National Statistics · Reuters",
-      "title": "UK growth was revised to 0.6% as spending power per person stalled",
-      "changed": "The Office for National Statistics cut its estimate of third-quarter GDP growth from 0.7% to 0.6% on Tuesday. Real disposable income per person was flat from the previous quarter.",
-      "matters": "The UK produced more, while the money households had to spend or save per person was unchanged after inflation.",
-      "watch": "Watch fourth-quarter data for signs of a broader slowdown. Tuesday’s release revises July through September.",
+      "sourceNote": "U.S. Bureau of Economic Analysis",
+      "title": "U.S. inflation was 3.8% as real spending rebounded",
+      "changed": "November’s PCE price index rose 3.8% from a year earlier. The Bureau of Economic Analysis also reported Wednesday that inflation-adjusted spending rose 0.3% from October.",
+      "matters": "The Fed’s preferred inflation gauge rose just 0.1% on the month, while spending recovered after falling in October. One month offers limited evidence of a lasting slowdown in prices.",
+      "watch": "Watch December’s spending and price readings, due on 28 January.",
       "sources": [
         {
-          "label": "Office for National Statistics · GDP and household income",
-          "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/JulytoSeptember2026"
-        },
-        {
-          "label": "Reuters · the revision in context",
-          "url": "https://www.lse.co.uk/news/uk-economic-growth-revised-down-in-q3-as-slowdown-signs-mount-b7bpx5lb65yz9eq.html"
+          "label": "Bureau of Economic Analysis · November prices, income and spending",
+          "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
         }
       ],
       "group": {
         "label": "Economy & markets",
-        "title": "The household numbers behind UK growth",
-        "note": "Watch fourth-quarter data for signs of a broader slowdown. Tuesday’s release revises July through September.",
+        "title": "Prices and spending move on different clocks",
+        "note": "Watch December’s spending and price readings, due on 28 January.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "intel-crescent-island-china-commitments",
+      "id": "singapore-financial-cyber-alert",
       "category": "AI & technology",
-      "sourceNote": "Reuters · Associated Press",
-      "title": "Reuters reports Chinese buyers are lining up for Intel’s AI chips",
-      "changed": "Reuters reported Tuesday that ByteDance, Alibaba and Tencent are among companies committing to buy Intel’s Crescent Island accelerator. One source put the total above two million chips and said there were no firm orders yet.",
-      "matters": "Intel has an opening as Nvidia pauses shipments of a competing chip to China. Firm orders would show how much of that interest can become business.",
-      "watch": "Watch for signed orders, production volume and export eligibility under any new rules.",
-      "background": {
-        "title": "A chip still has to ship",
-        "text": "Reuters says Intel is pitching the accelerator’s memory capacity and its ability to run alongside Intel server processors. Two sources said Intel told customers it could supply more than half a million chips a year and was targeting a million. Even at that higher target, meeting the reported demand would take more than two years of output if it all turned into orders and every chip went to those buyers.",
-        "known": "Intel has unveiled the accelerator and says customer sampling is underway.",
-        "new": "Reuters reports commitments from named companies in China.",
-        "unknown": "How much interest converts, what Intel can build, and which exports regulators will allow."
-      },
-      "evidence": {
-        "left": {
-          "label": "Buyer interest",
-          "text": "More than two million chips, according to one Reuters source."
-        },
-        "right": {
-          "label": "Supply target",
-          "text": "One million chips a year, according to two Reuters sources."
-        }
-      },
+      "sourceNote": "Reuters · Singapore Exchange filing",
+      "title": "Singapore tells financial firms to step up their cyber defences",
+      "changed": "The Monetary Authority of Singapore told Reuters on Wednesday that it had put the financial sector on heightened alert and urged institutions to increase security monitoring.",
+      "matters": "Broker UOB Kay Hian’s preliminary investigation raised its estimate to about 95,000 people potentially affected by a recent breach, including more account-opening customers.",
+      "watch": "Watch for further findings on the data involved and any additional requirements from the regulator.",
       "sources": [
         {
-          "label": "Reuters · the commitments and production plans",
-          "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
+          "label": "Reuters · the regulator’s statement and request to financial firms",
+          "url": "https://uk.marketscreener.com/news/singapore-s-mas-places-financial-sector-on-heightened-alert-as-cyberattacks-rise-ce7959dada81f22c"
         },
         {
-          "label": "Associated Press · China’s response to the U.S. export bill",
-          "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e"
+          "label": "Singapore Exchange · UOB Kay Hian’s update",
+          "url": "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Update%20on%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=916885#page=1"
         }
       ],
       "group": {
         "label": "AI & technology",
-        "title": "The gap between demand and deliveries",
-        "note": "Watch for signed orders, production volume and export eligibility under any new rules.",
+        "title": "A security alert for Singapore’s financial sector",
+        "note": "Watch for further findings on the data involved and any additional requirements from the regulator.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "us-holiday-retail-restaurants",
+      "id": "retail-creator-sampling-vouchers",
       "category": "Business & consumer",
-      "sourceNote": "Mastercard SpendingPulse · Associated Press",
-      "title": "U.S. holiday retail spending rose 5.7% through 20 December",
-      "changed": "Mastercard’s preliminary report on Tuesday put U.S. holiday retail sales 5.7% above a year ago, excluding fuel and autos. Restaurant spending rose 6%.",
-      "matters": "Electronics and software led retail growth, while jewelry barely rose. The split shows where shoppers put their money.",
-      "watch": "Watch the full-season tally and inflation-adjusted figures. Mastercard’s early numbers measure dollars spent.",
+      "sourceNote": "Modern Retail · TikTok Shop",
+      "title": "Some brands are asking creators to pick up samples in stores",
+      "changed": "Modern Retail reported Wednesday that the marketing startup Hummingbirds runs campaigns in which creators use rebate vouchers to buy samples from local retailers.",
+      "matters": "A creator can show shoppers where to find the item, and the brand can direct the campaign at neighbourhoods where it already has distribution.",
+      "watch": "Look for evidence of repeat store sales after the creator posts are finished.",
+      "background": {
+        "title": "Pay for the action you want to observe",
+        "text": "A box sent by post puts a product in a creator’s hands. A local voucher sends them to the shelf, where they can show how the product is stocked and purchased. Separately, TikTok Shop offers eligible creators a refund after they post qualifying content and meet the seller’s sales goal. Each programme makes a different action visible.",
+        "known": "Modern Retail reports on individual operators and their campaigns.",
+        "new": "Hummingbirds uses store purchases and rebates as part of the creator assignment.",
+        "unknown": "The reporting gives no controlled comparison of additional sales against the cost of sending samples directly."
+      },
+      "evidence": {
+        "left": {
+          "label": "In the store",
+          "text": "A voucher ties the sample purchase to a specific retailer. Repeat sales are a separate measure."
+        },
+        "right": {
+          "label": "On the platform",
+          "text": "TikTok Shop ties a refund to qualifying content and attributed sales under the programme’s rules."
+        }
+      },
       "sources": [
         {
-          "label": "Mastercard SpendingPulse · sales estimates and methodology",
-          "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-SpendingPulse-U-S--Holiday-Retail-Sales-Rise-5-7-Fueled-by-Strong-Tech-Spending/default.aspx"
+          "label": "Modern Retail · Hummingbirds and the costs of sending samples",
+          "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
         },
         {
-          "label": "Associated Press · comparison with Visa’s estimates",
-          "url": "https://apnews.com/article/holiday-sales-inflation-92b5e74a89c5ac9f01c9c49f797cea67"
+          "label": "TikTok Shop · how its separate refundable sampling programme works",
+          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=10016509"
         }
       ],
       "group": {
         "label": "Business & consumer",
-        "title": "Where U.S. holiday shoppers spent",
-        "note": "Watch the full-season tally and inflation-adjusted figures. Mastercard’s early numbers measure dollars spent.",
+        "title": "A product sample with a store visit attached",
+        "note": "Look for evidence of repeat store sales after the creator posts are finished.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "hyatt-unscripted-japan-franchise",
+      "id": "manchester-terminal-two-completion",
       "category": "Aviation & tourism",
-      "sourceNote": "Hyatt",
-      "title": "Two Japanese hotels join Hyatt’s booking network and keep their names",
-      "changed": "Hyatt announced Tuesday that two existing Hotel Keihan properties in Tokyo and Osaka will join its Unscripted collection on 1 April 2027. Hyatt opened reservations on Tuesday.",
-      "matters": "The franchise agreements give the hotels access to Hyatt’s reservation system while keeping their local names. Hyatt adds two properties to its network without opening hotels.",
-      "watch": "Watch for the loyalty launch and whether Hyatt bookings bring new guests. The companies gave no date for loyalty participation.",
+      "sourceNote": "Manchester Airport · Institution of Structural Engineers",
+      "title": "Manchester Airport wraps up its £1.5 billion terminal rebuild",
+      "changed": "Manchester Airport marked the programme’s completion Wednesday. The work more than doubled Terminal 2’s size and added taxiways and a pier that can accommodate two Airbus A380s.",
+      "matters": "The terminal, gates and taxiways together give the airport room to handle more passengers and aircraft using its existing runways.",
+      "watch": "Watch for airline schedules and peak-hour performance through the first full year with the work complete.",
       "background": {
-        "title": "A booking system can be the product",
-        "text": "Hotel Keihan’s two properties offer different stays. The Tokyo hotel is near Tsukiji and Ginza, while some rooms at the Osaka hotel have kitchens and washer-dryers. A collection lets both keep those differences while appearing on Hyatt’s booking site. The question for Keihan is how many bookings the channel adds after fees and after allowing for guests who would have booked anyway.",
-        "known": "Both hotels already operate under the names shown on Hyatt.",
-        "new": "Hyatt reservations are open ahead of the April affiliation.",
-        "unknown": "The franchise fees, the date for earning or redeeming points, and how much demand the channel adds."
+        "title": "The bottleneck can be between the gates and the runway",
+        "text": "The airport opened an extension in 2021 and then refurbished the original terminal during live operations. The larger building helped it close Terminal 1. Manchester says all airlines except Ryanair now use Terminal 2, which has twenty security lanes and more than fifty shops and food outlets.",
+        "known": "The airport expanded gate and terminal space and added more than two kilometres of dual taxiway infrastructure.",
+        "new": "Manchester’s Wednesday update said the remaining airfield work was complete and all the shops and bars had opened.",
+        "unknown": "The effect on queues, retail spend and peak aircraft movements will need operating data."
+      },
+      "evidence": {
+        "left": {
+          "label": "Passengers",
+          "text": "The expanded check-in and security facilities can process more people before they reach the gates."
+        },
+        "right": {
+          "label": "Aircraft",
+          "text": "The new pier and taxiways add room to park and move aircraft on the ground."
+        }
       },
       "sources": [
         {
-          "label": "Hyatt · franchise agreements and booking timelines",
-          "url": "https://newsroom.hyatt.com/Unscripted_by_Hyatt_Brand_to_Debut_in_Japan_with_Hotels_in_Tokyo_and_Osaka"
+          "label": "Manchester Airport · the completion update and final milestones",
+          "url": "https://mediacentre.manchesterairport.co.uk/leaders-back-newly-completed-15bn-super-terminal-to-help-the-region-shine-on-the-world-stage-in-2027/"
+        },
+        {
+          "label": "Institution of Structural Engineers · keeping the terminal open through the retrofit",
+          "url": "https://www.istructe.org/structural-awards/projects/2026/manchester_airport/"
+        },
+        {
+          "label": "Manchester Airport · terminal layout and airfield upgrades",
+          "url": "https://www.manchesterairport.co.uk/at-the-airport/terminal-2/your-new-t2/"
         }
       ],
       "group": {
         "label": "Aviation & tourism",
-        "title": "A hotel brand that sells existing rooms",
-        "note": "Watch for the loyalty launch and whether Hyatt bookings bring new guests. The companies gave no date for loyalty participation.",
+        "title": "More terminal and airfield capacity for two existing runways",
+        "note": "Watch for airline schedules and peak-hour performance through the first full year with the work complete.",
         "break": true
       },
       "lead": false
@@ -258,105 +276,105 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A Roman cup turns from green to red when light passes through it",
-      "text": "From the research archive. Shine light onto the fourth-century Lycurgus Cup and it looks opaque green. Put the light behind it and it glows red. Tiny metal particles containing gold and silver change which wavelengths get scattered back and which make it through the glass. The study shows both views of the same cup.",
-      "url": "https://link.springer.com/article/10.1007/s00339-026-09579-y"
+      "title": "A deep-sea sponge changes the current with its glass skeleton",
+      "text": "From the research archive. The Venus’s flower basket builds a hollow skeleton from a lattice of silica. In computer simulations, the lattice softened some of the current’s force, while spiral ridges helped set up a slow circulation inside. That could hold food particles in the cavity for longer. The study tested water flow, leaving the feeding benefit to be measured in living sponges.",
+      "url": "https://www.nature.com/articles/d41586-021-01891-2"
     },
     {
       "label": "Economy & markets",
-      "title": "Two U.S. data releases are due at 4:30 p.m. Doha time",
-      "text": "The Bureau of Economic Analysis schedules its third estimate of third-quarter GDP alongside November’s personal income and outlays, which includes the personal consumption expenditures price index.",
-      "url": "https://www.bea.gov/news/schedule/full"
+      "title": "Japan raises its growth outlook on a planned food tax cut",
+      "text": "Reuters reports that Japan’s Cabinet Office raised its real growth forecast for the fiscal year starting in April to 1.4%, from 1.1%. The outlook assumes a temporary cut in the food consumption tax from 8% to 1% and a pickup in business investment.",
+      "url": "https://new.streetinsider.com/Reuters/Japan%2Braises%2BFY2027%2Bgrowth%2Boutlook,%2Bbanking%2Bon%2Bfood%2Btax%2Bcut,%2Binvestment%2Bpush/27508591.html"
     },
     {
       "label": "Aviation",
-      "title": "Wizz Air adds a Naples aircraft for four routes to Spain",
-      "text": "Aviation Week reports that Wizz Air added a third Airbus A321neo at Naples and launched service to Barcelona, Bilbao, Madrid and Valencia. Frequencies range from twice weekly to daily.",
-      "url": "https://aviationweek.com/air-transport/airports-networks/routes-networks-latest-rolling-daily-updates-wc-december-21-2026"
+      "title": "Emirates lets six children rehearse an airport journey in Dhaka",
+      "text": "Emirates said Wednesday that six children, their families and educators practised check-in, security and boarding with airport staff. The session gave families a chance to experience the sequence before they take a flight.",
+      "url": "https://www.emirates.com/media-centre/emirates-global-travel-rehearsal-programme-benefits-students-in-dhaka/"
     }
   ],
   "attention": {
-    "title": "Read the Reuters reporting behind Intel’s headline number",
-    "text": "Read through to the sources’ account of annual production and Intel’s own public disclosures. The numbers show how much has to happen before an interested buyer can take delivery.",
-    "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
+    "title": "Read how brands are getting samples onto local shelves",
+    "text": "Modern Retail follows the cost of sending product boxes and the alternatives brands are trying. Start with the voucher example to see what a store visit gives the brand and the creator.",
+    "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
   },
   "ignore": {
-    "title": "Tuesday’s one-day move in chip shares",
-    "text": "Chip stocks pulled the Nasdaq lower on Tuesday. Signed orders, export rules and the number of chips that ship will tell you more about whether the industry is changing."
+    "title": "A single holiday-session move in chip shares",
+    "text": "Look for decisions on the export bill and confirmed orders and shipments. One session’s change in the share price offers little evidence about either."
   },
   "history": {
-    "id": "history-tokyo-ginza-bricktown",
+    "id": "history-sears-mail-order-parcel-post",
     "number": "07",
     "readTime": "3 min",
-    "era": "1872–1877 · Japan",
-    "title": "The fire that gave Ginza a new main street",
-    "deck": "The Meiji government planned a district of fire-resistant buildings. The broad street it laid out made room for a new kind of shopping.",
+    "era": "1872–1913 · United States",
+    "title": "The warehouse and the post office behind the Sears catalogue",
+    "deck": "A catalogue could reach a farmhouse. Getting the right order from a Chicago warehouse to the same door took two different networks.",
     "sections": [
       {
-        "title": "A fire clears the ground",
-        "text": "In February 1872, a fire swept through central Tokyo, where narrow streets and wooden buildings gave flames an easy path. The Tokyo Metropolitan Government records nearly three thousand houses destroyed. The Meiji government chose Ginza as a district where it could try wider streets and fire-resistant construction. The site sat close to Shinbashi, the Tokyo end of the railway to Yokohama that opened that year."
+        "title": "A shop you could browse from a farm",
+        "text": "In 1872, Chicago dry-goods salesman Aaron Montgomery Ward sent out a one-sheet list of goods and prices. By 1876 it was 152 pages. Sears, Roebuck & Company followed in the 1890s and drew customers into the same bargain. A rural household could compare the advertised prices of clothes, tools and other goods that its nearest shop might carry in only a few varieties. The seller needed enough distant customers to make the breadth of that inventory pay."
       },
       {
-        "title": "The pavement gets its own space",
-        "text": "Under architect Thomas James Waters, the main avenue grew to about twenty-seven metres wide. The plan gave horse-drawn vehicles and pedestrians their own space. Columns carried balconies over portions of the pavement, sheltering people as they walked past the shopfronts. The larger gap between buildings addressed fire spread and made the same street easier to walk."
+        "title": "Chicago had to sort the orders",
+        "text": "In the 1890s, Sears grew so fast that incoming freight could sit on the pavement waiting for space. Its 1906 mail-order complex in Chicago tackled that problem on an industrial scale. Pneumatic tubes could carry paperwork, while belts and chutes moved merchandise toward shipping. A single order might contain goods stored far apart inside the building. The dispatch operation had to bring those items together and keep the order attached to the right address."
       },
       {
-        "title": "The budget redraws Bricktown",
-        "text": "The government originally wanted brick throughout the district. Brick was expensive, and Tokyo’s account puts brick and stone buildings at roughly forty percent of the total. Some of the rest used plastered walls or the thick walls of traditional storehouses, and some remained wooden. Buildings stood empty at first. The district’s reputation took time to catch up with the plans."
+        "title": "The price of the final miles",
+        "text": "The Post Office began experimenting with rural free delivery in 1896. In 1913, Parcel Post began accepting packages weighing up to eleven pounds, a limit it raised to twenty pounds that year. That gave catalogue houses a broadly available way to ship a wider range of orders. Lighter packages could make the trip through postal routes already serving rural addresses, while heavier freight still needed other arrangements."
       },
       {
-        "title": "Merchants give the avenue a reason to visit",
-        "text": "Near the railway terminus, shops began selling clocks, clothes, furniture and imported goods. Bakeries and restaurants opened alongside them. The local merchants’ association traces the habit of strolling and window-shopping in Ginza to this period. Fire prevention had supplied the street and its pavement. The station brought people nearby, and the variety of shops gave them reasons to stay."
+        "title": "The volume comes back to Chicago",
+        "text": "The Postal Service’s history records that Sears filled five times as many orders in 1913 as the year before. A postal carrier could serve a route whose customers bought from many merchants, spreading the cost of the delivery rounds. Sears could spend its own capital sorting and packing the orders that flowed through Chicago. The catalogue’s promise rested on both businesses keeping their part of the journey reliable."
       }
     ],
     "timeline": [
       {
         "date": "1872",
-        "text": "Fire devastates the district. Rebuilding begins and the railway opens at nearby Shinbashi."
+        "text": "Montgomery Ward sends out its first catalogue."
       },
       {
-        "date": "1873",
-        "text": "The rebuilt main avenue, Ginza-dori, is completed."
+        "date": "1906",
+        "text": "Sears opens its new mail-order complex in Chicago."
       },
       {
-        "date": "1877",
-        "text": "The wider Bricktown project is completed."
+        "date": "1913",
+        "text": "Parcel Post begins with an eleven-pound package limit."
       }
     ],
     "sources": [
       {
-        "label": "Tokyo Metropolitan Government · fire losses, street design and materials",
-        "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/pdf_keikaku_chousa_singikai_pdf_tokyotoshizukuri_en_1_03#page=1"
+        "label": "U.S. Postal Service · rural delivery, Parcel Post and Sears’s order volume",
+        "url": "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm"
       },
       {
-        "label": "Tokyo Metropolitan Library · the 1873 and 1877 milestones",
-        "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/bunmeikaika/page3-1.html"
+        "label": "Library of Congress · Sears mail-order plant and handling systems",
+        "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/il/il0700/il0736/data/il0736data.pdf"
       },
       {
-        "label": "Ginza Street Association · the avenue, shops and habit of strolling",
-        "url": "https://www.ginza.jp/en/history"
+        "label": "The Henry Ford · rural shopping and the retail appeal of catalogues",
+        "url": "https://www.thehenryford.org/collections/explore/articles/rural-america-shops-by-mail"
       }
     ],
-    "thesis": "The fire plan gave Ginza a wider, walkable avenue. Rail access and a mix of shops turned it into somewhere people went by choice."
+    "thesis": "Sears made it practical to assemble orders for distant customers. A shared postal network made the last stretch affordable enough to serve them at scale."
   },
   "threads": [
     {
-      "status": "Korea Gas gains a three-year supply agreement",
+      "status": "Doha blamed Iran for the Al Shamal strike",
       "title": "How QatarEnergy can cover long-term gas demand",
-      "text": "Tuesday’s deal draws on a global portfolio. Cargo origins and actual export volumes from Ras Laffan will tell us how much the trading business and Qatar’s physical recovery contribute.",
-      "progress": 59
+      "text": "Yesterday’s edition followed a new supply contract for Korea Gas. The new developments concern a different part of supply reliability, with the condition and future schedule of the Al Shamal still open.",
+      "progress": 62
     },
     {
-      "status": "Reuters reports interest in Intel’s alternative",
+      "status": "The tariff truce is extended while a chip bill awaits Trump",
       "title": "Who gets access to advanced AI computing?",
-      "text": "Congress cleared a chip-export package Monday. The Intel talks give a concrete test of buyer demand, factory output and export eligibility.",
-      "progress": 56
+      "text": "Yesterday’s Intel story showed possible demand in China. The next step is to see whether Washington’s separate chip bill changes which advanced equipment and chips can ship.",
+      "progress": 58
     },
     {
-      "status": "Four Spanish routes launch from Naples",
-      "title": "How airlines size new routes",
-      "text": "Wizz Air’s extra Naples aircraft supports four new Spanish services with different frequencies. The size of each schedule is a decision to revisit once demand is visible.",
-      "progress": 45
+      "status": "Manchester has finished its Terminal 2 rebuild",
+      "title": "How airports turn installed capacity into usable slots",
+      "text": "The terminal, pier and taxiway upgrades all affect the number of flights the airport can support in a busy hour. Watch how carriers use the added capacity over a full scheduling season.",
+      "progress": 55
     }
   ]
 }
