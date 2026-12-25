@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Thursday, 24 December 2026",
-    "edition": "118",
-    "updated": "7:03 AM"
+    "display": "Friday, 25 December 2026",
+    "edition": "119",
+    "updated": "7:05 AM"
   },
-  "worldSentence": "Doha blamed Iran for the strike on a Qatari LNG carrier, Washington said its trade truce with China would run through July, and U.S. households spent more after inflation in November.",
-  "standfirst": "The latest on a gas carrier hit in Gulf waters, a £1.5 billion airport rebuild, and a deep-sea sponge whose glass skeleton changes the current.",
+  "worldSentence": "Qatar Airways plans three daily flights to Hong Kong from June, Japan put a figure on its investment push, and the first Ukraine holiday truce brought reports of local fighting.",
+  "standfirst": "What the additional Hong Kong departure changes, how Japan plans to fund its growth strategy, and why an underwater spider’s air supply lasts so long.",
   "listenTime": "12 min",
   "coverage": [
     {
@@ -34,240 +34,228 @@
     }
   ],
   "connected": {
-    "title": "Three figures to put in context",
+    "title": "Three numbers to watch",
     "signals": [
       {
-        "label": "TRADE TRUCE",
-        "value": "10 July",
-        "text": "The new 2027 expiry date announced by Washington for the U.S.–China truce."
+        "label": "HONG KONG",
+        "value": "21/week",
+        "text": "Qatar Airways’ planned flight frequency from Doha by 15 June."
       },
       {
-        "label": "U.S. PRICES",
-        "value": "+3.8%",
-        "text": "November’s annual rise in the U.S. personal consumption expenditures price index."
+        "label": "JAPAN",
+        "value": "¥38tn",
+        "text": "The five-year estimate of government spending under Japan’s growth strategy."
       },
       {
-        "label": "MANCHESTER",
-        "value": "£1.5bn",
-        "text": "The cost of the decade-long programme that expanded Terminal 2 and upgraded the airfield."
+        "label": "UK RETAIL",
+        "value": "£3.73bn",
+        "text": "The Boxing Day retail spending forecast reported Thursday."
       }
     ],
-    "note": "The trade date comes from U.S. officials. The prices and airport cost come from the agencies that published them."
+    "note": "The figures describe a schedule, a spending plan and a forecast, respectively."
   },
   "stories": [
     {
       "number": "01",
-      "id": "qatar-al-shamal-attribution",
-      "category": "Qatar & Gulf",
-      "sourceNote": "Qatar Ministry of Foreign Affairs · Nakilat",
-      "title": "Qatar blames Iran for the strike on an LNG carrier",
-      "changed": "Qatar’s foreign ministry on Wednesday blamed Iran for targeting the Al Shamal in Gulf waters. Nakilat, a joint owner, said an unidentified object hit the carrier on Tuesday and no crew were injured.",
-      "matters": "An incident involving a gas carrier raises the question of whether other scheduled cargoes can keep moving through the Gulf.",
-      "watch": "Watch for Nakilat’s assessment of the ship, any environmental impact and any word on the sailing schedule.",
+      "id": "qatar-airways-hong-kong-third-daily",
+      "category": "Aviation & tourism",
+      "sourceNote": "Qatar Airways",
+      "title": "Qatar Airways plans a third daily flight to Hong Kong",
+      "changed": "Qatar Airways said Thursday it will raise Doha–Hong Kong service from 14 to 16 flights a week on 4 March 2027, then to 21 on 15 June.",
+      "matters": "A third departure each day adds a connection option through Doha and increases planned flight frequency by half.",
+      "watch": "Watch how the added flights fill and whether the extra choice changes which Doha connections passengers use.",
       "background": {
-        "title": "A contract and a sailing are separate milestones",
-        "text": "Tuesday’s QatarEnergy Trading deal with Korea Gas starts in 2028 and can draw on a global portfolio. This week’s shipping incident raises a more immediate question about reliability in Gulf waters. An operator’s vessel condition and itinerary are more useful for judging physical disruption than a diplomatic statement alone.",
-        "known": "Nakilat confirmed a hit on Tuesday, with no crew injuries, and said it was assessing potential environmental impact.",
-        "new": "Doha’s foreign ministry attributed the strike to Iran on Wednesday.",
-        "unknown": "The cited statements leave the extent of damage and any effect on the itinerary open."
+        "title": "A third departure can open a different set of connections",
+        "text": "Qatar Airways says the additional A350-900 service will leave Doha at 7:15 pm and arrive in Hong Kong at 7:55 am the next day. The return leaves Hong Kong at 9:25 am and reaches Doha at 1:25 pm. Those timings determine which itineraries the extra frequency can help, alongside the seats it adds.",
+        "known": "The airline began serving Hong Kong in 2006 with seven weekly flights.",
+        "new": "The extra pair of weekly flights will initially run on Thursdays and Saturdays. From 15 June the added service is scheduled to run daily.",
+        "unknown": "The announcement gives the schedule and aircraft type. It leaves demand, fares and any change in the mix of connecting passengers open."
       },
       "evidence": {
         "left": {
-          "label": "The operator",
-          "text": "Nakilat’s initial release identifies neither the object nor who was responsible."
+          "label": "Eastbound",
+          "text": "The extra service offers an evening departure from Doha and a morning arrival in Hong Kong."
         },
         "right": {
-          "label": "The government",
-          "text": "Qatar’s foreign ministry publicly attributed the incident to Iran the following day."
+          "label": "Westbound",
+          "text": "The return lands in Doha early in the afternoon, giving travellers another window for onward connections."
         }
       },
       "sources": [
         {
-          "label": "Qatar foreign ministry · Wednesday’s attribution",
-          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
-        },
-        {
-          "label": "Nakilat · Tuesday’s incident report",
-          "url": "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/"
-        },
-        {
-          "label": "The National · the separate Korea Gas supply deal",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/22/qatarenergy-to-supply-south-koreas-kogas-with-lng-in-three-year-deal/"
+          "label": "Qatar Airways · route announcement and flight timings",
+          "url": "https://www.qatarairways.com/press-releases/en-WW/278756-qatar-airways-to-increase-hong-kong-flights-to-21-weekly-services-in-2027/"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "What is known about the Al Shamal",
-        "note": "Watch for Nakilat’s assessment of the ship, any environmental impact and any word on the sailing schedule.",
+        "title": "A new departure window for Hong Kong",
+        "note": "Watch how the added flights fill and whether the extra choice changes which Doha connections passengers use.",
         "break": false
       },
       "lead": true
     },
     {
       "number": "02",
-      "id": "us-china-trade-truce-july",
-      "category": "World affairs",
-      "sourceNote": "Reuters · Axios",
-      "title": "Washington says the U.S.–China trade truce will run through July",
-      "changed": "U.S. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said Wednesday that the two countries had extended the truce through 10 July 2027.",
-      "matters": "The extension keeps a lid on tariffs under the existing deal. A separate bill passed by Congress could still tighten China’s access to advanced chips and chipmaking tools.",
-      "watch": "Watch whether President Trump signs the chip bill and whether Beijing changes its rare-earth export rules.",
+      "id": "oman-al-tarf-search",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Associated Press · Hindustan Times",
+      "title": "Two Indian crew members are missing after a tanker attack off Oman",
+      "changed": "India’s foreign ministry said Thursday that two of the 13 Indian seafarers aboard the Al Tarf were missing after the attack off Oman. Eight were brought ashore safely and three were injured.",
+      "matters": "Oman is searching for the crew in a busy shipping area days after a separate incident involving a Qatari LNG carrier.",
+      "watch": "Watch for an update from the Omani search teams and any verified account of who was responsible.",
       "sources": [
         {
-          "label": "Reuters · truce terms and separate chip legislation",
-          "url": "https://ae.marketscreener.com/news/us-china-to-extend-trade-truce-for-six-months-despite-chip-tensions-ce7959dad18df62d"
+          "label": "Associated Press · the Al Tarf and a separate incident",
+          "url": "https://apnews.com/article/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
         },
         {
-          "label": "Axios · the U.S. announcement",
-          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+          "label": "Hindustan Times · India’s statement and the Omani search",
+          "url": "https://www.hindustantimes.com/india-news/matter-of-grave-concern-india-condemns-attack-on-oman-bound-tanker-carrying-13-indians-2-missing-101798127501166-amp.html"
         }
       ],
       "group": {
-        "label": "World affairs",
-        "title": "Six more months for the trade truce",
-        "note": "Watch whether President Trump signs the chip bill and whether Beijing changes its rare-earth export rules.",
+        "label": "Qatar & Gulf",
+        "title": "Search and rescue off Oman",
+        "note": "Watch for an update from the Omani search teams and any verified account of who was responsible.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "us-november-pce-spending",
-      "category": "Economy & markets",
-      "sourceNote": "U.S. Bureau of Economic Analysis",
-      "title": "U.S. inflation was 3.8% as real spending rebounded",
-      "changed": "November’s PCE price index rose 3.8% from a year earlier. The Bureau of Economic Analysis also reported Wednesday that inflation-adjusted spending rose 0.3% from October.",
-      "matters": "The Fed’s preferred inflation gauge rose just 0.1% on the month, while spending recovered after falling in October. One month offers limited evidence of a lasting slowdown in prices.",
-      "watch": "Watch December’s spending and price readings, due on 28 January.",
+      "id": "ukraine-christmas-ceasefire-first-day",
+      "category": "World affairs",
+      "sourceNote": "Reuters · Associated Press",
+      "title": "Russia and Ukraine accuse each other of breaking the Christmas truce",
+      "changed": "The first of three planned two-day holiday pauses was underway Thursday. Reuters reported no major attacks that day, while both sides alleged local violations that Reuters could not independently verify.",
+      "matters": "A pause in large attacks offers some relief after strikes on Ukraine’s power system. Fighting near the front remains a risk.",
+      "watch": "Watch whether the next pause around New Year goes ahead and whether the parties agree to longer quiet periods.",
       "sources": [
         {
-          "label": "Bureau of Economic Analysis · November prices, income and spending",
-          "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+          "label": "Reuters · competing accounts from both sides",
+          "url": "https://www.investing.com/news/world-news/us-to-monitor-christmas-ceasefire-in-ukraine-kyiv-says-5103696"
+        },
+        {
+          "label": "Associated Press · first day and calls for a longer truce",
+          "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
         }
       ],
       "group": {
-        "label": "Economy & markets",
-        "title": "Prices and spending move on different clocks",
-        "note": "Watch December’s spending and price readings, due on 28 January.",
+        "label": "World affairs",
+        "title": "The first holiday pause faces conflicting accounts",
+        "note": "Watch whether the next pause around New Year goes ahead and whether the parties agree to longer quiet periods.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "singapore-financial-cyber-alert",
-      "category": "AI & technology",
-      "sourceNote": "Reuters · Singapore Exchange filing",
-      "title": "Singapore tells financial firms to step up their cyber defences",
-      "changed": "The Monetary Authority of Singapore told Reuters on Wednesday that it had put the financial sector on heightened alert and urged institutions to increase security monitoring.",
-      "matters": "Broker UOB Kay Hian’s preliminary investigation raised its estimate to about 95,000 people potentially affected by a recent breach, including more account-opening customers.",
-      "watch": "Watch for further findings on the data involved and any additional requirements from the regulator.",
+      "id": "japan-five-year-investment-plan",
+      "category": "Economy & markets",
+      "sourceNote": "Reuters",
+      "title": "Japan lays out ¥38 trillion in projected public investment",
+      "changed": "A government panel on Thursday saw a five-year estimate of ¥38 trillion in public spending from April 2027. Tokyo expects combined state and private investment to reach ¥160 trillion over the period.",
+      "matters": "The plan aims to draw private capital into fields including chips and AI by giving companies more visibility on public funding.",
+      "watch": "Watch the fiscal 2027 budget, project awards and private investment commitments.",
+      "background": {
+        "title": "The numbers measure different things",
+        "text": "The ¥38 trillion estimate covers government spending that officials can currently project. Part of the funding would run through a special account planned at roughly ¥20 trillion over the same five years. Reuters reports that Japan would partly finance it with bridge bonds and earmark gains linked to the central bank’s sales of exchange-traded funds for repayment.",
+        "known": "The government presented its five-year public-spending estimate on Thursday.",
+        "new": "The figures show both the proposed public contribution and the much larger amount of combined investment the strategy seeks.",
+        "unknown": "Future budgets, business commitments and the projects that receive funding will determine how much is spent."
+      },
+      "evidence": {
+        "left": {
+          "label": "¥38 trillion",
+          "text": "Government spending officials can currently project over five years."
+        },
+        "right": {
+          "label": "¥160 trillion",
+          "text": "The estimated total from both government and private investors over the same period."
+        }
+      },
       "sources": [
         {
-          "label": "Reuters · the regulator’s statement and request to financial firms",
-          "url": "https://uk.marketscreener.com/news/singapore-s-mas-places-financial-sector-on-heightened-alert-as-cyberattacks-rise-ce7959dada81f22c"
-        },
-        {
-          "label": "Singapore Exchange · UOB Kay Hian’s update",
-          "url": "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Update%20on%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=916885#page=1"
+          "label": "Reuters · the spending estimates presented on Thursday",
+          "url": "https://www.marketscreener.com/news/japan-plans-235-billion-five-year-spending-blitz-to-power-growth-ce7959dbd98ffe21"
         }
       ],
       "group": {
-        "label": "AI & technology",
-        "title": "A security alert for Singapore’s financial sector",
-        "note": "Watch for further findings on the data involved and any additional requirements from the regulator.",
+        "label": "Economy & markets",
+        "title": "Japan puts figures on its investment strategy",
+        "note": "Watch the fiscal 2027 budget, project awards and private investment commitments.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "retail-creator-sampling-vouchers",
-      "category": "Business & consumer",
-      "sourceNote": "Modern Retail · TikTok Shop",
-      "title": "Some brands are asking creators to pick up samples in stores",
-      "changed": "Modern Retail reported Wednesday that the marketing startup Hummingbirds runs campaigns in which creators use rebate vouchers to buy samples from local retailers.",
-      "matters": "A creator can show shoppers where to find the item, and the brand can direct the campaign at neighbourhoods where it already has distribution.",
-      "watch": "Look for evidence of repeat store sales after the creator posts are finished.",
+      "id": "trump-chip-export-signing-pledge",
+      "category": "AI & technology",
+      "sourceNote": "Reuters · GovInfo · Greenberg Traurig",
+      "title": "Trump says he will sign the bill tightening AI chip export controls",
+      "changed": "President Trump said Thursday he would sign the measure Congress sent him. China’s embassy warned of countermeasures, and China’s commerce ministry separately confirmed the trade truce extension.",
+      "matters": "The bill would tighten controls on selected chip exports and require rules for certain remotely accessed computing power.",
+      "watch": "Watch for enactment, Commerce Department guidance and any formal measures from Beijing.",
       "background": {
-        "title": "Pay for the action you want to observe",
-        "text": "A box sent by post puts a product in a creator’s hands. A local voucher sends them to the shelf, where they can show how the product is stocked and purchased. Separately, TikTok Shop offers eligible creators a refund after they post qualifying content and meet the seller’s sales goal. Each programme makes a different action visible.",
-        "known": "Modern Retail reports on individual operators and their campaigns.",
-        "new": "Hummingbirds uses store purchases and rebates as part of the creator assignment.",
-        "unknown": "The reporting gives no controlled comparison of additional sales against the cost of sending samples directly."
+        "title": "Paying to use a chip can fall under the rules",
+        "text": "The bill covers physical shipments and directs the Commerce Department to issue rules on remote access to certain advanced chips. It also addresses controls for chipmaking equipment supplied by allied countries. Reuters reports that the tariff truce leaves export controls outside its scope.",
+        "known": "Congress sent the enrolled bill to the president, and Trump said Thursday he plans to sign it.",
+        "new": "The signing pledge follows uncertainty earlier in the week. China has publicly warned of a response.",
+        "unknown": "A signature, implementing rules and any concrete response from China remain to be seen."
       },
       "evidence": {
         "left": {
-          "label": "In the store",
-          "text": "A voucher ties the sample purchase to a specific retailer. Repeat sales are a separate measure."
+          "label": "Hardware",
+          "text": "The bill adds requirements around licences for certain advanced chips and addresses the controls on tools used to make them."
         },
         "right": {
-          "label": "On the platform",
-          "text": "TikTok Shop ties a refund to qualifying content and attributed sales under the programme’s rules."
+          "label": "Cloud access",
+          "text": "It calls for rules on when certain overseas entities would need a licence to use covered computing hardware remotely."
         }
       },
       "sources": [
         {
-          "label": "Modern Retail · Hummingbirds and the costs of sending samples",
-          "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
+          "label": "Reuters · the signing pledge and China’s response",
+          "url": "https://www.streetinsider.com/Reuters/Trump%2Bto%2Bsign%2Bchip%2Bexport%2Bcontrols%2Binto%2Blaw%2B%27soon%2C%27%2BNBC%2BNews%2Breports/27514593.html"
         },
         {
-          "label": "TikTok Shop · how its separate refundable sampling programme works",
-          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=10016509"
+          "label": "GovInfo · the enrolled bill sent to the president",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        },
+        {
+          "label": "Greenberg Traurig · how chip, equipment and cloud rules would work",
+          "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
         }
       ],
       "group": {
-        "label": "Business & consumer",
-        "title": "A product sample with a store visit attached",
-        "note": "Look for evidence of repeat store sales after the creator posts are finished.",
+        "label": "AI & technology",
+        "title": "The chip bill reaches beyond shipments",
+        "note": "Watch for enactment, Commerce Department guidance and any formal measures from Beijing.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "manchester-terminal-two-completion",
-      "category": "Aviation & tourism",
-      "sourceNote": "Manchester Airport · Institution of Structural Engineers",
-      "title": "Manchester Airport wraps up its £1.5 billion terminal rebuild",
-      "changed": "Manchester Airport marked the programme’s completion Wednesday. The work more than doubled Terminal 2’s size and added taxiways and a pier that can accommodate two Airbus A380s.",
-      "matters": "The terminal, gates and taxiways together give the airport room to handle more passengers and aircraft using its existing runways.",
-      "watch": "Watch for airline schedules and peak-hour performance through the first full year with the work complete.",
-      "background": {
-        "title": "The bottleneck can be between the gates and the runway",
-        "text": "The airport opened an extension in 2021 and then refurbished the original terminal during live operations. The larger building helped it close Terminal 1. Manchester says all airlines except Ryanair now use Terminal 2, which has twenty security lanes and more than fifty shops and food outlets.",
-        "known": "The airport expanded gate and terminal space and added more than two kilometres of dual taxiway infrastructure.",
-        "new": "Manchester’s Wednesday update said the remaining airfield work was complete and all the shops and bars had opened.",
-        "unknown": "The effect on queues, retail spend and peak aircraft movements will need operating data."
-      },
-      "evidence": {
-        "left": {
-          "label": "Passengers",
-          "text": "The expanded check-in and security facilities can process more people before they reach the gates."
-        },
-        "right": {
-          "label": "Aircraft",
-          "text": "The new pier and taxiways add room to park and move aircraft on the ground."
-        }
-      },
+      "id": "uk-boxing-day-retail-spending-forecast",
+      "category": "Business & consumer",
+      "sourceNote": "TheIndustry.fashion · VoucherCodes forecast",
+      "title": "UK Boxing Day sales forecast to fall 2.1%",
+      "changed": "TheIndustry.fashion reported Thursday that VoucherCodes expects £3.73 billion in UK retail spending on Boxing Day, 2.1% below last year.",
+      "matters": "The forecast puts higher shopper numbers on Sunday, 27 December, while predicting more spending on Boxing Day itself.",
+      "watch": "Watch how actual sales compare with footfall and with the forecast.",
       "sources": [
         {
-          "label": "Manchester Airport · the completion update and final milestones",
-          "url": "https://mediacentre.manchesterairport.co.uk/leaders-back-newly-completed-15bn-super-terminal-to-help-the-region-shine-on-the-world-stage-in-2027/"
-        },
-        {
-          "label": "Institution of Structural Engineers · keeping the terminal open through the retrofit",
-          "url": "https://www.istructe.org/structural-awards/projects/2026/manchester_airport/"
-        },
-        {
-          "label": "Manchester Airport · terminal layout and airfield upgrades",
-          "url": "https://www.manchesterairport.co.uk/at-the-airport/terminal-2/your-new-t2/"
+          "label": "TheIndustry.fashion · the forecast and the separate survey of store managers",
+          "url": "https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/"
         }
       ],
       "group": {
-        "label": "Aviation & tourism",
-        "title": "More terminal and airfield capacity for two existing runways",
-        "note": "Watch for airline schedules and peak-hour performance through the first full year with the work complete.",
+        "label": "Business & consumer",
+        "title": "The post-Christmas rush and what shoppers spend",
+        "note": "Watch how actual sales compare with footfall and with the forecast.",
         "break": true
       },
       "lead": false
@@ -276,105 +264,99 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "A deep-sea sponge changes the current with its glass skeleton",
-      "text": "From the research archive. The Venus’s flower basket builds a hollow skeleton from a lattice of silica. In computer simulations, the lattice softened some of the current’s force, while spiral ridges helped set up a slow circulation inside. That could hold food particles in the cavity for longer. The study tested water flow, leaving the feeding benefit to be measured in living sponges.",
-      "url": "https://www.nature.com/articles/d41586-021-01891-2"
+      "title": "An underwater spider makes a bubble that works like a gill",
+      "text": "From the research archive. The diving-bell spider carries air from the surface into a silk dome anchored to freshwater plants. As the spider uses up oxygen, dissolved oxygen can move from the water into the bubble. In a 2011 study, the oxygen entering the bubble met the needs of a resting spider, and some spiders stayed inside for more than a day between trips to the surface. The bubble gradually shrinks as nitrogen escapes.",
+      "url": "https://journals.biologists.com/jeb/article-pdf/214/13/2175/1436566/2175.pdf#page=1"
     },
     {
-      "label": "Economy & markets",
-      "title": "Japan raises its growth outlook on a planned food tax cut",
-      "text": "Reuters reports that Japan’s Cabinet Office raised its real growth forecast for the fiscal year starting in April to 1.4%, from 1.1%. The outlook assumes a temporary cut in the food consumption tax from 8% to 1% and a pickup in business investment.",
-      "url": "https://new.streetinsider.com/Reuters/Japan%2Braises%2BFY2027%2Bgrowth%2Boutlook,%2Bbanking%2Bon%2Bfood%2Btax%2Bcut,%2Binvestment%2Bpush/27508591.html"
-    },
-    {
-      "label": "Aviation",
-      "title": "Emirates lets six children rehearse an airport journey in Dhaka",
-      "text": "Emirates said Wednesday that six children, their families and educators practised check-in, security and boarding with airport staff. The session gave families a chance to experience the sequence before they take a flight.",
-      "url": "https://www.emirates.com/media-centre/emirates-global-travel-rehearsal-programme-benefits-students-in-dhaka/"
+      "label": "Doha this weekend",
+      "title": "Doha’s winter trade fair opens on Saturday",
+      "text": "The Doha Exhibition and Convention Center lists the fair from 26 December to 8 January. Exhibitors will sell winter goods and supplies for Sha’ban and Ramadan.",
+      "url": "https://www.decc.qa/decc-events/doha-winter-trade-fair-2/"
     }
   ],
   "attention": {
-    "title": "Read how brands are getting samples onto local shelves",
-    "text": "Modern Retail follows the cost of sending product boxes and the alternatives brands are trying. Start with the voucher example to see what a store visit gives the brand and the creator.",
-    "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
+    "title": "Read how the chip bill would govern access through the cloud",
+    "text": "Greenberg Traurig breaks down the bill. Start with its discussion of remote access to see how it reaches transactions in which the customer never takes possession of the hardware.",
+    "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
   },
   "ignore": {
-    "title": "A single holiday-session move in chip shares",
-    "text": "Look for decisions on the export bill and confirmed orders and shipments. One session’s change in the share price offers little evidence about either."
+    "title": "Holiday trading’s vote on the year ahead",
+    "text": "Thursday’s abbreviated U.S. session tells you where markets closed before Christmas. The specific policy decisions and actual export orders will tell you more about what changed for chipmakers."
   },
   "history": {
-    "id": "history-sears-mail-order-parcel-post",
-    "number": "07",
+    "id": "history-svalbard-seed-vault-first-withdrawal",
+    "number": "119",
     "readTime": "3 min",
-    "era": "1872–1913 · United States",
-    "title": "The warehouse and the post office behind the Sears catalogue",
-    "deck": "A catalogue could reach a farmhouse. Getting the right order from a Chicago warehouse to the same door took two different networks.",
+    "era": "2008–19\nSYRIA · NORWAY · LEBANON · MOROCCO",
+    "title": "The seed vault’s first withdrawal",
+    "deck": "A seed collection near Aleppo lost its home during the Syrian war. Duplicates stored in the Arctic let researchers grow it again in two other countries.",
     "sections": [
       {
-        "title": "A shop you could browse from a farm",
-        "text": "In 1872, Chicago dry-goods salesman Aaron Montgomery Ward sent out a one-sheet list of goods and prices. By 1876 it was 152 pages. Sears, Roebuck & Company followed in the 1890s and drew customers into the same bargain. A rural household could compare the advertised prices of clothes, tools and other goods that its nearest shop might carry in only a few varieties. The seller needed enough distant customers to make the breadth of that inventory pay."
+        "title": "A collection farmers could draw on",
+        "text": "At Tel Hadia, outside Aleppo, the International Center for Agricultural Research in the Dry Areas maintained samples of wheat, barley, chickpeas, lentils and other crops from the Fertile Crescent. Each sample represented a distinct entry in a working collection. Breeders and researchers could request material to look for useful traits. The collection’s value depended on researchers being able to grow and distribute it."
       },
       {
-        "title": "Chicago had to sort the orders",
-        "text": "In the 1890s, Sears grew so fast that incoming freight could sit on the pavement waiting for space. Its 1906 mail-order complex in Chicago tackled that problem on an industrial scale. Pneumatic tubes could carry paperwork, while belts and chutes moved merchandise toward shipping. A single order might contain goods stored far apart inside the building. The dispatch operation had to bring those items together and keep the order attached to the right address."
+        "title": "The copies went north",
+        "text": "Norway opened the Svalbard Global Seed Vault in 2008. It grew out of earlier Nordic work on storing seed duplicates and an international treaty on crop genetic resources. The vault gave existing genebanks a place to store copies under their own control. The Aleppo collection was among the early depositors. As war threatened access to Tel Hadia, staff and partners worked to send more duplicates abroad, including to Turkey."
       },
       {
-        "title": "The price of the final miles",
-        "text": "The Post Office began experimenting with rural free delivery in 1896. In 1913, Parcel Post began accepting packages weighing up to eleven pounds, a limit it raised to twenty pounds that year. That gave catalogue houses a broadly available way to ship a wider range of orders. Lighter packages could make the trip through postal routes already serving rural addresses, while heavier freight still needed other arrangements."
+        "title": "Getting the seeds back was the first step",
+        "text": "In 2015 the research centre made the vault’s first withdrawal. Some 38,000 sample entries were returned to teams working in Lebanon and Morocco. A packet from cold storage could restart a line. It took suitable growing conditions, staff and repeated cultivation to build up enough fresh seed for distribution and to preserve it over time."
       },
       {
-        "title": "The volume comes back to Chicago",
-        "text": "The Postal Service’s history records that Sears filled five times as many orders in 1913 as the year before. A postal carrier could serve a route whose customers bought from many merchants, spreading the cost of the delivery rounds. Sears could spend its own capital sorting and packing the orders that flowed through Chicago. The catalogue’s promise rested on both businesses keeping their part of the journey reliable."
+        "title": "Reopening the collection",
+        "text": "More seeds were withdrawn in 2017 and 2019. The Crop Trust says that backups across sites preserved almost 99 percent of the original sample entries. As the two new sites multiplied seeds, they could make them available to researchers again. The vault made a recovery possible. The field stations, the people who ran them and the years of growing work turned the stored copies back into a usable collection."
       }
     ],
     "timeline": [
       {
-        "date": "1872",
-        "text": "Montgomery Ward sends out its first catalogue."
+        "date": "2008",
+        "text": "Norway opens the Svalbard Global Seed Vault. The centre near Aleppo is among the first depositors."
       },
       {
-        "date": "1906",
-        "text": "Sears opens its new mail-order complex in Chicago."
+        "date": "2015",
+        "text": "The first withdrawal goes to research teams in Lebanon and Morocco."
       },
       {
-        "date": "1913",
-        "text": "Parcel Post begins with an eleven-pound package limit."
+        "date": "2017–19",
+        "text": "Additional withdrawals supply the work of rebuilding the collection."
       }
     ],
     "sources": [
       {
-        "label": "U.S. Postal Service · rural delivery, Parcel Post and Sears’s order volume",
-        "url": "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm"
+        "label": "Svalbard Global Seed Vault · the treaty, opening and partnership",
+        "url": "https://www.seedvault.no/about/history/"
       },
       {
-        "label": "Library of Congress · Sears mail-order plant and handling systems",
-        "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/il/il0700/il0736/data/il0736data.pdf"
+        "label": "Crop Trust · the Aleppo collection, first withdrawals and restoration",
+        "url": "https://www.croptrust.org/news-events/news/article/an-international-rescue-mission-from-syria-to-svalbard/"
       },
       {
-        "label": "The Henry Ford · rural shopping and the retail appeal of catalogues",
-        "url": "https://www.thehenryford.org/collections/explore/articles/rural-america-shops-by-mail"
+        "label": "Crop Trust 2015 annual report · the first 38,073 samples withdrawn",
+        "url": "https://www.croptrust.org/fileadmin/uploads/croptrust/Documents/Financial_Annual_Reports/2015-Annual-Report.pdf#page=9"
       }
     ],
-    "thesis": "Sears made it practical to assemble orders for distant customers. A shared postal network made the last stretch affordable enough to serve them at scale."
+    "thesis": "Keeping seed copies across borders gave the collection a way to survive. Restoring it still depended on genebanks that could grow and share the seeds."
   },
   "threads": [
     {
-      "status": "Doha blamed Iran for the Al Shamal strike",
-      "title": "How QatarEnergy can cover long-term gas demand",
-      "text": "Yesterday’s edition followed a new supply contract for Korea Gas. The new developments concern a different part of supply reliability, with the condition and future schedule of the Al Shamal still open.",
-      "progress": 62
+      "status": "Hong Kong moves toward three daily Doha flights",
+      "title": "How airlines use new capacity",
+      "text": "Yesterday’s Manchester story covered physical airport capacity. The Doha–Hong Kong announcement shows what airlines do with a different lever, by adding departure times that give passengers more ways through a hub.",
+      "progress": 57
     },
     {
-      "status": "The tariff truce is extended while a chip bill awaits Trump",
+      "status": "A search is underway off Oman",
+      "title": "Commercial shipping in and around the Gulf",
+      "text": "Yesterday’s Al Shamal story described Doha’s attribution of an attack on a Qatari LNG carrier. The Al Tarf is a separate incident in Omani waters. Follow rescue and operator reports for concrete updates on crew and vessels.",
+      "progress": 63
+    },
+    {
+      "status": "Trump says he plans to sign the bill",
       "title": "Who gets access to advanced AI computing?",
-      "text": "Yesterday’s Intel story showed possible demand in China. The next step is to see whether Washington’s separate chip bill changes which advanced equipment and chips can ship.",
-      "progress": 58
-    },
-    {
-      "status": "Manchester has finished its Terminal 2 rebuild",
-      "title": "How airports turn installed capacity into usable slots",
-      "text": "The terminal, pier and taxiway upgrades all affect the number of flights the airport can support in a busy hour. Watch how carriers use the added capacity over a full scheduling season.",
-      "progress": 55
+      "text": "Yesterday the bill was awaiting a decision. The next milestones are enactment and the licensing rules governing hardware, related equipment and remote access.",
+      "progress": 64
     }
   ]
 }

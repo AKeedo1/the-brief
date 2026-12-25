@@ -1,0 +1,380 @@
+{
+  "date": {
+    "display": "Thursday, 24 December 2026",
+    "edition": "118",
+    "updated": "7:03 AM"
+  },
+  "worldSentence": "Doha blamed Iran for the strike on a Qatari LNG carrier, Washington said its trade truce with China would run through July, and U.S. households spent more after inflation in November.",
+  "standfirst": "The latest on a gas carrier hit in Gulf waters, a £1.5 billion airport rebuild, and a deep-sea sponge whose glass skeleton changes the current.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three figures to put in context",
+    "signals": [
+      {
+        "label": "TRADE TRUCE",
+        "value": "10 July",
+        "text": "The new 2027 expiry date announced by Washington for the U.S.–China truce."
+      },
+      {
+        "label": "U.S. PRICES",
+        "value": "+3.8%",
+        "text": "November’s annual rise in the U.S. personal consumption expenditures price index."
+      },
+      {
+        "label": "MANCHESTER",
+        "value": "£1.5bn",
+        "text": "The cost of the decade-long programme that expanded Terminal 2 and upgraded the airfield."
+      }
+    ],
+    "note": "The trade date comes from U.S. officials. The prices and airport cost come from the agencies that published them."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "qatar-al-shamal-attribution",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Qatar Ministry of Foreign Affairs · Nakilat",
+      "title": "Qatar blames Iran for the strike on an LNG carrier",
+      "changed": "Qatar’s foreign ministry on Wednesday blamed Iran for targeting the Al Shamal in Gulf waters. Nakilat, a joint owner, said an unidentified object hit the carrier on Tuesday and no crew were injured.",
+      "matters": "An incident involving a gas carrier raises the question of whether other scheduled cargoes can keep moving through the Gulf.",
+      "watch": "Watch for Nakilat’s assessment of the ship, any environmental impact and any word on the sailing schedule.",
+      "background": {
+        "title": "A contract and a sailing are separate milestones",
+        "text": "Tuesday’s QatarEnergy Trading deal with Korea Gas starts in 2028 and can draw on a global portfolio. This week’s shipping incident raises a more immediate question about reliability in Gulf waters. An operator’s vessel condition and itinerary are more useful for judging physical disruption than a diplomatic statement alone.",
+        "known": "Nakilat confirmed a hit on Tuesday, with no crew injuries, and said it was assessing potential environmental impact.",
+        "new": "Doha’s foreign ministry attributed the strike to Iran on Wednesday.",
+        "unknown": "The cited statements leave the extent of damage and any effect on the itinerary open."
+      },
+      "evidence": {
+        "left": {
+          "label": "The operator",
+          "text": "Nakilat’s initial release identifies neither the object nor who was responsible."
+        },
+        "right": {
+          "label": "The government",
+          "text": "Qatar’s foreign ministry publicly attributed the incident to Iran the following day."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar foreign ministry · Wednesday’s attribution",
+          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
+        },
+        {
+          "label": "Nakilat · Tuesday’s incident report",
+          "url": "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/"
+        },
+        {
+          "label": "The National · the separate Korea Gas supply deal",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/22/qatarenergy-to-supply-south-koreas-kogas-with-lng-in-three-year-deal/"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "What is known about the Al Shamal",
+        "note": "Watch for Nakilat’s assessment of the ship, any environmental impact and any word on the sailing schedule.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "us-china-trade-truce-july",
+      "category": "World affairs",
+      "sourceNote": "Reuters · Axios",
+      "title": "Washington says the U.S.–China trade truce will run through July",
+      "changed": "U.S. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said Wednesday that the two countries had extended the truce through 10 July 2027.",
+      "matters": "The extension keeps a lid on tariffs under the existing deal. A separate bill passed by Congress could still tighten China’s access to advanced chips and chipmaking tools.",
+      "watch": "Watch whether President Trump signs the chip bill and whether Beijing changes its rare-earth export rules.",
+      "sources": [
+        {
+          "label": "Reuters · truce terms and separate chip legislation",
+          "url": "https://ae.marketscreener.com/news/us-china-to-extend-trade-truce-for-six-months-despite-chip-tensions-ce7959dad18df62d"
+        },
+        {
+          "label": "Axios · the U.S. announcement",
+          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "Six more months for the trade truce",
+        "note": "Watch whether President Trump signs the chip bill and whether Beijing changes its rare-earth export rules.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "us-november-pce-spending",
+      "category": "Economy & markets",
+      "sourceNote": "U.S. Bureau of Economic Analysis",
+      "title": "U.S. inflation was 3.8% as real spending rebounded",
+      "changed": "November’s PCE price index rose 3.8% from a year earlier. The Bureau of Economic Analysis also reported Wednesday that inflation-adjusted spending rose 0.3% from October.",
+      "matters": "The Fed’s preferred inflation gauge rose just 0.1% on the month, while spending recovered after falling in October. One month offers limited evidence of a lasting slowdown in prices.",
+      "watch": "Watch December’s spending and price readings, due on 28 January.",
+      "sources": [
+        {
+          "label": "Bureau of Economic Analysis · November prices, income and spending",
+          "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "Prices and spending move on different clocks",
+        "note": "Watch December’s spending and price readings, due on 28 January.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "singapore-financial-cyber-alert",
+      "category": "AI & technology",
+      "sourceNote": "Reuters · Singapore Exchange filing",
+      "title": "Singapore tells financial firms to step up their cyber defences",
+      "changed": "The Monetary Authority of Singapore told Reuters on Wednesday that it had put the financial sector on heightened alert and urged institutions to increase security monitoring.",
+      "matters": "Broker UOB Kay Hian’s preliminary investigation raised its estimate to about 95,000 people potentially affected by a recent breach, including more account-opening customers.",
+      "watch": "Watch for further findings on the data involved and any additional requirements from the regulator.",
+      "sources": [
+        {
+          "label": "Reuters · the regulator’s statement and request to financial firms",
+          "url": "https://uk.marketscreener.com/news/singapore-s-mas-places-financial-sector-on-heightened-alert-as-cyberattacks-rise-ce7959dada81f22c"
+        },
+        {
+          "label": "Singapore Exchange · UOB Kay Hian’s update",
+          "url": "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Update%20on%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=916885#page=1"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "A security alert for Singapore’s financial sector",
+        "note": "Watch for further findings on the data involved and any additional requirements from the regulator.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "retail-creator-sampling-vouchers",
+      "category": "Business & consumer",
+      "sourceNote": "Modern Retail · TikTok Shop",
+      "title": "Some brands are asking creators to pick up samples in stores",
+      "changed": "Modern Retail reported Wednesday that the marketing startup Hummingbirds runs campaigns in which creators use rebate vouchers to buy samples from local retailers.",
+      "matters": "A creator can show shoppers where to find the item, and the brand can direct the campaign at neighbourhoods where it already has distribution.",
+      "watch": "Look for evidence of repeat store sales after the creator posts are finished.",
+      "background": {
+        "title": "Pay for the action you want to observe",
+        "text": "A box sent by post puts a product in a creator’s hands. A local voucher sends them to the shelf, where they can show how the product is stocked and purchased. Separately, TikTok Shop offers eligible creators a refund after they post qualifying content and meet the seller’s sales goal. Each programme makes a different action visible.",
+        "known": "Modern Retail reports on individual operators and their campaigns.",
+        "new": "Hummingbirds uses store purchases and rebates as part of the creator assignment.",
+        "unknown": "The reporting gives no controlled comparison of additional sales against the cost of sending samples directly."
+      },
+      "evidence": {
+        "left": {
+          "label": "In the store",
+          "text": "A voucher ties the sample purchase to a specific retailer. Repeat sales are a separate measure."
+        },
+        "right": {
+          "label": "On the platform",
+          "text": "TikTok Shop ties a refund to qualifying content and attributed sales under the programme’s rules."
+        }
+      },
+      "sources": [
+        {
+          "label": "Modern Retail · Hummingbirds and the costs of sending samples",
+          "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
+        },
+        {
+          "label": "TikTok Shop · how its separate refundable sampling programme works",
+          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=10016509"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "A product sample with a store visit attached",
+        "note": "Look for evidence of repeat store sales after the creator posts are finished.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "manchester-terminal-two-completion",
+      "category": "Aviation & tourism",
+      "sourceNote": "Manchester Airport · Institution of Structural Engineers",
+      "title": "Manchester Airport wraps up its £1.5 billion terminal rebuild",
+      "changed": "Manchester Airport marked the programme’s completion Wednesday. The work more than doubled Terminal 2’s size and added taxiways and a pier that can accommodate two Airbus A380s.",
+      "matters": "The terminal, gates and taxiways together give the airport room to handle more passengers and aircraft using its existing runways.",
+      "watch": "Watch for airline schedules and peak-hour performance through the first full year with the work complete.",
+      "background": {
+        "title": "The bottleneck can be between the gates and the runway",
+        "text": "The airport opened an extension in 2021 and then refurbished the original terminal during live operations. The larger building helped it close Terminal 1. Manchester says all airlines except Ryanair now use Terminal 2, which has twenty security lanes and more than fifty shops and food outlets.",
+        "known": "The airport expanded gate and terminal space and added more than two kilometres of dual taxiway infrastructure.",
+        "new": "Manchester’s Wednesday update said the remaining airfield work was complete and all the shops and bars had opened.",
+        "unknown": "The effect on queues, retail spend and peak aircraft movements will need operating data."
+      },
+      "evidence": {
+        "left": {
+          "label": "Passengers",
+          "text": "The expanded check-in and security facilities can process more people before they reach the gates."
+        },
+        "right": {
+          "label": "Aircraft",
+          "text": "The new pier and taxiways add room to park and move aircraft on the ground."
+        }
+      },
+      "sources": [
+        {
+          "label": "Manchester Airport · the completion update and final milestones",
+          "url": "https://mediacentre.manchesterairport.co.uk/leaders-back-newly-completed-15bn-super-terminal-to-help-the-region-shine-on-the-world-stage-in-2027/"
+        },
+        {
+          "label": "Institution of Structural Engineers · keeping the terminal open through the retrofit",
+          "url": "https://www.istructe.org/structural-awards/projects/2026/manchester_airport/"
+        },
+        {
+          "label": "Manchester Airport · terminal layout and airfield upgrades",
+          "url": "https://www.manchesterairport.co.uk/at-the-airport/terminal-2/your-new-t2/"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "More terminal and airfield capacity for two existing runways",
+        "note": "Watch for airline schedules and peak-hour performance through the first full year with the work complete.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A deep-sea sponge changes the current with its glass skeleton",
+      "text": "From the research archive. The Venus’s flower basket builds a hollow skeleton from a lattice of silica. In computer simulations, the lattice softened some of the current’s force, while spiral ridges helped set up a slow circulation inside. That could hold food particles in the cavity for longer. The study tested water flow, leaving the feeding benefit to be measured in living sponges.",
+      "url": "https://www.nature.com/articles/d41586-021-01891-2"
+    },
+    {
+      "label": "Economy & markets",
+      "title": "Japan raises its growth outlook on a planned food tax cut",
+      "text": "Reuters reports that Japan’s Cabinet Office raised its real growth forecast for the fiscal year starting in April to 1.4%, from 1.1%. The outlook assumes a temporary cut in the food consumption tax from 8% to 1% and a pickup in business investment.",
+      "url": "https://new.streetinsider.com/Reuters/Japan%2Braises%2BFY2027%2Bgrowth%2Boutlook,%2Bbanking%2Bon%2Bfood%2Btax%2Bcut,%2Binvestment%2Bpush/27508591.html"
+    },
+    {
+      "label": "Aviation",
+      "title": "Emirates lets six children rehearse an airport journey in Dhaka",
+      "text": "Emirates said Wednesday that six children, their families and educators practised check-in, security and boarding with airport staff. The session gave families a chance to experience the sequence before they take a flight.",
+      "url": "https://www.emirates.com/media-centre/emirates-global-travel-rehearsal-programme-benefits-students-in-dhaka/"
+    }
+  ],
+  "attention": {
+    "title": "Read how brands are getting samples onto local shelves",
+    "text": "Modern Retail follows the cost of sending product boxes and the alternatives brands are trying. Start with the voucher example to see what a store visit gives the brand and the creator.",
+    "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
+  },
+  "ignore": {
+    "title": "A single holiday-session move in chip shares",
+    "text": "Look for decisions on the export bill and confirmed orders and shipments. One session’s change in the share price offers little evidence about either."
+  },
+  "history": {
+    "id": "history-sears-mail-order-parcel-post",
+    "number": "07",
+    "readTime": "3 min",
+    "era": "1872–1913 · United States",
+    "title": "The warehouse and the post office behind the Sears catalogue",
+    "deck": "A catalogue could reach a farmhouse. Getting the right order from a Chicago warehouse to the same door took two different networks.",
+    "sections": [
+      {
+        "title": "A shop you could browse from a farm",
+        "text": "In 1872, Chicago dry-goods salesman Aaron Montgomery Ward sent out a one-sheet list of goods and prices. By 1876 it was 152 pages. Sears, Roebuck & Company followed in the 1890s and drew customers into the same bargain. A rural household could compare the advertised prices of clothes, tools and other goods that its nearest shop might carry in only a few varieties. The seller needed enough distant customers to make the breadth of that inventory pay."
+      },
+      {
+        "title": "Chicago had to sort the orders",
+        "text": "In the 1890s, Sears grew so fast that incoming freight could sit on the pavement waiting for space. Its 1906 mail-order complex in Chicago tackled that problem on an industrial scale. Pneumatic tubes could carry paperwork, while belts and chutes moved merchandise toward shipping. A single order might contain goods stored far apart inside the building. The dispatch operation had to bring those items together and keep the order attached to the right address."
+      },
+      {
+        "title": "The price of the final miles",
+        "text": "The Post Office began experimenting with rural free delivery in 1896. In 1913, Parcel Post began accepting packages weighing up to eleven pounds, a limit it raised to twenty pounds that year. That gave catalogue houses a broadly available way to ship a wider range of orders. Lighter packages could make the trip through postal routes already serving rural addresses, while heavier freight still needed other arrangements."
+      },
+      {
+        "title": "The volume comes back to Chicago",
+        "text": "The Postal Service’s history records that Sears filled five times as many orders in 1913 as the year before. A postal carrier could serve a route whose customers bought from many merchants, spreading the cost of the delivery rounds. Sears could spend its own capital sorting and packing the orders that flowed through Chicago. The catalogue’s promise rested on both businesses keeping their part of the journey reliable."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1872",
+        "text": "Montgomery Ward sends out its first catalogue."
+      },
+      {
+        "date": "1906",
+        "text": "Sears opens its new mail-order complex in Chicago."
+      },
+      {
+        "date": "1913",
+        "text": "Parcel Post begins with an eleven-pound package limit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Postal Service · rural delivery, Parcel Post and Sears’s order volume",
+        "url": "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm"
+      },
+      {
+        "label": "Library of Congress · Sears mail-order plant and handling systems",
+        "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/il/il0700/il0736/data/il0736data.pdf"
+      },
+      {
+        "label": "The Henry Ford · rural shopping and the retail appeal of catalogues",
+        "url": "https://www.thehenryford.org/collections/explore/articles/rural-america-shops-by-mail"
+      }
+    ],
+    "thesis": "Sears made it practical to assemble orders for distant customers. A shared postal network made the last stretch affordable enough to serve them at scale."
+  },
+  "threads": [
+    {
+      "status": "Doha blamed Iran for the Al Shamal strike",
+      "title": "How QatarEnergy can cover long-term gas demand",
+      "text": "Yesterday’s edition followed a new supply contract for Korea Gas. The new developments concern a different part of supply reliability, with the condition and future schedule of the Al Shamal still open.",
+      "progress": 62
+    },
+    {
+      "status": "The tariff truce is extended while a chip bill awaits Trump",
+      "title": "Who gets access to advanced AI computing?",
+      "text": "Yesterday’s Intel story showed possible demand in China. The next step is to see whether Washington’s separate chip bill changes which advanced equipment and chips can ship.",
+      "progress": 58
+    },
+    {
+      "status": "Manchester has finished its Terminal 2 rebuild",
+      "title": "How airports turn installed capacity into usable slots",
+      "text": "The terminal, pier and taxiway upgrades all affect the number of flights the airport can support in a busy hour. Watch how carriers use the added capacity over a full scheduling season.",
+      "progress": 55
+    }
+  ]
+}
