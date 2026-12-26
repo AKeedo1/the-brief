@@ -1,0 +1,362 @@
+{
+  "date": {
+    "display": "Friday, 25 December 2026",
+    "edition": "119",
+    "updated": "7:05 AM"
+  },
+  "worldSentence": "Qatar Airways plans three daily flights to Hong Kong from June, Japan put a figure on its investment push, and the first Ukraine holiday truce brought reports of local fighting.",
+  "standfirst": "What the additional Hong Kong departure changes, how Japan plans to fund its growth strategy, and why an underwater spider’s air supply lasts so long.",
+  "listenTime": "12 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers to watch",
+    "signals": [
+      {
+        "label": "HONG KONG",
+        "value": "21/week",
+        "text": "Qatar Airways’ planned flight frequency from Doha by 15 June."
+      },
+      {
+        "label": "JAPAN",
+        "value": "¥38tn",
+        "text": "The five-year estimate of government spending under Japan’s growth strategy."
+      },
+      {
+        "label": "UK RETAIL",
+        "value": "£3.73bn",
+        "text": "The Boxing Day retail spending forecast reported Thursday."
+      }
+    ],
+    "note": "The figures describe a schedule, a spending plan and a forecast, respectively."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "qatar-airways-hong-kong-third-daily",
+      "category": "Aviation & tourism",
+      "sourceNote": "Qatar Airways",
+      "title": "Qatar Airways plans a third daily flight to Hong Kong",
+      "changed": "Qatar Airways said Thursday it will raise Doha–Hong Kong service from 14 to 16 flights a week on 4 March 2027, then to 21 on 15 June.",
+      "matters": "A third departure each day adds a connection option through Doha and increases planned flight frequency by half.",
+      "watch": "Watch how the added flights fill and whether the extra choice changes which Doha connections passengers use.",
+      "background": {
+        "title": "A third departure can open a different set of connections",
+        "text": "Qatar Airways says the additional A350-900 service will leave Doha at 7:15 pm and arrive in Hong Kong at 7:55 am the next day. The return leaves Hong Kong at 9:25 am and reaches Doha at 1:25 pm. Those timings determine which itineraries the extra frequency can help, alongside the seats it adds.",
+        "known": "The airline began serving Hong Kong in 2006 with seven weekly flights.",
+        "new": "The extra pair of weekly flights will initially run on Thursdays and Saturdays. From 15 June the added service is scheduled to run daily.",
+        "unknown": "The announcement gives the schedule and aircraft type. It leaves demand, fares and any change in the mix of connecting passengers open."
+      },
+      "evidence": {
+        "left": {
+          "label": "Eastbound",
+          "text": "The extra service offers an evening departure from Doha and a morning arrival in Hong Kong."
+        },
+        "right": {
+          "label": "Westbound",
+          "text": "The return lands in Doha early in the afternoon, giving travellers another window for onward connections."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar Airways · route announcement and flight timings",
+          "url": "https://www.qatarairways.com/press-releases/en-WW/278756-qatar-airways-to-increase-hong-kong-flights-to-21-weekly-services-in-2027/"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "A new departure window for Hong Kong",
+        "note": "Watch how the added flights fill and whether the extra choice changes which Doha connections passengers use.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "oman-al-tarf-search",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Associated Press · Hindustan Times",
+      "title": "Two Indian crew members are missing after a tanker attack off Oman",
+      "changed": "India’s foreign ministry said Thursday that two of the 13 Indian seafarers aboard the Al Tarf were missing after the attack off Oman. Eight were brought ashore safely and three were injured.",
+      "matters": "Oman is searching for the crew in a busy shipping area days after a separate incident involving a Qatari LNG carrier.",
+      "watch": "Watch for an update from the Omani search teams and any verified account of who was responsible.",
+      "sources": [
+        {
+          "label": "Associated Press · the Al Tarf and a separate incident",
+          "url": "https://apnews.com/article/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
+        },
+        {
+          "label": "Hindustan Times · India’s statement and the Omani search",
+          "url": "https://www.hindustantimes.com/india-news/matter-of-grave-concern-india-condemns-attack-on-oman-bound-tanker-carrying-13-indians-2-missing-101798127501166-amp.html"
+        }
+      ],
+      "group": {
+        "label": "Qatar & Gulf",
+        "title": "Search and rescue off Oman",
+        "note": "Watch for an update from the Omani search teams and any verified account of who was responsible.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "ukraine-christmas-ceasefire-first-day",
+      "category": "World affairs",
+      "sourceNote": "Reuters · Associated Press",
+      "title": "Russia and Ukraine accuse each other of breaking the Christmas truce",
+      "changed": "The first of three planned two-day holiday pauses was underway Thursday. Reuters reported no major attacks that day, while both sides alleged local violations that Reuters could not independently verify.",
+      "matters": "A pause in large attacks offers some relief after strikes on Ukraine’s power system. Fighting near the front remains a risk.",
+      "watch": "Watch whether the next pause around New Year goes ahead and whether the parties agree to longer quiet periods.",
+      "sources": [
+        {
+          "label": "Reuters · competing accounts from both sides",
+          "url": "https://www.investing.com/news/world-news/us-to-monitor-christmas-ceasefire-in-ukraine-kyiv-says-5103696"
+        },
+        {
+          "label": "Associated Press · first day and calls for a longer truce",
+          "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "The first holiday pause faces conflicting accounts",
+        "note": "Watch whether the next pause around New Year goes ahead and whether the parties agree to longer quiet periods.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "japan-five-year-investment-plan",
+      "category": "Economy & markets",
+      "sourceNote": "Reuters",
+      "title": "Japan lays out ¥38 trillion in projected public investment",
+      "changed": "A government panel on Thursday saw a five-year estimate of ¥38 trillion in public spending from April 2027. Tokyo expects combined state and private investment to reach ¥160 trillion over the period.",
+      "matters": "The plan aims to draw private capital into fields including chips and AI by giving companies more visibility on public funding.",
+      "watch": "Watch the fiscal 2027 budget, project awards and private investment commitments.",
+      "background": {
+        "title": "The numbers measure different things",
+        "text": "The ¥38 trillion estimate covers government spending that officials can currently project. Part of the funding would run through a special account planned at roughly ¥20 trillion over the same five years. Reuters reports that Japan would partly finance it with bridge bonds and earmark gains linked to the central bank’s sales of exchange-traded funds for repayment.",
+        "known": "The government presented its five-year public-spending estimate on Thursday.",
+        "new": "The figures show both the proposed public contribution and the much larger amount of combined investment the strategy seeks.",
+        "unknown": "Future budgets, business commitments and the projects that receive funding will determine how much is spent."
+      },
+      "evidence": {
+        "left": {
+          "label": "¥38 trillion",
+          "text": "Government spending officials can currently project over five years."
+        },
+        "right": {
+          "label": "¥160 trillion",
+          "text": "The estimated total from both government and private investors over the same period."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · the spending estimates presented on Thursday",
+          "url": "https://www.marketscreener.com/news/japan-plans-235-billion-five-year-spending-blitz-to-power-growth-ce7959dbd98ffe21"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "Japan puts figures on its investment strategy",
+        "note": "Watch the fiscal 2027 budget, project awards and private investment commitments.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "trump-chip-export-signing-pledge",
+      "category": "AI & technology",
+      "sourceNote": "Reuters · GovInfo · Greenberg Traurig",
+      "title": "Trump says he will sign the bill tightening AI chip export controls",
+      "changed": "President Trump said Thursday he would sign the measure Congress sent him. China’s embassy warned of countermeasures, and China’s commerce ministry separately confirmed the trade truce extension.",
+      "matters": "The bill would tighten controls on selected chip exports and require rules for certain remotely accessed computing power.",
+      "watch": "Watch for enactment, Commerce Department guidance and any formal measures from Beijing.",
+      "background": {
+        "title": "Paying to use a chip can fall under the rules",
+        "text": "The bill covers physical shipments and directs the Commerce Department to issue rules on remote access to certain advanced chips. It also addresses controls for chipmaking equipment supplied by allied countries. Reuters reports that the tariff truce leaves export controls outside its scope.",
+        "known": "Congress sent the enrolled bill to the president, and Trump said Thursday he plans to sign it.",
+        "new": "The signing pledge follows uncertainty earlier in the week. China has publicly warned of a response.",
+        "unknown": "A signature, implementing rules and any concrete response from China remain to be seen."
+      },
+      "evidence": {
+        "left": {
+          "label": "Hardware",
+          "text": "The bill adds requirements around licences for certain advanced chips and addresses the controls on tools used to make them."
+        },
+        "right": {
+          "label": "Cloud access",
+          "text": "It calls for rules on when certain overseas entities would need a licence to use covered computing hardware remotely."
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters · the signing pledge and China’s response",
+          "url": "https://www.streetinsider.com/Reuters/Trump%2Bto%2Bsign%2Bchip%2Bexport%2Bcontrols%2Binto%2Blaw%2B%27soon%2C%27%2BNBC%2BNews%2Breports/27514593.html"
+        },
+        {
+          "label": "GovInfo · the enrolled bill sent to the president",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        },
+        {
+          "label": "Greenberg Traurig · how chip, equipment and cloud rules would work",
+          "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "The chip bill reaches beyond shipments",
+        "note": "Watch for enactment, Commerce Department guidance and any formal measures from Beijing.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "uk-boxing-day-retail-spending-forecast",
+      "category": "Business & consumer",
+      "sourceNote": "TheIndustry.fashion · VoucherCodes forecast",
+      "title": "UK Boxing Day sales forecast to fall 2.1%",
+      "changed": "TheIndustry.fashion reported Thursday that VoucherCodes expects £3.73 billion in UK retail spending on Boxing Day, 2.1% below last year.",
+      "matters": "The forecast puts higher shopper numbers on Sunday, 27 December, while predicting more spending on Boxing Day itself.",
+      "watch": "Watch how actual sales compare with footfall and with the forecast.",
+      "sources": [
+        {
+          "label": "TheIndustry.fashion · the forecast and the separate survey of store managers",
+          "url": "https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "The post-Christmas rush and what shoppers spend",
+        "note": "Watch how actual sales compare with footfall and with the forecast.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "An underwater spider makes a bubble that works like a gill",
+      "text": "From the research archive. The diving-bell spider carries air from the surface into a silk dome anchored to freshwater plants. As the spider uses up oxygen, dissolved oxygen can move from the water into the bubble. In a 2011 study, the oxygen entering the bubble met the needs of a resting spider, and some spiders stayed inside for more than a day between trips to the surface. The bubble gradually shrinks as nitrogen escapes.",
+      "url": "https://journals.biologists.com/jeb/article-pdf/214/13/2175/1436566/2175.pdf#page=1"
+    },
+    {
+      "label": "Doha this weekend",
+      "title": "Doha’s winter trade fair opens on Saturday",
+      "text": "The Doha Exhibition and Convention Center lists the fair from 26 December to 8 January. Exhibitors will sell winter goods and supplies for Sha’ban and Ramadan.",
+      "url": "https://www.decc.qa/decc-events/doha-winter-trade-fair-2/"
+    }
+  ],
+  "attention": {
+    "title": "Read how the chip bill would govern access through the cloud",
+    "text": "Greenberg Traurig breaks down the bill. Start with its discussion of remote access to see how it reaches transactions in which the customer never takes possession of the hardware.",
+    "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+  },
+  "ignore": {
+    "title": "Holiday trading’s vote on the year ahead",
+    "text": "Thursday’s abbreviated U.S. session tells you where markets closed before Christmas. The specific policy decisions and actual export orders will tell you more about what changed for chipmakers."
+  },
+  "history": {
+    "id": "history-svalbard-seed-vault-first-withdrawal",
+    "number": "119",
+    "readTime": "3 min",
+    "era": "2008–19\nSYRIA · NORWAY · LEBANON · MOROCCO",
+    "title": "The seed vault’s first withdrawal",
+    "deck": "A seed collection near Aleppo lost its home during the Syrian war. Duplicates stored in the Arctic let researchers grow it again in two other countries.",
+    "sections": [
+      {
+        "title": "A collection farmers could draw on",
+        "text": "At Tel Hadia, outside Aleppo, the International Center for Agricultural Research in the Dry Areas maintained samples of wheat, barley, chickpeas, lentils and other crops from the Fertile Crescent. Each sample represented a distinct entry in a working collection. Breeders and researchers could request material to look for useful traits. The collection’s value depended on researchers being able to grow and distribute it."
+      },
+      {
+        "title": "The copies went north",
+        "text": "Norway opened the Svalbard Global Seed Vault in 2008. It grew out of earlier Nordic work on storing seed duplicates and an international treaty on crop genetic resources. The vault gave existing genebanks a place to store copies under their own control. The Aleppo collection was among the early depositors. As war threatened access to Tel Hadia, staff and partners worked to send more duplicates abroad, including to Turkey."
+      },
+      {
+        "title": "Getting the seeds back was the first step",
+        "text": "In 2015 the research centre made the vault’s first withdrawal. Some 38,000 sample entries were returned to teams working in Lebanon and Morocco. A packet from cold storage could restart a line. It took suitable growing conditions, staff and repeated cultivation to build up enough fresh seed for distribution and to preserve it over time."
+      },
+      {
+        "title": "Reopening the collection",
+        "text": "More seeds were withdrawn in 2017 and 2019. The Crop Trust says that backups across sites preserved almost 99 percent of the original sample entries. As the two new sites multiplied seeds, they could make them available to researchers again. The vault made a recovery possible. The field stations, the people who ran them and the years of growing work turned the stored copies back into a usable collection."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2008",
+        "text": "Norway opens the Svalbard Global Seed Vault. The centre near Aleppo is among the first depositors."
+      },
+      {
+        "date": "2015",
+        "text": "The first withdrawal goes to research teams in Lebanon and Morocco."
+      },
+      {
+        "date": "2017–19",
+        "text": "Additional withdrawals supply the work of rebuilding the collection."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Svalbard Global Seed Vault · the treaty, opening and partnership",
+        "url": "https://www.seedvault.no/about/history/"
+      },
+      {
+        "label": "Crop Trust · the Aleppo collection, first withdrawals and restoration",
+        "url": "https://www.croptrust.org/news-events/news/article/an-international-rescue-mission-from-syria-to-svalbard/"
+      },
+      {
+        "label": "Crop Trust 2015 annual report · the first 38,073 samples withdrawn",
+        "url": "https://www.croptrust.org/fileadmin/uploads/croptrust/Documents/Financial_Annual_Reports/2015-Annual-Report.pdf#page=9"
+      }
+    ],
+    "thesis": "Keeping seed copies across borders gave the collection a way to survive. Restoring it still depended on genebanks that could grow and share the seeds."
+  },
+  "threads": [
+    {
+      "status": "Hong Kong moves toward three daily Doha flights",
+      "title": "How airlines use new capacity",
+      "text": "Yesterday’s Manchester story covered physical airport capacity. The Doha–Hong Kong announcement shows what airlines do with a different lever, by adding departure times that give passengers more ways through a hub.",
+      "progress": 57
+    },
+    {
+      "status": "A search is underway off Oman",
+      "title": "Commercial shipping in and around the Gulf",
+      "text": "Yesterday’s Al Shamal story described Doha’s attribution of an attack on a Qatari LNG carrier. The Al Tarf is a separate incident in Omani waters. Follow rescue and operator reports for concrete updates on crew and vessels.",
+      "progress": 63
+    },
+    {
+      "status": "Trump says he plans to sign the bill",
+      "title": "Who gets access to advanced AI computing?",
+      "text": "Yesterday the bill was awaiting a decision. The next milestones are enactment and the licensing rules governing hardware, related equipment and remote access.",
+      "progress": 64
+    }
+  ]
+}

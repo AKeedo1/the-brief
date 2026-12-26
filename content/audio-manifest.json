@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "119",
-  "date": "Friday, 25 December 2026",
-  "editionHash": "44a4d0ed5029e3f75b71cb1a704c6773dc7d1113c0914b8af398014e446a6bd1",
-  "scriptHash": "e28209164fa61691d8ff909bcd0b76e0c4d8b537085fdfc1deb9c51b83de8cea",
+  "edition": "120",
+  "date": "Saturday, 26 December 2026",
+  "editionHash": "47a8159a9f5ca5d46dcde776dd8cfcf415f4dcaed8fff331987c1c3e5fe27799",
+  "scriptHash": "f8dc08764195dd3e523eba459159dc646ace8a0da409e91203f5a1f75f1fc2b4",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/119/am_michael-sample-a814c3923b14.mp3",
-        "duration": 9.26
+        "src": "audio/120/am_michael-sample-1122a05d9dc0.mp3",
+        "duration": 8.78
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Friday briefing",
-      "text": "Good morning. It’s Friday, December twenty-fifth. This is Daymark.\n\nLet’s start with a flight that changes when you can get to Hong Kong. Qatar Airways says it will go from fourteen flights a week to sixteen in March, then to twenty-one by the middle of June. The extra flight leaves Doha a little after seven in the evening and arrives in Hong Kong the next morning. The return lands in Doha early in the afternoon. That timing is worth looking at. A departure can make a journey work for people who couldn’t make the existing connections. What we have today is the schedule. Over the summer, we can see what demand looks like.\n\nOut in the Gulf of Oman, two Indian sailors are missing after an attack on a tanker. India’s foreign ministry says eight other Indian crew members were brought ashore safely and three were injured. Oman is searching for the missing sailors. This is a separate incident from the one involving a Qatari gas carrier that we covered yesterday. Watch for the search update and a verified account of what happened.\n\nIn Ukraine, the first of three planned holiday ceasefires is underway. Reuters reported no big attacks on Thursday. Both sides accused each other of violations nearer the front, and Reuters couldn’t independently verify those accounts. There are two more pauses scheduled, starting with the one around New Year. The question is whether they happen as planned and whether there’s enough agreement to extend the quiet.\n\nJapan has put some figures on its investment strategy. Reuters says the government projects thirty-eight trillion yen of public spending over five years starting in April. The figure of a hundred and sixty trillion yen is the expected total once you include private investment. The government wants to give firms enough visibility to plan projects in areas such as semiconductors and artificial intelligence. Look for the first budget, then see which projects get funding and which businesses commit capital.\n\nIn Washington, President Trump says he’ll sign the bill tightening chip export controls. One part deals with shipping advanced chips abroad. Another calls for rules for some overseas customers who access powerful chips remotely. A company could be affected even when its customers never receive a physical chip. China has confirmed the extension of the tariff truce and warned of a response to the bill. Watch what gets signed and what rules actually follow.\n\nAnd in Britain, VoucherCodes is forecasting a roughly two percent decline in Boxing Day retail spending from last year. The forecast points to a busier Sunday, but expects more money to go through the tills on Saturday. It’s a reminder that store traffic and sales can move separately. The sales figures will be the test.\n\nOne thing from the research archive before you go. An air-breathing spider builds a little silk dome underwater and carries air down from the surface to fill it. As the spider breathes, oxygen from the water moves into the bubble. Researchers found the supply could support a resting spider, and some stayed inside for more than a day between trips to the surface. You’ll find the study in Curiosity Corner. The Long View has its own recording on how a seed collection from Syria was rebuilt. I’ll leave you there.",
+      "title": "Daymark Saturday briefing",
+      "text": "Good morning. It’s Saturday, December twenty-sixth. This is Daymark.\n\nJapan’s cabinet has approved a draft budget of nearly a hundred and fifty-two trillion yen. That’s up by about a quarter against the previous opening budget, before any extra spending added during the year. What I’d look at is how Tokyo plans to pay for it. The finance ministry expects nearly a hundred trillion yen in tax and stamp receipts and proposes a little under forty trillion yen in new bonds. This is the first annual budget proposal since we got the five-year investment figures. Watch what parliament approves, and whether the tax receipts come in as forecast.\n\nHere in Qatar, Doha has written to the United Nations about the Al Shamal, the gas carrier it says Iran targeted earlier this week. It has sent the same letter to the secretary-general and the president of the Security Council. We know where Doha has taken its complaint. Any confirmed information on the ship and its cargo would tell us more about the effect on shipping.\n\nIn Sudan, fighting broke out near a crossing into Ethiopia. Reuters reports that the Sudanese army and local residents said the Rapid Support Forces attacked from the Ethiopian side. Both armed sides claimed victory, and Reuters couldn’t verify their battlefield accounts. Ethiopia’s prime minister also called Qatar’s Amir on Friday. The official account says they discussed regional security and diplomacy. It gives no specific details about the border fighting.\n\nThere’s a story about how to finance a big data centre. Bloomberg reports that SoftBank has put the planned listing of S B Energy on hold. The developer says its first phase in Ohio is still on track for twenty twenty-eight. Nvidia has pledged credit support that kicks in in stages, as certain conditions are met. One of those conditions is having buildings ready for service. The question now is who puts up the money for the work that comes first.\n\nIn Henan province, McDonald’s China wants to end a franchise deal and buy assets to run the affected stores itself. Some restaurants have already shortened their hours or temporarily closed. The company says the franchisee is responsible for wages and supplier bills during the changeover. We’ll see what a deal covers once it’s signed and whether stores go back to normal hours.\n\nAnd winter storms kept disrupting American flights on Christmas Day. Minneapolis had already forecast more than fifty thousand people going through security on Sunday. A lot of travellers will be coming back from the holiday just as airlines are catching up from the bad weather.\n\nBefore you go, picture a dune in Oman that hums as the sand slides. In an experiment, researchers brought some of its sand back to the lab and shook it through a sieve. They let grains of roughly the same size slide down a slope. The jumble of pitches from the unsorted sand gave way to a much clearer low tone. The experiment is in Curiosity Corner. And there’s a separate Long View on how the French phone bill paid for train bookings and other online services in the nineteen eighties. I’ll leave you there.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-briefing-990b19a9e5be.mp3",
-          "duration": 212.33
+          "src": "audio/120/am_michael-briefing-203604f998a7.mp3",
+          "duration": 206.38
         }
       }
     },
-    "qatar-airways-hong-kong-third-daily": {
-      "title": "Qatar Airways plans a third daily flight to Hong Kong",
-      "text": "Qatar Airways has announced an extra daily departure to Hong Kong, with the change coming in two steps. On the fourth of March, two flights a week are added to the existing fourteen. On the fifteenth of June, the new service becomes daily, taking the route to twenty-one a week. The added flight leaves Doha at seven fifteen in the evening and arrives in Hong Kong at seven fifty-five the next morning. Heading back, passengers leave Hong Kong at nine twenty-five in the morning and arrive in Doha at one twenty-five in the afternoon. A new departure time matters when you connect. It changes which inbound flights can feed the route, and where passengers can go after they land. That is alongside the straightforward increase in available seats. Qatar Airways is putting an Airbus A three-fifty nine hundred on the additional service. The published timetable tells us what the airline intends to offer. The summer will show which connections people actually use.",
+    "japan-fy2027-cabinet-budget": {
+      "title": "Japan’s cabinet signs off on a ¥151.7 trillion draft budget",
+      "text": "Japan’s cabinet approved a budget proposal of about a hundred and fifty-two trillion yen on Friday. It goes to parliament next. The twenty-four percent increase is a comparison with last year’s original budget. Japan added spending during that year through supplementary budgets, so the comparison with what the government ultimately spent will be different. Now look at the revenue side. The draft counts on just under a hundred trillion yen in tax and stamp receipts and proposes about thirty-nine and a half trillion in new bonds. At the same time, the line for servicing government debt rises to about thirty-five trillion yen. Yesterday’s edition covered the size of the investment strategy over five years. Friday’s proposal gives us something we can follow next year: what the cabinet actually wants to put in the first annual budget, how it plans to pay for it, and whether those expected tax receipts materialise.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-qatar-airways-hong-kong-third-daily-a0fb230e75c0.mp3",
-          "duration": 63.38
+          "src": "audio/120/am_michael-japan-fy2027-cabinet-budget-78e9fed86e6a.mp3",
+          "duration": 61.2
         }
       }
     },
-    "oman-al-tarf-search": {
-      "title": "Two Indian crew members are missing after a tanker attack off Oman",
-      "text": "Two Indian seafarers were still missing on Thursday after an attack on a tanker off Oman. The ship is the Al Tarf, which sails under the Nicaraguan flag. India’s foreign ministry says it had thirteen Indian seafarers aboard. Eight were brought ashore safely and three were receiving treatment for injuries. Omani authorities were searching for the missing crew members. India’s shipping minister said the tanker was at anchor off Shinas when it was struck. The first priority is the search. There are also open questions about the circumstances of the attack and who was responsible. The Associated Press reported a separate incident involving a tugboat in the area, with its crew reported safe. This also follows the incident involving the Qatari gas carrier Al Shamal. Each case has its own account and needs its own confirmation. Look for an update from the search teams and for findings from authorities or the vessel operator.",
+    "qatar-al-shamal-un-letters": {
+      "title": "Qatar takes its Al Shamal complaint to the UN",
+      "text": "Qatar says it has sent the same letter to the United Nations secretary-general and to the president of the Security Council. The letters concern the Al Shamal, a ship that carries liquefied natural gas and is jointly owned by the Qatari shipping company Nakilat. Qatar’s foreign ministry had already blamed Iran over the incident in the Gulf earlier this week. Friday’s announcement tells us that Doha has now taken that complaint to the United Nations. Qatar argues that an attack on a commercial energy carrier can threaten maritime navigation and energy supplies. There’s a practical distinction here. A diplomatic letter tells us what a government is putting on the international record. The condition of the ship, the status of its cargo and any impact on future sailings would come from different evidence. Watch for those updates from the operator, and for any response from the Security Council.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-oman-al-tarf-search-3c0e1e281b77.mp3",
-          "duration": 61.78
+          "src": "audio/120/am_michael-qatar-al-shamal-un-letters-a0aa953cc958.mp3",
+          "duration": 59.9
         }
       }
     },
-    "ukraine-christmas-ceasefire-first-day": {
-      "title": "Russia and Ukraine accuse each other of breaking the Christmas truce",
-      "text": "Russia and Ukraine have begun the first of three planned holiday ceasefires. The Christmas pause is supposed to last two days. Reuters said no major strikes or assaults were reported on Thursday. Officials on both sides nevertheless said the other had broken the truce. The news agency could not verify those reports independently. Ukraine’s president said most of the front was calm while also reporting that civilians had been killed in attacks near the front. The pause followed a barrage the day before that hit cities including Kyiv. The difference between an end to the big attacks and continued fighting near the front matters to the people living through it. The agreement also calls for short pauses around New Year and Orthodox Christmas. Kyiv called for the separate pauses to turn into one continuous ceasefire, and European leaders backed that call. For now, the test is whether the planned pauses hold and whether anyone agrees to extend them.",
+    "sudan-ethiopia-gallabat-clashes": {
+      "title": "Sudan’s rivals clash near a crossing into Ethiopia",
+      "text": "Sudan’s civil war flared on Friday near a crossing into Ethiopia. Sudan’s military and local residents told Reuters the rival Rapid Support Forces had launched an attack from the Ethiopian side. Both armed sides claimed a victory. Reuters could not independently verify their accounts of what happened on the battlefield. On the Ethiopian side, residents and a local official described artillery damage. Sudan called for emergency meetings at the African Union and the Arab League. There’s a Doha connection on the diplomatic side. Ethiopia’s prime minister called Qatar’s Amir on Friday and the two discussed regional security and the use of diplomacy. The public Qatari account gives no specific details about the border fighting. The next things to look for are a better account of what happened to people living near the crossing and whether any of the requested meetings leads to a concrete effort to contain the fighting.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-ukraine-christmas-ceasefire-first-day-917e5b865da2.mp3",
-          "duration": 62.35
+          "src": "audio/120/am_michael-sudan-ethiopia-gallabat-clashes-a220cf20e98d.mp3",
+          "duration": 62.45
         }
       }
     },
-    "japan-five-year-investment-plan": {
-      "title": "Japan lays out ¥38 trillion in projected public investment",
-      "text": "There are two big numbers in Japan’s new investment plan. The first is thirty-eight trillion yen. That’s the amount of spending the government can currently project for itself over the five years starting in April. The second is a hundred and sixty trillion yen, which is the government’s expectation for public and private investment put together. It includes spending that depends on companies making their own decisions. The government wants to give those companies enough visibility to plan projects that take several years, in fields such as artificial intelligence and semiconductors. Reuters says part of the funding would come through a special account sized at roughly twenty trillion yen over five years. Temporary borrowing would provide some of that money, with gains from the central bank’s sales of exchange-traded funds earmarked to help repay it. The first test comes with the new budget. After that, watch which projects receive funding and whether investors commit as much as the projections assume.",
+    "softbank-sb-energy-listing-pause": {
+      "title": "SoftBank puts SB Energy’s listing on hold, Bloomberg reports",
+      "text": "Bloomberg reports that SoftBank has put the planned listing of its data centre developer, S B Energy, on hold. S B Energy told Bloomberg that it still plans to get the first part of its Ohio campus online in twenty twenty-eight. You can understand why both things can be true by looking at the order in which money moves. The developer needs funding to prepare the land, secure power and put up buildings before a tenant can use them. Nvidia has disclosed up to a hundred and five billion dollars of credit support covering part of the campus. Nvidia says that guarantee comes into effect in phases as certain conditions are met, including data centres becoming ready for service. That is different from cash the developer can spend today. With the flotation reportedly on hold, the next useful update is how the early work will be funded and whether the first phase is still hitting its milestones.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-japan-five-year-investment-plan-0b7317554036.mp3",
-          "duration": 65.3
+          "src": "audio/120/am_michael-softbank-sb-energy-listing-pause-c8ea90581608.mp3",
+          "duration": 59.47
         }
       }
     },
-    "trump-chip-export-signing-pledge": {
-      "title": "Trump says he will sign the bill tightening AI chip export controls",
-      "text": "Donald Trump said on Thursday that he plans to sign the export controls bill that Congress sent him. The measure deals with several ways a company can get access to advanced chips. There is the obvious one, which is importing the hardware. Then there is renting access over the internet while the chips stay in someone else’s data centre. The bill calls for rules on that second kind of transaction as well. It also addresses restrictions on the equipment used to make chips, which puts suppliers in other countries in the picture. China’s embassy has warned of countermeasures. Separately, China’s commerce ministry confirmed the extension of the tariff truce. Reuters reports that the truce does not cover export controls. The markets have the president’s intention to sign. The next milestones are the act taking effect, the rules that follow, and whether Beijing issues an actual measure in response.",
+    "mcdonalds-henan-franchise-buyback": {
+      "title": "McDonald’s China seeks to take over a Henan franchise",
+      "text": "McDonald’s China says it has started the process of ending the franchise rights of Mailejia, an operator in Henan province. The company told Chinese outlets it was in talks to buy assets from the franchisee and run the affected restaurants itself. Some locations have already shortened their hours or closed temporarily. The parent company says the franchisee took those decisions and remains responsible for paying workers and suppliers during the transition. That makes the handover a bigger job than putting a different company name on the paperwork. The stores still need people on shift, deliveries coming in and predictable hours for customers. Customers can see the restaurant’s brand every day without knowing which company handles those obligations. A deal would bring day-to-day control of the affected sites back to McDonald’s China. Friday’s statement gives us the direction of travel. Watch for a completed agreement and for actual operating hours to recover.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-trump-chip-export-signing-pledge-737b5dd1b4b4.mp3",
-          "duration": 58.73
+          "src": "audio/120/am_michael-mcdonalds-henan-franchise-buyback-50c78d421142.mp3",
+          "duration": 63.84
         }
       }
     },
-    "uk-boxing-day-retail-spending-forecast": {
-      "title": "UK Boxing Day sales forecast to fall 2.1%",
-      "text": "British retailers are about to find out how Boxing Day spending compares with last year. VoucherCodes expects consumers to spend three point seven three billion pounds on the day, about two percent less than a year ago. The trade publication The Industry Fashion reported that forecast on Thursday. One detail stands out. The same forecast puts the larger number of shoppers on Sunday, the twenty-seventh, but puts more spending on Boxing Day itself. More people passing through a shop or opening a website can make a promotion look busy. Whether they spend, and how much, is a separate question. The publication also reported that many of the store managers surveyed by M R I Software see customers spreading their holiday shopping across a longer period. That is what the managers report seeing. Saturday’s result still needs to come in. Once it does, you can compare traffic and sales and see whether the pattern actually held.",
+    "us-christmas-storm-flight-recovery": {
+      "title": "U.S. flight disruption continues into the holiday weekend",
+      "text": "Winter weather is still interrupting flights in the United States after Christmas Day. The Associated Press cited nearly five hundred delays and about sixty cancellations from FlightAware during a single four-hour stretch on Friday afternoon. That tells you what was happening at that point in the day. At the same time, airports are preparing for people to return after the holiday. Minneapolis had forecast more than fifty thousand passengers through security on Sunday, its busiest day after Christmas. That estimate was made before the storms, and it includes people starting their trip at the airport. When a flight is cancelled, passengers still need seats on other flights, and the aircraft and crew may be out of position for their next trip. Clearing weather can let an airport handle more flights again, but airlines still have a schedule to rebuild. Watch whether the disruption eases ahead of the Sunday rush.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-uk-boxing-day-retail-spending-forecast-db99b3b7df79.mp3",
-          "duration": 61.73
+          "src": "audio/120/am_michael-us-christmas-storm-flight-recovery-8df87dc2a73a.mp3",
+          "duration": 58.87
         }
       }
     },
-    "history-svalbard-seed-vault-first-withdrawal": {
-      "title": "The seed vault’s first withdrawal",
-      "text": "The seed vault’s first withdrawal\n\nA seed collection near Aleppo lost its home during the Syrian war. Duplicates stored in the Arctic let researchers grow it again in two other countries.\n\nA collection farmers could draw on. At Tel Hadia, outside Aleppo, the International Center for Agricultural Research in the Dry Areas maintained samples of wheat, barley, chickpeas, lentils and other crops from the Fertile Crescent. Each sample represented a distinct entry in a working collection. Breeders and researchers could request material to look for useful traits. The collection’s value depended on researchers being able to grow and distribute it.\n\nThe copies went north. Norway opened the Svalbard Global Seed Vault in 2008. It grew out of earlier Nordic work on storing seed duplicates and an international treaty on crop genetic resources. The vault gave existing genebanks a place to store copies under their own control. The Aleppo collection was among the early depositors. As war threatened access to Tel Hadia, staff and partners worked to send more duplicates abroad, including to Turkey.\n\nGetting the seeds back was the first step. In 2015 the research centre made the vault’s first withdrawal. Some 38,000 sample entries were returned to teams working in Lebanon and Morocco. A packet from cold storage could restart a line. It took suitable growing conditions, staff and repeated cultivation to build up enough fresh seed for distribution and to preserve it over time.\n\nReopening the collection. More seeds were withdrawn in 2017 and 2019. The Crop Trust says that backups across sites preserved almost 99 percent of the original sample entries. As the two new sites multiplied seeds, they could make them available to researchers again. The vault made a recovery possible. The field stations, the people who ran them and the years of growing work turned the stored copies back into a usable collection.",
+    "history-minitel-phone-bill": {
+      "title": "How France put online services on the phone bill",
+      "text": "How France put online services on the phone bill\n\nThe state phone operator offered a free terminal and a better phone book. Then it gave independent companies a way to get paid by the people who used it.\n\nStart with something people already need. Imagine sitting at a cream-coloured terminal, dialing a service and typing the name of someone whose phone number you need. In France in the early nineteen eighties, a phone subscriber could get one of these Minitel terminals free of charge. The electronic directory gave people an immediate reason to connect. The system could then reach a household through the same phone line it already used.\n\nMake it possible for a second business to earn. Buying a railway ticket meant typing a short code for the French railway. Newspapers set up their own services. The operator made these services feasible for smaller providers by collecting charges through the phone bill and sending providers a share. A company could build a service, reach people who already had a terminal and collect fees without having to build a billing system of its own.\n\nThe same organisation ran the network and collected the money. A French Senate report counted six and a half million terminals and twenty-six thousand services in nineteen ninety-six. Providers could run their own servers within the operator’s rules. Customers connected to those servers through a national network that still relied on gateways and a central operator. That combination made selling an online service easier and concentrated a lot of power over how the service reached its customers.\n\nWhat the switch to the web changed. France ended the service in twenty twelve. The internet gave publishers a way to reach people beyond one national phone network and left them to figure out how to charge. The Minitel system had solved two problems at once. It gave customers an inexpensive way to get online and businesses a reliable way to collect small amounts of money. A useful terminal got people in the door. The phone bill gave someone else a reason to build what they found there.",
       "recordings": {
         "am_michael": {
-          "src": "audio/119/am_michael-history-svalbard-seed-vault-first-withdrawal-f0430623e728.mp3",
-          "duration": 130.73
+          "src": "audio/120/am_michael-history-minitel-phone-bill-9f1b962cf162.mp3",
+          "duration": 135.19
         }
       }
     }

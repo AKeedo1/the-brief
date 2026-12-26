@@ -1,12 +1,12 @@
 {
   "date": {
-    "display": "Friday, 25 December 2026",
-    "edition": "119",
-    "updated": "7:05 AM"
+    "display": "Saturday, 26 December 2026",
+    "edition": "120",
+    "updated": "7:07 AM"
   },
-  "worldSentence": "Qatar Airways plans three daily flights to Hong Kong from June, Japan put a figure on its investment push, and the first Ukraine holiday truce brought reports of local fighting.",
-  "standfirst": "What the additional Hong Kong departure changes, how Japan plans to fund its growth strategy, and why an underwater spider’s air supply lasts so long.",
-  "listenTime": "12 min",
+  "worldSentence": "Japan’s cabinet approved its largest draft budget, Qatar raised the Al Shamal attack at the UN, and SoftBank has reportedly paused a listing tied to its Ohio AI project.",
+  "standfirst": "How Tokyo plans to fund next year’s spending, what changes when a restaurant chain takes back a franchise, and why some dunes hum when sand slides.",
+  "listenTime": "4 min",
   "coverage": [
     {
       "count": 1,
@@ -34,228 +34,236 @@
     }
   ],
   "connected": {
-    "title": "Three numbers to watch",
+    "title": "What the figures actually measure",
     "signals": [
       {
-        "label": "HONG KONG",
-        "value": "21/week",
-        "text": "Qatar Airways’ planned flight frequency from Doha by 15 June."
-      },
-      {
         "label": "JAPAN",
-        "value": "¥38tn",
-        "text": "The five-year estimate of government spending under Japan’s growth strategy."
+        "value": "¥151.7tn",
+        "text": "General-account spending in the cabinet’s fiscal 2027 draft."
       },
       {
-        "label": "UK RETAIL",
-        "value": "£3.73bn",
-        "text": "The Boxing Day retail spending forecast reported Thursday."
+        "label": "OHIO",
+        "value": "$105bn",
+        "text": "The maximum credit support Nvidia disclosed for part of SB Energy’s campus."
+      },
+      {
+        "label": "MINNEAPOLIS",
+        "value": "50,000+",
+        "text": "Passengers the airport expected to screen on Sunday before the Christmas storms."
       }
     ],
-    "note": "The figures describe a schedule, a spending plan and a forecast, respectively."
+    "note": "The first is a spending proposal, the second is a conditional guarantee, and the third is a passenger forecast."
   },
   "stories": [
     {
       "number": "01",
-      "id": "qatar-airways-hong-kong-third-daily",
-      "category": "Aviation & tourism",
-      "sourceNote": "Qatar Airways",
-      "title": "Qatar Airways plans a third daily flight to Hong Kong",
-      "changed": "Qatar Airways said Thursday it will raise Doha–Hong Kong service from 14 to 16 flights a week on 4 March 2027, then to 21 on 15 June.",
-      "matters": "A third departure each day adds a connection option through Doha and increases planned flight frequency by half.",
-      "watch": "Watch how the added flights fill and whether the extra choice changes which Doha connections passengers use.",
+      "id": "japan-fy2027-cabinet-budget",
+      "category": "Economy & markets",
+      "sourceNote": "Japan Ministry of Finance · Jiji Press",
+      "title": "Japan’s cabinet signs off on a ¥151.7 trillion draft budget",
+      "changed": "The cabinet approved the fiscal 2027 proposal on Friday, up 24% from the previous initial general-account budget. It proposes ¥39.5 trillion in new government bonds.",
+      "matters": "The draft puts a first-year figure on Tokyo’s investment plans while budgeting for higher debt-service costs and counting on rising tax receipts.",
+      "watch": "Watch what parliament approves and how tax receipts track the finance ministry’s forecast after April.",
       "background": {
-        "title": "A third departure can open a different set of connections",
-        "text": "Qatar Airways says the additional A350-900 service will leave Doha at 7:15 pm and arrive in Hong Kong at 7:55 am the next day. The return leaves Hong Kong at 9:25 am and reaches Doha at 1:25 pm. Those timings determine which itineraries the extra frequency can help, alongside the seats it adds.",
-        "known": "The airline began serving Hong Kong in 2006 with seven weekly flights.",
-        "new": "The extra pair of weekly flights will initially run on Thursdays and Saturdays. From 15 June the added service is scheduled to run daily.",
-        "unknown": "The announcement gives the schedule and aircraft type. It leaves demand, fares and any change in the mix of connecting passengers open."
+        "title": "Read the comparison before reading the growth rate",
+        "text": "The 24% compares one opening budget with another. Supplementary spending changes the comparison with the full current year. The Ministry of Finance projects ¥99.8 trillion in tax and stamp receipts and sets aside ¥34.7 trillion for debt service, up 10.8% from the prior initial plan.",
+        "known": "Thursday’s plan put projected public spending under Japan’s growth strategy at ¥38 trillion over five years.",
+        "new": "Friday’s filing shows the cabinet’s first annual budget proposal and how it would finance the general account.",
+        "unknown": "Parliament still has to act. Actual receipts and later supplementary budgets will change the full-year picture."
       },
       "evidence": {
         "left": {
-          "label": "Eastbound",
-          "text": "The extra service offers an evening departure from Doha and a morning arrival in Hong Kong."
+          "label": "¥39.5tn",
+          "text": "New bonds in the draft, up from ¥29.6 trillion in the previous initial budget."
         },
         "right": {
-          "label": "Westbound",
-          "text": "The return lands in Doha early in the afternoon, giving travellers another window for onward connections."
+          "label": "¥34.7tn",
+          "text": "Budgeted debt service, including principal and interest. The figure measures a different obligation from new borrowing."
         }
       },
       "sources": [
         {
-          "label": "Qatar Airways · route announcement and flight timings",
-          "url": "https://www.qatarairways.com/press-releases/en-WW/278756-qatar-airways-to-increase-hong-kong-flights-to-21-weekly-services-in-2027/"
+          "label": "Japan Ministry of Finance · draft general-account table",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/03.pdf#page=1"
+        },
+        {
+          "label": "Jiji Press · cabinet decision and budget figures",
+          "url": "https://www.nippon.com/en/articles/-/59546"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "A new departure window for Hong Kong",
-        "note": "Watch how the added flights fill and whether the extra choice changes which Doha connections passengers use.",
+        "title": "Tokyo puts a price on its first full year",
+        "note": "Watch what parliament approves and how tax receipts track the finance ministry’s forecast after April.",
         "break": false
       },
       "lead": true
     },
     {
       "number": "02",
-      "id": "oman-al-tarf-search",
+      "id": "qatar-al-shamal-un-letters",
       "category": "Qatar & Gulf",
-      "sourceNote": "Associated Press · Hindustan Times",
-      "title": "Two Indian crew members are missing after a tanker attack off Oman",
-      "changed": "India’s foreign ministry said Thursday that two of the 13 Indian seafarers aboard the Al Tarf were missing after the attack off Oman. Eight were brought ashore safely and three were injured.",
-      "matters": "Oman is searching for the crew in a busy shipping area days after a separate incident involving a Qatari LNG carrier.",
-      "watch": "Watch for an update from the Omani search teams and any verified account of who was responsible.",
+      "sourceNote": "Qatar News Agency · Qatar Ministry of Foreign Affairs",
+      "title": "Qatar takes its Al Shamal complaint to the UN",
+      "changed": "Qatar said Friday it had written to the UN secretary-general and Security Council president over the attack on the Qatari LNG carrier Al Shamal, which Doha attributes to Iran.",
+      "matters": "The letters formally bring a Qatari complaint about commercial shipping in the Gulf to the Security Council’s attention.",
+      "watch": "Watch for a Security Council response and any vessel or cargo update from the operator.",
       "sources": [
         {
-          "label": "Associated Press · the Al Tarf and a separate incident",
-          "url": "https://apnews.com/article/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
+          "label": "Qatar News Agency via The Peninsula · letters to the UN",
+          "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un%2C-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
         },
         {
-          "label": "Hindustan Times · India’s statement and the Omani search",
-          "url": "https://www.hindustantimes.com/india-news/matter-of-grave-concern-india-condemns-attack-on-oman-bound-tanker-carrying-13-indians-2-missing-101798127501166-amp.html"
+          "label": "Qatar Ministry of Foreign Affairs · December 23 statement",
+          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
         }
       ],
       "group": {
         "label": "Qatar & Gulf",
-        "title": "Search and rescue off Oman",
-        "note": "Watch for an update from the Omani search teams and any verified account of who was responsible.",
+        "title": "The diplomatic response to the tanker attack",
+        "note": "Watch for a Security Council response and any vessel or cargo update from the operator.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "ukraine-christmas-ceasefire-first-day",
+      "id": "sudan-ethiopia-gallabat-clashes",
       "category": "World affairs",
-      "sourceNote": "Reuters · Associated Press",
-      "title": "Russia and Ukraine accuse each other of breaking the Christmas truce",
-      "changed": "The first of three planned two-day holiday pauses was underway Thursday. Reuters reported no major attacks that day, while both sides alleged local violations that Reuters could not independently verify.",
-      "matters": "A pause in large attacks offers some relief after strikes on Ukraine’s power system. Fighting near the front remains a risk.",
-      "watch": "Watch whether the next pause around New Year goes ahead and whether the parties agree to longer quiet periods.",
+      "sourceNote": "Reuters · Amiri Diwan",
+      "title": "Sudan’s rivals clash near a crossing into Ethiopia",
+      "changed": "Reuters reported fighting near Al-Qallabat on Friday. Sudan’s army and local residents said the Rapid Support Forces attacked from Ethiopian territory. Both armed sides claimed victory, which Reuters could not verify.",
+      "matters": "Ethiopian residents also reported damage from shelling, raising the risk that fighting in eastern Sudan draws in its neighbour.",
+      "watch": "Sudan asked for emergency regional meetings. Watch whether they take place and whether there is an independently verified update from the border.",
       "sources": [
         {
-          "label": "Reuters · competing accounts from both sides",
-          "url": "https://www.investing.com/news/world-news/us-to-monitor-christmas-ceasefire-in-ukraine-kyiv-says-5103696"
+          "label": "Reuters · fighting and accounts from both sides",
+          "url": "https://www.streetinsider.com/Reuters/Sudans%2Bmilitary%2Bsays%2BRSF%2Bcrossed%2Bborder%2Bfrom%2BEthiopia%2Band%2Bfighting%2Bcontinues/27514719.html"
         },
         {
-          "label": "Associated Press · first day and calls for a longer truce",
-          "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
+          "label": "Amiri Diwan · the Amir’s call with Ethiopia’s prime minister (Arabic)",
+          "url": "https://www.diwan.gov.qa/briefing-room/news/calls/2026/december/25/hh-the-amir-receives-call-from-prime-minister-of-ethiopia"
         }
       ],
       "group": {
         "label": "World affairs",
-        "title": "The first holiday pause faces conflicting accounts",
-        "note": "Watch whether the next pause around New Year goes ahead and whether the parties agree to longer quiet periods.",
+        "title": "Sudan’s war presses against another border",
+        "note": "Sudan asked for emergency regional meetings. Watch whether they take place and whether there is an independently verified update from the border.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "japan-five-year-investment-plan",
-      "category": "Economy & markets",
-      "sourceNote": "Reuters",
-      "title": "Japan lays out ¥38 trillion in projected public investment",
-      "changed": "A government panel on Thursday saw a five-year estimate of ¥38 trillion in public spending from April 2027. Tokyo expects combined state and private investment to reach ¥160 trillion over the period.",
-      "matters": "The plan aims to draw private capital into fields including chips and AI by giving companies more visibility on public funding.",
-      "watch": "Watch the fiscal 2027 budget, project awards and private investment commitments.",
+      "id": "softbank-sb-energy-listing-pause",
+      "category": "AI & technology",
+      "sourceNote": "Bloomberg · Nvidia SEC filing",
+      "title": "SoftBank puts SB Energy’s listing on hold, Bloomberg reports",
+      "changed": "Bloomberg reported Friday that SoftBank had paused the planned flotation of its data-centre developer. SB Energy says the first phase of its Ohio campus for OpenAI is still on track for 2028.",
+      "matters": "The project needs capital before buildings can earn lease revenue, and Nvidia’s credit support takes effect in stages as conditions are met.",
+      "watch": "Watch for financing commitments and evidence that the first buildings and their power will be ready on schedule.",
       "background": {
-        "title": "The numbers measure different things",
-        "text": "The ¥38 trillion estimate covers government spending that officials can currently project. Part of the funding would run through a special account planned at roughly ¥20 trillion over the same five years. Reuters reports that Japan would partly finance it with bridge bonds and earmark gains linked to the central bank’s sales of exchange-traded funds for repayment.",
-        "known": "The government presented its five-year public-spending estimate on Thursday.",
-        "new": "The figures show both the proposed public contribution and the much larger amount of combined investment the strategy seeks.",
-        "unknown": "Future budgets, business commitments and the projects that receive funding will determine how much is spent."
+        "title": "The developer has to fund work before the guarantee takes effect",
+        "text": "Nvidia disclosed credit support for land, power and building shells covering about 4.25 gigawatts at the Ohio campus. Nvidia says the guarantees take effect in phases as conditions are met, including facilities becoming ready for service. Exposure then falls as OpenAI makes lease payments.",
+        "known": "The guarantee terms were disclosed in August. They cover part of the larger campus.",
+        "new": "Bloomberg reports the stock-market route is on hold. SoftBank declined to comment and the developer is sticking with its 2028 first-phase target.",
+        "unknown": "The timing of a listing, the funding mix for the construction phases and the actual in-service dates remain open."
       },
       "evidence": {
         "left": {
-          "label": "¥38 trillion",
-          "text": "Government spending officials can currently project over five years."
+          "label": "Construction",
+          "text": "Funding is needed while land, power and buildings are prepared."
         },
         "right": {
-          "label": "¥160 trillion",
-          "text": "The estimated total from both government and private investors over the same period."
+          "label": "Credit support",
+          "text": "Nvidia’s $105 billion cap is conditional and covers commitments as they take effect."
         }
       },
       "sources": [
         {
-          "label": "Reuters · the spending estimates presented on Thursday",
-          "url": "https://www.marketscreener.com/news/japan-plans-235-billion-five-year-spending-blitz-to-power-growth-ce7959dbd98ffe21"
+          "label": "Bloomberg via Energy Connects · listing pause and the developer’s response",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+        },
+        {
+          "label": "Nvidia SEC filing · which work its guarantee covers and when it takes effect",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm"
         }
       ],
       "group": {
-        "label": "Economy & markets",
-        "title": "Japan puts figures on its investment strategy",
-        "note": "Watch the fiscal 2027 budget, project awards and private investment commitments.",
+        "label": "AI & technology",
+        "title": "The financing behind a new AI campus",
+        "note": "Watch for financing commitments and evidence that the first buildings and their power will be ready on schedule.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "trump-chip-export-signing-pledge",
-      "category": "AI & technology",
-      "sourceNote": "Reuters · GovInfo · Greenberg Traurig",
-      "title": "Trump says he will sign the bill tightening AI chip export controls",
-      "changed": "President Trump said Thursday he would sign the measure Congress sent him. China’s embassy warned of countermeasures, and China’s commerce ministry separately confirmed the trade truce extension.",
-      "matters": "The bill would tighten controls on selected chip exports and require rules for certain remotely accessed computing power.",
-      "watch": "Watch for enactment, Commerce Department guidance and any formal measures from Beijing.",
+      "id": "mcdonalds-henan-franchise-buyback",
+      "category": "Business & consumer",
+      "sourceNote": "The Paper · Beijing News",
+      "title": "McDonald’s China seeks to take over a Henan franchise",
+      "changed": "McDonald’s China said Friday it had begun ending Mailejia’s franchise rights and was discussing buying assets to run the affected restaurants directly.",
+      "matters": "Some outlets shortened hours or closed temporarily, making continuity for diners, staff and suppliers an immediate issue.",
+      "watch": "Watch for a signed handover and which stores return to regular hours. The company says the terms are still under discussion.",
       "background": {
-        "title": "Paying to use a chip can fall under the rules",
-        "text": "The bill covers physical shipments and directs the Commerce Department to issue rules on remote access to certain advanced chips. It also addresses controls for chipmaking equipment supplied by allied countries. Reuters reports that the tariff truce leaves export controls outside its scope.",
-        "known": "Congress sent the enrolled bill to the president, and Trump said Thursday he plans to sign it.",
-        "new": "The signing pledge follows uncertainty earlier in the week. China has publicly warned of a response.",
-        "unknown": "A signature, implementing rules and any concrete response from China remain to be seen."
+        "title": "The stores have to keep operating through a change of control",
+        "text": "McDonald’s China told The Paper that Mailejia remains responsible for wages and supplier payments during the transition. It attributed the reduced hours and temporary closures to Mailejia. A proposed purchase would transfer the affected operations to McDonald’s China.",
+        "known": "Mailejia operates the affected restaurants under a franchise agreement.",
+        "new": "The parent company confirmed it had begun termination proceedings and was negotiating an asset purchase.",
+        "unknown": "The purchase terms, transition timetable and full list of affected restaurants remain open."
       },
       "evidence": {
         "left": {
-          "label": "Hardware",
-          "text": "The bill adds requirements around licences for certain advanced chips and addresses the controls on tools used to make them."
+          "label": "Existing obligations",
+          "text": "The franchisee is responsible for staff wages and supplier settlements during the transition, according to McDonald’s China."
         },
         "right": {
-          "label": "Cloud access",
-          "text": "It calls for rules on when certain overseas entities would need a licence to use covered computing hardware remotely."
+          "label": "Proposed transfer",
+          "text": "McDonald’s China says it wants to buy assets and operate the affected stores itself."
         }
       },
       "sources": [
         {
-          "label": "Reuters · the signing pledge and China’s response",
-          "url": "https://www.streetinsider.com/Reuters/Trump%2Bto%2Bsign%2Bchip%2Bexport%2Bcontrols%2Binto%2Blaw%2B%27soon%2C%27%2BNBC%2BNews%2Breports/27514593.html"
+          "label": "The Paper · McDonald’s China statement and the operating transition",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34788340"
         },
         {
-          "label": "GovInfo · the enrolled bill sent to the president",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
-        },
-        {
-          "label": "Greenberg Traurig · how chip, equipment and cloud rules would work",
-          "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+          "label": "Beijing News · regional closures and the company’s response",
+          "url": "https://www.bjnews.com.cn/detail/1798209474169909.html"
         }
       ],
       "group": {
-        "label": "AI & technology",
-        "title": "The chip bill reaches beyond shipments",
-        "note": "Watch for enactment, Commerce Department guidance and any formal measures from Beijing.",
+        "label": "Business & consumer",
+        "title": "A handover across restaurants in Henan",
+        "note": "Watch for a signed handover and which stores return to regular hours. The company says the terms are still under discussion.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "uk-boxing-day-retail-spending-forecast",
-      "category": "Business & consumer",
-      "sourceNote": "TheIndustry.fashion · VoucherCodes forecast",
-      "title": "UK Boxing Day sales forecast to fall 2.1%",
-      "changed": "TheIndustry.fashion reported Thursday that VoucherCodes expects £3.73 billion in UK retail spending on Boxing Day, 2.1% below last year.",
-      "matters": "The forecast puts higher shopper numbers on Sunday, 27 December, while predicting more spending on Boxing Day itself.",
-      "watch": "Watch how actual sales compare with footfall and with the forecast.",
+      "id": "us-christmas-storm-flight-recovery",
+      "category": "Aviation & tourism",
+      "sourceNote": "Associated Press · Metropolitan Airports Commission",
+      "title": "U.S. flight disruption continues into the holiday weekend",
+      "changed": "Storms on both U.S. coasts disrupted Christmas Day travel. AP reported nearly 500 delays and about 60 cancellations in one four-hour FlightAware snapshot on Friday.",
+      "matters": "Airlines have to recover before another busy travel day. Minneapolis airport had forecast more than 50,000 people through security on Sunday.",
+      "watch": "Watch whether delays ease before Sunday’s return traffic picks up.",
       "sources": [
         {
-          "label": "TheIndustry.fashion · the forecast and the separate survey of store managers",
-          "url": "https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/"
+          "label": "Associated Press · Christmas Day flight disruption and the weekend outlook",
+          "url": "https://apnews.com/article/holiday-travel-christmas-storms-0eebcec812ed50b7eaac1e8b51618dbe"
+        },
+        {
+          "label": "Metropolitan Airports Commission · Minneapolis holiday passenger forecast",
+          "url": "https://metroairports.org/sites/default/files/2026-12/20261218_MAC%20media%20release_MSP%20Airport%20prepares%20for%20surge%20in%20year-end%20holiday%20travel.pdf#page=2"
         }
       ],
       "group": {
-        "label": "Business & consumer",
-        "title": "The post-Christmas rush and what shoppers spend",
-        "note": "Watch how actual sales compare with footfall and with the forecast.",
+        "label": "Aviation & tourism",
+        "title": "Getting holiday schedules back on track",
+        "note": "Watch whether delays ease before Sunday’s return traffic picks up.",
         "break": true
       },
       "lead": false
@@ -264,99 +272,99 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "An underwater spider makes a bubble that works like a gill",
-      "text": "From the research archive. The diving-bell spider carries air from the surface into a silk dome anchored to freshwater plants. As the spider uses up oxygen, dissolved oxygen can move from the water into the bubble. In a 2011 study, the oxygen entering the bubble met the needs of a resting spider, and some spiders stayed inside for more than a day between trips to the surface. The bubble gradually shrinks as nitrogen escapes.",
-      "url": "https://journals.biologists.com/jeb/article-pdf/214/13/2175/1436566/2175.pdf#page=1"
+      "title": "The sand that hums after a slide",
+      "text": "From the research archive. A dune near Tarfaya, Morocco, produced a steady hum at about 105 hertz when sand slid down its face. A dune near Al Ashkharah, Oman, had a much wider mix of grain sizes and made a less distinct sound. When researchers sieved the Omani sand to a narrow size range and ran it down a lab slope, they heard a clear tone near 90 hertz. That experiment showed how sorting grains can narrow the range of sounds.",
+      "url": "https://news.agu.org/press-release/why-singing-sand-dunes-hum-certain-notes/"
     },
     {
-      "label": "Doha this weekend",
-      "title": "Doha’s winter trade fair opens on Saturday",
-      "text": "The Doha Exhibition and Convention Center lists the fair from 26 December to 8 January. Exhibitors will sell winter goods and supplies for Sha’ban and Ramadan.",
-      "url": "https://www.decc.qa/decc-events/doha-winter-trade-fair-2/"
+      "label": "Doha in January",
+      "title": "Katara will bring amber collectors and testing labs together",
+      "text": "Katara’s amber fair runs from 12 to 15 January. The Peninsula reports 125 booths and two on-site laboratories, from Qatar and Poland, to examine and verify pieces for exhibitors and buyers.",
+      "url": "https://thepeninsulaqatar.com/article/25/12/2026/7th-katara-international-amber-exhibition-to-kick-off-on-january-12"
     }
   ],
   "attention": {
-    "title": "Read how the chip bill would govern access through the cloud",
-    "text": "Greenberg Traurig breaks down the bill. Start with its discussion of remote access to see how it reaches transactions in which the customer never takes possession of the hardware.",
-    "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+    "title": "Read the terms of Nvidia’s Ohio guarantee",
+    "text": "Start with the paragraph headed ‘SB Energy Corp. guarantees’ in Nvidia’s filing. It explains what must happen before coverage begins and why the exposure shrinks over time.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm"
   },
   "ignore": {
-    "title": "Holiday trading’s vote on the year ahead",
-    "text": "Thursday’s abbreviated U.S. session tells you where markets closed before Christmas. The specific policy decisions and actual export orders will tell you more about what changed for chipmakers."
+    "title": "The price tag as a construction milestone",
+    "text": "The $500 billion figure attached to the Ohio campus conveys the scale of the ambition. Financing commitments, power readiness and buildings entering service show which parts are moving."
   },
   "history": {
-    "id": "history-svalbard-seed-vault-first-withdrawal",
-    "number": "119",
+    "id": "history-minitel-phone-bill",
+    "number": "120",
     "readTime": "3 min",
-    "era": "2008–19\nSYRIA · NORWAY · LEBANON · MOROCCO",
-    "title": "The seed vault’s first withdrawal",
-    "deck": "A seed collection near Aleppo lost its home during the Syrian war. Duplicates stored in the Arctic let researchers grow it again in two other countries.",
+    "era": "1981–2012\nFRANCE",
+    "title": "How France put online services on the phone bill",
+    "deck": "The state phone operator offered a free terminal and a better phone book. Then it gave independent companies a way to get paid by the people who used it.",
     "sections": [
       {
-        "title": "A collection farmers could draw on",
-        "text": "At Tel Hadia, outside Aleppo, the International Center for Agricultural Research in the Dry Areas maintained samples of wheat, barley, chickpeas, lentils and other crops from the Fertile Crescent. Each sample represented a distinct entry in a working collection. Breeders and researchers could request material to look for useful traits. The collection’s value depended on researchers being able to grow and distribute it."
+        "title": "Start with something people already need",
+        "text": "Imagine sitting at a cream-coloured terminal, dialing a service and typing the name of someone whose phone number you need. In France in the early nineteen eighties, a phone subscriber could get one of these Minitel terminals free of charge. The electronic directory gave people an immediate reason to connect. The system could then reach a household through the same phone line it already used."
       },
       {
-        "title": "The copies went north",
-        "text": "Norway opened the Svalbard Global Seed Vault in 2008. It grew out of earlier Nordic work on storing seed duplicates and an international treaty on crop genetic resources. The vault gave existing genebanks a place to store copies under their own control. The Aleppo collection was among the early depositors. As war threatened access to Tel Hadia, staff and partners worked to send more duplicates abroad, including to Turkey."
+        "title": "Make it possible for a second business to earn",
+        "text": "Buying a railway ticket meant typing a short code for the French railway. Newspapers set up their own services. The operator made these services feasible for smaller providers by collecting charges through the phone bill and sending providers a share. A company could build a service, reach people who already had a terminal and collect fees without having to build a billing system of its own."
       },
       {
-        "title": "Getting the seeds back was the first step",
-        "text": "In 2015 the research centre made the vault’s first withdrawal. Some 38,000 sample entries were returned to teams working in Lebanon and Morocco. A packet from cold storage could restart a line. It took suitable growing conditions, staff and repeated cultivation to build up enough fresh seed for distribution and to preserve it over time."
+        "title": "The same organisation ran the network and collected the money",
+        "text": "A French Senate report counted six and a half million terminals and twenty-six thousand services in nineteen ninety-six. Providers could run their own servers within the operator’s rules. Customers connected to those servers through a national network that still relied on gateways and a central operator. That combination made selling an online service easier and concentrated a lot of power over how the service reached its customers."
       },
       {
-        "title": "Reopening the collection",
-        "text": "More seeds were withdrawn in 2017 and 2019. The Crop Trust says that backups across sites preserved almost 99 percent of the original sample entries. As the two new sites multiplied seeds, they could make them available to researchers again. The vault made a recovery possible. The field stations, the people who ran them and the years of growing work turned the stored copies back into a usable collection."
+        "title": "What the switch to the web changed",
+        "text": "France ended the service in twenty twelve. The internet gave publishers a way to reach people beyond one national phone network and left them to figure out how to charge. The Minitel system had solved two problems at once. It gave customers an inexpensive way to get online and businesses a reliable way to collect small amounts of money. A useful terminal got people in the door. The phone bill gave someone else a reason to build what they found there."
       }
     ],
     "timeline": [
       {
-        "date": "2008",
-        "text": "Norway opens the Svalbard Global Seed Vault. The centre near Aleppo is among the first depositors."
+        "date": "1981–82",
+        "text": "The service begins in Ille-et-Vilaine and rolls out nationally."
       },
       {
-        "date": "2015",
-        "text": "The first withdrawal goes to research teams in Lebanon and Morocco."
+        "date": "1996",
+        "text": "A Senate report counts 6.5 million terminals and 26,000 services."
       },
       {
-        "date": "2017–19",
-        "text": "Additional withdrawals supply the work of rebuilding the collection."
+        "date": "2012",
+        "text": "France shuts down the network on 30 June."
       }
     ],
     "sources": [
       {
-        "label": "Svalbard Global Seed Vault · the treaty, opening and partnership",
-        "url": "https://www.seedvault.no/about/history/"
+        "label": "IEEE Spectrum · the electronic directory and the Kiosk payment system",
+        "url": "https://spectrum.ieee.org/minitel-the-online-world-france-built-before-the-web"
       },
       {
-        "label": "Crop Trust · the Aleppo collection, first withdrawals and restoration",
-        "url": "https://www.croptrust.org/news-events/news/article/an-international-rescue-mission-from-syria-to-svalbard/"
+        "label": "French Senate · terminal distribution, provider payments and 1996 figures",
+        "url": "https://www.senat.fr/rap/o213-2/o213-218.html"
       },
       {
-        "label": "Crop Trust 2015 annual report · the first 38,073 samples withdrawn",
-        "url": "https://www.croptrust.org/fileadmin/uploads/croptrust/Documents/Financial_Annual_Reports/2015-Annual-Report.pdf#page=9"
+        "label": "Le Monde · the national rollout, economics and shutdown",
+        "url": "https://www.lemonde.fr/technologies/article/2012/06/29/le-minitel-faux-frere-d-internet-ferme-definitivement_1718808_651865.html"
       }
     ],
-    "thesis": "Keeping seed copies across borders gave the collection a way to survive. Restoring it still depended on genebanks that could grow and share the seeds."
+    "thesis": "The terminal made it easy to join. The phone bill made it possible for independent providers to earn from the people who joined."
   },
   "threads": [
     {
-      "status": "Hong Kong moves toward three daily Doha flights",
-      "title": "How airlines use new capacity",
-      "text": "Yesterday’s Manchester story covered physical airport capacity. The Doha–Hong Kong announcement shows what airlines do with a different lever, by adding departure times that give passengers more ways through a hub.",
-      "progress": 57
+      "status": "The cabinet has approved its first annual proposal",
+      "title": "Japan’s five-year investment programme",
+      "text": "Thursday gave us Japan’s five-year projection. The 2027 draft now gives parliament spending, revenue and borrowing figures it can approve or amend.",
+      "progress": 61
     },
     {
-      "status": "A search is underway off Oman",
+      "status": "Doha has written to the UN over Al Shamal",
       "title": "Commercial shipping in and around the Gulf",
-      "text": "Yesterday’s Al Shamal story described Doha’s attribution of an attack on a Qatari LNG carrier. The Al Tarf is a separate incident in Omani waters. Follow rescue and operator reports for concrete updates on crew and vessels.",
-      "progress": 63
+      "text": "Track vessel-specific updates and official accounts. Doha’s UN letters concern the Qatari LNG carrier Al Shamal. The rescue operation off Oman covered in Edition 119 concerns another vessel, the Al Tarf.",
+      "progress": 66
     },
     {
-      "status": "Trump says he plans to sign the bill",
-      "title": "Who gets access to advanced AI computing?",
-      "text": "Yesterday the bill was awaiting a decision. The next milestones are enactment and the licensing rules governing hardware, related equipment and remote access.",
-      "progress": 64
+      "status": "The listing pause puts construction funding back in the spotlight",
+      "title": "How AI infrastructure gets financed",
+      "text": "An announced campus, construction financing and a guarantee that takes effect at readiness are three distinct milestones. Watch how SB Energy funds the first phase.",
+      "progress": 58
     }
   ]
 }
