@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Saturday, 26 December 2026",
-    "edition": "120",
-    "updated": "7:07 AM"
+    "display": "Sunday, 27 December 2026",
+    "edition": "121",
+    "updated": "7:02 AM"
   },
-  "worldSentence": "Japan’s cabinet approved its largest draft budget, Qatar raised the Al Shamal attack at the UN, and SoftBank has reportedly paused a listing tied to its Ohio AI project.",
-  "standfirst": "How Tokyo plans to fund next year’s spending, what changes when a restaurant chain takes back a franchise, and why some dunes hum when sand slides.",
+  "worldSentence": "Gulf governments challenged Europe’s carbon rules, China reported slower industrial profit growth, and British Boxing Day footfall fell sharply after a steady morning.",
+  "standfirst": "Which Europe–Gulf flights could face a new carbon cost, what Britain’s shop-visit counts tell us, and how a fish makes a jet of water hit harder.",
   "listenTime": "4 min",
   "coverage": [
     {
@@ -34,236 +34,248 @@
     }
   ],
   "connected": {
-    "title": "What the figures actually measure",
+    "title": "Three numbers to keep in context",
     "signals": [
       {
-        "label": "JAPAN",
-        "value": "¥151.7tn",
-        "text": "General-account spending in the cabinet’s fiscal 2027 draft."
+        "label": "EU AVIATION",
+        "value": "2029",
+        "text": "The proposed start year for wider aviation coverage in the EU emissions market."
       },
       {
-        "label": "OHIO",
-        "value": "$105bn",
-        "text": "The maximum credit support Nvidia disclosed for part of SB Energy’s campus."
+        "label": "CHINESE INDUSTRY",
+        "value": "+4.9%",
+        "text": "November profit growth from a year earlier at larger industrial firms."
       },
       {
-        "label": "MINNEAPOLIS",
-        "value": "50,000+",
-        "text": "Passengers the airport expected to screen on Sunday before the Christmas storms."
+        "label": "UK RETAIL",
+        "value": "−11%",
+        "text": "Year-on-year decline in Boxing Day retail visits by 5 p.m."
       }
     ],
-    "note": "The first is a spending proposal, the second is a conditional guarantee, and the third is a passenger forecast."
+    "note": "The first is a proposed start date. The other two measure a month of company profits and part of a single shopping day."
   },
   "stories": [
     {
       "number": "01",
-      "id": "japan-fy2027-cabinet-budget",
-      "category": "Economy & markets",
-      "sourceNote": "Japan Ministry of Finance · Jiji Press",
-      "title": "Japan’s cabinet signs off on a ¥151.7 trillion draft budget",
-      "changed": "The cabinet approved the fiscal 2027 proposal on Friday, up 24% from the previous initial general-account budget. It proposes ¥39.5 trillion in new government bonds.",
-      "matters": "The draft puts a first-year figure on Tokyo’s investment plans while budgeting for higher debt-service costs and counting on rising tax receipts.",
-      "watch": "Watch what parliament approves and how tax receipts track the finance ministry’s forecast after April.",
+      "id": "gcc-eu-carbon-rules",
+      "category": "Qatar & Gulf",
+      "sourceNote": "GCC Secretariat · European Commission",
+      "title": "Gulf states push back on Europe’s plans to price more flight emissions",
+      "changed": "On Saturday, the six Gulf states urged the EU to limit the reach of several sustainability measures, including its proposal to price emissions on more flights departing Europe.",
+      "matters": "The Commission’s plan could add a cost to covered Europe–Gulf departures. An EU presidency compromise would spare those commercial flights.",
+      "watch": "Watch which routes survive talks between EU lawmakers and member governments. Ministers failed to agree on the broader carbon-market revision in December.",
       "background": {
-        "title": "Read the comparison before reading the growth rate",
-        "text": "The 24% compares one opening budget with another. Supplementary spending changes the comparison with the full current year. The Ministry of Finance projects ¥99.8 trillion in tax and stamp receipts and sets aside ¥34.7 trillion for debt service, up 10.8% from the prior initial plan.",
-        "known": "Thursday’s plan put projected public spending under Japan’s growth strategy at ¥38 trillion over five years.",
-        "new": "Friday’s filing shows the cabinet’s first annual budget proposal and how it would finance the general account.",
-        "unknown": "Parliament still has to act. Actual receipts and later supplementary budgets will change the full-year picture."
+        "title": "The departure airport matters",
+        "text": "The Commission’s July proposal would bring most eligible departures from the European Economic Area to destinations within 5,000 kilometres of Frankfurt into the EU carbon market from 2029. A December compromise from the Irish Council presidency set that expansion aside for commercial flights. The Gulf governments say the global aviation offset scheme should apply.",
+        "known": "Europe already prices emissions on flights within the European Economic Area and certain other routes.",
+        "new": "The GCC added the proposed aviation extension to its objections about the international reach of EU rules.",
+        "unknown": "Final route coverage, exemptions and any effect on airline costs or fares remain open."
       },
       "evidence": {
         "left": {
-          "label": "¥39.5tn",
-          "text": "New bonds in the draft, up from ¥29.6 trillion in the previous initial budget."
+          "label": "European proposal",
+          "text": "The Commission’s climate progress report sets out the route test, proposed start year and exemptions."
         },
         "right": {
-          "label": "¥34.7tn",
-          "text": "Budgeted debt service, including principal and interest. The figure measures a different obligation from new borrowing."
+          "label": "Council negotiations",
+          "text": "The Irish presidency version dropped the commercial route expansion after opposition from member governments. The Council has yet to settle its position."
         }
       },
       "sources": [
         {
-          "label": "Japan Ministry of Finance · draft general-account table",
-          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/03.pdf#page=1"
+          "label": "GCC Secretariat · Saturday’s joint statement",
+          "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/news-2026-12-26-1.aspx"
         },
         {
-          "label": "Jiji Press · cabinet decision and budget figures",
-          "url": "https://www.nippon.com/en/articles/-/59546"
+          "label": "European Commission · proposed aviation coverage and exemptions",
+          "url": "https://climate.ec.europa.eu/areas-action/climate-strategies-targets/progress-climate-action/eu-climate-action-progress-report-2026/chapter-2-eu-emissions-trading-system_en"
+        },
+        {
+          "label": "EU Council presidency · compromise text, page 4",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf#page=4"
+        },
+        {
+          "label": "EU Environment Council · ministers’ December meeting outcome",
+          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "Tokyo puts a price on its first full year",
-        "note": "Watch what parliament approves and how tax receipts track the finance ministry’s forecast after April.",
+        "title": "Carbon costs on international routes",
+        "note": "The six Gulf states are asking Brussels to limit where its rules apply.",
         "break": false
       },
       "lead": true
     },
     {
       "number": "02",
-      "id": "qatar-al-shamal-un-letters",
-      "category": "Qatar & Gulf",
-      "sourceNote": "Qatar News Agency · Qatar Ministry of Foreign Affairs",
-      "title": "Qatar takes its Al Shamal complaint to the UN",
-      "changed": "Qatar said Friday it had written to the UN secretary-general and Security Council president over the attack on the Qatari LNG carrier Al Shamal, which Doha attributes to Iran.",
-      "matters": "The letters formally bring a Qatari complaint about commercial shipping in the Gulf to the Security Council’s attention.",
-      "watch": "Watch for a Security Council response and any vessel or cargo update from the operator.",
+      "id": "osce-chair-deadlock",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "European security body breaks deadlock over its next four chairs",
+      "changed": "The council of the Organization for Security and Co-operation in Europe agreed Saturday to recommend Norway, Azerbaijan, Austria and Armenia as its chairs for 2027 through 2030, AP reported.",
+      "matters": "A functioning chairmanship could help coordinate any future ceasefire monitoring in Ukraine. Russian strikes hit Kyiv after the Christmas pause expired.",
+      "watch": "Foreign ministers still have to approve the slate. Watch whether the planned New Year pause goes ahead. Any monitoring mission would need its own agreement.",
       "sources": [
         {
-          "label": "Qatar News Agency via The Peninsula · letters to the UN",
-          "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un%2C-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
+          "label": "Associated Press · the council decision and remaining approval",
+          "url": "https://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d"
         },
         {
-          "label": "Qatar Ministry of Foreign Affairs · December 23 statement",
-          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
+          "label": "Associated Press · strikes after the Christmas pause",
+          "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0"
         }
       ],
       "group": {
-        "label": "Qatar & Gulf",
-        "title": "The diplomatic response to the tanker attack",
-        "note": "Watch for a Security Council response and any vessel or cargo update from the operator.",
+        "label": "World affairs",
+        "title": "A diplomatic opening as fighting resumes",
+        "note": "A leadership deal clears one hurdle for Europe’s security body.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "sudan-ethiopia-gallabat-clashes",
-      "category": "World affairs",
-      "sourceNote": "Reuters · Amiri Diwan",
-      "title": "Sudan’s rivals clash near a crossing into Ethiopia",
-      "changed": "Reuters reported fighting near Al-Qallabat on Friday. Sudan’s army and local residents said the Rapid Support Forces attacked from Ethiopian territory. Both armed sides claimed victory, which Reuters could not verify.",
-      "matters": "Ethiopian residents also reported damage from shelling, raising the risk that fighting in eastern Sudan draws in its neighbour.",
-      "watch": "Sudan asked for emergency regional meetings. Watch whether they take place and whether there is an independently verified update from the border.",
+      "id": "china-november-industrial-profit",
+      "category": "Economy & markets",
+      "sourceNote": "China National Bureau of Statistics · Reuters",
+      "title": "China’s industrial profit growth slows even as electronics surge",
+      "changed": "China’s statistics bureau said Sunday that profits at larger industrial firms rose 4.9% year on year in November, the slowest since August, according to Reuters.",
+      "matters": "Over the first 11 months of the year, electronics manufacturers doubled profits while automakers’ profits fell 28.5%.",
+      "watch": "Watch whether the next release shows growth spreading beyond the strongest sectors. The report does not establish how much AI demand explains the electronics gains.",
+      "background": {
+        "title": "Compare like with like",
+        "text": "The November figure is a single-month comparison. Across January to November, total profits were up 14.8%, led by gains including electronics and non-ferrous metals. The release covers industrial firms with at least 20 million yuan in annual revenue from their main operations.",
+        "known": "Industry profits rose 16% year on year in the first ten months.",
+        "new": "The eleven-month growth rate slipped to 14.8% after November.",
+        "unknown": "Whether the strongest sectors will keep growing fast enough to offset weak results elsewhere."
+      },
+      "evidence": {
+        "left": {
+          "label": "Electronics · +100%",
+          "text": "Profit growth in computers, communications and other electronic equipment for January to November."
+        },
+        "right": {
+          "label": "Automobiles · −28.5%",
+          "text": "Automotive manufacturing profit growth over the same period."
+        }
+      },
       "sources": [
         {
-          "label": "Reuters · fighting and accounts from both sides",
-          "url": "https://www.streetinsider.com/Reuters/Sudans%2Bmilitary%2Bsays%2BRSF%2Bcrossed%2Bborder%2Bfrom%2BEthiopia%2Band%2Bfighting%2Bcontinues/27514719.html"
+          "label": "National Bureau of Statistics · official figures and sector table",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
         },
         {
-          "label": "Amiri Diwan · the Amir’s call with Ethiopia’s prime minister (Arabic)",
-          "url": "https://www.diwan.gov.qa/briefing-room/news/calls/2026/december/25/hh-the-amir-receives-call-from-prime-minister-of-ethiopia"
+          "label": "Reuters · November comparison and economist commentary",
+          "url": "https://new.streetinsider.com/Reuters/China%27s%2Bindustrial%2Bprofit%2Bgrowth%2Bslows%2Bto%2B3-month%2Blow%2Bin%2BNovember%2Bas%2Bdemand%2Bstays%2Bweak/27514878.html"
         }
       ],
       "group": {
-        "label": "World affairs",
-        "title": "Sudan’s war presses against another border",
-        "note": "Sudan asked for emergency regional meetings. Watch whether they take place and whether there is an independently verified update from the border.",
+        "label": "Economy & markets",
+        "title": "A split inside China’s industrial economy",
+        "note": "The headline profit figure hides sharply different results by sector.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "softbank-sb-energy-listing-pause",
+      "id": "nvidia-editable-video-demo",
       "category": "AI & technology",
-      "sourceNote": "Bloomberg · Nvidia SEC filing",
-      "title": "SoftBank puts SB Energy’s listing on hold, Bloomberg reports",
-      "changed": "Bloomberg reported Friday that SoftBank had paused the planned flotation of its data-centre developer. SB Energy says the first phase of its Ohio campus for OpenAI is still on track for 2028.",
-      "matters": "The project needs capital before buildings can earn lease revenue, and Nvidia’s credit support takes effect in stages as conditions are met.",
-      "watch": "Watch for financing commitments and evidence that the first buildings and their power will be ready on schedule.",
-      "background": {
-        "title": "The developer has to fund work before the guarantee takes effect",
-        "text": "Nvidia disclosed credit support for land, power and building shells covering about 4.25 gigawatts at the Ohio campus. Nvidia says the guarantees take effect in phases as conditions are met, including facilities becoming ready for service. Exposure then falls as OpenAI makes lease payments.",
-        "known": "The guarantee terms were disclosed in August. They cover part of the larger campus.",
-        "new": "Bloomberg reports the stock-market route is on hold. SoftBank declined to comment and the developer is sticking with its 2028 first-phase target.",
-        "unknown": "The timing of a listing, the funding mix for the construction phases and the actual in-service dates remain open."
-      },
-      "evidence": {
-        "left": {
-          "label": "Construction",
-          "text": "Funding is needed while land, power and buildings are prepared."
-        },
-        "right": {
-          "label": "Credit support",
-          "text": "Nvidia’s $105 billion cap is conditional and covers commitments as they take effect."
-        }
-      },
+      "sourceNote": "NVIDIA Research · The Decoder",
+      "title": "Nvidia’s video experiment leaves behind an editable Blender scene",
+      "changed": "The Decoder reported on 25 December that Nvidia researchers used AI coding agents to build and render a 40-second rally scene in Blender. The team published the code and production figures.",
+      "matters": "A designer can revisit the lighting, camera or car after rendering. Nvidia estimates about $4,519 in model usage for the demo, excluding GPU charges.",
+      "watch": "Watch for independent projects that report how much editing time, GPU use and human work the approach requires.",
       "sources": [
         {
-          "label": "Bloomberg via Energy Connects · listing pause and the developer’s response",
-          "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+          "label": "NVIDIA Research · project code, demo figures and cost definitions",
+          "url": "https://github.com/NVlabs/nanolize"
         },
         {
-          "label": "Nvidia SEC filing · which work its guarantee covers and when it takes effect",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm"
+          "label": "NVIDIA Research · rally demo and editable scene source",
+          "url": "https://nanolize.github.io/nanolize-rally/"
+        },
+        {
+          "label": "The Decoder · 25 December coverage",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
         }
       ],
       "group": {
         "label": "AI & technology",
-        "title": "The financing behind a new AI campus",
-        "note": "Watch for financing commitments and evidence that the first buildings and their power will be ready on schedule.",
+        "title": "Video you can revise inside a 3D editor",
+        "note": "A holiday-weekend demo makes the scene available alongside the film.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "mcdonalds-henan-franchise-buyback",
+      "id": "uk-boxing-day-footfall",
       "category": "Business & consumer",
-      "sourceNote": "The Paper · Beijing News",
-      "title": "McDonald’s China seeks to take over a Henan franchise",
-      "changed": "McDonald’s China said Friday it had begun ending Mailejia’s franchise rights and was discussing buying assets to run the affected restaurants directly.",
-      "matters": "Some outlets shortened hours or closed temporarily, making continuity for diners, staff and suppliers an immediate issue.",
-      "watch": "Watch for a signed handover and which stores return to regular hours. The company says the terms are still under discussion.",
+      "sourceNote": "MRI Software via Press Association and 365 Retail",
+      "title": "UK Boxing Day store visits fall 11% by late afternoon",
+      "changed": "MRI Software recorded 11% fewer visits to UK retail destinations by 5 p.m. than a year earlier. At noon the shortfall was just 0.2%.",
+      "matters": "High streets were down 15.5% at 5 p.m., while shopping centres were down 2%. Different retail formats had markedly different days.",
+      "watch": "Watch the full-day count and actual spending figures. Rain was a possible factor, and these visits do not measure online purchases.",
       "background": {
-        "title": "The stores have to keep operating through a change of control",
-        "text": "McDonald’s China told The Paper that Mailejia remains responsible for wages and supplier payments during the transition. It attributed the reduced hours and temporary closures to Mailejia. A proposed purchase would transfer the affected operations to McDonald’s China.",
-        "known": "Mailejia operates the affected restaurants under a franchise agreement.",
-        "new": "The parent company confirmed it had begun termination proceedings and was negotiating an asset purchase.",
-        "unknown": "The purchase terms, transition timetable and full list of affected restaurants remain open."
+        "title": "Footfall, conversion and spend",
+        "text": "Footfall captures visits to retail destinations. For a store, sales also depend on the share of visitors who buy and how much they spend. Barclays separately projected £3 billion in Boxing Day spending, down from £3.6 billion last year, based on survey research.",
+        "known": "Barclays expected more people to join the sales but projected lower spending overall.",
+        "new": "MRI’s late-afternoon count shows the morning’s near-flat overall footfall did not hold.",
+        "unknown": "How much spending moved online or to other days, and how much simply fell away."
       },
       "evidence": {
         "left": {
-          "label": "Existing obligations",
-          "text": "The franchisee is responsible for staff wages and supplier settlements during the transition, according to McDonald’s China."
+          "label": "Noon · −0.2%",
+          "text": "Total retail footfall was near the prior year’s count at midday, with shopping centres up 6%."
         },
         "right": {
-          "label": "Proposed transfer",
-          "text": "McDonald’s China says it wants to buy assets and operate the affected stores itself."
+          "label": "5 p.m. · −11%",
+          "text": "By late afternoon the total was down sharply and shopping centres were down 2%."
         }
       },
       "sources": [
         {
-          "label": "The Paper · McDonald’s China statement and the operating transition",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34788340"
+          "label": "Press Association via LBC · destination breakdown and analyst interview",
+          "url": "https://www.lbc.co.uk/article/a6bf6188d14a4e12be42035e53d09150-5Hjdpwh_2/"
         },
         {
-          "label": "Beijing News · regional closures and the company’s response",
-          "url": "https://www.bjnews.com.cn/detail/1798209474169909.html"
+          "label": "365 Retail · noon and 5 p.m. counts",
+          "url": "https://365retail.co.uk/uk-boxing-day-footfall-2026-mri-software/"
         }
       ],
       "group": {
         "label": "Business & consumer",
-        "title": "A handover across restaurants in Henan",
-        "note": "Watch for a signed handover and which stores return to regular hours. The company says the terms are still under discussion.",
+        "title": "What store traffic tells retailers",
+        "note": "Early numbers gave a very different impression of the day.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "us-christmas-storm-flight-recovery",
+      "id": "maldives-resort-holiday-guidance",
       "category": "Aviation & tourism",
-      "sourceNote": "Associated Press · Metropolitan Airports Commission",
-      "title": "U.S. flight disruption continues into the holiday weekend",
-      "changed": "Storms on both U.S. coasts disrupted Christmas Day travel. AP reported nearly 500 delays and about 60 cancellations in one four-hour FlightAware snapshot on Friday.",
-      "matters": "Airlines have to recover before another busy travel day. Minneapolis airport had forecast more than 50,000 people through security on Sunday.",
-      "watch": "Watch whether delays ease before Sunday’s return traffic picks up.",
+      "sourceNote": "Maldives Tourism Ministry · Reuters",
+      "title": "Maldives tells resorts to keep their festive programmes",
+      "changed": "On Saturday, the Maldives’ tourism ministry said resorts could continue Christmas and New Year events after an Islamic affairs ministry circular raised questions about restrictions.",
+      "matters": "Hotels now have written guidance for one of their busiest travel periods. The clarification addresses tourist resorts.",
+      "watch": "Watch the Islamic affairs ministry’s internal review and whether separate guidance appears for guesthouses or inhabited islands.",
       "sources": [
         {
-          "label": "Associated Press · Christmas Day flight disruption and the weekend outlook",
-          "url": "https://apnews.com/article/holiday-travel-christmas-storms-0eebcec812ed50b7eaac1e8b51618dbe"
+          "label": "Maldives Tourism Ministry · circular to resorts",
+          "url": "https://tourism.gov.mv/en/circulars/no_change_to_tourism_policy_or_festive_celebrations_at_maldives_resorts"
         },
         {
-          "label": "Metropolitan Airports Commission · Minneapolis holiday passenger forecast",
-          "url": "https://metroairports.org/sites/default/files/2026-12/20261218_MAC%20media%20release_MSP%20Airport%20prepares%20for%20surge%20in%20year-end%20holiday%20travel.pdf#page=2"
+          "label": "Reuters · the original notice and official review",
+          "url": "https://www.streetinsider.com/Reuters/Maldives%2Breassures%2Btourists%2Bover%2BChristmas%2Bcelebrations%2Bafter%2Bban%2Bdrew%2Bcriticism/27514838.html"
         }
       ],
       "group": {
         "label": "Aviation & tourism",
-        "title": "Getting holiday schedules back on track",
-        "note": "Watch whether delays ease before Sunday’s return traffic picks up.",
+        "title": "Holiday bookings in the Indian Ocean",
+        "note": "Resorts received a clarification after conflicting government messages.",
         "break": true
       },
       "lead": false
@@ -272,99 +284,99 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "The sand that hums after a slide",
-      "text": "From the research archive. A dune near Tarfaya, Morocco, produced a steady hum at about 105 hertz when sand slid down its face. A dune near Al Ashkharah, Oman, had a much wider mix of grain sizes and made a less distinct sound. When researchers sieved the Omani sand to a narrow size range and ran it down a lab slope, they heard a clear tone near 90 hertz. That experiment showed how sorting grains can narrow the range of sounds.",
-      "url": "https://news.agu.org/press-release/why-singing-sand-dunes-hum-certain-notes/"
+      "title": "The fish that reshapes its water pistol",
+      "text": "From the research archive. An archerfish hits insects above water with a jet from its mouth. Researchers had trained fish aim at targets 20, 40 and 60 centimetres above the water. The fish varied how their mouths opened and closed, which changed when the stream gathered into a compact mass at its tip. The jet finished bunching up just before it hit, even when the target was farther away.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0960982214009221"
     },
     {
-      "label": "Doha in January",
-      "title": "Katara will bring amber collectors and testing labs together",
-      "text": "Katara’s amber fair runs from 12 to 15 January. The Peninsula reports 125 booths and two on-site laboratories, from Qatar and Poland, to examine and verify pieces for exhibitors and buyers.",
-      "url": "https://thepeninsulaqatar.com/article/25/12/2026/7th-katara-international-amber-exhibition-to-kick-off-on-january-12"
+      "label": "Doha this week",
+      "title": "The Winter Trade Fair runs through 8 January",
+      "text": "The fair was scheduled to open Saturday at the Doha Exhibition and Convention Center. Visit Qatar lists 264 exhibitors from 19 countries, with clothing, food and home goods among the categories.",
+      "url": "https://www.decc.qa/decc-events/doha-winter-trade-fair-2/"
     }
   ],
   "attention": {
-    "title": "Read the terms of Nvidia’s Ohio guarantee",
-    "text": "Start with the paragraph headed ‘SB Energy Corp. guarantees’ in Nvidia’s filing. It explains what must happen before coverage begins and why the exposure shrinks over time.",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm"
+    "title": "Read the EU’s proposed route test",
+    "text": "Open the Aviation section of the Commission’s climate progress report. It gives the proposed start year, the Frankfurt distance test and the exemptions that matter for airline planning.",
+    "url": "https://climate.ec.europa.eu/areas-action/climate-strategies-targets/progress-climate-action/eu-climate-action-progress-report-2026/chapter-2-eu-emissions-trading-system_en#aviation"
   },
   "ignore": {
-    "title": "The price tag as a construction milestone",
-    "text": "The $500 billion figure attached to the Ohio campus conveys the scale of the ambition. Financing commitments, power readiness and buildings entering service show which parts are moving."
+    "title": "The lunchtime verdict on Boxing Day",
+    "text": "A near-flat midday count gave way to a much weaker 5 p.m. reading. Wait for the full day and spending data before treating either as a verdict on holiday demand."
   },
   "history": {
-    "id": "history-minitel-phone-bill",
-    "number": "120",
+    "id": "history-japan-1918-rice-riots",
+    "number": "121",
     "readTime": "3 min",
-    "era": "1981–2012\nFRANCE",
-    "title": "How France put online services on the phone bill",
-    "deck": "The state phone operator offered a free terminal and a better phone book. Then it gave independent companies a way to get paid by the people who used it.",
+    "era": "1918\nJAPAN",
+    "title": "How a fight over rice brought down a Japanese cabinet",
+    "deck": "Women around Toyama Bay tried to stop rice leaving their communities. Newspaper reports carried the example across Japan, where people facing the same price shock could act on it.",
     "sections": [
       {
-        "title": "Start with something people already need",
-        "text": "Imagine sitting at a cream-coloured terminal, dialing a service and typing the name of someone whose phone number you need. In France in the early nineteen eighties, a phone subscriber could get one of these Minitel terminals free of charge. The electronic directory gave people an immediate reason to connect. The system could then reach a household through the same phone line it already used."
+        "title": "The rice was on its way out",
+        "text": "In July nineteen eighteen, women in fishing communities around Toyama Bay were trying to keep rice in town. Wartime inflation had made the staple dearer. The government was preparing to send troops to Siberia, and expectations of rising demand encouraged stockpiling. Families who bought rice with wages had to find more money for the same staple. In Toyama, women called for cheaper rice and an end to shipments out of their communities. The sacks leaving town made the source of local anger visible."
       },
       {
-        "title": "Make it possible for a second business to earn",
-        "text": "Buying a railway ticket meant typing a short code for the French railway. Newspapers set up their own services. The operator made these services feasible for smaller providers by collecting charges through the phone bill and sending providers a share. A company could build a service, reach people who already had a terminal and collect fees without having to build a billing system of its own."
+        "title": "The newspapers carried the example",
+        "text": "Word spread first around the bay. In August, newspaper reports put Toyama in front of readers elsewhere in Japan. The first big urban outbreak began in Nagoya. Osaka, Kobe and Tokyo followed. The forms of protest varied by place. Some people pressed merchants and officials for cheap sales. Other crowds destroyed property. In Kobe, the communications minister recorded that the offices of a trading firm and a newspaper had been set on fire."
       },
       {
-        "title": "The same organisation ran the network and collected the money",
-        "text": "A French Senate report counted six and a half million terminals and twenty-six thousand services in nineteen ninety-six. Providers could run their own servers within the operator’s rules. Customers connected to those servers through a national network that still relied on gateways and a central operator. That combination made selling an online service easier and concentrated a lot of power over how the service reached its customers."
+        "title": "Authorities sent troops and sold rice at a discount",
+        "text": "Police arrested thousands of alleged participants and leaders, and the army was sent in to suppress unrest. At the same time, emergency rice imports helped cities sell grain at lower prices through municipal governments. Bringing in more rice eased pressure in Japan. It also brought resistance in parts of East Asia where people feared the removal of grain would raise prices in their own markets."
       },
       {
-        "title": "What the switch to the web changed",
-        "text": "France ended the service in twenty twelve. The internet gave publishers a way to reach people beyond one national phone network and left them to figure out how to charge. The Minitel system had solved two problems at once. It gave customers an inexpensive way to get online and businesses a reliable way to collect small amounts of money. A useful terminal got people in the door. The phone bill gave someone else a reason to build what they found there."
+        "title": "The cabinet ran out of room",
+        "text": "Prime Minister Terauchi had already been considering resignation because of ill health. He resigned in September after the unrest had subsided. The government faced two problems at once. It had to get more affordable grain into cities and convince people it understood why grain kept leaving towns where families could barely pay for it. The women at Toyama Bay had made that question concrete enough for people elsewhere to take up."
       }
     ],
     "timeline": [
       {
-        "date": "1981–82",
-        "text": "The service begins in Ille-et-Vilaine and rolls out nationally."
+        "date": "July 1918",
+        "text": "Protests begin in fishing communities around Toyama Bay."
       },
       {
-        "date": "1996",
-        "text": "A Senate report counts 6.5 million terminals and 26,000 services."
+        "date": "August 1918",
+        "text": "Newspaper coverage gives the protests a national audience. Unrest spreads to major cities."
       },
       {
-        "date": "2012",
-        "text": "France shuts down the network on 30 June."
+        "date": "21 September 1918",
+        "text": "Prime Minister Terauchi resigns after the unrest has subsided."
       }
     ],
     "sources": [
       {
-        "label": "IEEE Spectrum · the electronic directory and the Kiosk payment system",
-        "url": "https://spectrum.ieee.org/minitel-the-online-world-france-built-before-the-web"
+        "label": "National Diet Library · Toyama, the minister’s diary and Terauchi’s resignation",
+        "url": "https://www.ndl.go.jp/modern/e/cha3/description06.html"
       },
       {
-        "label": "French Senate · terminal distribution, provider payments and 1996 figures",
-        "url": "https://www.senat.fr/rap/o213-2/o213-218.html"
+        "label": "National Archives of Japan · wartime prices and the army’s deployment",
+        "url": "https://www.archives.go.jp/ayumi/kobetsu/t07_1918_02.html"
       },
       {
-        "label": "Le Monde · the national rollout, economics and shutdown",
-        "url": "https://www.lemonde.fr/technologies/article/2012/06/29/le-minitel-faux-frere-d-internet-ferme-definitivement_1718808_651865.html"
+        "label": "1914–1918 Online · the spread of protest and the response",
+        "url": "https://encyclopedia.1914-1918-online.net/article/social-conflict-and-control-protest-and-repression-japan/?format=pdf#page=6"
       }
     ],
-    "thesis": "The terminal made it easy to join. The phone bill made it possible for independent providers to earn from the people who joined."
+    "thesis": "The cost of rice gave people a common grievance. Toyama showed them who to pressure and what to ask for."
   },
   "threads": [
     {
-      "status": "The cabinet has approved its first annual proposal",
-      "title": "Japan’s five-year investment programme",
-      "text": "Thursday gave us Japan’s five-year projection. The 2027 draft now gives parliament spending, revenue and borrowing figures it can approve or amend.",
-      "progress": 61
+      "status": "The Gulf states have issued a joint objection",
+      "title": "Carbon costs on Europe–Gulf flights",
+      "text": "Watch the European negotiations over departure coverage, destination eligibility and how the regional market interacts with international offsets.",
+      "progress": 40
     },
     {
-      "status": "Doha has written to the UN over Al Shamal",
-      "title": "Commercial shipping in and around the Gulf",
-      "text": "Track vessel-specific updates and official accounts. Doha’s UN letters concern the Qatari LNG carrier Al Shamal. The rescue operation off Oman covered in Edition 119 concerns another vessel, the Al Tarf.",
-      "progress": 66
+      "status": "A leadership slate awaits formal approval",
+      "title": "What could support a future pause in Ukraine",
+      "text": "Track the planned New Year pause alongside separate decisions on whether and how the OSCE could help monitor a longer ceasefire.",
+      "progress": 45
     },
     {
-      "status": "The listing pause puts construction funding back in the spotlight",
-      "title": "How AI infrastructure gets financed",
-      "text": "An announced campus, construction financing and a guarantee that takes effect at readiness are three distinct milestones. Watch how SB Energy funds the first phase.",
-      "progress": 58
+      "status": "November brought slower profit growth",
+      "title": "Where China’s industrial profits are growing",
+      "text": "Watch whether stronger electronics earnings spread to more industries when the full-year figures arrive.",
+      "progress": 55
     }
   ]
 }

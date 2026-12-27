@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "120",
-  "date": "Saturday, 26 December 2026",
-  "editionHash": "47a8159a9f5ca5d46dcde776dd8cfcf415f4dcaed8fff331987c1c3e5fe27799",
-  "scriptHash": "f8dc08764195dd3e523eba459159dc646ace8a0da409e91203f5a1f75f1fc2b4",
+  "edition": "121",
+  "date": "Sunday, 27 December 2026",
+  "editionHash": "9cde0ce7659767ce6960caa2b6b1858b8c47ce94a6209f04a93647240ee02caa",
+  "scriptHash": "135dd9ac6d3c794efcc7f92db07663594c0c5b111f6545008b56c7126753f95a",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/120/am_michael-sample-1122a05d9dc0.mp3",
-        "duration": 8.78
+        "src": "audio/121/am_michael-sample-18638ace7b5a.mp3",
+        "duration": 9.65
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Saturday briefing",
-      "text": "Good morning. It’s Saturday, December twenty-sixth. This is Daymark.\n\nJapan’s cabinet has approved a draft budget of nearly a hundred and fifty-two trillion yen. That’s up by about a quarter against the previous opening budget, before any extra spending added during the year. What I’d look at is how Tokyo plans to pay for it. The finance ministry expects nearly a hundred trillion yen in tax and stamp receipts and proposes a little under forty trillion yen in new bonds. This is the first annual budget proposal since we got the five-year investment figures. Watch what parliament approves, and whether the tax receipts come in as forecast.\n\nHere in Qatar, Doha has written to the United Nations about the Al Shamal, the gas carrier it says Iran targeted earlier this week. It has sent the same letter to the secretary-general and the president of the Security Council. We know where Doha has taken its complaint. Any confirmed information on the ship and its cargo would tell us more about the effect on shipping.\n\nIn Sudan, fighting broke out near a crossing into Ethiopia. Reuters reports that the Sudanese army and local residents said the Rapid Support Forces attacked from the Ethiopian side. Both armed sides claimed victory, and Reuters couldn’t verify their battlefield accounts. Ethiopia’s prime minister also called Qatar’s Amir on Friday. The official account says they discussed regional security and diplomacy. It gives no specific details about the border fighting.\n\nThere’s a story about how to finance a big data centre. Bloomberg reports that SoftBank has put the planned listing of S B Energy on hold. The developer says its first phase in Ohio is still on track for twenty twenty-eight. Nvidia has pledged credit support that kicks in in stages, as certain conditions are met. One of those conditions is having buildings ready for service. The question now is who puts up the money for the work that comes first.\n\nIn Henan province, McDonald’s China wants to end a franchise deal and buy assets to run the affected stores itself. Some restaurants have already shortened their hours or temporarily closed. The company says the franchisee is responsible for wages and supplier bills during the changeover. We’ll see what a deal covers once it’s signed and whether stores go back to normal hours.\n\nAnd winter storms kept disrupting American flights on Christmas Day. Minneapolis had already forecast more than fifty thousand people going through security on Sunday. A lot of travellers will be coming back from the holiday just as airlines are catching up from the bad weather.\n\nBefore you go, picture a dune in Oman that hums as the sand slides. In an experiment, researchers brought some of its sand back to the lab and shook it through a sieve. They let grains of roughly the same size slide down a slope. The jumble of pitches from the unsorted sand gave way to a much clearer low tone. The experiment is in Curiosity Corner. And there’s a separate Long View on how the French phone bill paid for train bookings and other online services in the nineteen eighties. I’ll leave you there.",
+      "title": "Daymark Sunday briefing",
+      "text": "Good morning. It’s Sunday, December twenty-seventh. This is Daymark.\n\nStart with a flight back from Europe. Six Gulf governments have asked Brussels to keep several climate rules within its borders. One of those rules is a proposal to put a carbon price on more flights leaving Europe. The Commission’s plan uses a distance measured from Frankfurt to decide which destinations qualify. The Gulf states say a wider European system could raise costs and shift passenger and cargo flows. They want international aviation handled through the global system instead. A December draft floated by the Irish presidency would drop that expansion for commercial flights. Ministers still haven’t agreed a position. Watch which route rules survive the talks.\n\nThe diplomats who run Europe’s main security forum have moved past a fight over who leads it. Its council agreed to recommend Norway, Azerbaijan, Austria and Armenia for the next four annual terms. The foreign ministers still have to approve that slate. The deal matters because the organisation could help monitor a future ceasefire in Ukraine. That would take a separate agreement. In the meantime, Russian missile strikes hit Kyiv shortly after the Christmas pause ran out. Another pause is planned around New Year.\n\nChina’s latest industrial numbers came out this morning. Profits at larger industrial companies rose four point nine percent in November from a year earlier. Reuters says that was the slowest pace since August. Take a longer view and you can see why one headline figure misses a lot. Over eleven months, profits doubled in the category that includes computers and communications equipment, while carmakers’ profits fell by more than a quarter. Watch whether the gains spread to more of industry.\n\nOver the holiday weekend, Nvidia researchers showed off a rally clip that AI coding agents built in Blender. The interesting part is what they left behind. You can open the scene and change the camera or lighting. Nvidia puts the model bill at about forty-five hundred dollars, before graphics computing costs. What we need next is a sense of how much work it takes to get from an initial idea to a scene you want to keep.\n\nBritain’s Boxing Day shopping figures looked steady at lunch. By five in the afternoon, the number of visits was eleven percent below last year. High streets lost more traffic than shopping centres. Rain may have mattered, and some shoppers may have bought online or left it for another day. The visit count can’t tell you how much they bought.\n\nAnd the Maldives’ tourism ministry has told resorts they can keep their Christmas and New Year programmes. That followed an earlier circular over public celebrations. The ministry that issued that circular says it lacked the necessary approvals and is reviewing what happened.\n\nIn Curiosity Corner, there’s a fish that spits a jet of water at insects. By changing how it opens and closes its mouth, it can make the water bunch up just before impact, even when the insect is farther away. The separate Long View goes to Japan in nineteen eighteen, where women in fishing towns tried to keep rice from being shipped out as prices climbed. That’s your Sunday briefing.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-briefing-203604f998a7.mp3",
-          "duration": 206.38
+          "src": "audio/121/am_michael-briefing-8a1e389a1b65.mp3",
+          "duration": 209.47
         }
       }
     },
-    "japan-fy2027-cabinet-budget": {
-      "title": "Japan’s cabinet signs off on a ¥151.7 trillion draft budget",
-      "text": "Japan’s cabinet approved a budget proposal of about a hundred and fifty-two trillion yen on Friday. It goes to parliament next. The twenty-four percent increase is a comparison with last year’s original budget. Japan added spending during that year through supplementary budgets, so the comparison with what the government ultimately spent will be different. Now look at the revenue side. The draft counts on just under a hundred trillion yen in tax and stamp receipts and proposes about thirty-nine and a half trillion in new bonds. At the same time, the line for servicing government debt rises to about thirty-five trillion yen. Yesterday’s edition covered the size of the investment strategy over five years. Friday’s proposal gives us something we can follow next year: what the cabinet actually wants to put in the first annual budget, how it plans to pay for it, and whether those expected tax receipts materialise.",
+    "gcc-eu-carbon-rules": {
+      "title": "Gulf states push back on Europe’s plans to price more flight emissions",
+      "text": "The Gulf Cooperation Council issued a joint statement on Saturday asking Europe to reconsider several rules that apply beyond its borders. The aviation proposal is worth a closer look if you follow flight economics. Europe already charges for emissions on much of its internal flying. Its Commission proposed bringing more departures into that system from twenty twenty-nine. The plan uses a five-thousand-kilometre range measured from Frankfurt to classify destinations, with some exemptions. A December compromise from the Irish presidency would drop that expansion for commercial flights. The ministers still haven’t agreed a position. The Gulf governments argue that extending the European scheme could change ticket and freight costs and redirect traffic. They favour handling international aviation through the global offset scheme. Saturday’s statement tells us where the six Gulf governments stand. Before drawing conclusions about a particular route, watch the negotiations between European lawmakers and member governments for the final coverage rules and exemptions.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-japan-fy2027-cabinet-budget-78e9fed86e6a.mp3",
-          "duration": 61.2
+          "src": "audio/121/am_michael-gcc-eu-carbon-rules-57497a7c8164.mp3",
+          "duration": 71.06
         }
       }
     },
-    "qatar-al-shamal-un-letters": {
-      "title": "Qatar takes its Al Shamal complaint to the UN",
-      "text": "Qatar says it has sent the same letter to the United Nations secretary-general and to the president of the Security Council. The letters concern the Al Shamal, a ship that carries liquefied natural gas and is jointly owned by the Qatari shipping company Nakilat. Qatar’s foreign ministry had already blamed Iran over the incident in the Gulf earlier this week. Friday’s announcement tells us that Doha has now taken that complaint to the United Nations. Qatar argues that an attack on a commercial energy carrier can threaten maritime navigation and energy supplies. There’s a practical distinction here. A diplomatic letter tells us what a government is putting on the international record. The condition of the ship, the status of its cargo and any impact on future sailings would come from different evidence. Watch for those updates from the operator, and for any response from the Security Council.",
+    "osce-chair-deadlock": {
+      "title": "European security body breaks deadlock over its next four chairs",
+      "text": "The Organization for Security and Cooperation in Europe has been trying to agree on which countries will chair it. According to the Associated Press, its council on Saturday backed a package that would put Norway first, followed by Azerbaijan, Austria and Armenia. Those are the proposed chairs for twenty twenty-seven through twenty thirty. Foreign ministers still have to approve the slate. The group has fifty-seven participating countries, including Russia and Ukraine. A chair can help keep governments talking and coordinate the organisation’s work. That could matter if there’s an agreement to monitor a future ceasefire. A monitoring mission would need its own agreement. In the meantime, Russian strikes hit Kyiv soon after the Christmas truce expired. Ukrainian authorities reported that one person was killed and more than a dozen were hurt in the capital. Watch for formal approval of the chairs and for the next planned pause around New Year.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-qatar-al-shamal-un-letters-a0aa953cc958.mp3",
-          "duration": 59.9
+          "src": "audio/121/am_michael-osce-chair-deadlock-9529698b9533.mp3",
+          "duration": 62.06
         }
       }
     },
-    "sudan-ethiopia-gallabat-clashes": {
-      "title": "Sudan’s rivals clash near a crossing into Ethiopia",
-      "text": "Sudan’s civil war flared on Friday near a crossing into Ethiopia. Sudan’s military and local residents told Reuters the rival Rapid Support Forces had launched an attack from the Ethiopian side. Both armed sides claimed a victory. Reuters could not independently verify their accounts of what happened on the battlefield. On the Ethiopian side, residents and a local official described artillery damage. Sudan called for emergency meetings at the African Union and the Arab League. There’s a Doha connection on the diplomatic side. Ethiopia’s prime minister called Qatar’s Amir on Friday and the two discussed regional security and the use of diplomacy. The public Qatari account gives no specific details about the border fighting. The next things to look for are a better account of what happened to people living near the crossing and whether any of the requested meetings leads to a concrete effort to contain the fighting.",
+    "china-november-industrial-profit": {
+      "title": "China’s industrial profit growth slows even as electronics surge",
+      "text": "China has published industrial profit figures for November. Larger industrial firms made four point nine percent more profit than in November last year. Reuters says growth was the slowest since August. Now compare industries on the same time basis. Over the first eleven months of this year, profits doubled among makers of computers, communications equipment and other electronics. In the automotive industry, profits fell twenty-eight and a half percent. Across all the industries in the official series, profits grew fourteen point eight percent over those eleven months. The statistics bureau says demand related to artificial intelligence helped lift electronics. The published sector figures don’t tell us exactly how much profit came from those orders. They also leave out smaller firms below the bureau’s revenue threshold. When the full-year report comes out, look for whether more sectors are contributing to profit growth or whether the aggregate is still being carried by a few strong ones.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-sudan-ethiopia-gallabat-clashes-a220cf20e98d.mp3",
-          "duration": 62.45
+          "src": "audio/121/am_michael-china-november-industrial-profit-835bfcdf3169.mp3",
+          "duration": 65.54
         }
       }
     },
-    "softbank-sb-energy-listing-pause": {
-      "title": "SoftBank puts SB Energy’s listing on hold, Bloomberg reports",
-      "text": "Bloomberg reports that SoftBank has put the planned listing of its data centre developer, S B Energy, on hold. S B Energy told Bloomberg that it still plans to get the first part of its Ohio campus online in twenty twenty-eight. You can understand why both things can be true by looking at the order in which money moves. The developer needs funding to prepare the land, secure power and put up buildings before a tenant can use them. Nvidia has disclosed up to a hundred and five billion dollars of credit support covering part of the campus. Nvidia says that guarantee comes into effect in phases as certain conditions are met, including data centres becoming ready for service. That is different from cash the developer can spend today. With the flotation reportedly on hold, the next useful update is how the early work will be funded and whether the first phase is still hitting its milestones.",
+    "nvidia-editable-video-demo": {
+      "title": "Nvidia’s video experiment leaves behind an editable Blender scene",
+      "text": "Nvidia researchers have published the materials from a forty-second rally film built in Blender. They used coding agents to make a scene with a car, a camera and a rainy road. The team put that work online as code as well as showing the finished clip. Think about what happens when you want to change a shot. If you have the Blender scene, you can move a camera or adjust the lighting and render it again. That is the reason to look at the workflow. There’s also an unusually useful number in the team’s notes. It estimates the rally production used roughly forty-five hundred dollars’ worth of model calls. That figure leaves out the graphics computing charges, and the team says its published work can include manual edits. Treat it as a report on this particular production. The next thing to look for is what an independent team can make and revise on a known budget.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-softbank-sb-energy-listing-pause-c8ea90581608.mp3",
-          "duration": 59.47
+          "src": "audio/121/am_michael-nvidia-editable-video-demo-b4eebc0998a4.mp3",
+          "duration": 56.16
         }
       }
     },
-    "mcdonalds-henan-franchise-buyback": {
-      "title": "McDonald’s China seeks to take over a Henan franchise",
-      "text": "McDonald’s China says it has started the process of ending the franchise rights of Mailejia, an operator in Henan province. The company told Chinese outlets it was in talks to buy assets from the franchisee and run the affected restaurants itself. Some locations have already shortened their hours or closed temporarily. The parent company says the franchisee took those decisions and remains responsible for paying workers and suppliers during the transition. That makes the handover a bigger job than putting a different company name on the paperwork. The stores still need people on shift, deliveries coming in and predictable hours for customers. Customers can see the restaurant’s brand every day without knowing which company handles those obligations. A deal would bring day-to-day control of the affected sites back to McDonald’s China. Friday’s statement gives us the direction of travel. Watch for a completed agreement and for actual operating hours to recover.",
+    "uk-boxing-day-footfall": {
+      "title": "UK Boxing Day store visits fall 11% by late afternoon",
+      "text": "If you checked British Boxing Day shopping at lunchtime, it looked as though store traffic was holding up. By five in the afternoon, MRI Software was counting eleven percent fewer visits than at the same point last year. Its high street measure was down fifteen and a half percent, while shopping centres were down two percent. The analyst who spoke to the Press Association said rain could have played a part. The data can’t tell us how many shoppers changed plans because of the weather. There’s another distinction that matters to an operator. A visit creates a chance to sell. To get from visits to sales, you also need to know how many people buy and what they spend. Barclays separately projected lower spending based on its own research. Look for the full-day count and actual spending across shops and the web. Together they can tell us much more than either of Saturday’s snapshots.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-mcdonalds-henan-franchise-buyback-50c78d421142.mp3",
-          "duration": 63.84
+          "src": "audio/121/am_michael-uk-boxing-day-footfall-d10424ff98cd.mp3",
+          "duration": 56.93
         }
       }
     },
-    "us-christmas-storm-flight-recovery": {
-      "title": "U.S. flight disruption continues into the holiday weekend",
-      "text": "Winter weather is still interrupting flights in the United States after Christmas Day. The Associated Press cited nearly five hundred delays and about sixty cancellations from FlightAware during a single four-hour stretch on Friday afternoon. That tells you what was happening at that point in the day. At the same time, airports are preparing for people to return after the holiday. Minneapolis had forecast more than fifty thousand passengers through security on Sunday, its busiest day after Christmas. That estimate was made before the storms, and it includes people starting their trip at the airport. When a flight is cancelled, passengers still need seats on other flights, and the aircraft and crew may be out of position for their next trip. Clearing weather can let an airport handle more flights again, but airlines still have a schedule to rebuild. Watch whether the disruption eases ahead of the Sunday rush.",
+    "maldives-resort-holiday-guidance": {
+      "title": "Maldives tells resorts to keep their festive programmes",
+      "text": "In the Maldives, the tourism ministry has told tourist resorts to keep their usual Christmas and New Year programmes. The circular came on Saturday after a notice from the Islamic affairs ministry earlier in the week raised questions over public displays and celebrations. Reuters reports that the ministry behind that earlier notice said it had been issued without the necessary approvals and that an internal review had begun. For an island resort with guests already booked for New Year, Saturday’s message gives it a clear instruction. The hotel can go ahead with the programme it advertised. The scope matters because that message went to resorts. People working in guesthouses or running events in inhabited communities might still need guidance specific to them. Watch for what the internal review says and whether the authorities issue another clarification covering businesses beyond the resorts. The latest circular gives resort operators a written answer in the meantime.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-us-christmas-storm-flight-recovery-8df87dc2a73a.mp3",
-          "duration": 58.87
+          "src": "audio/121/am_michael-maldives-resort-holiday-guidance-2027427fa3bb.mp3",
+          "duration": 63.74
         }
       }
     },
-    "history-minitel-phone-bill": {
-      "title": "How France put online services on the phone bill",
-      "text": "How France put online services on the phone bill\n\nThe state phone operator offered a free terminal and a better phone book. Then it gave independent companies a way to get paid by the people who used it.\n\nStart with something people already need. Imagine sitting at a cream-coloured terminal, dialing a service and typing the name of someone whose phone number you need. In France in the early nineteen eighties, a phone subscriber could get one of these Minitel terminals free of charge. The electronic directory gave people an immediate reason to connect. The system could then reach a household through the same phone line it already used.\n\nMake it possible for a second business to earn. Buying a railway ticket meant typing a short code for the French railway. Newspapers set up their own services. The operator made these services feasible for smaller providers by collecting charges through the phone bill and sending providers a share. A company could build a service, reach people who already had a terminal and collect fees without having to build a billing system of its own.\n\nThe same organisation ran the network and collected the money. A French Senate report counted six and a half million terminals and twenty-six thousand services in nineteen ninety-six. Providers could run their own servers within the operator’s rules. Customers connected to those servers through a national network that still relied on gateways and a central operator. That combination made selling an online service easier and concentrated a lot of power over how the service reached its customers.\n\nWhat the switch to the web changed. France ended the service in twenty twelve. The internet gave publishers a way to reach people beyond one national phone network and left them to figure out how to charge. The Minitel system had solved two problems at once. It gave customers an inexpensive way to get online and businesses a reliable way to collect small amounts of money. A useful terminal got people in the door. The phone bill gave someone else a reason to build what they found there.",
+    "history-japan-1918-rice-riots": {
+      "title": "How a fight over rice brought down a Japanese cabinet",
+      "text": "How a fight over rice brought down a Japanese cabinet\n\nWomen around Toyama Bay tried to stop rice leaving their communities. Newspaper reports carried the example across Japan, where people facing the same price shock could act on it.\n\nThe rice was on its way out. In July nineteen eighteen, women in fishing communities around Toyama Bay were trying to keep rice in town. Wartime inflation had made the staple dearer. The government was preparing to send troops to Siberia, and expectations of rising demand encouraged stockpiling. Families who bought rice with wages had to find more money for the same staple. In Toyama, women called for cheaper rice and an end to shipments out of their communities. The sacks leaving town made the source of local anger visible.\n\nThe newspapers carried the example. Word spread first around the bay. In August, newspaper reports put Toyama in front of readers elsewhere in Japan. The first big urban outbreak began in Nagoya. Osaka, Kobe and Tokyo followed. The forms of protest varied by place. Some people pressed merchants and officials for cheap sales. Other crowds destroyed property. In Kobe, the communications minister recorded that the offices of a trading firm and a newspaper had been set on fire.\n\nAuthorities sent troops and sold rice at a discount. Police arrested thousands of alleged participants and leaders, and the army was sent in to suppress unrest. At the same time, emergency rice imports helped cities sell grain at lower prices through municipal governments. Bringing in more rice eased pressure in Japan. It also brought resistance in parts of East Asia where people feared the removal of grain would raise prices in their own markets.\n\nThe cabinet ran out of room. Prime Minister Terauchi had already been considering resignation because of ill health. He resigned in September after the unrest had subsided. The government faced two problems at once. It had to get more affordable grain into cities and convince people it understood why grain kept leaving towns where families could barely pay for it. The women at Toyama Bay had made that question concrete enough for people elsewhere to take up.",
       "recordings": {
         "am_michael": {
-          "src": "audio/120/am_michael-history-minitel-phone-bill-9f1b962cf162.mp3",
-          "duration": 135.19
+          "src": "audio/121/am_michael-history-japan-1918-rice-riots-9f7bfa4cd068.mp3",
+          "duration": 146.04
         }
       }
     }

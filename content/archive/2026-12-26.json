@@ -1,0 +1,370 @@
+{
+  "date": {
+    "display": "Saturday, 26 December 2026",
+    "edition": "120",
+    "updated": "7:07 AM"
+  },
+  "worldSentence": "Japan’s cabinet approved its largest draft budget, Qatar raised the Al Shamal attack at the UN, and SoftBank has reportedly paused a listing tied to its Ohio AI project.",
+  "standfirst": "How Tokyo plans to fund next year’s spending, what changes when a restaurant chain takes back a franchise, and why some dunes hum when sand slides.",
+  "listenTime": "4 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "What the figures actually measure",
+    "signals": [
+      {
+        "label": "JAPAN",
+        "value": "¥151.7tn",
+        "text": "General-account spending in the cabinet’s fiscal 2027 draft."
+      },
+      {
+        "label": "OHIO",
+        "value": "$105bn",
+        "text": "The maximum credit support Nvidia disclosed for part of SB Energy’s campus."
+      },
+      {
+        "label": "MINNEAPOLIS",
+        "value": "50,000+",
+        "text": "Passengers the airport expected to screen on Sunday before the Christmas storms."
+      }
+    ],
+    "note": "The first is a spending proposal, the second is a conditional guarantee, and the third is a passenger forecast."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "japan-fy2027-cabinet-budget",
+      "category": "Economy & markets",
+      "sourceNote": "Japan Ministry of Finance · Jiji Press",
+      "title": "Japan’s cabinet signs off on a ¥151.7 trillion draft budget",
+      "changed": "The cabinet approved the fiscal 2027 proposal on Friday, up 24% from the previous initial general-account budget. It proposes ¥39.5 trillion in new government bonds.",
+      "matters": "The draft puts a first-year figure on Tokyo’s investment plans while budgeting for higher debt-service costs and counting on rising tax receipts.",
+      "watch": "Watch what parliament approves and how tax receipts track the finance ministry’s forecast after April.",
+      "background": {
+        "title": "Read the comparison before reading the growth rate",
+        "text": "The 24% compares one opening budget with another. Supplementary spending changes the comparison with the full current year. The Ministry of Finance projects ¥99.8 trillion in tax and stamp receipts and sets aside ¥34.7 trillion for debt service, up 10.8% from the prior initial plan.",
+        "known": "Thursday’s plan put projected public spending under Japan’s growth strategy at ¥38 trillion over five years.",
+        "new": "Friday’s filing shows the cabinet’s first annual budget proposal and how it would finance the general account.",
+        "unknown": "Parliament still has to act. Actual receipts and later supplementary budgets will change the full-year picture."
+      },
+      "evidence": {
+        "left": {
+          "label": "¥39.5tn",
+          "text": "New bonds in the draft, up from ¥29.6 trillion in the previous initial budget."
+        },
+        "right": {
+          "label": "¥34.7tn",
+          "text": "Budgeted debt service, including principal and interest. The figure measures a different obligation from new borrowing."
+        }
+      },
+      "sources": [
+        {
+          "label": "Japan Ministry of Finance · draft general-account table",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/03.pdf#page=1"
+        },
+        {
+          "label": "Jiji Press · cabinet decision and budget figures",
+          "url": "https://www.nippon.com/en/articles/-/59546"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "Tokyo puts a price on its first full year",
+        "note": "Watch what parliament approves and how tax receipts track the finance ministry’s forecast after April.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "qatar-al-shamal-un-letters",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Qatar News Agency · Qatar Ministry of Foreign Affairs",
+      "title": "Qatar takes its Al Shamal complaint to the UN",
+      "changed": "Qatar said Friday it had written to the UN secretary-general and Security Council president over the attack on the Qatari LNG carrier Al Shamal, which Doha attributes to Iran.",
+      "matters": "The letters formally bring a Qatari complaint about commercial shipping in the Gulf to the Security Council’s attention.",
+      "watch": "Watch for a Security Council response and any vessel or cargo update from the operator.",
+      "sources": [
+        {
+          "label": "Qatar News Agency via The Peninsula · letters to the UN",
+          "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un%2C-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
+        },
+        {
+          "label": "Qatar Ministry of Foreign Affairs · December 23 statement",
+          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
+        }
+      ],
+      "group": {
+        "label": "Qatar & Gulf",
+        "title": "The diplomatic response to the tanker attack",
+        "note": "Watch for a Security Council response and any vessel or cargo update from the operator.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "sudan-ethiopia-gallabat-clashes",
+      "category": "World affairs",
+      "sourceNote": "Reuters · Amiri Diwan",
+      "title": "Sudan’s rivals clash near a crossing into Ethiopia",
+      "changed": "Reuters reported fighting near Al-Qallabat on Friday. Sudan’s army and local residents said the Rapid Support Forces attacked from Ethiopian territory. Both armed sides claimed victory, which Reuters could not verify.",
+      "matters": "Ethiopian residents also reported damage from shelling, raising the risk that fighting in eastern Sudan draws in its neighbour.",
+      "watch": "Sudan asked for emergency regional meetings. Watch whether they take place and whether there is an independently verified update from the border.",
+      "sources": [
+        {
+          "label": "Reuters · fighting and accounts from both sides",
+          "url": "https://www.streetinsider.com/Reuters/Sudans%2Bmilitary%2Bsays%2BRSF%2Bcrossed%2Bborder%2Bfrom%2BEthiopia%2Band%2Bfighting%2Bcontinues/27514719.html"
+        },
+        {
+          "label": "Amiri Diwan · the Amir’s call with Ethiopia’s prime minister (Arabic)",
+          "url": "https://www.diwan.gov.qa/briefing-room/news/calls/2026/december/25/hh-the-amir-receives-call-from-prime-minister-of-ethiopia"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "Sudan’s war presses against another border",
+        "note": "Sudan asked for emergency regional meetings. Watch whether they take place and whether there is an independently verified update from the border.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "softbank-sb-energy-listing-pause",
+      "category": "AI & technology",
+      "sourceNote": "Bloomberg · Nvidia SEC filing",
+      "title": "SoftBank puts SB Energy’s listing on hold, Bloomberg reports",
+      "changed": "Bloomberg reported Friday that SoftBank had paused the planned flotation of its data-centre developer. SB Energy says the first phase of its Ohio campus for OpenAI is still on track for 2028.",
+      "matters": "The project needs capital before buildings can earn lease revenue, and Nvidia’s credit support takes effect in stages as conditions are met.",
+      "watch": "Watch for financing commitments and evidence that the first buildings and their power will be ready on schedule.",
+      "background": {
+        "title": "The developer has to fund work before the guarantee takes effect",
+        "text": "Nvidia disclosed credit support for land, power and building shells covering about 4.25 gigawatts at the Ohio campus. Nvidia says the guarantees take effect in phases as conditions are met, including facilities becoming ready for service. Exposure then falls as OpenAI makes lease payments.",
+        "known": "The guarantee terms were disclosed in August. They cover part of the larger campus.",
+        "new": "Bloomberg reports the stock-market route is on hold. SoftBank declined to comment and the developer is sticking with its 2028 first-phase target.",
+        "unknown": "The timing of a listing, the funding mix for the construction phases and the actual in-service dates remain open."
+      },
+      "evidence": {
+        "left": {
+          "label": "Construction",
+          "text": "Funding is needed while land, power and buildings are prepared."
+        },
+        "right": {
+          "label": "Credit support",
+          "text": "Nvidia’s $105 billion cap is conditional and covers commitments as they take effect."
+        }
+      },
+      "sources": [
+        {
+          "label": "Bloomberg via Energy Connects · listing pause and the developer’s response",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+        },
+        {
+          "label": "Nvidia SEC filing · which work its guarantee covers and when it takes effect",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "The financing behind a new AI campus",
+        "note": "Watch for financing commitments and evidence that the first buildings and their power will be ready on schedule.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "mcdonalds-henan-franchise-buyback",
+      "category": "Business & consumer",
+      "sourceNote": "The Paper · Beijing News",
+      "title": "McDonald’s China seeks to take over a Henan franchise",
+      "changed": "McDonald’s China said Friday it had begun ending Mailejia’s franchise rights and was discussing buying assets to run the affected restaurants directly.",
+      "matters": "Some outlets shortened hours or closed temporarily, making continuity for diners, staff and suppliers an immediate issue.",
+      "watch": "Watch for a signed handover and which stores return to regular hours. The company says the terms are still under discussion.",
+      "background": {
+        "title": "The stores have to keep operating through a change of control",
+        "text": "McDonald’s China told The Paper that Mailejia remains responsible for wages and supplier payments during the transition. It attributed the reduced hours and temporary closures to Mailejia. A proposed purchase would transfer the affected operations to McDonald’s China.",
+        "known": "Mailejia operates the affected restaurants under a franchise agreement.",
+        "new": "The parent company confirmed it had begun termination proceedings and was negotiating an asset purchase.",
+        "unknown": "The purchase terms, transition timetable and full list of affected restaurants remain open."
+      },
+      "evidence": {
+        "left": {
+          "label": "Existing obligations",
+          "text": "The franchisee is responsible for staff wages and supplier settlements during the transition, according to McDonald’s China."
+        },
+        "right": {
+          "label": "Proposed transfer",
+          "text": "McDonald’s China says it wants to buy assets and operate the affected stores itself."
+        }
+      },
+      "sources": [
+        {
+          "label": "The Paper · McDonald’s China statement and the operating transition",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34788340"
+        },
+        {
+          "label": "Beijing News · regional closures and the company’s response",
+          "url": "https://www.bjnews.com.cn/detail/1798209474169909.html"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "A handover across restaurants in Henan",
+        "note": "Watch for a signed handover and which stores return to regular hours. The company says the terms are still under discussion.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "us-christmas-storm-flight-recovery",
+      "category": "Aviation & tourism",
+      "sourceNote": "Associated Press · Metropolitan Airports Commission",
+      "title": "U.S. flight disruption continues into the holiday weekend",
+      "changed": "Storms on both U.S. coasts disrupted Christmas Day travel. AP reported nearly 500 delays and about 60 cancellations in one four-hour FlightAware snapshot on Friday.",
+      "matters": "Airlines have to recover before another busy travel day. Minneapolis airport had forecast more than 50,000 people through security on Sunday.",
+      "watch": "Watch whether delays ease before Sunday’s return traffic picks up.",
+      "sources": [
+        {
+          "label": "Associated Press · Christmas Day flight disruption and the weekend outlook",
+          "url": "https://apnews.com/article/holiday-travel-christmas-storms-0eebcec812ed50b7eaac1e8b51618dbe"
+        },
+        {
+          "label": "Metropolitan Airports Commission · Minneapolis holiday passenger forecast",
+          "url": "https://metroairports.org/sites/default/files/2026-12/20261218_MAC%20media%20release_MSP%20Airport%20prepares%20for%20surge%20in%20year-end%20holiday%20travel.pdf#page=2"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "Getting holiday schedules back on track",
+        "note": "Watch whether delays ease before Sunday’s return traffic picks up.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The sand that hums after a slide",
+      "text": "From the research archive. A dune near Tarfaya, Morocco, produced a steady hum at about 105 hertz when sand slid down its face. A dune near Al Ashkharah, Oman, had a much wider mix of grain sizes and made a less distinct sound. When researchers sieved the Omani sand to a narrow size range and ran it down a lab slope, they heard a clear tone near 90 hertz. That experiment showed how sorting grains can narrow the range of sounds.",
+      "url": "https://news.agu.org/press-release/why-singing-sand-dunes-hum-certain-notes/"
+    },
+    {
+      "label": "Doha in January",
+      "title": "Katara will bring amber collectors and testing labs together",
+      "text": "Katara’s amber fair runs from 12 to 15 January. The Peninsula reports 125 booths and two on-site laboratories, from Qatar and Poland, to examine and verify pieces for exhibitors and buyers.",
+      "url": "https://thepeninsulaqatar.com/article/25/12/2026/7th-katara-international-amber-exhibition-to-kick-off-on-january-12"
+    }
+  ],
+  "attention": {
+    "title": "Read the terms of Nvidia’s Ohio guarantee",
+    "text": "Start with the paragraph headed ‘SB Energy Corp. guarantees’ in Nvidia’s filing. It explains what must happen before coverage begins and why the exposure shrinks over time.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm"
+  },
+  "ignore": {
+    "title": "The price tag as a construction milestone",
+    "text": "The $500 billion figure attached to the Ohio campus conveys the scale of the ambition. Financing commitments, power readiness and buildings entering service show which parts are moving."
+  },
+  "history": {
+    "id": "history-minitel-phone-bill",
+    "number": "120",
+    "readTime": "3 min",
+    "era": "1981–2012\nFRANCE",
+    "title": "How France put online services on the phone bill",
+    "deck": "The state phone operator offered a free terminal and a better phone book. Then it gave independent companies a way to get paid by the people who used it.",
+    "sections": [
+      {
+        "title": "Start with something people already need",
+        "text": "Imagine sitting at a cream-coloured terminal, dialing a service and typing the name of someone whose phone number you need. In France in the early nineteen eighties, a phone subscriber could get one of these Minitel terminals free of charge. The electronic directory gave people an immediate reason to connect. The system could then reach a household through the same phone line it already used."
+      },
+      {
+        "title": "Make it possible for a second business to earn",
+        "text": "Buying a railway ticket meant typing a short code for the French railway. Newspapers set up their own services. The operator made these services feasible for smaller providers by collecting charges through the phone bill and sending providers a share. A company could build a service, reach people who already had a terminal and collect fees without having to build a billing system of its own."
+      },
+      {
+        "title": "The same organisation ran the network and collected the money",
+        "text": "A French Senate report counted six and a half million terminals and twenty-six thousand services in nineteen ninety-six. Providers could run their own servers within the operator’s rules. Customers connected to those servers through a national network that still relied on gateways and a central operator. That combination made selling an online service easier and concentrated a lot of power over how the service reached its customers."
+      },
+      {
+        "title": "What the switch to the web changed",
+        "text": "France ended the service in twenty twelve. The internet gave publishers a way to reach people beyond one national phone network and left them to figure out how to charge. The Minitel system had solved two problems at once. It gave customers an inexpensive way to get online and businesses a reliable way to collect small amounts of money. A useful terminal got people in the door. The phone bill gave someone else a reason to build what they found there."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1981–82",
+        "text": "The service begins in Ille-et-Vilaine and rolls out nationally."
+      },
+      {
+        "date": "1996",
+        "text": "A Senate report counts 6.5 million terminals and 26,000 services."
+      },
+      {
+        "date": "2012",
+        "text": "France shuts down the network on 30 June."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IEEE Spectrum · the electronic directory and the Kiosk payment system",
+        "url": "https://spectrum.ieee.org/minitel-the-online-world-france-built-before-the-web"
+      },
+      {
+        "label": "French Senate · terminal distribution, provider payments and 1996 figures",
+        "url": "https://www.senat.fr/rap/o213-2/o213-218.html"
+      },
+      {
+        "label": "Le Monde · the national rollout, economics and shutdown",
+        "url": "https://www.lemonde.fr/technologies/article/2012/06/29/le-minitel-faux-frere-d-internet-ferme-definitivement_1718808_651865.html"
+      }
+    ],
+    "thesis": "The terminal made it easy to join. The phone bill made it possible for independent providers to earn from the people who joined."
+  },
+  "threads": [
+    {
+      "status": "The cabinet has approved its first annual proposal",
+      "title": "Japan’s five-year investment programme",
+      "text": "Thursday gave us Japan’s five-year projection. The 2027 draft now gives parliament spending, revenue and borrowing figures it can approve or amend.",
+      "progress": 61
+    },
+    {
+      "status": "Doha has written to the UN over Al Shamal",
+      "title": "Commercial shipping in and around the Gulf",
+      "text": "Track vessel-specific updates and official accounts. Doha’s UN letters concern the Qatari LNG carrier Al Shamal. The rescue operation off Oman covered in Edition 119 concerns another vessel, the Al Tarf.",
+      "progress": 66
+    },
+    {
+      "status": "The listing pause puts construction funding back in the spotlight",
+      "title": "How AI infrastructure gets financed",
+      "text": "An announced campus, construction financing and a guarantee that takes effect at readiness are three distinct milestones. Watch how SB Energy funds the first phase.",
+      "progress": 58
+    }
+  ]
+}
