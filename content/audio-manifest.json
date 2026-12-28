@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "121",
-  "date": "Sunday, 27 December 2026",
-  "editionHash": "9cde0ce7659767ce6960caa2b6b1858b8c47ce94a6209f04a93647240ee02caa",
-  "scriptHash": "135dd9ac6d3c794efcc7f92db07663594c0c5b111f6545008b56c7126753f95a",
+  "edition": "122",
+  "date": "Monday, 28 December 2026",
+  "editionHash": "31ad155019cb831001dedbe0583010e5f286b2b06a722f80876ce3ddadc0aaa9",
+  "scriptHash": "d68671d5d98d7026d1e3dc9a7c6d91e277b65e80fb00167e0d985a9168a17553",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/121/am_michael-sample-18638ace7b5a.mp3",
-        "duration": 9.65
+        "src": "audio/122/am_michael-sample-1dee43387d0d.mp3",
+        "duration": 11.18
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Sunday briefing",
-      "text": "Good morning. It’s Sunday, December twenty-seventh. This is Daymark.\n\nStart with a flight back from Europe. Six Gulf governments have asked Brussels to keep several climate rules within its borders. One of those rules is a proposal to put a carbon price on more flights leaving Europe. The Commission’s plan uses a distance measured from Frankfurt to decide which destinations qualify. The Gulf states say a wider European system could raise costs and shift passenger and cargo flows. They want international aviation handled through the global system instead. A December draft floated by the Irish presidency would drop that expansion for commercial flights. Ministers still haven’t agreed a position. Watch which route rules survive the talks.\n\nThe diplomats who run Europe’s main security forum have moved past a fight over who leads it. Its council agreed to recommend Norway, Azerbaijan, Austria and Armenia for the next four annual terms. The foreign ministers still have to approve that slate. The deal matters because the organisation could help monitor a future ceasefire in Ukraine. That would take a separate agreement. In the meantime, Russian missile strikes hit Kyiv shortly after the Christmas pause ran out. Another pause is planned around New Year.\n\nChina’s latest industrial numbers came out this morning. Profits at larger industrial companies rose four point nine percent in November from a year earlier. Reuters says that was the slowest pace since August. Take a longer view and you can see why one headline figure misses a lot. Over eleven months, profits doubled in the category that includes computers and communications equipment, while carmakers’ profits fell by more than a quarter. Watch whether the gains spread to more of industry.\n\nOver the holiday weekend, Nvidia researchers showed off a rally clip that AI coding agents built in Blender. The interesting part is what they left behind. You can open the scene and change the camera or lighting. Nvidia puts the model bill at about forty-five hundred dollars, before graphics computing costs. What we need next is a sense of how much work it takes to get from an initial idea to a scene you want to keep.\n\nBritain’s Boxing Day shopping figures looked steady at lunch. By five in the afternoon, the number of visits was eleven percent below last year. High streets lost more traffic than shopping centres. Rain may have mattered, and some shoppers may have bought online or left it for another day. The visit count can’t tell you how much they bought.\n\nAnd the Maldives’ tourism ministry has told resorts they can keep their Christmas and New Year programmes. That followed an earlier circular over public celebrations. The ministry that issued that circular says it lacked the necessary approvals and is reviewing what happened.\n\nIn Curiosity Corner, there’s a fish that spits a jet of water at insects. By changing how it opens and closes its mouth, it can make the water bunch up just before impact, even when the insect is farther away. The separate Long View goes to Japan in nineteen eighteen, where women in fishing towns tried to keep rice from being shipped out as prices climbed. That’s your Sunday briefing.",
+      "title": "Daymark Monday briefing",
+      "text": "Good morning. It’s Monday, December twenty-eighth. This is Daymark.\n\nStart with a chip you never have to buy. You can rent time on an advanced chip in someone else’s data centre, and a bill moving through Washington reaches that kind of access. President Trump said on Sunday that he’ll let the export controls bill become law without signing it. The Associated Press expects that to happen on New Year’s Day. Congress has already passed the bill. It tightens controls on chip sales to companies tied to China and other covered countries. The Commerce Department also gets sixty days from enactment to write rules for who needs a licence to access the chips. The threshold for how much computing would require a licence is still to come. That’s the part to watch if you’re following the cloud providers as well as the chipmakers.\n\nThere’s a new detail about an older attempt to open talks with Iran. Axios obtained a letter dated December fifth. In it, Vice President JD Vance and Treasury Secretary Scott Bessent proposed talking directly with Iranian officials. A senior Iranian official confirmed the outreach to Reuters. Tehran had yet to answer as of that report. We now know more about the proposal. Watch for somebody on each side to agree to a meeting.\n\nIn Qatar, the property regulator says four hundred and ninety-nine million riyals’ worth of sales registered last week. That’s nearly eighteen percent more than the prior week, even though there were about a fifth fewer sale contracts. Vacant land accounted for just over half the value. If you’re looking for where prices are going, you’d want to compare similar properties over several weeks. Against the same week last year, both the deal count and the value were lower.\n\nThe Bank of Japan published a summary of its December rate discussion this morning. It raised its rate to one and a half percent earlier this month. The discussion sheds light on what could come next. A weak yen can raise the cost of imports, and some policymakers favoured more rate increases as conditions allow. One also raised the possibility of a cut if the recovery were to lose momentum.\n\nWe have the full Boxing Day count for Britain. Retail visits were down nine point four percent from last year. That takes in the whole day. To learn whether people spent less or just shopped at another time or online, we still need the actual sales figures.\n\nAnd in Beirut, flights resumed after roadblocks that kept airport crews from work were cleared. Airlines still had cancellations and delays to work through. One Doha arrival was listed as cancelled earlier Sunday.\n\nCuriosity Corner has a drop of liquid that travels uphill. Cut little sawteeth into a very hot plate and the drop rides on its own vapour. The grooves direct that escaping vapour so it can push the drop up the slope. The separate Long View goes aboard a sailing ship bound from New Zealand to London with nearly five thousand frozen sheep and lamb carcasses. Its crew had to keep the air flowing for more than three months. That’s your Monday briefing.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-briefing-8a1e389a1b65.mp3",
-          "duration": 209.47
+          "src": "audio/122/am_michael-briefing-578de81a5aa7.mp3",
+          "duration": 201.43
         }
       }
     },
-    "gcc-eu-carbon-rules": {
-      "title": "Gulf states push back on Europe’s plans to price more flight emissions",
-      "text": "The Gulf Cooperation Council issued a joint statement on Saturday asking Europe to reconsider several rules that apply beyond its borders. The aviation proposal is worth a closer look if you follow flight economics. Europe already charges for emissions on much of its internal flying. Its Commission proposed bringing more departures into that system from twenty twenty-nine. The plan uses a five-thousand-kilometre range measured from Frankfurt to classify destinations, with some exemptions. A December compromise from the Irish presidency would drop that expansion for commercial flights. The ministers still haven’t agreed a position. The Gulf governments argue that extending the European scheme could change ticket and freight costs and redirect traffic. They favour handling international aviation through the global offset scheme. Saturday’s statement tells us where the six Gulf governments stand. Before drawing conclusions about a particular route, watch the negotiations between European lawmakers and member governments for the final coverage rules and exemptions.",
+    "us-advanced-chip-licenses": {
+      "title": "Trump says he’ll let tighter U.S. chip export controls become law",
+      "text": "President Trump said on Sunday that he’ll let the new chip export bill become law without signing it. The Associated Press expects the bill to take effect on January first. The legislation has already passed the Senate by unanimous consent and the House with no votes against. Here’s the part that matters to the buyers and sellers of computing power. The bill tightens licensing when advanced chips go to companies tied to countries of concern, which include China. It also gives the Commerce Department sixty days from enactment to write rules for certain access to those chips. A company that needs to run a large model might rent computing time instead of buying the hardware. How much computing triggers a licence will depend on a threshold that Commerce still has to set. Watch that rule and how it treats particular customers. That will tell us much more about the effects on cloud providers and chipmakers.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-gcc-eu-carbon-rules-57497a7c8164.mp3",
-          "duration": 71.06
+          "src": "audio/122/am_michael-us-advanced-chip-licenses-0b67dd827970.mp3",
+          "duration": 59.81
         }
       }
     },
-    "osce-chair-deadlock": {
-      "title": "European security body breaks deadlock over its next four chairs",
-      "text": "The Organization for Security and Cooperation in Europe has been trying to agree on which countries will chair it. According to the Associated Press, its council on Saturday backed a package that would put Norway first, followed by Azerbaijan, Austria and Armenia. Those are the proposed chairs for twenty twenty-seven through twenty thirty. Foreign ministers still have to approve the slate. The group has fifty-seven participating countries, including Russia and Ukraine. A chair can help keep governments talking and coordinate the organisation’s work. That could matter if there’s an agreement to monitor a future ceasefire. A monitoring mission would need its own agreement. In the meantime, Russian strikes hit Kyiv soon after the Christmas truce expired. Ukrainian authorities reported that one person was killed and more than a dozen were hurt in the capital. Watch for formal approval of the chairs and for the next planned pause around New Year.",
+    "us-iran-direct-talks-letter": {
+      "title": "A December letter shows Washington sought direct talks with Iran",
+      "text": "A letter from Washington to Tehran that went out earlier this month has now been reported publicly. Axios obtained a copy dated December fifth and reported on it Sunday. The letter came from Vice President JD Vance and Treasury Secretary Scott Bessent. They said the president had authorised them to represent his administration and proposed talking directly with Iran. Axios says some of the usual intermediaries, including Qatar, had reservations about delivering the message. It’s unclear from that account how the letter reached Tehran. A senior Iranian official confirmed the proposal to Reuters, which reported that Tehran had yet to respond. The useful distinction is between a request to meet and an actual meeting. So far, the reporting establishes that Washington asked. The next indications of movement would be a public response, a named Iranian counterpart or a date that officials on both sides say they’ve agreed to.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-osce-chair-deadlock-9529698b9533.mp3",
-          "duration": 62.06
+          "src": "audio/122/am_michael-us-iran-direct-talks-letter-6b00c612ecc1.mp3",
+          "duration": 63.14
         }
       }
     },
-    "china-november-industrial-profit": {
-      "title": "China’s industrial profit growth slows even as electronics surge",
-      "text": "China has published industrial profit figures for November. Larger industrial firms made four point nine percent more profit than in November last year. Reuters says growth was the slowest since August. Now compare industries on the same time basis. Over the first eleven months of this year, profits doubled among makers of computers, communications equipment and other electronics. In the automotive industry, profits fell twenty-eight and a half percent. Across all the industries in the official series, profits grew fourteen point eight percent over those eleven months. The statistics bureau says demand related to artificial intelligence helped lift electronics. The published sector figures don’t tell us exactly how much profit came from those orders. They also leave out smaller firms below the bureau’s revenue threshold. When the full-year report comes out, look for whether more sectors are contributing to profit growth or whether the aggregate is still being carried by a few strong ones.",
+    "qatar-property-value-volume": {
+      "title": "Qatar’s property sales value rose as fewer deals closed",
+      "text": "Qatar’s real estate regulator put out a weekly figure on Sunday that looks different depending on the column you read. From December twentieth to the twenty-sixth, just under five hundred million riyals in sales went on the register. That was up almost eighteen percent from the previous week. At the same time, the deal count fell roughly twenty-two percent, to ninety-three. And vacant land alone accounted for more than half the value. Think about what happens if a week contains a handful of expensive plots. The total value can rise while fewer properties change hands. That example helps explain why a weekly total tells you little about what a particular villa or apartment would cost today. Compared with the same week last year, both sales value and the number of contracts fell. To see whether prices really moved, look for several weeks of activity and compare similar properties in the same part of the market.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-china-november-industrial-profit-835bfcdf3169.mp3",
-          "duration": 65.54
+          "src": "audio/122/am_michael-qatar-property-value-volume-fcdd24a80342.mp3",
+          "duration": 59.81
         }
       }
     },
-    "nvidia-editable-video-demo": {
-      "title": "Nvidia’s video experiment leaves behind an editable Blender scene",
-      "text": "Nvidia researchers have published the materials from a forty-second rally film built in Blender. They used coding agents to make a scene with a car, a camera and a rainy road. The team put that work online as code as well as showing the finished clip. Think about what happens when you want to change a shot. If you have the Blender scene, you can move a camera or adjust the lighting and render it again. That is the reason to look at the workflow. There’s also an unusually useful number in the team’s notes. It estimates the rally production used roughly forty-five hundred dollars’ worth of model calls. That figure leaves out the graphics computing charges, and the team says its published work can include manual edits. Treat it as a report on this particular production. The next thing to look for is what an independent team can make and revise on a known budget.",
+    "boj-december-weak-yen": {
+      "title": "Bank of Japan’s December debate puts a weak yen in focus",
+      "text": "The Bank of Japan released its December policy discussion on Monday. The rate increase itself happened on December eighteenth, when the bank moved from one and a quarter to one and a half percent. Monday’s summary tells us what policymakers were weighing. One factor was a weak yen. If the currency buys less abroad, Japanese companies can pay more for imported goods, even when the supplier hasn’t changed the foreign currency price. How much of that cost gets passed to consumers is something the bank is watching. Some board members said there was a case for more rate increases. One view also made room for a cut if the economy lost momentum. The summary presents individual opinions and does not announce a new decision. Watch whether inflation pressures keep building even as the bank assesses how much spending and investment the economy can sustain at higher rates.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-nvidia-editable-video-demo-b4eebc0998a4.mp3",
-          "duration": 56.16
+          "src": "audio/122/am_michael-boj-december-weak-yen-e0535d6ce27d.mp3",
+          "duration": 57.53
         }
       }
     },
-    "uk-boxing-day-footfall": {
-      "title": "UK Boxing Day store visits fall 11% by late afternoon",
-      "text": "If you checked British Boxing Day shopping at lunchtime, it looked as though store traffic was holding up. By five in the afternoon, MRI Software was counting eleven percent fewer visits than at the same point last year. Its high street measure was down fifteen and a half percent, while shopping centres were down two percent. The analyst who spoke to the Press Association said rain could have played a part. The data can’t tell us how many shoppers changed plans because of the weather. There’s another distinction that matters to an operator. A visit creates a chance to sell. To get from visits to sales, you also need to know how many people buy and what they spend. Barclays separately projected lower spending based on its own research. Look for the full-day count and actual spending across shops and the web. Together they can tell us much more than either of Saturday’s snapshots.",
+    "uk-boxing-day-full-day-count": {
+      "title": "Britain’s full Boxing Day count comes in 9.4% below 2025",
+      "text": "The full Boxing Day count is in for Britain. MRI Software found that visits to retail destinations were nine point four percent below last Boxing Day. The figures released earlier in the day had told two different stories. Visits were almost flat at noon and down eleven percent by five in the afternoon. The full tally confirms that the fall held through the day overall. It was especially pronounced in coastal towns, where footfall fell seventeen point two percent. Worsening weather could have changed plans. Longer runs of promotions and the holiday calendar could have changed when people went out to shop. These counts don’t show which of those explanations mattered most. They record visits, so a shop could still have a different sales result depending on how many visitors bought something and what each customer spent. The next useful read is spending across the weekend, in stores and online.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-uk-boxing-day-footfall-d10424ff98cd.mp3",
-          "duration": 56.93
+          "src": "audio/122/am_michael-uk-boxing-day-full-day-count-52be4c097f3f.mp3",
+          "duration": 59.98
         }
       }
     },
-    "maldives-resort-holiday-guidance": {
-      "title": "Maldives tells resorts to keep their festive programmes",
-      "text": "In the Maldives, the tourism ministry has told tourist resorts to keep their usual Christmas and New Year programmes. The circular came on Saturday after a notice from the Islamic affairs ministry earlier in the week raised questions over public displays and celebrations. Reuters reports that the ministry behind that earlier notice said it had been issued without the necessary approvals and that an internal review had begun. For an island resort with guests already booked for New Year, Saturday’s message gives it a clear instruction. The hotel can go ahead with the programme it advertised. The scope matters because that message went to resorts. People working in guesthouses or running events in inhabited communities might still need guidance specific to them. Watch for what the internal review says and whether the authorities issue another clarification covering businesses beyond the resorts. The latest circular gives resort operators a written answer in the meantime.",
+    "beirut-flights-resume-road-blockade": {
+      "title": "Beirut airport resumes flights after access roads reopen",
+      "text": "Beirut’s airport stopped and restarted flights on Sunday after protests affected its access roads. Hezbollah supporters blocked roads into the airport, and the aviation authorities announced a six-hour suspension because flight crews and other staff couldn’t reach their workplaces. The authorities then said operations were back after the roads were cleared. The schedules still carried the effects of the closure. Reporting on the departures and arrivals found ongoing delays, and earlier in the morning the arrivals board had shown a Qatar Airways flight from Doha as cancelled. This is where reopening a terminal and restoring a timetable happen on different clocks. An airline still has to get the crew and aircraft in place and tell passengers what happens to their booking. L’Orient Today reported new roadblocks in Beirut on Sunday evening. Through the holidays, check road access as well as what the airline says about the flight.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-maldives-resort-holiday-guidance-2027427fa3bb.mp3",
-          "duration": 63.74
+          "src": "audio/122/am_michael-beirut-flights-resume-road-blockade-856411bc6b50.mp3",
+          "duration": 61.15
         }
       }
     },
-    "history-japan-1918-rice-riots": {
-      "title": "How a fight over rice brought down a Japanese cabinet",
-      "text": "How a fight over rice brought down a Japanese cabinet\n\nWomen around Toyama Bay tried to stop rice leaving their communities. Newspaper reports carried the example across Japan, where people facing the same price shock could act on it.\n\nThe rice was on its way out. In July nineteen eighteen, women in fishing communities around Toyama Bay were trying to keep rice in town. Wartime inflation had made the staple dearer. The government was preparing to send troops to Siberia, and expectations of rising demand encouraged stockpiling. Families who bought rice with wages had to find more money for the same staple. In Toyama, women called for cheaper rice and an end to shipments out of their communities. The sacks leaving town made the source of local anger visible.\n\nThe newspapers carried the example. Word spread first around the bay. In August, newspaper reports put Toyama in front of readers elsewhere in Japan. The first big urban outbreak began in Nagoya. Osaka, Kobe and Tokyo followed. The forms of protest varied by place. Some people pressed merchants and officials for cheap sales. Other crowds destroyed property. In Kobe, the communications minister recorded that the offices of a trading firm and a newspaper had been set on fire.\n\nAuthorities sent troops and sold rice at a discount. Police arrested thousands of alleged participants and leaders, and the army was sent in to suppress unrest. At the same time, emergency rice imports helped cities sell grain at lower prices through municipal governments. Bringing in more rice eased pressure in Japan. It also brought resistance in parts of East Asia where people feared the removal of grain would raise prices in their own markets.\n\nThe cabinet ran out of room. Prime Minister Terauchi had already been considering resignation because of ill health. He resigned in September after the unrest had subsided. The government faced two problems at once. It had to get more affordable grain into cities and convince people it understood why grain kept leaving towns where families could barely pay for it. The women at Toyama Bay had made that question concrete enough for people elsewhere to take up.",
+    "history-dunedin-cold-chain": {
+      "title": "The sailing ship that opened a market for New Zealand meat",
+      "text": "The sailing ship that opened a market for New Zealand meat\n\nA coal-powered freezer aboard the Dunedin got frozen meat to London after more than three months at sea. Making that first trip routine required new businesses on both shores.\n\nThe first load had to come back out. New Zealand’s first planned shipment of frozen meat nearly ended at the dock. Thomas Brydone’s team slaughtered sheep at Totara Estate, cooled the carcasses there and sent them by rail to Port Chalmers. The sailing ship Dunedin carried a new coal-powered freezing plant. When its crankshaft broke during loading, there was no spare. The team had to unload and sell the meat locally. They replaced the shaft and started again.\n\nCold air had to reach every part of the hold. The Dunedin left in February with nearly five thousand sheep and lamb carcasses. The machinery had to keep cold air moving through the hold all the way to Britain. During the voyage ice blocked the ducts, and Captain John Whitson went inside to clear the airflow. The ship reached London in late May. Only one carcass was condemned, according to New Zealand’s official history site.\n\nA voyage became a trade when others could repeat it. William Soltau Davidson, who arranged the experiment with Brydone, went to work on the insurance and marketing needed to make it repeatable. Freezing works opened on land, and shipping companies invested in refrigerated steamships. Farmers could now raise stock for a distant market. Exporters still had to coordinate shipments and storage. The trade could overwhelm British buyers when too much meat arrived together, pushing prices down.\n\nThe cold chain changed what farmers could sell. New Zealand exported about two point three million sheep carcasses in eighteen ninety-five. Refrigeration made meat production viable on smaller farms and encouraged more intensive use of farmland. Settlers cleared bush and drained wetlands to create pasture. Dairy exports also benefited from reliable cold shipping. A machine in a single hold had proved the voyage possible. The lasting change came when farms, railways, freezing works and shipping companies could move the same kind of cargo at scale.",
       "recordings": {
         "am_michael": {
-          "src": "audio/121/am_michael-history-japan-1918-rice-riots-9f7bfa4cd068.mp3",
-          "duration": 146.04
+          "src": "audio/122/am_michael-history-dunedin-cold-chain-118506d6c18c.mp3",
+          "duration": 143.47
         }
       }
     }

@@ -1,0 +1,382 @@
+{
+  "date": {
+    "display": "Sunday, 27 December 2026",
+    "edition": "121",
+    "updated": "7:02 AM"
+  },
+  "worldSentence": "Gulf governments challenged Europe’s carbon rules, China reported slower industrial profit growth, and British Boxing Day footfall fell sharply after a steady morning.",
+  "standfirst": "Which Europe–Gulf flights could face a new carbon cost, what Britain’s shop-visit counts tell us, and how a fish makes a jet of water hit harder.",
+  "listenTime": "4 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers to keep in context",
+    "signals": [
+      {
+        "label": "EU AVIATION",
+        "value": "2029",
+        "text": "The proposed start year for wider aviation coverage in the EU emissions market."
+      },
+      {
+        "label": "CHINESE INDUSTRY",
+        "value": "+4.9%",
+        "text": "November profit growth from a year earlier at larger industrial firms."
+      },
+      {
+        "label": "UK RETAIL",
+        "value": "−11%",
+        "text": "Year-on-year decline in Boxing Day retail visits by 5 p.m."
+      }
+    ],
+    "note": "The first is a proposed start date. The other two measure a month of company profits and part of a single shopping day."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "gcc-eu-carbon-rules",
+      "category": "Qatar & Gulf",
+      "sourceNote": "GCC Secretariat · European Commission",
+      "title": "Gulf states push back on Europe’s plans to price more flight emissions",
+      "changed": "On Saturday, the six Gulf states urged the EU to limit the reach of several sustainability measures, including its proposal to price emissions on more flights departing Europe.",
+      "matters": "The Commission’s plan could add a cost to covered Europe–Gulf departures. An EU presidency compromise would spare those commercial flights.",
+      "watch": "Watch which routes survive talks between EU lawmakers and member governments. Ministers failed to agree on the broader carbon-market revision in December.",
+      "background": {
+        "title": "The departure airport matters",
+        "text": "The Commission’s July proposal would bring most eligible departures from the European Economic Area to destinations within 5,000 kilometres of Frankfurt into the EU carbon market from 2029. A December compromise from the Irish Council presidency set that expansion aside for commercial flights. The Gulf governments say the global aviation offset scheme should apply.",
+        "known": "Europe already prices emissions on flights within the European Economic Area and certain other routes.",
+        "new": "The GCC added the proposed aviation extension to its objections about the international reach of EU rules.",
+        "unknown": "Final route coverage, exemptions and any effect on airline costs or fares remain open."
+      },
+      "evidence": {
+        "left": {
+          "label": "European proposal",
+          "text": "The Commission’s climate progress report sets out the route test, proposed start year and exemptions."
+        },
+        "right": {
+          "label": "Council negotiations",
+          "text": "The Irish presidency version dropped the commercial route expansion after opposition from member governments. The Council has yet to settle its position."
+        }
+      },
+      "sources": [
+        {
+          "label": "GCC Secretariat · Saturday’s joint statement",
+          "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/news-2026-12-26-1.aspx"
+        },
+        {
+          "label": "European Commission · proposed aviation coverage and exemptions",
+          "url": "https://climate.ec.europa.eu/areas-action/climate-strategies-targets/progress-climate-action/eu-climate-action-progress-report-2026/chapter-2-eu-emissions-trading-system_en"
+        },
+        {
+          "label": "EU Council presidency · compromise text, page 4",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf#page=4"
+        },
+        {
+          "label": "EU Environment Council · ministers’ December meeting outcome",
+          "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "Carbon costs on international routes",
+        "note": "The six Gulf states are asking Brussels to limit where its rules apply.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "osce-chair-deadlock",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "European security body breaks deadlock over its next four chairs",
+      "changed": "The council of the Organization for Security and Co-operation in Europe agreed Saturday to recommend Norway, Azerbaijan, Austria and Armenia as its chairs for 2027 through 2030, AP reported.",
+      "matters": "A functioning chairmanship could help coordinate any future ceasefire monitoring in Ukraine. Russian strikes hit Kyiv after the Christmas pause expired.",
+      "watch": "Foreign ministers still have to approve the slate. Watch whether the planned New Year pause goes ahead. Any monitoring mission would need its own agreement.",
+      "sources": [
+        {
+          "label": "Associated Press · the council decision and remaining approval",
+          "url": "https://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d"
+        },
+        {
+          "label": "Associated Press · strikes after the Christmas pause",
+          "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "A diplomatic opening as fighting resumes",
+        "note": "A leadership deal clears one hurdle for Europe’s security body.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "china-november-industrial-profit",
+      "category": "Economy & markets",
+      "sourceNote": "China National Bureau of Statistics · Reuters",
+      "title": "China’s industrial profit growth slows even as electronics surge",
+      "changed": "China’s statistics bureau said Sunday that profits at larger industrial firms rose 4.9% year on year in November, the slowest since August, according to Reuters.",
+      "matters": "Over the first 11 months of the year, electronics manufacturers doubled profits while automakers’ profits fell 28.5%.",
+      "watch": "Watch whether the next release shows growth spreading beyond the strongest sectors. The report does not establish how much AI demand explains the electronics gains.",
+      "background": {
+        "title": "Compare like with like",
+        "text": "The November figure is a single-month comparison. Across January to November, total profits were up 14.8%, led by gains including electronics and non-ferrous metals. The release covers industrial firms with at least 20 million yuan in annual revenue from their main operations.",
+        "known": "Industry profits rose 16% year on year in the first ten months.",
+        "new": "The eleven-month growth rate slipped to 14.8% after November.",
+        "unknown": "Whether the strongest sectors will keep growing fast enough to offset weak results elsewhere."
+      },
+      "evidence": {
+        "left": {
+          "label": "Electronics · +100%",
+          "text": "Profit growth in computers, communications and other electronic equipment for January to November."
+        },
+        "right": {
+          "label": "Automobiles · −28.5%",
+          "text": "Automotive manufacturing profit growth over the same period."
+        }
+      },
+      "sources": [
+        {
+          "label": "National Bureau of Statistics · official figures and sector table",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
+        },
+        {
+          "label": "Reuters · November comparison and economist commentary",
+          "url": "https://new.streetinsider.com/Reuters/China%27s%2Bindustrial%2Bprofit%2Bgrowth%2Bslows%2Bto%2B3-month%2Blow%2Bin%2BNovember%2Bas%2Bdemand%2Bstays%2Bweak/27514878.html"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "A split inside China’s industrial economy",
+        "note": "The headline profit figure hides sharply different results by sector.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "nvidia-editable-video-demo",
+      "category": "AI & technology",
+      "sourceNote": "NVIDIA Research · The Decoder",
+      "title": "Nvidia’s video experiment leaves behind an editable Blender scene",
+      "changed": "The Decoder reported on 25 December that Nvidia researchers used AI coding agents to build and render a 40-second rally scene in Blender. The team published the code and production figures.",
+      "matters": "A designer can revisit the lighting, camera or car after rendering. Nvidia estimates about $4,519 in model usage for the demo, excluding GPU charges.",
+      "watch": "Watch for independent projects that report how much editing time, GPU use and human work the approach requires.",
+      "sources": [
+        {
+          "label": "NVIDIA Research · project code, demo figures and cost definitions",
+          "url": "https://github.com/NVlabs/nanolize"
+        },
+        {
+          "label": "NVIDIA Research · rally demo and editable scene source",
+          "url": "https://nanolize.github.io/nanolize-rally/"
+        },
+        {
+          "label": "The Decoder · 25 December coverage",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "Video you can revise inside a 3D editor",
+        "note": "A holiday-weekend demo makes the scene available alongside the film.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "uk-boxing-day-footfall",
+      "category": "Business & consumer",
+      "sourceNote": "MRI Software via Press Association and 365 Retail",
+      "title": "UK Boxing Day store visits fall 11% by late afternoon",
+      "changed": "MRI Software recorded 11% fewer visits to UK retail destinations by 5 p.m. than a year earlier. At noon the shortfall was just 0.2%.",
+      "matters": "High streets were down 15.5% at 5 p.m., while shopping centres were down 2%. Different retail formats had markedly different days.",
+      "watch": "Watch the full-day count and actual spending figures. Rain was a possible factor, and these visits do not measure online purchases.",
+      "background": {
+        "title": "Footfall, conversion and spend",
+        "text": "Footfall captures visits to retail destinations. For a store, sales also depend on the share of visitors who buy and how much they spend. Barclays separately projected £3 billion in Boxing Day spending, down from £3.6 billion last year, based on survey research.",
+        "known": "Barclays expected more people to join the sales but projected lower spending overall.",
+        "new": "MRI’s late-afternoon count shows the morning’s near-flat overall footfall did not hold.",
+        "unknown": "How much spending moved online or to other days, and how much simply fell away."
+      },
+      "evidence": {
+        "left": {
+          "label": "Noon · −0.2%",
+          "text": "Total retail footfall was near the prior year’s count at midday, with shopping centres up 6%."
+        },
+        "right": {
+          "label": "5 p.m. · −11%",
+          "text": "By late afternoon the total was down sharply and shopping centres were down 2%."
+        }
+      },
+      "sources": [
+        {
+          "label": "Press Association via LBC · destination breakdown and analyst interview",
+          "url": "https://www.lbc.co.uk/article/a6bf6188d14a4e12be42035e53d09150-5Hjdpwh_2/"
+        },
+        {
+          "label": "365 Retail · noon and 5 p.m. counts",
+          "url": "https://365retail.co.uk/uk-boxing-day-footfall-2026-mri-software/"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "What store traffic tells retailers",
+        "note": "Early numbers gave a very different impression of the day.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "maldives-resort-holiday-guidance",
+      "category": "Aviation & tourism",
+      "sourceNote": "Maldives Tourism Ministry · Reuters",
+      "title": "Maldives tells resorts to keep their festive programmes",
+      "changed": "On Saturday, the Maldives’ tourism ministry said resorts could continue Christmas and New Year events after an Islamic affairs ministry circular raised questions about restrictions.",
+      "matters": "Hotels now have written guidance for one of their busiest travel periods. The clarification addresses tourist resorts.",
+      "watch": "Watch the Islamic affairs ministry’s internal review and whether separate guidance appears for guesthouses or inhabited islands.",
+      "sources": [
+        {
+          "label": "Maldives Tourism Ministry · circular to resorts",
+          "url": "https://tourism.gov.mv/en/circulars/no_change_to_tourism_policy_or_festive_celebrations_at_maldives_resorts"
+        },
+        {
+          "label": "Reuters · the original notice and official review",
+          "url": "https://www.streetinsider.com/Reuters/Maldives%2Breassures%2Btourists%2Bover%2BChristmas%2Bcelebrations%2Bafter%2Bban%2Bdrew%2Bcriticism/27514838.html"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "Holiday bookings in the Indian Ocean",
+        "note": "Resorts received a clarification after conflicting government messages.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The fish that reshapes its water pistol",
+      "text": "From the research archive. An archerfish hits insects above water with a jet from its mouth. Researchers had trained fish aim at targets 20, 40 and 60 centimetres above the water. The fish varied how their mouths opened and closed, which changed when the stream gathered into a compact mass at its tip. The jet finished bunching up just before it hit, even when the target was farther away.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0960982214009221"
+    },
+    {
+      "label": "Doha this week",
+      "title": "The Winter Trade Fair runs through 8 January",
+      "text": "The fair was scheduled to open Saturday at the Doha Exhibition and Convention Center. Visit Qatar lists 264 exhibitors from 19 countries, with clothing, food and home goods among the categories.",
+      "url": "https://www.decc.qa/decc-events/doha-winter-trade-fair-2/"
+    }
+  ],
+  "attention": {
+    "title": "Read the EU’s proposed route test",
+    "text": "Open the Aviation section of the Commission’s climate progress report. It gives the proposed start year, the Frankfurt distance test and the exemptions that matter for airline planning.",
+    "url": "https://climate.ec.europa.eu/areas-action/climate-strategies-targets/progress-climate-action/eu-climate-action-progress-report-2026/chapter-2-eu-emissions-trading-system_en#aviation"
+  },
+  "ignore": {
+    "title": "The lunchtime verdict on Boxing Day",
+    "text": "A near-flat midday count gave way to a much weaker 5 p.m. reading. Wait for the full day and spending data before treating either as a verdict on holiday demand."
+  },
+  "history": {
+    "id": "history-japan-1918-rice-riots",
+    "number": "121",
+    "readTime": "3 min",
+    "era": "1918\nJAPAN",
+    "title": "How a fight over rice brought down a Japanese cabinet",
+    "deck": "Women around Toyama Bay tried to stop rice leaving their communities. Newspaper reports carried the example across Japan, where people facing the same price shock could act on it.",
+    "sections": [
+      {
+        "title": "The rice was on its way out",
+        "text": "In July nineteen eighteen, women in fishing communities around Toyama Bay were trying to keep rice in town. Wartime inflation had made the staple dearer. The government was preparing to send troops to Siberia, and expectations of rising demand encouraged stockpiling. Families who bought rice with wages had to find more money for the same staple. In Toyama, women called for cheaper rice and an end to shipments out of their communities. The sacks leaving town made the source of local anger visible."
+      },
+      {
+        "title": "The newspapers carried the example",
+        "text": "Word spread first around the bay. In August, newspaper reports put Toyama in front of readers elsewhere in Japan. The first big urban outbreak began in Nagoya. Osaka, Kobe and Tokyo followed. The forms of protest varied by place. Some people pressed merchants and officials for cheap sales. Other crowds destroyed property. In Kobe, the communications minister recorded that the offices of a trading firm and a newspaper had been set on fire."
+      },
+      {
+        "title": "Authorities sent troops and sold rice at a discount",
+        "text": "Police arrested thousands of alleged participants and leaders, and the army was sent in to suppress unrest. At the same time, emergency rice imports helped cities sell grain at lower prices through municipal governments. Bringing in more rice eased pressure in Japan. It also brought resistance in parts of East Asia where people feared the removal of grain would raise prices in their own markets."
+      },
+      {
+        "title": "The cabinet ran out of room",
+        "text": "Prime Minister Terauchi had already been considering resignation because of ill health. He resigned in September after the unrest had subsided. The government faced two problems at once. It had to get more affordable grain into cities and convince people it understood why grain kept leaving towns where families could barely pay for it. The women at Toyama Bay had made that question concrete enough for people elsewhere to take up."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "July 1918",
+        "text": "Protests begin in fishing communities around Toyama Bay."
+      },
+      {
+        "date": "August 1918",
+        "text": "Newspaper coverage gives the protests a national audience. Unrest spreads to major cities."
+      },
+      {
+        "date": "21 September 1918",
+        "text": "Prime Minister Terauchi resigns after the unrest has subsided."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Diet Library · Toyama, the minister’s diary and Terauchi’s resignation",
+        "url": "https://www.ndl.go.jp/modern/e/cha3/description06.html"
+      },
+      {
+        "label": "National Archives of Japan · wartime prices and the army’s deployment",
+        "url": "https://www.archives.go.jp/ayumi/kobetsu/t07_1918_02.html"
+      },
+      {
+        "label": "1914–1918 Online · the spread of protest and the response",
+        "url": "https://encyclopedia.1914-1918-online.net/article/social-conflict-and-control-protest-and-repression-japan/?format=pdf#page=6"
+      }
+    ],
+    "thesis": "The cost of rice gave people a common grievance. Toyama showed them who to pressure and what to ask for."
+  },
+  "threads": [
+    {
+      "status": "The Gulf states have issued a joint objection",
+      "title": "Carbon costs on Europe–Gulf flights",
+      "text": "Watch the European negotiations over departure coverage, destination eligibility and how the regional market interacts with international offsets.",
+      "progress": 40
+    },
+    {
+      "status": "A leadership slate awaits formal approval",
+      "title": "What could support a future pause in Ukraine",
+      "text": "Track the planned New Year pause alongside separate decisions on whether and how the OSCE could help monitor a longer ceasefire.",
+      "progress": 45
+    },
+    {
+      "status": "November brought slower profit growth",
+      "title": "Where China’s industrial profits are growing",
+      "text": "Watch whether stronger electronics earnings spread to more industries when the full-year figures arrive.",
+      "progress": 55
+    }
+  ]
+}
