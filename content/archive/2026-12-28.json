@@ -1,0 +1,382 @@
+{
+  "date": {
+    "display": "Monday, 28 December 2026",
+    "edition": "122",
+    "updated": "7:02 AM"
+  },
+  "worldSentence": "The U.S. is moving toward tighter chip export controls, Japan’s central bank is weighing the weak yen, and Beirut airport has reopened after roadblocks stranded staff.",
+  "standfirst": "Read what the U.S. chip bill says about access to computing power, why Qatar’s property tally rose as deal counts fell, and how a droplet can run uphill on its own vapour.",
+  "listenTime": "4 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    }
+  ],
+  "connected": {
+    "title": "Three numbers worth reading together",
+    "signals": [
+      {
+        "label": "U.S. CHIP RULES",
+        "value": "60 days",
+        "text": "The deadline for Commerce to issue final access regulations once the bill is enacted."
+      },
+      {
+        "label": "QATAR PROPERTY",
+        "value": "93",
+        "text": "The number of sales contracts registered from 20 to 26 December."
+      },
+      {
+        "label": "JAPAN POLICY RATE",
+        "value": "1.5%",
+        "text": "The rate set on 18 December, before Monday’s release of the discussion summary."
+      }
+    ],
+    "note": "The first is a deadline in the bill. The other two describe observed transactions and a policy rate already in force."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "us-advanced-chip-licenses",
+      "category": "AI & technology",
+      "sourceNote": "U.S. Congress · Associated Press · Axios",
+      "title": "Trump says he’ll let tighter U.S. chip export controls become law",
+      "changed": "On Sunday, President Donald Trump said he would let the Export Controls Modernization Act take effect without his signature. AP reported it was expected to become law on 1 January.",
+      "matters": "The bill tightens licensing for advanced chips sold to buyers tied to China and other covered countries. It also directs Commerce to write rules for certain access to those chips, which could affect cloud providers.",
+      "watch": "Watch Commerce’s rules for remote computing access. The bill gives the department 60 days from enactment for the final regulations and leaves an aggregate computing threshold for it to set.",
+      "background": {
+        "title": "The bill covers hardware and access to it",
+        "text": "A company can buy an accelerator or pay to use one in someone else’s data centre. Section 2 of the bill treats moving chips and providing access to them separately. It gives Commerce a deadline to write rules for access and also requires advance notice to congressional committees before certain chip licenses are approved.",
+        "known": "The House passed the bill by 331 votes to zero. The Senate cleared it by unanimous consent.",
+        "new": "Trump now says he will let it become law without signing it. He had previously said he would sign it.",
+        "unknown": "Which computing workloads will cross the licensing threshold, and how much revenue could be affected at chipmakers or cloud providers."
+      },
+      "evidence": {
+        "left": {
+          "label": "Chip transfers",
+          "text": "The bill requires licenses for covered transactions and prohibits certain licenses involving a more tightly restricted class of chip."
+        },
+        "right": {
+          "label": "Access to chips",
+          "text": "Commerce must define an aggregate compute threshold and publish final rules within 60 days of enactment."
+        }
+      },
+      "sources": [
+        {
+          "label": "GovInfo · enrolled bill, Section 2",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf#page=1"
+        },
+        {
+          "label": "Associated Press via National Newswatch · expected enactment",
+          "url": "https://nationalnewswatch.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him"
+        },
+        {
+          "label": "Axios · Trump’s announcement",
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+        },
+        {
+          "label": "House Clerk · vote on 21 December",
+          "url": "https://clerk.house.gov/Votes/2026382"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "Who can use U.S. accelerators",
+        "note": "The next rules could govern computing access as well as sales.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "us-iran-direct-talks-letter",
+      "category": "World affairs",
+      "sourceNote": "Axios · Reuters",
+      "title": "A December letter shows Washington sought direct talks with Iran",
+      "changed": "Axios published details on Sunday of a 5 December letter from JD Vance and Scott Bessent proposing talks without intermediaries. A senior Iranian official confirmed the outreach to Reuters.",
+      "matters": "The letter shows what Washington was prepared to do to restart diplomacy. Reuters reported that Tehran had yet to respond and had previously set conditions for resuming talks.",
+      "watch": "Look for an Iranian response, named negotiators or an agreed meeting date. The letter alone gives no timetable for talks.",
+      "sources": [
+        {
+          "label": "Axios · the letter and its route to Tehran",
+          "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+        },
+        {
+          "label": "Reuters · confirmation from a senior Iranian official",
+          "url": "https://ca.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5029224"
+        }
+      ],
+      "group": {
+        "label": "World affairs",
+        "title": "The contact between Washington and Tehran",
+        "note": "The approach dates from early December and became public on Sunday.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "qatar-property-value-volume",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Qatar News Agency via Gulf Times",
+      "title": "Qatar’s property sales value rose as fewer deals closed",
+      "changed": "Qatar’s real estate regulator said Sunday that registered sales reached QAR 499.2 million in the week through 26 December, up 17.7% from the prior week. The number of contracts fell 22.5% to 93.",
+      "matters": "Vacant land made up just over half of sales value. More money changed hands across fewer deals, which is compatible with a change in the mix of properties sold.",
+      "watch": "Compare several weeks of transaction counts and prices for similar properties. Year on year, both the number and total value of sales fell.",
+      "background": {
+        "title": "Total value and market prices measure different things",
+        "text": "The regulator’s figures track what buyers spent across all recorded sales. Each week can contain a different mix of plots, villas and buildings. A more expensive mix can raise total sales value even if the price of a comparable property holds steady.",
+        "known": "The count and aggregate value come from registered contracts for 20–26 December.",
+        "new": "Vacant land contributed QAR 255.3 million, or 51.1% of weekly sales value.",
+        "unknown": "Whether like-for-like prices moved, or whether the split between transaction value and volume persists."
+      },
+      "evidence": {
+        "left": {
+          "label": "Value · +17.7%",
+          "text": "QAR 499.2 million in recorded sales, a weekly increase and an 11.8% decline from the same period last year."
+        },
+        "right": {
+          "label": "Volume · −22.5%",
+          "text": "93 contracts, down from the prior week and 27.3% below the same period last year."
+        }
+      },
+      "sources": [
+        {
+          "label": "Qatar News Agency via Gulf Times · Aqarat’s weekly figures and property types",
+          "url": "https://www.gulf-times.com/article/740984/business/qatar-weekly-real-estate-sales-surge-177-as-aqarat-reports-mixed-trends"
+        }
+      ],
+      "group": {
+        "label": "Qatar & Gulf",
+        "title": "Inside the weekly property figures",
+        "note": "The value of Qatar’s registered sales moved in the opposite direction to the deal count.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "boj-december-weak-yen",
+      "category": "Economy & markets",
+      "sourceNote": "Bank of Japan · Reuters",
+      "title": "Bank of Japan’s December debate puts a weak yen in focus",
+      "changed": "The Bank of Japan published its December meeting summary on Monday. Policymakers discussed how the weak yen feeds into Japanese prices.",
+      "matters": "The bank had already raised its policy rate to 1.5% on 18 December. The summary shows support for further increases alongside concern that the outlook could change.",
+      "watch": "Watch how much import costs pass through to consumers and whether a weaker recovery changes the rate path. The published views do not set the next move.",
+      "background": {
+        "title": "Why the exchange rate matters in Tokyo",
+        "text": "A weaker yen can make imports more expensive in local currency. The published opinions discuss oil and currency costs alongside wages and underlying inflation. Several passages make the rate path dependent on the economic, price and financial outlook.",
+        "known": "The bank raised the policy rate from 1.25% to 1.5% at its December meeting.",
+        "new": "Monday’s release describes the arguments policymakers made at that meeting.",
+        "unknown": "How persistent the price pressure will be and when the next move might come."
+      },
+      "evidence": {
+        "left": {
+          "label": "The case for further increases",
+          "text": "One view said the bank should keep raising rates as conditions warrant, given underlying inflation near its target and accommodative financial conditions."
+        },
+        "right": {
+          "label": "The case for flexibility",
+          "text": "Another view said the bank might need to cut rates if the recovery lost momentum."
+        }
+      },
+      "sources": [
+        {
+          "label": "Bank of Japan · summary of opinions",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+        },
+        {
+          "label": "Reuters · rate decision and weak-yen debate",
+          "url": "https://new.streetinsider.com/Reuters/Bank%2Bof%2BJapan%2Bdebated%2Binflationary%2Bimpact%2Bof%2Bweak%2Byen,%2BDecember%2Bsummary%2Bshows/27514957.html"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "Japan’s next rate decision",
+        "note": "The central bank’s published discussion shows how the yen fits into its inflation outlook.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "uk-boxing-day-full-day-count",
+      "category": "Business & consumer",
+      "sourceNote": "MRI Software via The Guardian",
+      "title": "Britain’s full Boxing Day count comes in 9.4% below 2025",
+      "changed": "MRI Software’s full-day count, reported Sunday, put UK retail visits 9.4% below last Boxing Day. Saturday’s reading at 5 p.m. had shown an 11% drop.",
+      "matters": "The full-day comparison confirms weaker store traffic. Coastal towns were down 17.2%, and market towns were down 13.3%.",
+      "watch": "Watch actual sales and the rest of the long weekend for evidence that people moved their shopping to another day or bought online.",
+      "sources": [
+        {
+          "label": "The Guardian · full-day count and shopping patterns",
+          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+        },
+        {
+          "label": "Press Association via LBC · Saturday’s 5 p.m. count",
+          "url": "https://www.lbc.co.uk/article/a6bf6188d14a4e12be42035e53d09150-5Hjdpwh_2/"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "The final holiday footfall tally",
+        "note": "The drop persisted once the rest of the day was counted.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "beirut-flights-resume-road-blockade",
+      "category": "Aviation & tourism",
+      "sourceNote": "Reuters · L’Orient Today · ROKA News",
+      "title": "Beirut airport resumes flights after access roads reopen",
+      "changed": "Lebanese aviation authorities said flights resumed Sunday after roadblocks that had kept flight crews and other staff from reaching the airport were cleared.",
+      "matters": "The reopening restored the airport’s ability to operate. Cancellations and delays still affected travellers, with one Doha arrival listed as cancelled earlier Sunday.",
+      "watch": "Watch individual airline schedules and road access. L’Orient Today reported that protesters blocked several major roads in Beirut again on Sunday evening.",
+      "sources": [
+        {
+          "label": "Reuters · the aviation authorities’ confirmation",
+          "url": "https://www.reutersconnect.com/item/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIyNzQzNDY3NjU3"
+        },
+        {
+          "label": "ROKA News · reopening, individual flight status and cancellations",
+          "url": "https://www.rokanews.com/articles/lebanon-beirut-airport-sunday-flight-suspension-december-2026"
+        },
+        {
+          "label": "L’Orient Today · airport reopening and renewed roadblocks elsewhere in Beirut",
+          "url": "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "The road into Beirut’s terminal",
+        "note": "Staff access interrupted flying during the Christmas and New Year travel period.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "The drop that climbs a hot slope",
+      "text": "From the research archive. A liquid drop on a very hot plate can ride on a thin cushion of its own vapour. In experiments with tiny sawtooth grooves cut into hot brass, drops travelled the same way even when the researchers tilted the plate against them. The angled grooves channel the escaping vapour sideways. That flow can push the drop uphill.",
+      "url": "https://physicstoday.aip.org/news/drops-of-liquid-exhibit-surprising-self-propulsion-on-ratcheted-surfaces"
+    },
+    {
+      "label": "Restaurants",
+      "title": "A possible shift from franchise to direct operation in Henan",
+      "text": "From 26 December. McDonald’s China told Chinese business media it had started ending a regional franchise agreement and was discussing buying back restaurant assets. Some locations had already shut temporarily or cut their hours. The transfer and transition arrangements were still under discussion.",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34791672"
+    }
+  ],
+  "attention": {
+    "title": "Open Section 2 of the U.S. chip bill",
+    "text": "Start with the provisions on chip transfers, then read the language on access in subsection (f), which continues onto page 4.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf#page=1"
+  },
+  "ignore": {
+    "title": "A day’s footfall as a verdict on holiday spending",
+    "text": "The Boxing Day tally measures visits. Spending figures across the weekend and online will tell retailers more about demand."
+  },
+  "history": {
+    "id": "history-dunedin-cold-chain",
+    "number": "122",
+    "readTime": "3 min",
+    "era": "1882\nNEW ZEALAND",
+    "title": "The sailing ship that opened a market for New Zealand meat",
+    "deck": "A coal-powered freezer aboard the Dunedin got frozen meat to London after more than three months at sea. Making that first trip routine required new businesses on both shores.",
+    "sections": [
+      {
+        "title": "The first load had to come back out",
+        "text": "New Zealand’s first planned shipment of frozen meat nearly ended at the dock. Thomas Brydone’s team slaughtered sheep at Totara Estate, cooled the carcasses there and sent them by rail to Port Chalmers. The sailing ship Dunedin carried a new coal-powered freezing plant. When its crankshaft broke during loading, there was no spare. The team had to unload and sell the meat locally. They replaced the shaft and started again."
+      },
+      {
+        "title": "Cold air had to reach every part of the hold",
+        "text": "The Dunedin left in February with nearly five thousand sheep and lamb carcasses. The machinery had to keep cold air moving through the hold all the way to Britain. During the voyage ice blocked the ducts, and Captain John Whitson went inside to clear the airflow. The ship reached London in late May. Only one carcass was condemned, according to New Zealand’s official history site."
+      },
+      {
+        "title": "A voyage became a trade when others could repeat it",
+        "text": "William Soltau Davidson, who arranged the experiment with Brydone, went to work on the insurance and marketing needed to make it repeatable. Freezing works opened on land, and shipping companies invested in refrigerated steamships. Farmers could now raise stock for a distant market. Exporters still had to coordinate shipments and storage. The trade could overwhelm British buyers when too much meat arrived together, pushing prices down."
+      },
+      {
+        "title": "The cold chain changed what farmers could sell",
+        "text": "New Zealand exported about two point three million sheep carcasses in eighteen ninety-five. Refrigeration made meat production viable on smaller farms and encouraged more intensive use of farmland. Settlers cleared bush and drained wetlands to create pasture. Dairy exports also benefited from reliable cold shipping. A machine in a single hold had proved the voyage possible. The lasting change came when farms, railways, freezing works and shipping companies could move the same kind of cargo at scale."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "15 February 1882",
+        "text": "The Dunedin sails from Port Chalmers with nearly 5,000 sheep and lamb carcasses after its crankshaft is replaced."
+      },
+      {
+        "date": "Late May 1882",
+        "text": "The meat reaches London in saleable condition, with a single carcass condemned."
+      },
+      {
+        "date": "1895",
+        "text": "New Zealand exports about 2.3 million sheep carcasses in the year."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NZ History · voyage, cargo and insurance",
+        "url": "https://nzhistory.govt.nz/page/first-shipment-frozen-meat-leaves-nz"
+      },
+      {
+        "label": "Stats NZ · 1893 yearbook account of the breakdown and the growth of refrigerated shipping",
+        "url": "https://www3.stats.govt.nz/new_zealand_official_yearbooks/1893/nzoyb_1893.html"
+      },
+      {
+        "label": "Te Ara · captain’s repair, export volumes and changes on farms",
+        "url": "https://teara.govt.nz/en/sheep-farming/page-5"
+      },
+      {
+        "label": "Te Ara · early freezing works and the problem of gluts",
+        "url": "https://teara.govt.nz/en/1966/all/print?page=44"
+      }
+    ],
+    "thesis": "The freezer made the first voyage possible. A dependable route from farm to buyer turned it into a trade."
+  },
+  "threads": [
+    {
+      "status": "Trump says he will allow enactment",
+      "title": "U.S. controls on access to advanced AI chips",
+      "text": "Follow the Commerce rules for remote access and the threshold that could determine which computing contracts need licenses.",
+      "progress": 60
+    },
+    {
+      "status": "An Iranian official confirmed the outreach",
+      "title": "A channel for U.S.–Iran negotiations",
+      "text": "Watch for a direct response, a named counterpart or a meeting announcement. The early December letter became public on Sunday.",
+      "progress": 30
+    },
+    {
+      "status": "December’s discussion is public",
+      "title": "The weak yen and Japan’s path for rates",
+      "text": "Track whether rising import costs feed into underlying inflation, and how policymakers weigh that against the strength of the recovery.",
+      "progress": 45
+    }
+  ]
+}

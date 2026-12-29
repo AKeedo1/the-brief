@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Monday, 28 December 2026",
-    "edition": "122",
-    "updated": "7:02 AM"
+    "display": "Tuesday, 29 December 2026",
+    "edition": "123",
+    "updated": "7:01 AM"
   },
-  "worldSentence": "The U.S. is moving toward tighter chip export controls, Japan’s central bank is weighing the weak yen, and Beirut airport has reopened after roadblocks stranded staff.",
-  "standfirst": "Read what the U.S. chip bill says about access to computing power, why Qatar’s property tally rose as deal counts fell, and how a droplet can run uphill on its own vapour.",
+  "worldSentence": "Havana cut diplomatic ties after U.S. strikes disrupted Caribbean flights, while Qatar moved closer to a common set of Gulf road transport rules and the Pentagon disclosed it would delist China’s largest memory maker.",
+  "standfirst": "How Cuba’s airspace restrictions reached flights headed elsewhere, what a Gulf road transport bill could change for hauliers, and how a Florentine dyer tested the limits of a Venetian patent.",
   "listenTime": "4 min",
   "coverage": [
     {
@@ -13,7 +13,7 @@
       "label": "Qatar & Gulf"
     },
     {
-      "count": 1,
+      "count": 2,
       "label": "World affairs"
     },
     {
@@ -27,82 +27,78 @@
     {
       "count": 1,
       "label": "Business & consumer"
-    },
-    {
-      "count": 1,
-      "label": "Aviation & tourism"
     }
   ],
   "connected": {
-    "title": "Three numbers worth reading together",
+    "title": "Three figures with different clocks",
     "signals": [
       {
-        "label": "U.S. CHIP RULES",
-        "value": "60 days",
-        "text": "The deadline for Commerce to issue final access regulations once the bill is enacted."
+        "label": "CARIBBEAN AIRSPACE",
+        "value": "4 January",
+        "text": "The scheduled end of Europe’s aviation advisory for Cuban airspace, subject to review."
       },
       {
-        "label": "QATAR PROPERTY",
-        "value": "93",
-        "text": "The number of sales contracts registered from 20 to 26 December."
+        "label": "GLOBAL EQUITY FUNDS",
+        "value": "$54.39bn",
+        "text": "Net subscriptions measured by LSEG Lipper for the week through 23 December."
       },
       {
-        "label": "JAPAN POLICY RATE",
-        "value": "1.5%",
-        "text": "The rate set on 18 December, before Monday’s release of the discussion summary."
+        "label": "TROPICAL SMOOTHIE CAFE",
+        "value": "1,800",
+        "text": "The chain’s reported café count after opening in Anderson, Indiana."
       }
     ],
-    "note": "The first is a deadline in the bill. The other two describe observed transactions and a policy rate already in force."
+    "note": "The aviation date may move. The fund figure measures one week of flows, and the café count describes the size of the network."
   },
   "stories": [
     {
       "number": "01",
-      "id": "us-advanced-chip-licenses",
-      "category": "AI & technology",
-      "sourceNote": "U.S. Congress · Associated Press · Axios",
-      "title": "Trump says he’ll let tighter U.S. chip export controls become law",
-      "changed": "On Sunday, President Donald Trump said he would let the Export Controls Modernization Act take effect without his signature. AP reported it was expected to become law on 1 January.",
-      "matters": "The bill tightens licensing for advanced chips sold to buyers tied to China and other covered countries. It also directs Commerce to write rules for certain access to those chips, which could affect cloud providers.",
-      "watch": "Watch Commerce’s rules for remote computing access. The bill gives the department 60 days from enactment for the final regulations and leaves an aggregate computing threshold for it to set.",
+      "id": "cuba-us-strikes-airspace-rupture",
+      "category": "World affairs",
+      "sourceNote": "Associated Press · EASA · Global Affairs Canada",
+      "title": "Cuba cuts diplomatic ties with the U.S. after strikes on Havana",
+      "changed": "The U.S. struck a naval shipyard in Havana early Monday. Cuba severed its remaining diplomatic ties with Washington and ordered U.S. diplomats to leave.",
+      "matters": "The rupture narrows a channel for diplomacy. U.S. restrictions and European safety advice also forced cancellations and diversions during peak holiday travel.",
+      "watch": "Watch whether either side accepts outside mediation and whether restrictions on civil flights are extended or lifted.",
       "background": {
-        "title": "The bill covers hardware and access to it",
-        "text": "A company can buy an accelerator or pay to use one in someone else’s data centre. Section 2 of the bill treats moving chips and providing access to them separately. It gives Commerce a deadline to write rules for access and also requires advance notice to congressional committees before certain chip licenses are approved.",
-        "known": "The House passed the bill by 331 votes to zero. The Senate cleared it by unanimous consent.",
-        "new": "Trump now says he will let it become law without signing it. He had previously said he would sign it.",
-        "unknown": "Which computing workloads will cross the licensing threshold, and how much revenue could be affected at chipmakers or cloud providers."
+        "title": "A closure can delay passengers headed elsewhere",
+        "text": "The European advisory covers the entire Havana flight information region. As aircraft rerouted, U.S. authorities took steps to manage extra traffic through airspace controlled from Mérida, Mexico. A flight can feel the effects even when neither endpoint is in Cuba.",
+        "known": "President Donald Trump said the strikes targeted a drone and missile programme. Cuba denied developing offensive weapons intended to strike the U.S.",
+        "new": "Associated Press reported that more than 80% of flights scheduled to arrive at Havana’s main airport on Monday were cancelled, citing FlightAware.",
+        "unknown": "Cuba’s capabilities and the extent of the damage remained unclear. Brazil, Canada and Mexico called for restraint and diplomacy."
       },
       "evidence": {
         "left": {
-          "label": "Chip transfers",
-          "text": "The bill requires licenses for covered transactions and prohibits certain licenses involving a more tightly restricted class of chip."
+          "label": "Flight operations",
+          "text": "EASA’s 28 December bulletin recommends avoiding the Havana flight information region at all altitudes through 4 January, unless reviewed earlier."
         },
         "right": {
-          "label": "Access to chips",
-          "text": "Commerce must define an aggregate compute threshold and publish final rules within 60 days of enactment."
+          "label": "Diplomacy",
+          "text": "The foreign ministers of Brazil, Canada and Mexico called for an end to further military action and access for humanitarian assistance."
         }
       },
       "sources": [
         {
-          "label": "GovInfo · enrolled bill, Section 2",
-          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf#page=1"
+          "label": "Associated Press via ABC News · strikes and diplomatic response",
+          "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916"
         },
         {
-          "label": "Associated Press via National Newswatch · expected enactment",
-          "url": "https://nationalnewswatch.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him"
+          "label": "EASA · aviation bulletin and validity dates",
+          "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10"
         },
         {
-          "label": "Axios · Trump’s announcement",
-          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+          "label": "Associated Press · cancellations and rerouting",
+          "url": "https://apnews.com/article/flights-canceled-us-attack-cuba-4c4259b516d26109e056a2fd74ce3217"
         },
         {
-          "label": "House Clerk · vote on 21 December",
-          "url": "https://clerk.house.gov/Votes/2026382"
+          "label": "Global Affairs Canada · joint statement with Brazil and Mexico",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "Who can use U.S. accelerators",
-        "note": "The next rules could govern computing access as well as sales.",
+        "title": "A diplomatic break and a disruption to holiday flying",
+        "note": "Restrictions delayed some journeys with neither endpoint in Cuba.",
         "break": false
       },
       "lead": true
@@ -111,167 +107,167 @@
       "number": "02",
       "id": "us-iran-direct-talks-letter",
       "category": "World affairs",
-      "sourceNote": "Axios · Reuters",
-      "title": "A December letter shows Washington sought direct talks with Iran",
-      "changed": "Axios published details on Sunday of a 5 December letter from JD Vance and Scott Bessent proposing talks without intermediaries. A senior Iranian official confirmed the outreach to Reuters.",
-      "matters": "The letter shows what Washington was prepared to do to restart diplomacy. Reuters reported that Tehran had yet to respond and had previously set conditions for resuming talks.",
-      "watch": "Look for an Iranian response, named negotiators or an agreed meeting date. The letter alone gives no timetable for talks.",
+      "sourceNote": "Anadolu · Axios",
+      "title": "Iran says U.S. talks must address sanctions and the blockade",
+      "changed": "On Monday, Iran’s foreign ministry publicly confirmed the U.S. approach reported on Sunday and said the terms for opening direct talks were unacceptable.",
+      "matters": "Tehran says excluding sanctions and the blockade from initial discussions is the sticking point. Its spokesman said Qatar and Pakistan remain intermediaries.",
+      "watch": "Watch for a change to the proposed agenda or a meeting announced by both sides.",
       "sources": [
         {
-          "label": "Axios · the letter and its route to Tehran",
-          "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+          "label": "Anadolu · foreign ministry briefing and stated terms",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-direct-talks-with-us-meaningless-without-addressing-sanctions/4173462"
         },
         {
-          "label": "Reuters · confirmation from a senior Iranian official",
-          "url": "https://ca.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5029224"
+          "label": "Axios · the original 5 December approach",
+          "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
         }
       ],
       "group": {
-        "label": "World affairs",
-        "title": "The contact between Washington and Tehran",
-        "note": "The approach dates from early December and became public on Sunday.",
+        "label": "The world beyond the lead",
+        "title": "The terms for starting a conversation",
+        "note": "Tehran publicly spelled out its objection to the U.S. proposal.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "qatar-property-value-volume",
+      "id": "qatar-gcc-road-transport-draft",
       "category": "Qatar & Gulf",
-      "sourceNote": "Qatar News Agency via Gulf Times",
-      "title": "Qatar’s property sales value rose as fewer deals closed",
-      "changed": "Qatar’s real estate regulator said Sunday that registered sales reached QAR 499.2 million in the week through 26 December, up 17.7% from the prior week. The number of contracts fell 22.5% to 93.",
-      "matters": "Vacant land made up just over half of sales value. More money changed hands across fewer deals, which is compatible with a change in the mix of properties sold.",
-      "watch": "Compare several weeks of transaction counts and prices for similar properties. Year on year, both the number and total value of sales fell.",
+      "sourceNote": "The Peninsula · Gulf Times · Qatar Shura Council",
+      "title": "Qatar’s Shura Council clears a draft law on cross-border Gulf road transport",
+      "changed": "The Council approved the Ministry of Transport’s draft law on Monday, 28 December, and sent it back to the government after committee review.",
+      "matters": "The proposed common framework covers passengers and goods. If Gulf states implement similar procedures, carriers could face less variation from one border to the next.",
+      "watch": "Watch for Qatar’s final text and effective date, followed by the rules that tell carriers which documents and safety standards each border will apply.",
       "background": {
-        "title": "Total value and market prices measure different things",
-        "text": "The regulator’s figures track what buyers spent across all recorded sales. Each week can contain a different mix of plots, villas and buildings. A more expensive mix can raise total sales value even if the price of a comparable property holds steady.",
-        "known": "The count and aggregate value come from registered contracts for 20–26 December.",
-        "new": "Vacant land contributed QAR 255.3 million, or 51.1% of weekly sales value.",
-        "unknown": "Whether like-for-like prices moved, or whether the split between transaction value and volume persists."
+        "title": "A common rulebook needs instructions at the border",
+        "text": "For a regional haulier, the practical test is whether dispatchers can plan a shipment with predictable paperwork and checks along the route. Gulf transport ministers discussed how to implement the common rules in November. The Shura vote advances Qatar’s part of that process.",
+        "known": "The Cabinet sent the proposal to the Shura Council in September, and the Council referred it to committee in November.",
+        "new": "On Monday the Council approved the draft and referred it to the government.",
+        "unknown": "The public reports give no start date or measured effect on clearance time."
       },
       "evidence": {
         "left": {
-          "label": "Value · +17.7%",
-          "text": "QAR 499.2 million in recorded sales, a weekly increase and an 11.8% decline from the same period last year."
+          "label": "23 September",
+          "text": "Qatar’s Cabinet approved the government draft and referred it to the Shura Council."
         },
         "right": {
-          "label": "Volume · −22.5%",
-          "text": "93 contracts, down from the prior week and 27.3% below the same period last year."
+          "label": "28 December",
+          "text": "The Shura Council approved the draft after committee review and sent it back to the government."
         }
       },
       "sources": [
         {
-          "label": "Qatar News Agency via Gulf Times · Aqarat’s weekly figures and property types",
-          "url": "https://www.gulf-times.com/article/740984/business/qatar-weekly-real-estate-sales-surge-177-as-aqarat-reports-mixed-trends"
+          "label": "The Peninsula · 28 December vote and scope of the draft",
+          "url": "https://thepeninsulaqatar.com/article/28/12/2026/shura-council-approves-draft-law-on-unified-road-transport-among-gcc-states"
+        },
+        {
+          "label": "Qatar Shura Council · November referral to committee",
+          "url": "https://www.shura.qa/en/Pages/MediaCenter/News/23112026"
+        },
+        {
+          "label": "ILoveQatar · dated milestones",
+          "url": "https://www.iloveqatar.net/news/general/shura-council-approves-unified-international-land-transport-system-gcc"
+        },
+        {
+          "label": "Gulf Times · regional discussions on implementation",
+          "url": "https://www.gulf-times.com/article/737797/qatar-participates-in-30th-meeting-of-gcc-committee-of-ministers-of-transport-and-communications"
         }
       ],
       "group": {
         "label": "Qatar & Gulf",
-        "title": "Inside the weekly property figures",
-        "note": "The value of Qatar’s registered sales moved in the opposite direction to the deal count.",
+        "title": "The rules for shipping overland",
+        "note": "The vote advances Qatar’s part of a wider Gulf effort.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "boj-december-weak-yen",
+      "id": "global-equity-fund-flows-dec-23",
       "category": "Economy & markets",
-      "sourceNote": "Bank of Japan · Reuters",
-      "title": "Bank of Japan’s December debate puts a weak yen in focus",
-      "changed": "The Bank of Japan published its December meeting summary on Monday. Policymakers discussed how the weak yen feeds into Japanese prices.",
-      "matters": "The bank had already raised its policy rate to 1.5% on 18 December. The summary shows support for further increases alongside concern that the outlook could change.",
-      "watch": "Watch how much import costs pass through to consumers and whether a weaker recovery changes the rate path. The published views do not set the next move.",
-      "background": {
-        "title": "Why the exchange rate matters in Tokyo",
-        "text": "A weaker yen can make imports more expensive in local currency. The published opinions discuss oil and currency costs alongside wages and underlying inflation. Several passages make the rate path dependent on the economic, price and financial outlook.",
-        "known": "The bank raised the policy rate from 1.25% to 1.5% at its December meeting.",
-        "new": "Monday’s release describes the arguments policymakers made at that meeting.",
-        "unknown": "How persistent the price pressure will be and when the next move might come."
-      },
-      "evidence": {
-        "left": {
-          "label": "The case for further increases",
-          "text": "One view said the bank should keep raising rates as conditions warrant, given underlying inflation near its target and accommodative financial conditions."
-        },
-        "right": {
-          "label": "The case for flexibility",
-          "text": "Another view said the bank might need to cut rates if the recovery lost momentum."
-        }
-      },
+      "sourceNote": "Reuters · LSEG Lipper data",
+      "title": "Global equity funds draw $54.39bn in a week as sector funds lose money",
+      "changed": "Reuters reported Monday that global equity funds recorded their biggest net subscription total in five weeks through 23 December, led by a $34.45bn inflow into U.S. equity funds.",
+      "matters": "Sector funds shed a net $9.36bn, including $5.22bn in technology funds. Demand for equity funds overall ran alongside withdrawals from several targeted funds.",
+      "watch": "See whether the divergence persists after the holidays, when year-end allocation shifts and a single week’s timing carry less weight.",
       "sources": [
         {
-          "label": "Bank of Japan · summary of opinions",
-          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
-        },
-        {
-          "label": "Reuters · rate decision and weak-yen debate",
-          "url": "https://new.streetinsider.com/Reuters/Bank%2Bof%2BJapan%2Bdebated%2Binflationary%2Bimpact%2Bof%2Bweak%2Byen,%2BDecember%2Bsummary%2Bshows/27514957.html"
+          "label": "Reuters via StreetInsider · LSEG Lipper flows by region and sector",
+          "url": "https://new.streetinsider.com/Reuters/Global%2Bequity%2Bfunds%2Bdraw%2Blargest%2Bweekly%2Binflow%2Bin%2Bfive%2Bweeks/27515049.html"
         }
       ],
       "group": {
         "label": "Economy & markets",
-        "title": "Japan’s next rate decision",
-        "note": "The central bank’s published discussion shows how the yen fits into its inflation outlook.",
+        "title": "Where fund subscriptions went",
+        "note": "One week’s global total hides opposite moves in several sector funds.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "uk-boxing-day-full-day-count",
-      "category": "Business & consumer",
-      "sourceNote": "MRI Software via The Guardian",
-      "title": "Britain’s full Boxing Day count comes in 9.4% below 2025",
-      "changed": "MRI Software’s full-day count, reported Sunday, put UK retail visits 9.4% below last Boxing Day. Saturday’s reading at 5 p.m. had shown an 11% drop.",
-      "matters": "The full-day comparison confirms weaker store traffic. Coastal towns were down 17.2%, and market towns were down 13.3%.",
-      "watch": "Watch actual sales and the rest of the long weekend for evidence that people moved their shopping to another day or bought online.",
+      "id": "cxmt-pentagon-1260h-delisting",
+      "category": "AI & technology",
+      "sourceNote": "U.S. Department of Defense · Reuters",
+      "title": "Pentagon moves to remove Chinese memory maker CXMT from its military-company list",
+      "changed": "A notice made public on Monday says the Pentagon will remove ChangXin Memory Technologies from its Section 1260H list, citing an August ruling by a federal appeals court.",
+      "matters": "China’s biggest DRAM maker by revenue is a potential alternative source of memory during a squeeze on supply. The Pentagon’s notice applies to this specific designation.",
+      "watch": "Watch whether sourcing decisions change and how other U.S. semiconductor controls affect the company’s suppliers and customers.",
+      "background": {
+        "title": "One manufacturer can face several sets of U.S. rules",
+        "text": "The court ruling the Pentagon cited concerned lidar maker Hesai. Reuters reported that the court found Hesai had been listed without a chance to contest the evidence. Separately, lawmakers are tightening export and access rules for advanced AI chips. Those rules have their own scope.",
+        "known": "The Pentagon put CXMT on the list published in June. Reuters reported that CXMT sued the department over the listing.",
+        "new": "The notice was filed on 28 December for publication on 29 December. It removes the listing while reserving the option to relist on additional grounds.",
+        "unknown": "Whether customers that have tested CXMT chips will start placing orders, and whether the Pentagon will make another listing decision."
+      },
+      "evidence": {
+        "left": {
+          "label": "The court case",
+          "text": "The notice cites the 18 August appeals decision in Hesai Technology v. Department of Defense."
+        },
+        "right": {
+          "label": "The market context",
+          "text": "Reuters identifies CXMT as China’s largest DRAM supplier by revenue and reports that Apple has tested its memory, citing the Wall Street Journal."
+        }
+      },
       "sources": [
         {
-          "label": "The Guardian · full-day count and shopping patterns",
-          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+          "label": "Federal Register public inspection · the Pentagon’s notice",
+          "url": "https://public-inspection.federalregister.gov/2026-26493.pdf#page=2"
         },
         {
-          "label": "Press Association via LBC · Saturday’s 5 p.m. count",
-          "url": "https://www.lbc.co.uk/article/a6bf6188d14a4e12be42035e53d09150-5Hjdpwh_2/"
+          "label": "Reuters via Investing.com · court background and memory supply",
+          "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
         }
       ],
       "group": {
-        "label": "Business & consumer",
-        "title": "The final holiday footfall tally",
-        "note": "The drop persisted once the rest of the day was counted.",
+        "label": "AI & technology",
+        "title": "A narrow change for a large chipmaker",
+        "note": "The notice turns on a particular designation and court ruling.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "beirut-flights-resume-road-blockade",
-      "category": "Aviation & tourism",
-      "sourceNote": "Reuters · L’Orient Today · ROKA News",
-      "title": "Beirut airport resumes flights after access roads reopen",
-      "changed": "Lebanese aviation authorities said flights resumed Sunday after roadblocks that had kept flight crews and other staff from reaching the airport were cleared.",
-      "matters": "The reopening restored the airport’s ability to operate. Cancellations and delays still affected travellers, with one Doha arrival listed as cancelled earlier Sunday.",
-      "watch": "Watch individual airline schedules and road access. L’Orient Today reported that protesters blocked several major roads in Beirut again on Sunday evening.",
+      "id": "tropical-smoothie-cafe-franchise-units",
+      "category": "Business & consumer",
+      "sourceNote": "QSR Magazine",
+      "title": "Tropical Smoothie Cafe’s 1,800th store is its operators’ 20th",
+      "changed": "The chain said its Anderson, Indiana café began serving customers on 27 December. QSR Magazine reported the opening on Monday.",
+      "matters": "Amy and Mike Pohlod already operate 19 cafés under the brand. The milestone shows how a franchise system can grow through operators who add locations over time.",
+      "watch": "Watch how much of the chain’s 2027 growth comes from existing operators. The opening announcement gives no store-level sales or profit figures.",
       "sources": [
         {
-          "label": "Reuters · the aviation authorities’ confirmation",
-          "url": "https://www.reutersconnect.com/item/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIyNzQzNDY3NjU3"
-        },
-        {
-          "label": "ROKA News · reopening, individual flight status and cancellations",
-          "url": "https://www.rokanews.com/articles/lebanon-beirut-airport-sunday-flight-suspension-december-2026"
-        },
-        {
-          "label": "L’Orient Today · airport reopening and renewed roadblocks elsewhere in Beirut",
-          "url": "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html"
+          "label": "QSR Magazine · opening date, franchisees and their store count",
+          "url": "https://www.qsrmagazine.com/news/tropical-smoothie-cafe-opens-1800th-store/"
         }
       ],
       "group": {
-        "label": "Aviation & tourism",
-        "title": "The road into Beirut’s terminal",
-        "note": "Staff access interrupted flying during the Christmas and New Year travel period.",
+        "label": "Business & consumer",
+        "title": "How a franchise network adds locations",
+        "note": "The Anderson opening is part of one operator’s growing portfolio.",
         "break": true
       },
       "lead": false
@@ -280,103 +276,115 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "The drop that climbs a hot slope",
-      "text": "From the research archive. A liquid drop on a very hot plate can ride on a thin cushion of its own vapour. In experiments with tiny sawtooth grooves cut into hot brass, drops travelled the same way even when the researchers tilted the plate against them. The angled grooves channel the escaping vapour sideways. That flow can push the drop uphill.",
-      "url": "https://physicstoday.aip.org/news/drops-of-liquid-exhibit-surprising-self-propulsion-on-ratcheted-surfaces"
+      "title": "The blind mole with a coat that changes colour",
+      "text": "From the research archive. Under a microscope, a golden mole’s shiny hairs are flat, with tiny surface scales made of stacked layers. Light reflecting off different layers reinforces some colours more than others. The mix changes with the viewing angle, which can give the coat hints of green or violet. The authors suggested the fine scales might also help the animal move through soil, a separate hypothesis from how the colour forms.",
+      "url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsbl.2011.1168#page=2"
     },
     {
-      "label": "Restaurants",
-      "title": "A possible shift from franchise to direct operation in Henan",
-      "text": "From 26 December. McDonald’s China told Chinese business media it had started ending a regional franchise agreement and was discussing buying back restaurant assets. Some locations had already shut temporarily or cut their hours. The transfer and transition arrangements were still under discussion.",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34791672"
+      "label": "Doha startups",
+      "title": "Rafeeq offers a route to test with an existing marketplace",
+      "text": "Startup Grind Doha’s chapter director says the partnership with Rafeeq aims to give tech founders a route to pilot and integrate their products through the app’s network. The year-end account gives no named live pilot. That is the next detail worth looking for.",
+      "url": "https://www.gulf-times.com/article/741054/business/startup-grind-doha-marks-2026-impact-with-37-events-expanded-membership"
+    },
+    {
+      "label": "AI supply chain",
+      "title": "SK hynix puts its eight-layer AI memory into production",
+      "text": "Announced 27 December. The company says it started producing a 32-gigabyte high-bandwidth memory stack. An early production run gives customers units to qualify in their systems. The announcement names no customer launch date.",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
     }
   ],
   "attention": {
-    "title": "Open Section 2 of the U.S. chip bill",
-    "text": "Start with the provisions on chip transfers, then read the language on access in subsection (f), which continues onto page 4.",
-    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf#page=1"
+    "title": "Read the Pentagon’s two-page CXMT notice",
+    "text": "Start on page two. The notice gives the court case behind the decision and specifies the grounds on which the Pentagon could list the company again.",
+    "url": "https://public-inspection.federalregister.gov/2026-26493.pdf#page=2"
   },
   "ignore": {
-    "title": "A day’s footfall as a verdict on holiday spending",
-    "text": "The Boxing Day tally measures visits. Spending figures across the weekend and online will tell retailers more about demand."
+    "title": "A year-end tech sell-off as a verdict on demand for AI",
+    "text": "One trading session gives little evidence about how many accelerators customers plan to install. Qualification, orders and deliveries provide more direct clues."
   },
   "history": {
-    "id": "history-dunedin-cold-chain",
-    "number": "122",
+    "id": "history-venice-patents-black-silk",
+    "number": "123",
     "readTime": "3 min",
-    "era": "1882\nNEW ZEALAND",
-    "title": "The sailing ship that opened a market for New Zealand meat",
-    "deck": "A coal-powered freezer aboard the Dunedin got frozen meat to London after more than three months at sea. Making that first trip routine required new businesses on both shores.",
+    "era": "1474–1712\nVENICE",
+    "title": "The Venetian patent that made silk merchants nervous",
+    "deck": "Venice offered temporary protection to people who brought useful techniques to the city. A Florentine dyer’s black silk put that promise up against the power of local merchants.",
     "sections": [
       {
-        "title": "The first load had to come back out",
-        "text": "New Zealand’s first planned shipment of frozen meat nearly ended at the dock. Thomas Brydone’s team slaughtered sheep at Totara Estate, cooled the carcasses there and sent them by rail to Port Chalmers. The sailing ship Dunedin carried a new coal-powered freezing plant. When its crankshaft broke during loading, there was no spare. The team had to unload and sell the meat locally. They replaced the shaft and started again."
+        "title": "An invitation to bring a working invention",
+        "text": "In 1416, Venice granted an inventor from Rhodes protection for a device that turned wool into felt. That was an individual grant. In 1474 the Senate adopted a general statute. An inventor could bring a device that was new to Venetian territory, register it and receive temporary protection against imitation. Novelty was local. A technique in use somewhere else could still qualify if a craftsperson brought it to Venice."
       },
       {
-        "title": "Cold air had to reach every part of the hold",
-        "text": "The Dunedin left in February with nearly five thousand sheep and lamb carcasses. The machinery had to keep cold air moving through the hold all the way to Britain. During the voyage ice blocked the ducts, and Captain John Whitson went inside to clear the airflow. The ship reached London in late May. Only one carcass was condemned, according to New Zealand’s official history site."
+        "title": "A privilege came with work attached",
+        "text": "Applicants had to put their inventions into practice within a specified time or risk losing the right. Craftspeople from outside Venice could apply, and a patent could let them operate in a trade that local guilds controlled. Guilds helped judge novelty and could test whether a new device or process worked. The design gave Venice a way to bring in knowledge while asking people who already knew the trade to evaluate it."
       },
       {
-        "title": "A voyage became a trade when others could repeat it",
-        "text": "William Soltau Davidson, who arranged the experiment with Brydone, went to work on the insurance and marketing needed to make it repeatable. Freezing works opened on land, and shipping companies invested in refrigerated steamships. Farmers could now raise stock for a distant market. Exporters still had to coordinate shipments and storage. The trade could overwhelm British buyers when too much meat arrived together, pushing prices down."
+        "title": "The dyers and the merchants saw different futures",
+        "text": "In 1712 the Senate granted the Florentine dyer Cosimo Scatini a privilege for a new black silk dye. Black silk was fashionable. Scatini’s proposal for a central dye works appealed to the dyers’ guild because the plant would employ its workers. Silk merchants pushed back. Historian Francesca Trivellato writes that they feared outside competition. After repeated objections, the Senate curtailed Scatini’s privileges."
       },
       {
-        "title": "The cold chain changed what farmers could sell",
-        "text": "New Zealand exported about two point three million sheep carcasses in eighteen ninety-five. Refrigeration made meat production viable on smaller farms and encouraged more intensive use of farmland. Settlers cleared bush and drained wetlands to create pasture. Dairy exports also benefited from reliable cold shipping. A machine in a single hold had proved the voyage possible. The lasting change came when farms, railways, freezing works and shipping companies could move the same kind of cargo at scale."
+        "title": "Who gets to put the invention to use?",
+        "text": "A grant could give a newcomer a reason to move and could give the city a technique it lacked. The beneficiaries depended on how that technique would be put to work. In Scatini’s case, dyers and silk merchants could look at the same better process and see different stakes in who would run the plant. Venice could protect an invention on paper. The decision about who could use it still ran through the city’s existing trades."
       }
     ],
     "timeline": [
       {
-        "date": "15 February 1882",
-        "text": "The Dunedin sails from Port Chalmers with nearly 5,000 sheep and lamb carcasses after its crankshaft is replaced."
+        "date": "1416",
+        "text": "Venice grants an individual privilege for a device that turns wool into felt."
       },
       {
-        "date": "Late May 1882",
-        "text": "The meat reaches London in saleable condition, with a single carcass condemned."
+        "date": "19 March 1474",
+        "text": "The Venetian Senate adopts a general patent statute."
       },
       {
-        "date": "1895",
-        "text": "New Zealand exports about 2.3 million sheep carcasses in the year."
+        "date": "1712",
+        "text": "Cosimo Scatini receives a privilege for black silk dyeing. Merchants’ opposition later limits it."
       }
     ],
     "sources": [
       {
-        "label": "NZ History · voyage, cargo and insurance",
-        "url": "https://nzhistory.govt.nz/page/first-shipment-frozen-meat-leaves-nz"
+        "label": "World Intellectual Property Organization · early privileges and the 1474 statute",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/en/wipo_pct_gbe_19/wipo_pct_gbe_19_topic_1b.pdf#page=3"
       },
       {
-        "label": "Stats NZ · 1893 yearbook account of the breakdown and the growth of refrigerated shipping",
-        "url": "https://www3.stats.govt.nz/new_zealand_official_yearbooks/1893/nzoyb_1893.html"
+        "label": "Comino, Galasso and Graziano · local novelty, guild tests and use requirements",
+        "url": "https://www.econstor.eu/bitstream/10419/171076/1/cesifo1_wp6612.pdf#page=10"
       },
       {
-        "label": "Te Ara · captain’s repair, export volumes and changes on farms",
-        "url": "https://teara.govt.nz/en/sheep-farming/page-5"
+        "label": "Francesca Trivellato · Scatini’s grant and the merchants’ resistance",
+        "url": "https://albert.ias.edu/server/api/core/bitstreams/d3471d04-d867-4312-b026-f78f51e0e0e0/content#page=15"
       },
       {
-        "label": "Te Ara · early freezing works and the problem of gluts",
-        "url": "https://teara.govt.nz/en/1966/all/print?page=44"
+        "label": "Treccani · the Venetian silk dyeing trade",
+        "url": "https://www.treccani.it/enciclopedia/l-economia-imprenditoria-corporazioni-lavoro_(Storia-di-Venezia)/"
       }
     ],
-    "thesis": "The freezer made the first voyage possible. A dependable route from farm to buyer turned it into a trade."
+    "thesis": "Venice aimed to attract useful skills. Putting those skills to work meant negotiating with the businesses already there."
   },
   "threads": [
     {
-      "status": "Trump says he will allow enactment",
-      "title": "U.S. controls on access to advanced AI chips",
-      "text": "Follow the Commerce rules for remote access and the threshold that could determine which computing contracts need licenses.",
+      "status": "Diplomatic ties severed",
+      "title": "U.S.–Cuba relations",
+      "text": "Track whether either side agrees to outside mediation and what happens to restrictions affecting civil flights.",
+      "progress": 35
+    },
+    {
+      "status": "Tehran objects to the opening terms",
+      "title": "A channel for U.S.–Iran negotiations",
+      "text": "Watch whether sanctions or the blockade make it onto an agreed agenda, and whether Qatar or Pakistan publicly confirms progress.",
+      "progress": 35
+    },
+    {
+      "status": "Pentagon notice filed",
+      "title": "U.S. restrictions and China’s chip suppliers",
+      "text": "Follow CXMT’s designation separately from the rules Washington still has to write on access to advanced AI chips.",
       "progress": 60
     },
     {
-      "status": "An Iranian official confirmed the outreach",
-      "title": "A channel for U.S.–Iran negotiations",
-      "text": "Watch for a direct response, a named counterpart or a meeting announcement. The early December letter became public on Sunday.",
-      "progress": 30
-    },
-    {
-      "status": "December’s discussion is public",
-      "title": "The weak yen and Japan’s path for rates",
-      "text": "Track whether rising import costs feed into underlying inflation, and how policymakers weigh that against the strength of the recovery.",
-      "progress": 45
+      "status": "Shura Council approval",
+      "title": "Common Gulf rules for road transport",
+      "text": "Follow Qatar’s final text and the executive rules that determine what hauliers will do at the border.",
+      "progress": 55
     }
   ]
 }
