@@ -1,0 +1,396 @@
+{
+  "date": {
+    "display": "Wednesday, 30 December 2026",
+    "edition": "124",
+    "updated": "7:08 AM"
+  },
+  "worldSentence": "A Qatari LNG carrier was damaged in Hormuz, Russia and Ukraine prepared another prisoner exchange, and Qantas opened a seasonal nonstop from Sydney to Las Vegas.",
+  "standfirst": "What Nakilat has confirmed about the Bu Samra, how Qantas built a schedule around a city’s event calendar, and why a smallpox campaign met barricades in Rio.",
+  "listenTime": "4 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three dates to watch",
+    "signals": [
+      {
+        "label": "PRISONER EXCHANGE",
+        "value": "30–31 Dec",
+        "text": "The planned window for the next handovers between Russia and Ukraine."
+      },
+      {
+        "label": "FED MINUTES",
+        "value": "10 PM Doha",
+        "text": "Today’s scheduled release of the record of the Federal Reserve’s December meeting."
+      },
+      {
+        "label": "SYDNEY–LAS VEGAS",
+        "value": "12 March",
+        "text": "The scheduled end of the first season for Qantas’s nonstop service."
+      }
+    ],
+    "note": "The exchange depends on the actual handovers. The Fed release and the end of Qantas’s season are scheduled."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "nakilat-bu-samra-hormuz",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Nakilat · Doha News · Qatar Ministry of Foreign Affairs",
+      "title": "Qatari LNG carrier Bu Samra damaged in the Strait of Hormuz",
+      "changed": "Nakilat says several unidentified objects struck the Bu Samra as it crossed the strait on Monday. No crew were injured, and the company is assessing the damage and any environmental impact.",
+      "matters": "This is another incident involving a Qatari gas carrier. Disruption to outbound sailings can affect when buyers receive fuel even if production continues.",
+      "watch": "Watch for a damage assessment, the ship’s status and any change in confirmed LNG sailings or deliveries.",
+      "background": {
+        "title": "What a damaged ship can tell us about supply",
+        "text": "A producer can have gas available at its export terminal while a shipping disruption delays its arrival at the customer’s terminal. Movements and rescheduled deliveries will give a clearer picture of any wider effect. Separately on Tuesday, Qatar and Saudi Arabia’s foreign ministers discussed de-escalation and freedom of navigation.",
+        "known": "Qatar sent letters to the UN last week accusing Iran of targeting Al Shamal, a different jointly owned LNG carrier.",
+        "new": "Nakilat named Bu Samra and confirmed damage. It described the objects that struck it as unidentified.",
+        "unknown": "The company gave no attribution, repair schedule or assessment of wider shipment delays."
+      },
+      "evidence": {
+        "left": {
+          "label": "25 December",
+          "text": "Qatar’s Foreign Ministry published its account of the letters about Al Shamal."
+        },
+        "right": {
+          "label": "28–29 December",
+          "text": "Nakilat dates the Bu Samra incident to Monday. Doha News reported the confirmation Tuesday morning."
+        }
+      },
+      "sources": [
+        {
+          "label": "Nakilat · ship, crew and damage assessment",
+          "url": "https://nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/"
+        },
+        {
+          "label": "Doha News · dated report on Bu Samra",
+          "url": "https://dohanews.co/qatari-lng-carrier-hit-in-hormuz-days-after-qatars-un-letters-over-al-shamal/"
+        },
+        {
+          "label": "Qatar Foreign Ministry · Al Shamal letters",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/25/qatar-sends-two-identical-letters-to-un--unsc-over-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
+        },
+        {
+          "label": "Qatar Foreign Ministry · 29 December call with Saudi Arabia",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/29/prime-minister-and-minister-of-foreign-affairs--saudi-foreign-minister-hold-phone-call"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "Further damage to Qatar’s gas fleet",
+        "note": "The operator says the crew is safe and inspections are underway.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "russia-ukraine-december-pow-handover",
+      "category": "World affairs",
+      "sourceNote": "Reuters · Associated Press",
+      "title": "Russia and Ukraine prepare to exchange 1,400 prisoners of war",
+      "changed": "Russia’s chief negotiator said Tuesday that both sides are due to hand over 1,400 people in total on 30 and 31 December. The U.S. says Belarus will host the exchange.",
+      "matters": "The handover would complete a larger U.S.-brokered exchange while talks over territory have yet to produce agreement.",
+      "watch": "Check how many people actually return and whether the planned New Year pause holds. Kyiv has warned of further strikes.",
+      "sources": [
+        {
+          "label": "Reuters · the negotiator’s figures and exchange window",
+          "url": "https://www.streetinsider.com/Reuters/Russia%2C%2BUkraine%2Bto%2Bexchange%2B1%2C400%2Bprisoners%2Bof%2Bwar%2Bon%2BDecember%2B30%2Bto%2B31/27522170.html"
+        },
+        {
+          "label": "Associated Press · Belarus handover and holiday pauses",
+          "url": "https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173"
+        }
+      ],
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "A year-end handover",
+        "note": "Two days are set aside for the latest prisoner exchange.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "china-us-soybeans-december-cargoes",
+      "category": "Economy & markets",
+      "sourceNote": "Reuters",
+      "title": "China buys more U.S. soybeans as chip restrictions approach",
+      "changed": "Three traders told Reuters on Tuesday that Chinese buyers took more than 700,000 metric tonnes of U.S. soybeans for shipment from January through April.",
+      "matters": "The deals take Beijing closer to its 25-million-tonne commitment for the marketing year ending in August 2027. One trader cited lower prices as an incentive.",
+      "watch": "Look for export sales and cargo loadings. The reported purchases still have to ship.",
+      "sources": [
+        {
+          "label": "Reuters via MarketScreener · volumes, shipment dates and purchase commitment",
+          "url": "https://ca.marketscreener.com/news/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-ce7959d8d889f121"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "Trade commitments meet market prices",
+        "note": "Traders described as many as 11 new cargoes.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "qantas-sydney-las-vegas-seasonal",
+      "category": "Aviation & tourism",
+      "sourceNote": "AeroTime · Las Vegas Review-Journal · Qantas",
+      "title": "Qantas opens the first scheduled nonstop from Australia to Las Vegas",
+      "changed": "The first Sydney flight reached Las Vegas on Tuesday. Qantas scheduled three weekly Boeing 787 services through 12 March.",
+      "matters": "The airline concentrated a long-haul commitment around a run of events that includes New Year’s Eve, CES and rugby league’s late-February festival.",
+      "watch": "Watch whether Qantas returns for a second season, and whether both directions fill between the big events.",
+      "background": {
+        "title": "Build around several reasons to travel",
+        "text": "One city event can fill a few flight dates. Qantas’s schedule stacks several occasions in the same operating window, and separate rugby charters can absorb concentrated demand for the season opener. For the scheduled route, the harder weeks are the ones in between.",
+        "known": "Qantas had already carried rugby fans to Las Vegas on charters. The new service puts seats on sale three days a week during Australia’s summer travel season.",
+        "new": "At launch, Qantas announced an NRL partnership and four additional, team-themed charters from three Australian cities.",
+        "unknown": "Launch publicity gives no route-level yield, costs or performance between the major events."
+      },
+      "evidence": {
+        "left": {
+          "label": "29 December",
+          "text": "The first Sydney flight arrived at Harry Reid International Airport."
+        },
+        "right": {
+          "label": "Through 12 March",
+          "text": "The airline’s published schedule covers CES and the NRL season opener as well as the holiday period."
+        }
+      },
+      "sources": [
+        {
+          "label": "AeroTime · schedule and rugby league partnership",
+          "url": "https://www.aerotime.aero/articles/qantas-to-launch-first-nonstop-sydney-las-vegas-flights-unveils-nrl-partnership"
+        },
+        {
+          "label": "Las Vegas Review-Journal · first arrival at Harry Reid",
+          "url": "https://www.reviewjournal.com/?p=3932752"
+        },
+        {
+          "label": "Qantas · seasonal schedule and events",
+          "url": "https://news.qantas.com/media-releases/2026/qantas-makes-history-with-first-ever-direct-flights-from-australia-to-las-vegas"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "A route with an event calendar",
+        "note": "Three scheduled flights a week run into March.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "google-gemini-testing-disclosure",
+      "category": "AI & technology",
+      "sourceNote": "Alphabet filing · Reuters",
+      "title": "Google discloses theft of code from two Gemini models",
+      "changed": "Alphabet said Tuesday that an intruder copied code from versions of Gemini 4 Hydrogen and Carbon from a cloud testing environment on 24 and 25 December.",
+      "matters": "Google says it blocked the access and found no sign of compromised customer or training data. The filing gives limited detail on the scope of the code exposure.",
+      "watch": "Watch for Alphabet to clarify exactly what was copied and whether its assessment of affected systems changes.",
+      "sources": [
+        {
+          "label": "Alphabet · material cybersecurity incident filing",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+        },
+        {
+          "label": "Reuters · disclosure and questions about scope",
+          "url": "https://www.streetinsider.com/Reuters/Google%2Bsays%2Bhacker%2Bstole%2Bcode%2Bof%2Btwo%2BGemini%2BAI%2Bmodels%2Bin%2Bdata%2Bbreach/27521034.html"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "What a breach filing establishes",
+        "note": "Google’s disclosure names the models and dates.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "starbucks-afternoon-snack-tests",
+      "category": "Business & consumer",
+      "sourceNote": "Starbucks",
+      "title": "Starbucks will test pizza-inspired bites for the afternoon",
+      "changed": "Starbucks laid out plans on Tuesday to test small savoury bites and bakery items in 2027, with revised breakfast sandwiches planned for later in the year.",
+      "matters": "The afternoon test aims to give people a reason to buy food with a drink after lunch. Small portions fit that occasion and can travel with the customer.",
+      "watch": "Look for food purchases per afternoon drink order, extra visits, preparation time and waste. Starbucks has yet to publish those results.",
+      "background": {
+        "title": "A snack changes the order and the kitchen",
+        "text": "A new bite can give someone a reason to visit or persuade someone already there to buy food. Both can help sales, though the test also has to account for customers who switch from an existing item and the cost of holding more stock through a quiet period.",
+        "known": "Starbucks describes breakfast as the foundation of its food business.",
+        "new": "The 29 December plan names pizza-inspired bites and new flavours for existing portable formats, alongside bakery tests.",
+        "unknown": "The announcement gives no test results, unit margins or timetable for a broad savoury-bites rollout."
+      },
+      "evidence": {
+        "left": {
+          "label": "Afternoon",
+          "text": "The company describes portable savoury bites as a fit with an afternoon drink."
+        },
+        "right": {
+          "label": "Later in 2027",
+          "text": "Tests of new breads, bacon and fillings for breakfast sandwiches are a separate part of the plan."
+        }
+      },
+      "sources": [
+        {
+          "label": "Starbucks · planned tests, categories and occasions",
+          "url": "https://about.starbucks.com/press/2026/inside-starbucks-food-strategy-whats-coming-to-the-menu-in-2027/"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "An afternoon visit worth testing",
+        "note": "Starbucks wants its food menu to work beyond breakfast.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "An octopus can taste what its arm touches",
+      "text": "From the research archive. The suckers of the California two-spot octopus contain different cells for touch and for chemicals. Some of the chemicals they pick up barely dissolve in seawater. Direct contact lets an arm investigate the surface of a potential meal even when the relevant chemical gives off little signal at a distance.",
+      "url": "https://dmg5c1valy4me.cloudfront.net/wp-content/uploads/2020/10/29141626/1-s2.0-S0092867420311491-main.pdf#page=2"
+    },
+    {
+      "label": "Retail traffic",
+      "title": "U.S. thrift stores bucked the holiday footfall decline",
+      "text": "Placer.ai estimated that visits to its tracked retail locations fell 2.1% year over year over the holiday season, while thrift-store visits rose 1.9%. The data count visits. A separate measure would be needed to tell how much money changed hands.",
+      "url": "https://www.placer.ai/anchor/articles/holiday-shopping-2026-foot-traffic"
+    },
+    {
+      "label": "Caribbean flights",
+      "title": "The FAA reopened some Cuban airspace to U.S. flights",
+      "text": "The agency eased part of its restrictions on Tuesday and kept limits over eastern Cuba. FlightAware still counted cancellations for about 65% of Tuesday’s scheduled arrivals in Havana, AP reported.",
+      "url": "https://apnews.com/article/cuba-us-travel-delays-flight-cancellations-8676e19ea83b66c1d08f15898d5cde0d"
+    },
+    {
+      "label": "Rates calendar",
+      "title": "The Fed releases its December meeting minutes tonight",
+      "text": "Due at 10 PM Doha time. The minutes cover the meeting that raised the benchmark rate and may show how officials weighed persistent inflation against signs of weaker hiring.",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
+  ],
+  "attention": {
+    "title": "Read the mechanics behind Starbucks’s afternoon push",
+    "text": "The company’s own plan spells out which formats it wants to test and which visits they are meant to serve. The savoury-bites section makes the commercial hypothesis concrete.",
+    "url": "https://about.starbucks.com/press/2026/inside-starbucks-food-strategy-whats-coming-to-the-menu-in-2027/"
+  },
+  "ignore": {
+    "title": "One day of Alphabet trading as a measure of the Gemini breach",
+    "text": "The company’s assessment could evolve as it investigates. A stock move on the disclosure day gives little information about exactly what the intruder obtained."
+  },
+  "history": {
+    "id": "history-rio-vaccine-revolt-prata-preta",
+    "number": "124",
+    "readTime": "3 min",
+    "era": "1904\nRIO DE JANEIRO",
+    "title": "Why a smallpox law brought barricades to Rio",
+    "deck": "Brazil’s capital was fighting a deadly epidemic while widening streets and displacing residents. A compulsory vaccination law brought several conflicts over who could enter and control people’s homes into the open.",
+    "sections": [
+      {
+        "title": "The city already had a fight over its streets",
+        "text": "In the early twentieth century, Rio was Brazil’s capital and the port through which many visitors met the country. President Rodrigues Alves and Mayor Francisco Pereira Passos wanted a city with wider avenues and better sanitation. Demolition made space for new streets, displacing residents of crowded central housing. In 1904 a severe smallpox epidemic struck. For Oswaldo Cruz, the federal public health director, increasing vaccination was urgent."
+      },
+      {
+        "title": "A certificate for ordinary life",
+        "text": "Compulsory smallpox vaccination had existed on paper for decades with little enforcement. The new proposal gave authorities more leverage. Officials could demand vaccination certificates for things as ordinary as enrolling in school or as personal as getting married. The measures arrived after other sanitation campaigns had already sent officials into homes. Opposition ranged from objections to compulsory treatment and physical exposure to claims that the vaccine itself spread the disease."
+      },
+      {
+        "title": "A stevedore at the barricades",
+        "text": "The law passed at the end of October. In November, as news of how it would be enforced spread, people took to the streets. In the port neighbourhood of Saúde, a Black stevedore known as Prata Preta helped lead resistance. Some officers took the opening to try to overthrow the president. At street level, protests disrupted businesses and transport. The government prevailed after declaring a state of siege, but the crackdown killed and injured people, and many of those detained were sent to Acre."
+      },
+      {
+        "title": "The city backed down on compulsion",
+        "text": "Rodrigues Alves kept Cruz in office and suspended the mandate. Smallpox returned in another severe outbreak in 1908. The record shows the stakes on both sides of the episode. The disease remained a threat, and the residents asked to submit to a new rule had already seen what happened when authorities decided how their neighbourhoods and homes should be used."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1903",
+        "text": "Cruz takes charge of federal public health as Pereira Passos’s reforms reshape Rio."
+      },
+      {
+        "date": "31 October 1904",
+        "text": "Congress approves compulsory smallpox vaccination."
+      },
+      {
+        "date": "10–16 November 1904",
+        "text": "The revolt disrupts Rio. The government declares a state of siege on 16 November. It also suspends the vaccination mandate."
+      },
+      {
+        "date": "1908",
+        "text": "Another severe smallpox epidemic strikes Rio."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fiocruz · smallpox, the law, the revolt and its aftermath",
+        "url": "https://oswaldocruz.fiocruz.br/index.php/en/biography/scientific-career/general-directorate-of-public-health/the-battle-against-smallpox"
+      },
+      {
+        "label": "Brown University Library · urban reform and the displacement of residents",
+        "url": "https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-5/modernization-in-rio/"
+      },
+      {
+        "label": "Oxford Research Encyclopedia · Prata Preta and working-class resistance",
+        "url": "https://academic.oup.com/edited-volume/61800/chapter-abstract/546361989"
+      }
+    ],
+    "thesis": "How people experienced the city’s earlier reforms shaped how they responded when the same authorities came asking for a vaccination certificate."
+  },
+  "threads": [
+    {
+      "status": "Restrictions partly eased",
+      "title": "U.S.–Cuba relations",
+      "text": "The FAA eased some flight restrictions Tuesday. Track the remaining limits and any verified diplomatic contact following the rupture.",
+      "progress": 40
+    },
+    {
+      "status": "Damage being assessed",
+      "title": "Gulf shipping and LNG deliveries",
+      "text": "Track the Bu Samra assessment, safe transit and confirmed cargo deliveries. Qatar and Saudi Arabia discussed freedom of navigation on Tuesday.",
+      "progress": 45
+    },
+    {
+      "status": "Handover scheduled",
+      "title": "Russia–Ukraine exchanges and holiday pauses",
+      "text": "Compare confirmed returns with the announced exchange, then watch whether the New Year pause holds.",
+      "progress": 55
+    },
+    {
+      "status": "New soybean orders reported",
+      "title": "U.S. restrictions and trade with China",
+      "text": "Follow loading of the reported soybean cargoes alongside implementation of the separate U.S. rules on advanced AI chips.",
+      "progress": 60
+    }
+  ]
+}

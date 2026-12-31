@@ -1,11 +1,11 @@
 {
   "date": {
-    "display": "Wednesday, 30 December 2026",
-    "edition": "124",
-    "updated": "7:08 AM"
+    "display": "Thursday, 31 December 2026",
+    "edition": "125",
+    "updated": "7:09 AM"
   },
-  "worldSentence": "A Qatari LNG carrier was damaged in Hormuz, Russia and Ukraine prepared another prisoner exchange, and Qantas opened a seasonal nonstop from Sydney to Las Vegas.",
-  "standfirst": "What Nakilat has confirmed about the Bu Samra, how Qantas built a schedule around a city’s event calendar, and why a smallpox campaign met barricades in Rio.",
+  "worldSentence": "Qatar gained a new AI data centre, the Fed’s December minutes pointed to further rate rises if its outlook holds, and Woolworths put a figure on its holiday sales disruption.",
+  "standfirst": "What a ready data centre means for Qai, why a supermarket can put its website back before its checkout, and how an Augsburg housing foundation kept the rent low for five centuries.",
   "listenTime": "4 min",
   "coverage": [
     {
@@ -38,71 +38,63 @@
     "signals": [
       {
         "label": "PRISONER EXCHANGE",
-        "value": "30–31 Dec",
-        "text": "The planned window for the next handovers between Russia and Ukraine."
+        "value": "31 December",
+        "text": "A second day of handovers is expected in Belarus."
       },
       {
-        "label": "FED MINUTES",
-        "value": "10 PM Doha",
-        "text": "Today’s scheduled release of the record of the Federal Reserve’s December meeting."
+        "label": "FED DECISION",
+        "value": "26–27 January",
+        "text": "The next scheduled meeting after December’s quarter-point increase."
       },
       {
-        "label": "SYDNEY–LAS VEGAS",
-        "value": "12 March",
-        "text": "The scheduled end of the first season for Qantas’s nonstop service."
+        "label": "AUSTRALIAN ONLINE ORDERS",
+        "value": "By late January",
+        "text": "Woolworths’s target for restoring its Australian online shop."
       }
     ],
-    "note": "The exchange depends on the actual handovers. The Fed release and the end of Qantas’s season are scheduled."
+    "note": "The handover and online return are expected milestones. The Fed meeting is scheduled."
   },
   "stories": [
     {
       "number": "01",
-      "id": "nakilat-bu-samra-hormuz",
+      "id": "meeza-mvault-eight-ready",
       "category": "Qatar & Gulf",
-      "sourceNote": "Nakilat · Doha News · Qatar Ministry of Foreign Affairs",
-      "title": "Qatari LNG carrier Bu Samra damaged in the Strait of Hormuz",
-      "changed": "Nakilat says several unidentified objects struck the Bu Samra as it crossed the strait on Monday. No crew were injured, and the company is assessing the damage and any environmental impact.",
-      "matters": "This is another incident involving a Qatari gas carrier. Disruption to outbound sailings can affect when buyers receive fuel even if production continues.",
-      "watch": "Watch for a damage assessment, the ship’s status and any change in confirmed LNG sailings or deliveries.",
+      "sourceNote": "MEEZA · MEEZA investor presentation",
+      "title": "MEEZA completes a 4 MW Qatar data centre earmarked for Qai GPUs",
+      "changed": "MEEZA says its M-VAULT 8 facility is ready for service. It plans to host AI workloads and sovereign cloud systems there.",
+      "matters": "Qai gets a local facility for its planned AI hardware, a step toward offering computing capacity to customers in Qatar.",
+      "watch": "Look for Qai to confirm when its hardware is running and which services customers can use. MEEZA’s announcement gives neither detail.",
       "background": {
-        "title": "What a damaged ship can tell us about supply",
-        "text": "A producer can have gas available at its export terminal while a shipping disruption delays its arrival at the customer’s terminal. Movements and rescheduled deliveries will give a clearer picture of any wider effect. Separately on Tuesday, Qatar and Saudi Arabia’s foreign ministers discussed de-escalation and freedom of navigation.",
-        "known": "Qatar sent letters to the UN last week accusing Iran of targeting Al Shamal, a different jointly owned LNG carrier.",
-        "new": "Nakilat named Bu Samra and confirmed damage. It described the objects that struck it as unidentified.",
-        "unknown": "The company gave no attribution, repair schedule or assessment of wider shipment delays."
+        "title": "A powered building is one step toward a service",
+        "text": "MEEZA runs the facility. In the hosting arrangement it disclosed with Qai, the AI company deploys the graphics processors while MEEZA provides the space, power and operational support. Keeping workloads in Qatar can matter to customers with data residency requirements. Exactly which workloads qualify depends on the service and the customer’s rules.",
+        "known": "MEEZA identified M-VAULT 8 as the site for Qai’s GPU hosting in October, when the building was still being commissioned.",
+        "new": "The operator now says the four-megawatt facility is ready.",
+        "unknown": "The operator did not report how much capacity Qai is taking, a GPU count or a date for customer access."
       },
       "evidence": {
         "left": {
-          "label": "25 December",
-          "text": "Qatar’s Foreign Ministry published its account of the letters about Al Shamal."
+          "label": "29 October",
+          "text": "The investor presentation lists Qai’s hosting partnership and puts the facility in commissioning."
         },
         "right": {
-          "label": "28–29 December",
-          "text": "Nakilat dates the Bu Samra incident to Monday. Doha News reported the confirmation Tuesday morning."
+          "label": "30 December",
+          "text": "MEEZA says the site is ready to host AI workloads and sovereign cloud systems."
         }
       },
       "sources": [
         {
-          "label": "Nakilat · ship, crew and damage assessment",
-          "url": "https://nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/"
+          "label": "MEEZA · 30 December readiness announcement",
+          "url": "https://www.meeza.net/meeza-completes-4mw-m-vault-8-data-centre-in-just-eight-months/"
         },
         {
-          "label": "Doha News · dated report on Bu Samra",
-          "url": "https://dohanews.co/qatari-lng-carrier-hit-in-hormuz-days-after-qatars-un-letters-over-al-shamal/"
-        },
-        {
-          "label": "Qatar Foreign Ministry · Al Shamal letters",
-          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/25/qatar-sends-two-identical-letters-to-un--unsc-over-iran%27s-targeting-of-qatari-lng-carrier-al-shamal"
-        },
-        {
-          "label": "Qatar Foreign Ministry · 29 December call with Saudi Arabia",
-          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/29/prime-minister-and-minister-of-foreign-affairs--saudi-foreign-minister-hold-phone-call"
+          "label": "MEEZA investor presentation · Qai hosting plan and October status",
+          "url": "https://www.meeza.net/wp-content/uploads/2026/10/MZA-Earnings-Presentation-Q3-2026-29-Oct-2026-FINAL.pdf#page=5"
         }
       ],
       "group": {
         "label": "The lead",
-        "title": "Further damage to Qatar’s gas fleet",
-        "note": "The operator says the crew is safe and inspections are underway.",
+        "title": "A place for Qatar’s AI hardware",
+        "note": "The new facility has cleared commissioning, according to MEEZA.",
         "break": false
       },
       "lead": true
@@ -111,163 +103,151 @@
       "number": "02",
       "id": "russia-ukraine-december-pow-handover",
       "category": "World affairs",
-      "sourceNote": "Reuters · Associated Press",
-      "title": "Russia and Ukraine prepare to exchange 1,400 prisoners of war",
-      "changed": "Russia’s chief negotiator said Tuesday that both sides are due to hand over 1,400 people in total on 30 and 31 December. The U.S. says Belarus will host the exchange.",
-      "matters": "The handover would complete a larger U.S.-brokered exchange while talks over territory have yet to produce agreement.",
-      "watch": "Check how many people actually return and whether the planned New Year pause holds. Kyiv has warned of further strikes.",
+      "sourceNote": "Associated Press",
+      "title": "Russia and Ukraine exchange 700 prisoners in Belarus",
+      "changed": "Officials reported that each side handed over 350 prisoners of war on Wednesday. More releases were expected on Thursday.",
+      "matters": "The exchange brought people home even as attacks continued ahead of a planned 48-hour New Year ceasefire.",
+      "watch": "Look for confirmation of Thursday’s releases and check separately whether fighting slows during the ceasefire.",
       "sources": [
         {
-          "label": "Reuters · the negotiator’s figures and exchange window",
-          "url": "https://www.streetinsider.com/Reuters/Russia%2C%2BUkraine%2Bto%2Bexchange%2B1%2C400%2Bprisoners%2Bof%2Bwar%2Bon%2BDecember%2B30%2Bto%2B31/27522170.html"
-        },
-        {
-          "label": "Associated Press · Belarus handover and holiday pauses",
-          "url": "https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173"
+          "label": "Associated Press · Belarus handover and ceasefire timing",
+          "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116"
         }
       ],
       "group": {
         "label": "The world beyond the lead",
-        "title": "A year-end handover",
-        "note": "Two days are set aside for the latest prisoner exchange.",
+        "title": "A handover goes ahead amid fighting",
+        "note": "The first day of the latest exchange is confirmed.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "03",
-      "id": "china-us-soybeans-december-cargoes",
+      "id": "fed-december-minutes-rates-baseline",
       "category": "Economy & markets",
-      "sourceNote": "Reuters",
-      "title": "China buys more U.S. soybeans as chip restrictions approach",
-      "changed": "Three traders told Reuters on Tuesday that Chinese buyers took more than 700,000 metric tonnes of U.S. soybeans for shipment from January through April.",
-      "matters": "The deals take Beijing closer to its 25-million-tonne commitment for the marketing year ending in August 2027. One trader cited lower prices as an incentive.",
-      "watch": "Look for export sales and cargo loadings. The reported purchases still have to ship.",
+      "sourceNote": "Federal Reserve",
+      "title": "Fed minutes show broad support for more rate rises if the outlook holds",
+      "changed": "In minutes released Wednesday, almost all participants judged more increases would probably be appropriate under their baseline outlooks. The December meeting had already lifted the target range to 4–4.25%.",
+      "matters": "Officials saw progress on inflation as stalled and discussed whether strong investment demand was making the current rate less restrictive.",
+      "watch": "Watch incoming inflation and hiring data ahead of 26–27 January. The minutes set out a conditional view and give no timetable for rate changes.",
       "sources": [
         {
-          "label": "Reuters via MarketScreener · volumes, shipment dates and purchase commitment",
-          "url": "https://ca.marketscreener.com/news/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-ce7959d8d889f121"
+          "label": "Federal Reserve · December meeting minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
         }
       ],
       "group": {
         "label": "Economy & markets",
-        "title": "Trade commitments meet market prices",
-        "note": "Traders described as many as 11 new cargoes.",
+        "title": "What could keep borrowing costs up",
+        "note": "The numbers officials see in January will inform the next decision.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "04",
-      "id": "qantas-sydney-las-vegas-seasonal",
+      "id": "indigo-navi-mumbai-uae-switch",
       "category": "Aviation & tourism",
-      "sourceNote": "AeroTime · Las Vegas Review-Journal · Qantas",
-      "title": "Qantas opens the first scheduled nonstop from Australia to Las Vegas",
-      "changed": "The first Sydney flight reached Las Vegas on Tuesday. Qantas scheduled three weekly Boeing 787 services through 12 March.",
-      "matters": "The airline concentrated a long-haul commitment around a run of events that includes New Year’s Eve, CES and rugby league’s late-February festival.",
-      "watch": "Watch whether Qantas returns for a second season, and whether both directions fill between the big events.",
-      "background": {
-        "title": "Build around several reasons to travel",
-        "text": "One city event can fill a few flight dates. Qantas’s schedule stacks several occasions in the same operating window, and separate rugby charters can absorb concentrated demand for the season opener. For the scheduled route, the harder weeks are the ones in between.",
-        "known": "Qantas had already carried rugby fans to Las Vegas on charters. The new service puts seats on sale three days a week during Australia’s summer travel season.",
-        "new": "At launch, Qantas announced an NRL partnership and four additional, team-themed charters from three Australian cities.",
-        "unknown": "Launch publicity gives no route-level yield, costs or performance between the major events."
-      },
-      "evidence": {
-        "left": {
-          "label": "29 December",
-          "text": "The first Sydney flight arrived at Harry Reid International Airport."
-        },
-        "right": {
-          "label": "Through 12 March",
-          "text": "The airline’s published schedule covers CES and the NRL season opener as well as the holiday period."
-        }
-      },
+      "sourceNote": "Gulf News",
+      "title": "IndiGo plans to move two UAE routes to Navi Mumbai",
+      "changed": "The airline plans to switch its daily Fujairah and Ras Al Khaimah services from Mumbai’s existing airport in mid-February, subject to regulatory approval.",
+      "matters": "Navi Mumbai will gain two Gulf links. For passengers, a different arrival airport can change ground travel and onward connections.",
+      "watch": "Look for approvals and itinerary changes around 15–16 February, and for other Gulf routes to follow.",
       "sources": [
         {
-          "label": "AeroTime · schedule and rugby league partnership",
-          "url": "https://www.aerotime.aero/articles/qantas-to-launch-first-nonstop-sydney-las-vegas-flights-unveils-nrl-partnership"
-        },
-        {
-          "label": "Las Vegas Review-Journal · first arrival at Harry Reid",
-          "url": "https://www.reviewjournal.com/?p=3932752"
-        },
-        {
-          "label": "Qantas · seasonal schedule and events",
-          "url": "https://news.qantas.com/media-releases/2026/qantas-makes-history-with-first-ever-direct-flights-from-australia-to-las-vegas"
+          "label": "Gulf News · IndiGo’s plans and published timetable",
+          "url": "https://gulfnews.com/business/aviation/uae-india-flights-indigo-shifts-fujairah-ras-al-khaimah-services-to-mumbais-new-airport-1.500799763"
         }
       ],
       "group": {
         "label": "Aviation & tourism",
-        "title": "A route with an event calendar",
-        "note": "Three scheduled flights a week run into March.",
+        "title": "A second Mumbai airport gains Gulf flights",
+        "note": "The airline is moving existing routes one at a time.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "05",
-      "id": "google-gemini-testing-disclosure",
+      "id": "sk-hynix-asml-duv-scanners",
       "category": "AI & technology",
-      "sourceNote": "Alphabet filing · Reuters",
-      "title": "Google discloses theft of code from two Gemini models",
-      "changed": "Alphabet said Tuesday that an intruder copied code from versions of Gemini 4 Hydrogen and Carbon from a cloud testing environment on 24 and 25 December.",
-      "matters": "Google says it blocked the access and found no sign of compromised customer or training data. The filing gives limited detail on the scope of the code exposure.",
-      "watch": "Watch for Alphabet to clarify exactly what was copied and whether its assessment of affected systems changes.",
+      "sourceNote": "SK hynix SEC filing · Reuters",
+      "title": "SK hynix approves a €6.53 billion purchase of ASML chipmaking tools",
+      "changed": "The memory maker’s board approved the purchase of deep-ultraviolet lithography scanners on Wednesday, with deliveries spread over two years.",
+      "matters": "It secures a piece of future memory production capacity and gives ASML an equipment order extending into 2028.",
+      "watch": "Follow deliveries and installation, and look for SK hynix to say which factories and memory products will use the tools.",
+      "background": {
+        "title": "Where a scanner fits in the factory",
+        "text": "Lithography is the step that sets out patterns on a wafer. A chip is built in layers, so a manufacturer can use different kinds of lithography machines across the same production flow. Reuters reports that SK hynix also disclosed a separate purchase of extreme-ultraviolet systems in March. The newer disclosure gives a two-year view of what the company plans to buy for another part of that process.",
+        "known": "The order covers deep-ultraviolet scanners for memory semiconductor production.",
+        "new": "SK hynix estimates the acquisition at 5.3% of its end-2025 assets, with instalments tied to receipt of equipment.",
+        "unknown": "The filing leaves eventual output, product mix and the final acquisition value open."
+      },
+      "evidence": {
+        "left": {
+          "label": "30 December 2026",
+          "text": "The board approved the acquisition. The filing sets out the amount and payment arrangements."
+        },
+        "right": {
+          "label": "31 December 2028",
+          "text": "The company’s expected delivery date for the final unit, subject to change."
+        }
+      },
       "sources": [
         {
-          "label": "Alphabet · material cybersecurity incident filing",
-          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+          "label": "SK hynix SEC filing · price, delivery and payment terms",
+          "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
         },
         {
-          "label": "Reuters · disclosure and questions about scope",
-          "url": "https://www.streetinsider.com/Reuters/Google%2Bsays%2Bhacker%2Bstole%2Bcode%2Bof%2Btwo%2BGemini%2BAI%2Bmodels%2Bin%2Bdata%2Bbreach/27521034.html"
+          "label": "Reuters · separate March EUV purchase",
+          "url": "https://uk.marketscreener.com/news/sk-hynix-to-buy-6-9-billion-worth-of-duv-chipmaking-tools-from-asml-ce7959d8df8ff721"
         }
       ],
       "group": {
         "label": "AI & technology",
-        "title": "What a breach filing establishes",
-        "note": "Google’s disclosure names the models and dates.",
+        "title": "A memory maker commits to equipment",
+        "note": "Delivery and payment are spread over about two years.",
         "break": true
       },
       "lead": false
     },
     {
       "number": "06",
-      "id": "starbucks-afternoon-snack-tests",
+      "id": "woolworths-december-cyber-sales-recovery",
       "category": "Business & consumer",
-      "sourceNote": "Starbucks",
-      "title": "Starbucks will test pizza-inspired bites for the afternoon",
-      "changed": "Starbucks laid out plans on Tuesday to test small savoury bites and bakery items in 2027, with revised breakfast sandwiches planned for later in the year.",
-      "matters": "The afternoon test aims to give people a reason to buy food with a drink after lunch. Small portions fit that occasion and can travel with the customer.",
-      "watch": "Look for food purchases per afternoon drink order, extra visits, preparation time and waste. Starbucks has yet to publish those results.",
+      "sourceNote": "Woolworths ASX filing",
+      "title": "Woolworths estimates an A$1 billion sales hit from December cyber incidents",
+      "changed": "The Australian group estimates its sales were about A$1 billion lower from 8 to 30 December after two cyber incidents. It expects Australian online shopping back before the end of January.",
+      "matters": "The hardest week was the one before Christmas, when demand was highest and availability was tightest. Disruption reached stores as well as online orders.",
+      "watch": "Watch when full checkout returns and what the company says in February about the effect on earnings. The sales estimate does not quantify that effect.",
       "background": {
-        "title": "A snack changes the order and the kitchen",
-        "text": "A new bite can give someone a reason to visit or persuade someone already there to buy food. Both can help sales, though the test also has to account for customers who switch from an existing item and the cost of holding more stock through a quiet period.",
-        "known": "Starbucks describes breakfast as the foundation of its food business.",
-        "new": "The 29 December plan names pizza-inspired bites and new flavours for existing portable formats, alongside bakery tests.",
-        "unknown": "The announcement gives no test results, unit margins or timetable for a broad savoury-bites rollout."
+        "title": "What comes back first",
+        "text": "Woolworths says its warehouse management and core cloud systems are running again, while inventory management is improving. Australian customers can browse prices and products, and some on-demand delivery has resumed through delivery partners. Full online shopping is a later step. The sequence gives the retailer several ways to start serving customers while the complete system is still being restored.",
+        "known": "The group disclosed cyber incidents on 4 and 8 December.",
+        "new": "Thursday’s filing estimates the sales impact through 30 December and reports which systems are back.",
+        "unknown": "The size of the earnings impact and how quickly customers return remain open."
       },
       "evidence": {
         "left": {
-          "label": "Afternoon",
-          "text": "The company describes portable savoury bites as a fit with an afternoon drink."
+          "label": "8–30 December",
+          "text": "The sales estimate covers this period, including the pre-Christmas peak."
         },
         "right": {
-          "label": "Later in 2027",
-          "text": "Tests of new breads, bacon and fillings for breakfast sandwiches are a separate part of the plan."
+          "label": "January–February",
+          "text": "Woolworths targets an Australian online return before the end of January and a financial update by its February results."
         }
       },
       "sources": [
         {
-          "label": "Starbucks · planned tests, categories and occasions",
-          "url": "https://about.starbucks.com/press/2026/inside-starbucks-food-strategy-whats-coming-to-the-menu-in-2027/"
+          "label": "Woolworths ASX filing · sales impact and recovery schedule",
+          "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
         }
       ],
       "group": {
         "label": "Business & consumer",
-        "title": "An afternoon visit worth testing",
-        "note": "Starbucks wants its food menu to work beyond breakfast.",
+        "title": "When the warehouse and checkout recover at different speeds",
+        "note": "Customers can browse again while the retailer restores ordering.",
         "break": true
       },
       "lead": false
@@ -276,121 +256,121 @@
   "radar": [
     {
       "label": "Curiosity Corner",
-      "title": "An octopus can taste what its arm touches",
-      "text": "From the research archive. The suckers of the California two-spot octopus contain different cells for touch and for chemicals. Some of the chemicals they pick up barely dissolve in seawater. Direct contact lets an arm investigate the surface of a potential meal even when the relevant chemical gives off little signal at a distance.",
-      "url": "https://dmg5c1valy4me.cloudfront.net/wp-content/uploads/2020/10/29141626/1-s2.0-S0092867420311491-main.pdf#page=2"
+      "title": "A light rain can make soil fizz",
+      "text": "From the research archive. In high-speed footage, a raindrop flattening on a porous surface trapped small bubbles. They rose through the drop and burst, throwing tiny droplets into the air. The researchers think that spray can carry some of the earthy scent you notice after light rain.",
+      "url": "https://news.mit.edu/2015/rainfall-can-release-aerosols-0114"
     },
     {
-      "label": "Retail traffic",
-      "title": "U.S. thrift stores bucked the holiday footfall decline",
-      "text": "Placer.ai estimated that visits to its tracked retail locations fell 2.1% year over year over the holiday season, while thrift-store visits rose 1.9%. The data count visits. A separate measure would be needed to tell how much money changed hands.",
-      "url": "https://www.placer.ai/anchor/articles/holiday-shopping-2026-foot-traffic"
+      "label": "Doha tonight",
+      "title": "The last metro from Lusail QNB is scheduled for 2:22 AM",
+      "text": "Qatar Rail extended metro and tram hours for New Year’s Eve. The last train from Msheireb with connections to the Gold and Green Lines is listed at 2:54 AM on Friday.",
+      "url": "https://www.qatarliving.com/en/article/doha-metro-lusail-tram-extended-hours-new-years-eve-2026"
     },
     {
       "label": "Caribbean flights",
-      "title": "The FAA reopened some Cuban airspace to U.S. flights",
-      "text": "The agency eased part of its restrictions on Tuesday and kept limits over eastern Cuba. FlightAware still counted cancellations for about 65% of Tuesday’s scheduled arrivals in Havana, AP reported.",
-      "url": "https://apnews.com/article/cuba-us-travel-delays-flight-cancellations-8676e19ea83b66c1d08f15898d5cde0d"
-    },
-    {
-      "label": "Rates calendar",
-      "title": "The Fed releases its December meeting minutes tonight",
-      "text": "Due at 10 PM Doha time. The minutes cover the meeting that raised the benchmark rate and may show how officials weighed persistent inflation against signs of weaker hiring.",
-      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+      "title": "Cargo and charter flights return to Havana",
+      "text": "Reuters tracked some Wednesday arrivals. American and Southwest told Reuters they expect to resume Havana flights on 2 January. Europe’s aviation safety agency still advises carriers to avoid the airspace through 4 January.",
+      "url": "https://www.streetinsider.com/Reuters/Cargo,%2Bcharter%2Bflights%2Breturn%2Bto%2BHavana%2Bafter%2BUS%2Bmilitary%2Bstrikes/27526327.html"
     }
   ],
   "attention": {
-    "title": "Read the mechanics behind Starbucks’s afternoon push",
-    "text": "The company’s own plan spells out which formats it wants to test and which visits they are meant to serve. The savoury-bites section makes the commercial hypothesis concrete.",
-    "url": "https://about.starbucks.com/press/2026/inside-starbucks-food-strategy-whats-coming-to-the-menu-in-2027/"
+    "title": "Read Woolworths’s two-page recovery update",
+    "text": "The market filing traces where sales were lost and which functions returned first, from warehouse software to product browsing and partial delivery.",
+    "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
   },
   "ignore": {
-    "title": "One day of Alphabet trading as a measure of the Gemini breach",
-    "text": "The company’s assessment could evolve as it investigates. A stock move on the disclosure day gives little information about exactly what the intruder obtained."
+    "title": "The last trading session as a forecast for 2027",
+    "text": "A year-end close tells you where the market finished. The Fed’s assumptions and the next inflation and hiring reports offer more information about the path of rates."
   },
   "history": {
-    "id": "history-rio-vaccine-revolt-prata-preta",
-    "number": "124",
+    "id": "history-fuggerei-rent-endowment",
+    "number": "125",
     "readTime": "3 min",
-    "era": "1904\nRIO DE JANEIRO",
-    "title": "Why a smallpox law brought barricades to Rio",
-    "deck": "Brazil’s capital was fighting a deadly epidemic while widening streets and displacing residents. A compulsory vaccination law brought several conflicts over who could enter and control people’s homes into the open.",
+    "era": "1516–1955\nAUGSBURG",
+    "title": "How the Fuggerei kept an Augsburg rent affordable for five centuries",
+    "deck": "Jakob Fugger’s housing foundation fixed the rent at one Rhenish guilder a year. The apartments endured because the money that paid for their upkeep could change with the times.",
     "sections": [
       {
-        "title": "The city already had a fight over its streets",
-        "text": "In the early twentieth century, Rio was Brazil’s capital and the port through which many visitors met the country. President Rodrigues Alves and Mayor Francisco Pereira Passos wanted a city with wider avenues and better sanitation. Demolition made space for new streets, displacing residents of crowded central housing. In 1904 a severe smallpox epidemic struck. For Oswaldo Cruz, the federal public health director, increasing vaccination was urgent."
+        "title": "A tradesman’s week for a year of rent",
+        "text": "In 1516, construction began on a housing settlement backed by the merchant and banker Jakob Fugger. The deed he signed in 1521 required the foundation to endure and develop. The annual rent was one Rhenish guilder, roughly a tradesman’s weekly pay at the time. The city granted tax exemption as long as the rent stayed at or below that amount."
       },
       {
-        "title": "A certificate for ordinary life",
-        "text": "Compulsory smallpox vaccination had existed on paper for decades with little enforcement. The new proposal gave authorities more leverage. Officials could demand vaccination certificates for things as ordinary as enrolling in school or as personal as getting married. The measures arrived after other sanitation campaigns had already sent officials into homes. Opposition ranged from objections to compulsory treatment and physical exposure to claims that the vaccine itself spread the disease."
+        "title": "The rent came with conditions",
+        "text": "The housing was for Augsburg residents who met the foundation’s requirements, including financial need and Catholic faith. Residents owed three daily prayers for the Fugger family and could help with tasks such as gardening or night watch. The scheme offered stable housing to people who qualified, and made religious observance part of the bargain. Its modern annual base rent is eighty-eight euro cents."
       },
       {
-        "title": "A stevedore at the barricades",
-        "text": "The law passed at the end of October. In November, as news of how it would be enforced spread, people took to the streets. In the port neighbourhood of Saúde, a Black stevedore known as Prata Preta helped lead resistance. Some officers took the opening to try to overthrow the president. At street level, protests disrupted businesses and transport. The government prevailed after declaring a state of siege, but the crackdown killed and injured people, and many of those detained were sent to Acre."
+        "title": "Leasing a flat and paying to maintain it were different jobs",
+        "text": "At first, interest on the endowment funded the foundation. That exposed the housing to trouble in the Fugger business and to defaults elsewhere. The administrators spread the money among borrowers and eventually shifted the assets into estates in 1660. Today forestry, real estate and visitor admission help pay for ongoing work. The arrangement lets maintenance depend on several sources of income while residents continue to pay the old nominal rent."
       },
       {
-        "title": "The city backed down on compulsion",
-        "text": "Rodrigues Alves kept Cruz in office and suspended the mandate. Smallpox returned in another severe outbreak in 1908. The record shows the stakes on both sides of the episode. The disease remained a threat, and the residents asked to submit to a new rule had already seen what happened when authorities decided how their neighbourhoods and homes should be used."
+        "title": "The buildings changed to keep the promise",
+        "text": "The settlement suffered serious damage over the centuries, including a devastating air raid in 1944. Rebuilding after the war retained the external appearance where possible and modernised the interiors. The foundation later bought adjoining land and enlarged the estate. To keep an institution recognisable through centuries, the administrators had to decide which terms to hold steady and which parts of the property and its financing to change."
       }
     ],
     "timeline": [
       {
-        "date": "1903",
-        "text": "Cruz takes charge of federal public health as Pereira Passos’s reforms reshape Rio."
+        "date": "1516",
+        "text": "Work begins on the Augsburg housing settlement."
       },
       {
-        "date": "31 October 1904",
-        "text": "Congress approves compulsory smallpox vaccination."
+        "date": "23 August 1521",
+        "text": "Jakob Fugger signs the founding deed."
       },
       {
-        "date": "10–16 November 1904",
-        "text": "The revolt disrupts Rio. The government declares a state of siege on 16 November. It also suspends the vaccination mandate."
+        "date": "1660",
+        "text": "The foundation finishes shifting its assets into landed estates."
       },
       {
-        "date": "1908",
-        "text": "Another severe smallpox epidemic strikes Rio."
+        "date": "1944–1955",
+        "text": "An air raid badly damages the settlement. Postwar reconstruction restores its external appearance while updating interiors."
       }
     ],
     "sources": [
       {
-        "label": "Fiocruz · smallpox, the law, the revolt and its aftermath",
-        "url": "https://oswaldocruz.fiocruz.br/index.php/en/biography/scientific-career/general-directorate-of-public-health/the-battle-against-smallpox"
+        "label": "Library of Congress · deed, rent and conditions",
+        "url": "https://blogs.loc.gov/law/2021/08/500-year-anniversary-of-the-fuggerei-the-oldest-social-housing-complex-in-the-world/"
       },
       {
-        "label": "Brown University Library · urban reform and the displacement of residents",
-        "url": "https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-5/modernization-in-rio/"
+        "label": "Fugger Foundations · endowment, disasters and ongoing maintenance",
+        "url": "https://www.fugger.de/en/history/after-every-destruction-is-a-new-future"
       },
       {
-        "label": "Oxford Research Encyclopedia · Prata Preta and working-class resistance",
-        "url": "https://academic.oup.com/edited-volume/61800/chapter-abstract/546361989"
+        "label": "House of Bavarian History · wartime damage and reconstruction",
+        "url": "https://hdbg.eu/wiederaufbau/gebaeude/detail/fuggerei/237"
       }
     ],
-    "thesis": "How people experienced the city’s earlier reforms shaped how they responded when the same authorities came asking for a vaccination certificate."
+    "thesis": "An endowment with income beyond rent made it possible to keep the nominal rent low while adapting the buildings and funding their upkeep."
   },
   "threads": [
     {
-      "status": "Restrictions partly eased",
-      "title": "U.S.–Cuba relations",
-      "text": "The FAA eased some flight restrictions Tuesday. Track the remaining limits and any verified diplomatic contact following the rupture.",
-      "progress": 40
+      "status": "First handover confirmed",
+      "title": "Russia–Ukraine exchanges and holiday pauses",
+      "text": "Each side returned 350 people on Wednesday. Track Thursday’s handover and whether the separate New Year ceasefire holds.",
+      "progress": 65
     },
     {
-      "status": "Damage being assessed",
-      "title": "Gulf shipping and LNG deliveries",
-      "text": "Track the Bu Samra assessment, safe transit and confirmed cargo deliveries. Qatar and Saudi Arabia discussed freedom of navigation on Tuesday.",
+      "status": "Some arrivals resume",
+      "title": "U.S.–Cuba relations",
+      "text": "Some cargo and charter flights have reached Havana. Track scheduled commercial flights and the remaining aviation restrictions.",
       "progress": 45
     },
     {
-      "status": "Handover scheduled",
-      "title": "Russia–Ukraine exchanges and holiday pauses",
-      "text": "Compare confirmed returns with the announced exchange, then watch whether the New Year pause holds.",
-      "progress": 55
+      "status": "Qatar reiterates its position",
+      "title": "Gulf shipping and LNG deliveries",
+      "text": "Qatar’s cabinet condemned the attack on Al Shamal again on Wednesday. The damage assessment and shipping impact for the separate Bu Samra incident remain the next updates to watch.",
+      "progress": 45
     },
     {
-      "status": "New soybean orders reported",
-      "title": "U.S. restrictions and trade with China",
-      "text": "Follow loading of the reported soybean cargoes alongside implementation of the separate U.S. rules on advanced AI chips.",
-      "progress": 60
+      "status": "Hosting facility ready",
+      "title": "Qatar’s local AI infrastructure",
+      "text": "MEEZA says M-VAULT 8 is ready. Qai’s deployment and the date customers can use the capacity are the next milestones.",
+      "progress": 45
+    },
+    {
+      "status": "December minutes available",
+      "title": "U.S. rates and persistent inflation",
+      "text": "The Fed published the reasons behind the December rise. Look for the next inflation and jobs figures before January’s meeting.",
+      "progress": 45
     }
   ]
 }

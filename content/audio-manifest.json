@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "124",
-  "date": "Wednesday, 30 December 2026",
-  "editionHash": "151309d2a1dfb2cdda209222fff1cd4527e505a0eb4584bea6d61d355de49b66",
-  "scriptHash": "c5b4d5a80b82a2079b713edfa79ce4e8bf58b1cb5526fa7d1fc216c5e0a2d021",
+  "edition": "125",
+  "date": "Thursday, 31 December 2026",
+  "editionHash": "9233038051f245de79c7429bf7d1cd31bb339107e851e15a23d454c6d1aa04bf",
+  "scriptHash": "c21b26d2896cfbfc23571046099483a2a7943af8ba7d81b91ddfad0a0a03de0a",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/124/am_michael-sample-74a046cb483b.mp3",
-        "duration": 10.7
+        "src": "audio/125/am_michael-sample-7ee87d7716a0.mp3",
+        "duration": 10.73
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Wednesday briefing",
-      "text": "Good morning. It’s Wednesday, December thirtieth. This is Daymark.\n\nStart in the Strait of Hormuz. Qatar’s shipping company Nakilat says several unidentified objects struck its gas carrier, the Bu Samra, while it was crossing the strait on Monday. The crew is safe. The company says the ship was damaged, and it’s checking the extent of the damage and whether there was any environmental impact. Last week, Qatar wrote to the United Nations about an incident involving a different ship, the Al Shamal. It blamed Iran in that case. Nakilat has given no attribution for this one. The next detail to look for is whether the damage changes the ship’s sailing schedule. That would tell us more about possible delays for customers.\n\nIn Europe, Russia’s lead negotiator says his country and Ukraine are due to exchange fourteen hundred prisoners of war over the next two days. President Trump says the handover will take place in Belarus. It would finish a larger exchange. The two countries are also set to pause fighting over New Year’s. Kyiv has warned of possible strikes before that pause, so the timing of the handover and what happens on the ground are worth following separately.\n\nOn trade, Reuters spoke to three traders who say Chinese buyers purchased more than seven hundred thousand metric tonnes of American soybeans. At least one trader pointed to lower prices. The cargoes are due to ship between January and April. Actual sales figures and loadings will help show how close China gets to its annual purchase commitment.\n\nNow to a route built around a calendar. Qantas’s first nonstop flight from Sydney to Las Vegas landed on Tuesday. The airline plans to run the service three times a week through March twelfth. That puts New Year’s Eve, the big consumer electronics show and the rugby league season opener within the same flying season. Qantas is also running extra charters for rugby fans. The quieter weeks between events will help tell the airline how much demand the route can sustain.\n\nGoogle disclosed on Tuesday that an intruder copied code from versions of two Gemini models over Christmas. The company says it blocked access to the testing environment and found no signs that customer or training data were accessed. It has given limited detail on what the copied code included.\n\nStarbucks wants more people to buy food with an afternoon drink. It plans to test small savoury items including pizza-inspired bites. A snack can tempt someone already in the queue or give someone a fresh reason to visit. The economics will depend on how many extra orders it creates, and how much time and stock the cafés need to serve them.\n\nIn Curiosity Corner, a California two-spot octopus can pick up chemicals when a sucker touches a surface. Some of those chemicals barely dissolve in water, which makes direct contact a useful way for an arm to explore. The separate Long View visits Rio in nineteen oh four, where a smallpox vaccination law met an uprising in a city already at odds over whose homes and streets would make way for reform. That’s your Wednesday briefing.",
+      "title": "Daymark Thursday briefing",
+      "text": "Good morning. It’s Thursday, December thirty-first. This is Daymark.\n\nStart in Qatar. Meeza says its new four-megawatt data centre is ready. This is the one it earmarked in October to host graphics processors for Qatar’s artificial intelligence company, Qai. There are two milestones worth keeping apart. Meeza has announced that the facility can host equipment and workloads. The next milestone is when Qai has the equipment running and can tell customers what they can use. That’s when we’ll see what this adds to the services available in Qatar.\n\nRussia and Ukraine sent three hundred and fifty prisoners of war each back to the other side on Wednesday. The handover took place in Belarus, and another was expected today. There’s also a planned two-day ceasefire for New Year’s. Both sides have continued to launch attacks outside the pauses, and each accused the other of breaking the one last week. We can check the numbers of people who actually get home, and separately see what happens to the fighting during this pause.\n\nThe Federal Reserve’s December minutes add some detail to the interest rate increase we already knew about. Almost all the participants expected that rates would probably need to go higher if their main forecasts play out. Most thought progress against inflation had stalled. Some officials questioned how much current rates are slowing the economy when businesses are investing so heavily. The next decision is in late January, after another opportunity to look at how prices and employment are behaving.\n\nIn aviation, IndiGo is planning to move its daily services from Fujairah and Ras Al Khaimah to Navi Mumbai in February. The routes already exist. The change is which airport passengers use on the India end. That can make a difference if you have a separate onward ticket or need to get across the city. The move is subject to approval.\n\nSouth Korea’s S K Hynix says it plans to spend more than six and a half billion euros on equipment from A S M L. The machines use deep ultraviolet light to pattern layers on a chip wafer. The memory company expects deliveries over two years. The order tells us what equipment the company is willing to commit money to; the filing leaves the eventual production mix open.\n\nAnd in Australia, Woolworths estimates that cyber incidents reduced December sales by about a billion Australian dollars. The week before Christmas hit hardest. The company says its warehouse software is working again and customers can look up prices on its website. It expects to offer full Australian online shopping again before the end of January. Watch for a February update on earnings, which will add another measure of the disruption.\n\nIn Curiosity Corner, a drop of rain can trap tiny bubbles as it flattens against the ground. They burst through the top and send a fine spray into the air. Researchers think that may help explain the earthy smell after a light shower. The separate Long View visits Augsburg, where an endowment helped a housing estate keep a tiny annual rent through five centuries of repairs and rebuilding. That’s your Thursday briefing.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-briefing-961f2fc582b3.mp3",
-          "duration": 205.78
+          "src": "audio/125/am_michael-briefing-2eef080c7224.mp3",
+          "duration": 204.91
         }
       }
     },
-    "nakilat-bu-samra-hormuz": {
-      "title": "Qatari LNG carrier Bu Samra damaged in the Strait of Hormuz",
-      "text": "The Qatari shipping company Nakilat says its liquefied natural gas carrier, the Bu Samra, was struck by several unidentified objects as it crossed the Strait of Hormuz on Monday. The ship was damaged. The company says none of the crew was injured and it’s assessing how serious the damage is, along with any possible environmental effects. Earlier, Qatar had sent letters to the United Nations accusing Iran of targeting another gas carrier, the Al Shamal. The latest shipping statement gives no attribution for what happened to the Bu Samra. Qatar and Saudi Arabia’s foreign ministers discussed de-escalation and freedom of navigation on Tuesday. For the gas market, think about the difference between having fuel ready at an export terminal and getting it to a buyer on schedule. An operator can confirm damage well before anyone can quantify a delay to deliveries. The ship’s assessment and verified cargo movements will tell us more.",
+    "meeza-mvault-eight-ready": {
+      "title": "MEEZA completes a 4 MW Qatar data centre earmarked for Qai GPUs",
+      "text": "Meeza says its new Qatar data centre, M Vault Eight, is ready for service. It has four megawatts of capacity. In October, Meeza identified this facility as the site for graphics processors that Qai plans to deploy. Think about who does what. Meeza provides the facility and the support needed to keep the equipment operating. Qai brings the hardware and can build services on top of it. Customers with rules about where data is processed may have a reason to value a local option. Whether that option meets their needs will depend on what Qai actually offers and on the rules those customers work under. The readiness announcement tells us the facility has reached an important milestone. It gives no date for customers to start using Qai’s services from there and no count of the processors installed. A launch announcement or customer deployment would tell us more about what people can do with the new capacity.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-nakilat-bu-samra-hormuz-135b2aa6e2a2.mp3",
-          "duration": 64.03
+          "src": "audio/125/am_michael-meeza-mvault-eight-ready-ab397abd827c.mp3",
+          "duration": 60.14
         }
       }
     },
     "russia-ukraine-december-pow-handover": {
-      "title": "Russia and Ukraine prepare to exchange 1,400 prisoners of war",
-      "text": "Russia and Ukraine are preparing another exchange of prisoners of war. Russia’s chief negotiator said on Tuesday that fourteen hundred people are due to be exchanged across December thirtieth and thirty-first. President Trump says Belarus will host the handover. If it goes ahead as planned, the releases will complete a larger package brokered by the United States. Exchanges have been one of the few areas where officials have been able to reach agreements while territorial issues remain unresolved. For the people in custody and their families, confirmation of the actual releases matters more than the announced total. There is also a planned New Year’s pause in fighting, followed by another around Orthodox Christmas. Kyiv has warned of possible strikes before the first of those pauses. Watch for confirmation from both sides that prisoners have returned, and then for what they report about fighting once the pause is meant to start.",
+      "title": "Russia and Ukraine exchange 700 prisoners in Belarus",
+      "text": "Russia and Ukraine exchanged three hundred and fifty prisoners of war from each side on Wednesday, according to officials quoted by the Associated Press. The exchange took place in Belarus, and President Zelensky confirmed that three hundred and fifty people returned to Ukraine. A further exchange is expected today, as part of a series of handovers that began earlier this month. There is also a separate agreement for a two-day New Year’s ceasefire. The two developments answer different questions. The handover tells us people were able to go home, even as the countries were trading attacks. The ceasefire is a test of whether fighting eases over an agreed period. Both governments accused the other of violating last week’s pause. The clearest next evidence will be confirmation from both sides of how many people came back on Thursday, then what each side and outside observers report about fighting during the agreed window.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-russia-ukraine-december-pow-handover-926ec67f1a65.mp3",
-          "duration": 60.79
+          "src": "audio/125/am_michael-russia-ukraine-december-pow-handover-412ce753f6e0.mp3",
+          "duration": 60.6
         }
       }
     },
-    "china-us-soybeans-december-cargoes": {
-      "title": "China buys more U.S. soybeans as chip restrictions approach",
-      "text": "Three traders told Reuters on Tuesday that China bought more than seven hundred thousand metric tonnes of American soybeans overnight. They put that at up to eleven cargoes, with shipments scheduled between January and April. This brings purchases closer to the twenty-five million tonnes China committed to buy in the marketing year ending in August of twenty twenty-seven. Before this latest batch of deals, the traders estimated the total at around twenty-two and a half to twenty-three million tonnes. One of them attributed the timing to a drop in prices. The order is worth following because it came amid concern that Washington’s new restrictions on advanced chips could hurt agricultural trade. At this stage we have a report on orders from traders, and the vessels still have to load and depart. Export sales reports and the shipping schedule will show how much of the purchase commitment has translated into moving cargo.",
+    "fed-december-minutes-rates-baseline": {
+      "title": "Fed minutes show broad support for more rate rises if the outlook holds",
+      "text": "The Federal Reserve has published the minutes from its December meeting. Everyone who took part supported the quarter-point rate increase at that meeting, which brought the target range to four to four and a quarter percent. Almost all thought further increases would probably be appropriate if their central forecasts were right. One part of the discussion was about what makes the current rate restrictive. Several officials had raised their estimate of the interest rate at which policy would neither stimulate nor slow the economy. They pointed to strong investment demand and improving productivity. If that underlying rate is higher, the same published policy rate puts less pressure on demand than they previously thought. The record also shows that most officials thought inflation’s decline had stalled. The next meeting is on January twenty-sixth and twenty-seventh. Changes in hiring or inflation before then can still shift the picture that officials use to make the decision.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-china-us-soybeans-december-cargoes-8133865faae9.mp3",
-          "duration": 59.98
+          "src": "audio/125/am_michael-fed-december-minutes-rates-baseline-2bae594993b4.mp3",
+          "duration": 62.86
         }
       }
     },
-    "qantas-sydney-las-vegas-seasonal": {
-      "title": "Qantas opens the first scheduled nonstop from Australia to Las Vegas",
-      "text": "Qantas’s first nonstop from Sydney landed in Las Vegas on Tuesday. It is the first scheduled direct service between Australia and Las Vegas, and the plan is to fly three times a week on a Boeing Dreamliner through March twelfth. The dates tell a story about how an airline can put a long-haul route together. The schedule starts in time for New Year’s Eve, runs through the consumer electronics show in January and covers the National Rugby League’s season opener in late February. The airline has also announced separate rugby charters from Sydney, Melbourne and Brisbane. Those can take extra bookings around one unusually busy weekend while the scheduled flights serve a wider set of travellers. A packed launch can show that people wanted those first flights. To learn whether there is a longer-term route here, watch what happens between the large events, in both travel directions, and whether Qantas brings it back for another season.",
+    "indigo-navi-mumbai-uae-switch": {
+      "title": "IndiGo plans to move two UAE routes to Navi Mumbai",
+      "text": "IndiGo plans to change airports on the Mumbai end of two routes to the United Arab Emirates. Its daily services to Fujairah and Ras Al Khaimah would move from the existing Mumbai airport to Navi Mumbai International. The published timetable starts flights from Navi Mumbai to both emirates on February fifteenth. The first flight from Ras Al Khaimah to the new airport leaves just after midnight the following day. The airline is moving seats it already offers, so the main change for a passenger is where the flight lands or departs. That can change which ground route makes sense and whether a separate onward flight leaves from the same airport. For Navi Mumbai, the move adds a pair of regular connections with the Gulf. The schedule still needs regulatory approval. The next step is to see the switch reflected in actual bookings and learn whether IndiGo moves more international services there.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-qantas-sydney-las-vegas-seasonal-5498196b2d03.mp3",
-          "duration": 61.78
+          "src": "audio/125/am_michael-indigo-navi-mumbai-uae-switch-27d6af25ef76.mp3",
+          "duration": 60.14
         }
       }
     },
-    "google-gemini-testing-disclosure": {
-      "title": "Google discloses theft of code from two Gemini models",
-      "text": "Google says an intruder obtained copies of code from versions of two Gemini models on Christmas Eve and Christmas Day. Alphabet, its parent company, disclosed the breach on Tuesday in a regulatory filing. The models are Gemini Four Hydrogen and Gemini Four Carbon. The company says the intrusion involved a cloud environment used for testing, and that its security teams cut off the access. It says its investigation has found no sign of tampering with the models or of unauthorised access to customer or training data. It also says its products continue to operate normally. So far the filing tells us which versions were involved and when the events happened. It gives limited technical detail on the material copied, which is what would help people understand the effect on Google’s business. Watch for further disclosures as Google works with law enforcement, especially if its understanding of what was accessed changes.",
+    "sk-hynix-asml-duv-scanners": {
+      "title": "SK hynix approves a €6.53 billion purchase of ASML chipmaking tools",
+      "text": "South Korea’s S K Hynix has approved a purchase of deep-ultraviolet scanners from the Dutch chip equipment company A S M L. The contract amount is six point five three billion euros, including associated work. Lithography is the stage where a scanner helps lay down a pattern on a wafer. Since chips are built layer by layer, a factory can use more than one type of lithography tool across the process. Reuters reports that S K Hynix also disclosed a separate order in March for machines that use extreme ultraviolet light. The latest filing gives a delivery plan stretching through the end of twenty twenty-eight. The company expects to pay for equipment in instalments as individual units arrive. There is still a gap between putting a tool on order and having it make chips in a factory. Watch for installation plans and which memory products and plants the company assigns to the new equipment.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-google-gemini-testing-disclosure-24e611b2a371.mp3",
-          "duration": 62.62
+          "src": "audio/125/am_michael-sk-hynix-asml-duv-scanners-c4156c54b41c.mp3",
+          "duration": 60.5
         }
       }
     },
-    "starbucks-afternoon-snack-tests": {
-      "title": "Starbucks will test pizza-inspired bites for the afternoon",
-      "text": "Starbucks has laid out what it wants to test in food next year, including pizza-inspired bites, new bakery items and changes to its breakfast sandwiches. The small savoury items are aimed in part at customers picking up a drink in the afternoon. The company already calls breakfast the foundation of its food business. After lunch, it wants to see whether a smaller portion can fit the occasion and give more customers a reason to order food. Think of the experiment in two parts. One customer was always going to buy a drink and adds a snack. Another makes the trip because there is something they like to eat. A good test can distinguish both of those from a customer who simply switched away from an existing food item. Then there are the practical questions, including how much prep the new item needs and how much goes unsold. Starbucks has set out the test, and the results are still ahead.",
+    "woolworths-december-cyber-sales-recovery": {
+      "title": "Woolworths estimates an A$1 billion sales hit from December cyber incidents",
+      "text": "Woolworths says the disruption from two cyber incidents in December cost its group about a billion Australian dollars in sales between December eighth and thirtieth. The week before Christmas did the most damage. That was when customer demand was peaking and shopping availability was most constrained. The sequence of the recovery is worth a look. The company says systems that manage warehouses are operating again. People can use the Australian website to check products and prices. Some on-demand grocery delivery is available, while the company expects full Australian online shopping to return before the end of January. Each step restores a different part of the shopping experience. A customer might be able to see whether a product is on special before they can check out online. The company says it will give a financial update by its February results. That will tell us more about the effect on earnings and the costs of the recovery.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-starbucks-afternoon-snack-tests-5f3996fe78e2.mp3",
-          "duration": 58.13
+          "src": "audio/125/am_michael-woolworths-december-cyber-sales-recovery-bd2f82f7fb21.mp3",
+          "duration": 61.94
         }
       }
     },
-    "history-rio-vaccine-revolt-prata-preta": {
-      "title": "Why a smallpox law brought barricades to Rio",
-      "text": "Why a smallpox law brought barricades to Rio\n\nBrazil’s capital was fighting a deadly epidemic while widening streets and displacing residents. A compulsory vaccination law brought several conflicts over who could enter and control people’s homes into the open.\n\nThe city already had a fight over its streets. In the early twentieth century, Rio was Brazil’s capital and the port through which many visitors met the country. President Rodrigues Alves and Mayor Francisco Pereira Passos wanted a city with wider avenues and better sanitation. Demolition made space for new streets, displacing residents of crowded central housing. In 1904 a severe smallpox epidemic struck. For Oswaldo Cruz, the federal public health director, increasing vaccination was urgent.\n\nA certificate for ordinary life. Compulsory smallpox vaccination had existed on paper for decades with little enforcement. The new proposal gave authorities more leverage. Officials could demand vaccination certificates for things as ordinary as enrolling in school or as personal as getting married. The measures arrived after other sanitation campaigns had already sent officials into homes. Opposition ranged from objections to compulsory treatment and physical exposure to claims that the vaccine itself spread the disease.\n\nA stevedore at the barricades. The law passed at the end of October. In November, as news of how it would be enforced spread, people took to the streets. In the port neighbourhood of Saúde, a Black stevedore known as Prata Preta helped lead resistance. Some officers took the opening to try to overthrow the president. At street level, protests disrupted businesses and transport. The government prevailed after declaring a state of siege, but the crackdown killed and injured people, and many of those detained were sent to Acre.\n\nThe city backed down on compulsion. Rodrigues Alves kept Cruz in office and suspended the mandate. Smallpox returned in another severe outbreak in 1908. The record shows the stakes on both sides of the episode. The disease remained a threat, and the residents asked to submit to a new rule had already seen what happened when authorities decided how their neighbourhoods and homes should be used.",
+    "history-fuggerei-rent-endowment": {
+      "title": "How the Fuggerei kept an Augsburg rent affordable for five centuries",
+      "text": "How the Fuggerei kept an Augsburg rent affordable for five centuries\n\nJakob Fugger’s housing foundation fixed the rent at one Rhenish guilder a year. The apartments endured because the money that paid for their upkeep could change with the times.\n\nA tradesman’s week for a year of rent. In 1516, construction began on a housing settlement backed by the merchant and banker Jakob Fugger. The deed he signed in 1521 required the foundation to endure and develop. The annual rent was one Rhenish guilder, roughly a tradesman’s weekly pay at the time. The city granted tax exemption as long as the rent stayed at or below that amount.\n\nThe rent came with conditions. The housing was for Augsburg residents who met the foundation’s requirements, including financial need and Catholic faith. Residents owed three daily prayers for the Fugger family and could help with tasks such as gardening or night watch. The scheme offered stable housing to people who qualified, and made religious observance part of the bargain. Its modern annual base rent is eighty-eight euro cents.\n\nLeasing a flat and paying to maintain it were different jobs. At first, interest on the endowment funded the foundation. That exposed the housing to trouble in the Fugger business and to defaults elsewhere. The administrators spread the money among borrowers and eventually shifted the assets into estates in 1660. Today forestry, real estate and visitor admission help pay for ongoing work. The arrangement lets maintenance depend on several sources of income while residents continue to pay the old nominal rent.\n\nThe buildings changed to keep the promise. The settlement suffered serious damage over the centuries, including a devastating air raid in 1944. Rebuilding after the war retained the external appearance where possible and modernised the interiors. The foundation later bought adjoining land and enlarged the estate. To keep an institution recognisable through centuries, the administrators had to decide which terms to hold steady and which parts of the property and its financing to change.",
       "recordings": {
         "am_michael": {
-          "src": "audio/124/am_michael-history-rio-vaccine-revolt-prata-preta-52f5fc74399d.mp3",
-          "duration": 151.82
+          "src": "audio/125/am_michael-history-fuggerei-rent-endowment-521ee6424cf3.mp3",
+          "duration": 141.58
         }
       }
     }
