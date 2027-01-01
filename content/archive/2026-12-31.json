@@ -1,0 +1,376 @@
+{
+  "date": {
+    "display": "Thursday, 31 December 2026",
+    "edition": "125",
+    "updated": "7:09 AM"
+  },
+  "worldSentence": "Qatar gained a new AI data centre, the Fed’s December minutes pointed to further rate rises if its outlook holds, and Woolworths put a figure on its holiday sales disruption.",
+  "standfirst": "What a ready data centre means for Qai, why a supermarket can put its website back before its checkout, and how an Augsburg housing foundation kept the rent low for five centuries.",
+  "listenTime": "4 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    }
+  ],
+  "connected": {
+    "title": "Three dates to watch",
+    "signals": [
+      {
+        "label": "PRISONER EXCHANGE",
+        "value": "31 December",
+        "text": "A second day of handovers is expected in Belarus."
+      },
+      {
+        "label": "FED DECISION",
+        "value": "26–27 January",
+        "text": "The next scheduled meeting after December’s quarter-point increase."
+      },
+      {
+        "label": "AUSTRALIAN ONLINE ORDERS",
+        "value": "By late January",
+        "text": "Woolworths’s target for restoring its Australian online shop."
+      }
+    ],
+    "note": "The handover and online return are expected milestones. The Fed meeting is scheduled."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "meeza-mvault-eight-ready",
+      "category": "Qatar & Gulf",
+      "sourceNote": "MEEZA · MEEZA investor presentation",
+      "title": "MEEZA completes a 4 MW Qatar data centre earmarked for Qai GPUs",
+      "changed": "MEEZA says its M-VAULT 8 facility is ready for service. It plans to host AI workloads and sovereign cloud systems there.",
+      "matters": "Qai gets a local facility for its planned AI hardware, a step toward offering computing capacity to customers in Qatar.",
+      "watch": "Look for Qai to confirm when its hardware is running and which services customers can use. MEEZA’s announcement gives neither detail.",
+      "background": {
+        "title": "A powered building is one step toward a service",
+        "text": "MEEZA runs the facility. In the hosting arrangement it disclosed with Qai, the AI company deploys the graphics processors while MEEZA provides the space, power and operational support. Keeping workloads in Qatar can matter to customers with data residency requirements. Exactly which workloads qualify depends on the service and the customer’s rules.",
+        "known": "MEEZA identified M-VAULT 8 as the site for Qai’s GPU hosting in October, when the building was still being commissioned.",
+        "new": "The operator now says the four-megawatt facility is ready.",
+        "unknown": "The operator did not report how much capacity Qai is taking, a GPU count or a date for customer access."
+      },
+      "evidence": {
+        "left": {
+          "label": "29 October",
+          "text": "The investor presentation lists Qai’s hosting partnership and puts the facility in commissioning."
+        },
+        "right": {
+          "label": "30 December",
+          "text": "MEEZA says the site is ready to host AI workloads and sovereign cloud systems."
+        }
+      },
+      "sources": [
+        {
+          "label": "MEEZA · 30 December readiness announcement",
+          "url": "https://www.meeza.net/meeza-completes-4mw-m-vault-8-data-centre-in-just-eight-months/"
+        },
+        {
+          "label": "MEEZA investor presentation · Qai hosting plan and October status",
+          "url": "https://www.meeza.net/wp-content/uploads/2026/10/MZA-Earnings-Presentation-Q3-2026-29-Oct-2026-FINAL.pdf#page=5"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "A place for Qatar’s AI hardware",
+        "note": "The new facility has cleared commissioning, according to MEEZA.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "russia-ukraine-december-pow-handover",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "Russia and Ukraine exchange 700 prisoners in Belarus",
+      "changed": "Officials reported that each side handed over 350 prisoners of war on Wednesday. More releases were expected on Thursday.",
+      "matters": "The exchange brought people home even as attacks continued ahead of a planned 48-hour New Year ceasefire.",
+      "watch": "Look for confirmation of Thursday’s releases and check separately whether fighting slows during the ceasefire.",
+      "sources": [
+        {
+          "label": "Associated Press · Belarus handover and ceasefire timing",
+          "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116"
+        }
+      ],
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "A handover goes ahead amid fighting",
+        "note": "The first day of the latest exchange is confirmed.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "fed-december-minutes-rates-baseline",
+      "category": "Economy & markets",
+      "sourceNote": "Federal Reserve",
+      "title": "Fed minutes show broad support for more rate rises if the outlook holds",
+      "changed": "In minutes released Wednesday, almost all participants judged more increases would probably be appropriate under their baseline outlooks. The December meeting had already lifted the target range to 4–4.25%.",
+      "matters": "Officials saw progress on inflation as stalled and discussed whether strong investment demand was making the current rate less restrictive.",
+      "watch": "Watch incoming inflation and hiring data ahead of 26–27 January. The minutes set out a conditional view and give no timetable for rate changes.",
+      "sources": [
+        {
+          "label": "Federal Reserve · December meeting minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "What could keep borrowing costs up",
+        "note": "The numbers officials see in January will inform the next decision.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "indigo-navi-mumbai-uae-switch",
+      "category": "Aviation & tourism",
+      "sourceNote": "Gulf News",
+      "title": "IndiGo plans to move two UAE routes to Navi Mumbai",
+      "changed": "The airline plans to switch its daily Fujairah and Ras Al Khaimah services from Mumbai’s existing airport in mid-February, subject to regulatory approval.",
+      "matters": "Navi Mumbai will gain two Gulf links. For passengers, a different arrival airport can change ground travel and onward connections.",
+      "watch": "Look for approvals and itinerary changes around 15–16 February, and for other Gulf routes to follow.",
+      "sources": [
+        {
+          "label": "Gulf News · IndiGo’s plans and published timetable",
+          "url": "https://gulfnews.com/business/aviation/uae-india-flights-indigo-shifts-fujairah-ras-al-khaimah-services-to-mumbais-new-airport-1.500799763"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "A second Mumbai airport gains Gulf flights",
+        "note": "The airline is moving existing routes one at a time.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "sk-hynix-asml-duv-scanners",
+      "category": "AI & technology",
+      "sourceNote": "SK hynix SEC filing · Reuters",
+      "title": "SK hynix approves a €6.53 billion purchase of ASML chipmaking tools",
+      "changed": "The memory maker’s board approved the purchase of deep-ultraviolet lithography scanners on Wednesday, with deliveries spread over two years.",
+      "matters": "It secures a piece of future memory production capacity and gives ASML an equipment order extending into 2028.",
+      "watch": "Follow deliveries and installation, and look for SK hynix to say which factories and memory products will use the tools.",
+      "background": {
+        "title": "Where a scanner fits in the factory",
+        "text": "Lithography is the step that sets out patterns on a wafer. A chip is built in layers, so a manufacturer can use different kinds of lithography machines across the same production flow. Reuters reports that SK hynix also disclosed a separate purchase of extreme-ultraviolet systems in March. The newer disclosure gives a two-year view of what the company plans to buy for another part of that process.",
+        "known": "The order covers deep-ultraviolet scanners for memory semiconductor production.",
+        "new": "SK hynix estimates the acquisition at 5.3% of its end-2025 assets, with instalments tied to receipt of equipment.",
+        "unknown": "The filing leaves eventual output, product mix and the final acquisition value open."
+      },
+      "evidence": {
+        "left": {
+          "label": "30 December 2026",
+          "text": "The board approved the acquisition. The filing sets out the amount and payment arrangements."
+        },
+        "right": {
+          "label": "31 December 2028",
+          "text": "The company’s expected delivery date for the final unit, subject to change."
+        }
+      },
+      "sources": [
+        {
+          "label": "SK hynix SEC filing · price, delivery and payment terms",
+          "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
+        },
+        {
+          "label": "Reuters · separate March EUV purchase",
+          "url": "https://uk.marketscreener.com/news/sk-hynix-to-buy-6-9-billion-worth-of-duv-chipmaking-tools-from-asml-ce7959d8df8ff721"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "A memory maker commits to equipment",
+        "note": "Delivery and payment are spread over about two years.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "woolworths-december-cyber-sales-recovery",
+      "category": "Business & consumer",
+      "sourceNote": "Woolworths ASX filing",
+      "title": "Woolworths estimates an A$1 billion sales hit from December cyber incidents",
+      "changed": "The Australian group estimates its sales were about A$1 billion lower from 8 to 30 December after two cyber incidents. It expects Australian online shopping back before the end of January.",
+      "matters": "The hardest week was the one before Christmas, when demand was highest and availability was tightest. Disruption reached stores as well as online orders.",
+      "watch": "Watch when full checkout returns and what the company says in February about the effect on earnings. The sales estimate does not quantify that effect.",
+      "background": {
+        "title": "What comes back first",
+        "text": "Woolworths says its warehouse management and core cloud systems are running again, while inventory management is improving. Australian customers can browse prices and products, and some on-demand delivery has resumed through delivery partners. Full online shopping is a later step. The sequence gives the retailer several ways to start serving customers while the complete system is still being restored.",
+        "known": "The group disclosed cyber incidents on 4 and 8 December.",
+        "new": "Thursday’s filing estimates the sales impact through 30 December and reports which systems are back.",
+        "unknown": "The size of the earnings impact and how quickly customers return remain open."
+      },
+      "evidence": {
+        "left": {
+          "label": "8–30 December",
+          "text": "The sales estimate covers this period, including the pre-Christmas peak."
+        },
+        "right": {
+          "label": "January–February",
+          "text": "Woolworths targets an Australian online return before the end of January and a financial update by its February results."
+        }
+      },
+      "sources": [
+        {
+          "label": "Woolworths ASX filing · sales impact and recovery schedule",
+          "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "When the warehouse and checkout recover at different speeds",
+        "note": "Customers can browse again while the retailer restores ordering.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A light rain can make soil fizz",
+      "text": "From the research archive. In high-speed footage, a raindrop flattening on a porous surface trapped small bubbles. They rose through the drop and burst, throwing tiny droplets into the air. The researchers think that spray can carry some of the earthy scent you notice after light rain.",
+      "url": "https://news.mit.edu/2015/rainfall-can-release-aerosols-0114"
+    },
+    {
+      "label": "Doha tonight",
+      "title": "The last metro from Lusail QNB is scheduled for 2:22 AM",
+      "text": "Qatar Rail extended metro and tram hours for New Year’s Eve. The last train from Msheireb with connections to the Gold and Green Lines is listed at 2:54 AM on Friday.",
+      "url": "https://www.qatarliving.com/en/article/doha-metro-lusail-tram-extended-hours-new-years-eve-2026"
+    },
+    {
+      "label": "Caribbean flights",
+      "title": "Cargo and charter flights return to Havana",
+      "text": "Reuters tracked some Wednesday arrivals. American and Southwest told Reuters they expect to resume Havana flights on 2 January. Europe’s aviation safety agency still advises carriers to avoid the airspace through 4 January.",
+      "url": "https://www.streetinsider.com/Reuters/Cargo,%2Bcharter%2Bflights%2Breturn%2Bto%2BHavana%2Bafter%2BUS%2Bmilitary%2Bstrikes/27526327.html"
+    }
+  ],
+  "attention": {
+    "title": "Read Woolworths’s two-page recovery update",
+    "text": "The market filing traces where sales were lost and which functions returned first, from warehouse software to product browsing and partial delivery.",
+    "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
+  },
+  "ignore": {
+    "title": "The last trading session as a forecast for 2027",
+    "text": "A year-end close tells you where the market finished. The Fed’s assumptions and the next inflation and hiring reports offer more information about the path of rates."
+  },
+  "history": {
+    "id": "history-fuggerei-rent-endowment",
+    "number": "125",
+    "readTime": "3 min",
+    "era": "1516–1955\nAUGSBURG",
+    "title": "How the Fuggerei kept an Augsburg rent affordable for five centuries",
+    "deck": "Jakob Fugger’s housing foundation fixed the rent at one Rhenish guilder a year. The apartments endured because the money that paid for their upkeep could change with the times.",
+    "sections": [
+      {
+        "title": "A tradesman’s week for a year of rent",
+        "text": "In 1516, construction began on a housing settlement backed by the merchant and banker Jakob Fugger. The deed he signed in 1521 required the foundation to endure and develop. The annual rent was one Rhenish guilder, roughly a tradesman’s weekly pay at the time. The city granted tax exemption as long as the rent stayed at or below that amount."
+      },
+      {
+        "title": "The rent came with conditions",
+        "text": "The housing was for Augsburg residents who met the foundation’s requirements, including financial need and Catholic faith. Residents owed three daily prayers for the Fugger family and could help with tasks such as gardening or night watch. The scheme offered stable housing to people who qualified, and made religious observance part of the bargain. Its modern annual base rent is eighty-eight euro cents."
+      },
+      {
+        "title": "Leasing a flat and paying to maintain it were different jobs",
+        "text": "At first, interest on the endowment funded the foundation. That exposed the housing to trouble in the Fugger business and to defaults elsewhere. The administrators spread the money among borrowers and eventually shifted the assets into estates in 1660. Today forestry, real estate and visitor admission help pay for ongoing work. The arrangement lets maintenance depend on several sources of income while residents continue to pay the old nominal rent."
+      },
+      {
+        "title": "The buildings changed to keep the promise",
+        "text": "The settlement suffered serious damage over the centuries, including a devastating air raid in 1944. Rebuilding after the war retained the external appearance where possible and modernised the interiors. The foundation later bought adjoining land and enlarged the estate. To keep an institution recognisable through centuries, the administrators had to decide which terms to hold steady and which parts of the property and its financing to change."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1516",
+        "text": "Work begins on the Augsburg housing settlement."
+      },
+      {
+        "date": "23 August 1521",
+        "text": "Jakob Fugger signs the founding deed."
+      },
+      {
+        "date": "1660",
+        "text": "The foundation finishes shifting its assets into landed estates."
+      },
+      {
+        "date": "1944–1955",
+        "text": "An air raid badly damages the settlement. Postwar reconstruction restores its external appearance while updating interiors."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Library of Congress · deed, rent and conditions",
+        "url": "https://blogs.loc.gov/law/2021/08/500-year-anniversary-of-the-fuggerei-the-oldest-social-housing-complex-in-the-world/"
+      },
+      {
+        "label": "Fugger Foundations · endowment, disasters and ongoing maintenance",
+        "url": "https://www.fugger.de/en/history/after-every-destruction-is-a-new-future"
+      },
+      {
+        "label": "House of Bavarian History · wartime damage and reconstruction",
+        "url": "https://hdbg.eu/wiederaufbau/gebaeude/detail/fuggerei/237"
+      }
+    ],
+    "thesis": "An endowment with income beyond rent made it possible to keep the nominal rent low while adapting the buildings and funding their upkeep."
+  },
+  "threads": [
+    {
+      "status": "First handover confirmed",
+      "title": "Russia–Ukraine exchanges and holiday pauses",
+      "text": "Each side returned 350 people on Wednesday. Track Thursday’s handover and whether the separate New Year ceasefire holds.",
+      "progress": 65
+    },
+    {
+      "status": "Some arrivals resume",
+      "title": "U.S.–Cuba relations",
+      "text": "Some cargo and charter flights have reached Havana. Track scheduled commercial flights and the remaining aviation restrictions.",
+      "progress": 45
+    },
+    {
+      "status": "Qatar reiterates its position",
+      "title": "Gulf shipping and LNG deliveries",
+      "text": "Qatar’s cabinet condemned the attack on Al Shamal again on Wednesday. The damage assessment and shipping impact for the separate Bu Samra incident remain the next updates to watch.",
+      "progress": 45
+    },
+    {
+      "status": "Hosting facility ready",
+      "title": "Qatar’s local AI infrastructure",
+      "text": "MEEZA says M-VAULT 8 is ready. Qai’s deployment and the date customers can use the capacity are the next milestones.",
+      "progress": 45
+    },
+    {
+      "status": "December minutes available",
+      "title": "U.S. rates and persistent inflation",
+      "text": "The Fed published the reasons behind the December rise. Look for the next inflation and jobs figures before January’s meeting.",
+      "progress": 45
+    }
+  ]
+}

@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "edition": "125",
-  "date": "Thursday, 31 December 2026",
-  "editionHash": "9233038051f245de79c7429bf7d1cd31bb339107e851e15a23d454c6d1aa04bf",
-  "scriptHash": "c21b26d2896cfbfc23571046099483a2a7943af8ba7d81b91ddfad0a0a03de0a",
+  "edition": "126",
+  "date": "Friday, 1 January 2027",
+  "editionHash": "12df6fa38153e7e450039530e125cea47860f065f57b3ae29423601d77e34ea8",
+  "scriptHash": "cd4aea2084f779c1a570a3ac6c528eed4429f2c190418ec69f6edebf1656e5d0",
   "defaultVoice": "am_michael",
   "voices": [
     {
       "id": "am_michael",
       "label": "Michael · American",
       "sample": {
-        "src": "audio/125/am_michael-sample-7ee87d7716a0.mp3",
-        "duration": 10.73
+        "src": "audio/126/am_michael-sample-9eedc5c37e2b.mp3",
+        "duration": 9.29
       }
     }
   ],
   "tracks": {
     "briefing": {
-      "title": "Daymark Thursday briefing",
-      "text": "Good morning. It’s Thursday, December thirty-first. This is Daymark.\n\nStart in Qatar. Meeza says its new four-megawatt data centre is ready. This is the one it earmarked in October to host graphics processors for Qatar’s artificial intelligence company, Qai. There are two milestones worth keeping apart. Meeza has announced that the facility can host equipment and workloads. The next milestone is when Qai has the equipment running and can tell customers what they can use. That’s when we’ll see what this adds to the services available in Qatar.\n\nRussia and Ukraine sent three hundred and fifty prisoners of war each back to the other side on Wednesday. The handover took place in Belarus, and another was expected today. There’s also a planned two-day ceasefire for New Year’s. Both sides have continued to launch attacks outside the pauses, and each accused the other of breaking the one last week. We can check the numbers of people who actually get home, and separately see what happens to the fighting during this pause.\n\nThe Federal Reserve’s December minutes add some detail to the interest rate increase we already knew about. Almost all the participants expected that rates would probably need to go higher if their main forecasts play out. Most thought progress against inflation had stalled. Some officials questioned how much current rates are slowing the economy when businesses are investing so heavily. The next decision is in late January, after another opportunity to look at how prices and employment are behaving.\n\nIn aviation, IndiGo is planning to move its daily services from Fujairah and Ras Al Khaimah to Navi Mumbai in February. The routes already exist. The change is which airport passengers use on the India end. That can make a difference if you have a separate onward ticket or need to get across the city. The move is subject to approval.\n\nSouth Korea’s S K Hynix says it plans to spend more than six and a half billion euros on equipment from A S M L. The machines use deep ultraviolet light to pattern layers on a chip wafer. The memory company expects deliveries over two years. The order tells us what equipment the company is willing to commit money to; the filing leaves the eventual production mix open.\n\nAnd in Australia, Woolworths estimates that cyber incidents reduced December sales by about a billion Australian dollars. The week before Christmas hit hardest. The company says its warehouse software is working again and customers can look up prices on its website. It expects to offer full Australian online shopping again before the end of January. Watch for a February update on earnings, which will add another measure of the disruption.\n\nIn Curiosity Corner, a drop of rain can trap tiny bubbles as it flattens against the ground. They burst through the top and send a fine spray into the air. Researchers think that may help explain the earthy smell after a light shower. The separate Long View visits Augsburg, where an endowment helped a housing estate keep a tiny annual rent through five centuries of repairs and rebuilding. That’s your Thursday briefing.",
+      "title": "Daymark Friday briefing",
+      "text": "Good morning. It’s Friday, January first. This is Daymark.\n\nWe start at home. Qatar’s Amir spoke with President Trump late last night. The Amiri Diwan says they discussed how to contain regional tensions and keep shipping routes open. Earlier on Thursday, Trump told Axios he hadn’t decided whether to launch new major strikes against Iran. What matters for Qatar is whether any of these conversations lead to a concrete change that makes commercial shipping more predictable. Doha’s readout gives us the topics they discussed. Any agreement would need separate confirmation.\n\nRussia and Ukraine exchanged another seven hundred prisoners of war in Belarus. Officials on each side told the Associated Press that three hundred and fifty people came back on Thursday. The same number came home the day before. A separate two-day truce began on Thursday. There have been reports of violations, which the Associated Press couldn’t independently confirm. A further pause is planned for Orthodox Christmas.\n\nThe United States is putting a fifteen percent tariff on covered imports of refined copper. American companies increased those imports after Washington taxed some semi-finished copper products in twenty twenty-five. Think of refined metal as the input that can still be turned into wire, rather than the wire itself. This new duty reaches further back into that process. There’s already a stockpile in the United States, so watch how long those inventories cushion buyers and whether American prices stay above overseas prices.\n\nHere’s one you could see on a flight booking. Starting today, the Dutch departure tax has three rates. Fly from Amsterdam and finish in Doha, and the tax is forty-nine euros and eighty-seven cents. Take that same first flight with Singapore as your final destination on the same ticket, and it’s fifty-nine euros and forty-three cents. If you’re simply making an eligible transfer at Schiphol, the tax doesn’t apply.\n\nIn the United States, Xcel Energy signed a twenty-year electricity deal to serve an unnamed large cloud company. It expects about eight billion dollars in additional investment. The detail I’d watch is who pays. Xcel says the customer is responsible for the extra costs of supplying the site. Regulators still have to review the agreement. Their filings should tell us more about what that promise covers.\n\nAnd at Kroger, Reuters obtained an internal memo telling store employees how to handle questions about prices, jobs and a missed promise on cage-free eggs. The company says it plans five billion dollars in grocery price reductions over three years. For shoppers, the test is how much the same basket costs over time. The company’s headline figure doesn’t answer that yet.\n\nFinally, if a pine cone closes when it gets wet, look at the scales. Two layers absorb moisture and swell by different amounts. The mismatch makes them bend. When the cone dries, they open again. And there’s a separate Long View on the site about Mexico City’s tortilla makers and how their work changed when mills took over the grinding. If you’re heading to Sealine, the Marmi falconry festival starts this evening. Happy New Year, and that’s your Friday briefing.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-briefing-2eef080c7224.mp3",
-          "duration": 204.91
+          "src": "audio/126/am_michael-briefing-29de1b433d55.mp3",
+          "duration": 213.02
         }
       }
     },
-    "meeza-mvault-eight-ready": {
-      "title": "MEEZA completes a 4 MW Qatar data centre earmarked for Qai GPUs",
-      "text": "Meeza says its new Qatar data centre, M Vault Eight, is ready for service. It has four megawatts of capacity. In October, Meeza identified this facility as the site for graphics processors that Qai plans to deploy. Think about who does what. Meeza provides the facility and the support needed to keep the equipment operating. Qai brings the hardware and can build services on top of it. Customers with rules about where data is processed may have a reason to value a local option. Whether that option meets their needs will depend on what Qai actually offers and on the rules those customers work under. The readiness announcement tells us the facility has reached an important milestone. It gives no date for customers to start using Qai’s services from there and no count of the processors installed. A launch announcement or customer deployment would tell us more about what people can do with the new capacity.",
+    "qatar-us-new-years-eve-call": {
+      "title": "Qatar’s Amir and Trump discuss de-escalation and freedom of navigation",
+      "text": "Late on Thursday, Qatar’s Amir Sheikh Tamim bin Hamad Al Thani spoke with President Donald Trump. The Amiri Diwan says the call covered regional tensions, diplomatic efforts to keep the conflict from spreading, and freedom of maritime navigation. Earlier on Thursday, Trump told Axios he hadn’t decided whether to launch new major strikes against Iran. That was Trump’s account at the time, and Doha’s readout covers a separate conversation. For Qatar, a useful measure of a diplomatic effort is whether it changes what shipping companies can plan. Predictable navigation means firms can make decisions about which cargoes to send and when they should arrive. A public summary of a phone call tells us the subject is on the agenda. The next pieces of evidence would be a concrete diplomatic or maritime announcement and independently verified changes in what vessels are able to do. That is what would move the story forward.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-meeza-mvault-eight-ready-ab397abd827c.mp3",
-          "duration": 60.14
+          "src": "audio/126/am_michael-qatar-us-new-years-eve-call-e183dd92f87d.mp3",
+          "duration": 62.9
         }
       }
     },
-    "russia-ukraine-december-pow-handover": {
-      "title": "Russia and Ukraine exchange 700 prisoners in Belarus",
-      "text": "Russia and Ukraine exchanged three hundred and fifty prisoners of war from each side on Wednesday, according to officials quoted by the Associated Press. The exchange took place in Belarus, and President Zelensky confirmed that three hundred and fifty people returned to Ukraine. A further exchange is expected today, as part of a series of handovers that began earlier this month. There is also a separate agreement for a two-day New Year’s ceasefire. The two developments answer different questions. The handover tells us people were able to go home, even as the countries were trading attacks. The ceasefire is a test of whether fighting eases over an agreed period. Both governments accused the other of violating last week’s pause. The clearest next evidence will be confirmation from both sides of how many people came back on Thursday, then what each side and outside observers report about fighting during the agreed window.",
+    "ukraine-russia-new-year-truce-second-handover": {
+      "title": "Russia and Ukraine exchange another 700 prisoners as the New Year truce begins",
+      "text": "Russia and Ukraine exchanged another seven hundred prisoners of war on Thursday in Belarus, officials from both countries told the Associated Press. Three hundred and fifty people were returned from each side. It was the second day in a row with a handover of that size. On Thursday, a two-day New Year ceasefire also began. There were early reports of breaches, including allegations from Moscow and a report of a Russian drone attack from Kharkiv’s mayor. The Associated Press could not independently verify those accounts. It’s worth tracking the exchange and the truce separately. The handover has a concrete result for people returning home and their families. The effect of the ceasefire will depend on what happens over the full two days. The next dates to watch are January sixth through eighth, when another pause is planned around Orthodox Christmas. A Ukrainian official also said a further prisoner swap is planned around January seventh.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-russia-ukraine-december-pow-handover-412ce753f6e0.mp3",
-          "duration": 60.6
+          "src": "audio/126/am_michael-ukraine-russia-new-year-truce-second-handover-db76afa063f3.mp3",
+          "duration": 63.5
         }
       }
     },
-    "fed-december-minutes-rates-baseline": {
-      "title": "Fed minutes show broad support for more rate rises if the outlook holds",
-      "text": "The Federal Reserve has published the minutes from its December meeting. Everyone who took part supported the quarter-point rate increase at that meeting, which brought the target range to four to four and a quarter percent. Almost all thought further increases would probably be appropriate if their central forecasts were right. One part of the discussion was about what makes the current rate restrictive. Several officials had raised their estimate of the interest rate at which policy would neither stimulate nor slow the economy. They pointed to strong investment demand and improving productivity. If that underlying rate is higher, the same published policy rate puts less pressure on demand than they previously thought. The record also shows that most officials thought inflation’s decline had stalled. The next meeting is on January twenty-sixth and twenty-seventh. Changes in hiring or inflation before then can still shift the picture that officials use to make the decision.",
+    "us-refined-copper-tariff-start": {
+      "title": "The U.S. puts a 15% duty on refined copper imports from today",
+      "text": "The United States is beginning a fifteen percent tariff on covered refined copper imports today. The proclamation schedules a rise to thirty percent at the beginning of twenty twenty-eight, unless the policy changes. The stage of production is what makes this interesting. A wire maker can buy refined copper as an input and turn it into wire. Washington previously placed high duties on certain semi-finished products. U.S. buyers then increased imports of refined metal. The new tariff also makes that route more expensive when the covered copper enters the country. The Associated Press reports that the rise in imports left bigger stockpiles, which may soften the near-term effect for buyers. Look for two signals over time. One is how quickly businesses use that inventory. The other is whether prices for copper in the United States keep a premium over overseas prices. Those will help show how much of the trade change reaches the people making things.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-fed-december-minutes-rates-baseline-2bae594993b4.mp3",
-          "duration": 62.86
+          "src": "audio/126/am_michael-us-refined-copper-tariff-start-baf916d592e9.mp3",
+          "duration": 63.0
         }
       }
     },
-    "indigo-navi-mumbai-uae-switch": {
-      "title": "IndiGo plans to move two UAE routes to Navi Mumbai",
-      "text": "IndiGo plans to change airports on the Mumbai end of two routes to the United Arab Emirates. Its daily services to Fujairah and Ras Al Khaimah would move from the existing Mumbai airport to Navi Mumbai International. The published timetable starts flights from Navi Mumbai to both emirates on February fifteenth. The first flight from Ras Al Khaimah to the new airport leaves just after midnight the following day. The airline is moving seats it already offers, so the main change for a passenger is where the flight lands or departs. That can change which ground route makes sense and whether a separate onward flight leaves from the same airport. For Navi Mumbai, the move adds a pair of regular connections with the Gulf. The schedule still needs regulatory approval. The next step is to see the switch reflected in actual bookings and learn whether IndiGo moves more international services there.",
+    "dutch-departure-tax-destination-bands": {
+      "title": "Dutch departure tax now follows the final destination",
+      "text": "If you start a flight in the Netherlands, the departure tax now depends on where your journey ends. There are three rates. The lowest is thirty-one euros and four cents. Qatar is in the middle group, at forty-nine euros and eighty-seven cents. A passenger travelling from Amsterdam through Doha to Singapore on the same ticket is in the highest band, at fifty-nine euros and forty-three cents. That means two people on the same first flight can pay different amounts. The Dutch tax authority uses the final destination on the airline’s contract of carriage, and exempts qualifying passengers who are only transferring at a Dutch airport. Before this change, the twenty twenty-six rate was thirty euros and twenty-five cents for taxable departures. The new rules tell us the difference in tax. We can look to airline fares and booking patterns to see how much of that difference customers pay and whether it affects their choices.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-indigo-navi-mumbai-uae-switch-27d6af25ef76.mp3",
-          "duration": 60.14
+          "src": "audio/126/am_michael-dutch-departure-tax-destination-bands-7f1dc43c1fab.mp3",
+          "duration": 60.05
         }
       }
     },
-    "sk-hynix-asml-duv-scanners": {
-      "title": "SK hynix approves a €6.53 billion purchase of ASML chipmaking tools",
-      "text": "South Korea’s S K Hynix has approved a purchase of deep-ultraviolet scanners from the Dutch chip equipment company A S M L. The contract amount is six point five three billion euros, including associated work. Lithography is the stage where a scanner helps lay down a pattern on a wafer. Since chips are built layer by layer, a factory can use more than one type of lithography tool across the process. Reuters reports that S K Hynix also disclosed a separate order in March for machines that use extreme ultraviolet light. The latest filing gives a delivery plan stretching through the end of twenty twenty-eight. The company expects to pay for equipment in instalments as individual units arrive. There is still a gap between putting a tool on order and having it make chips in a factory. Watch for installation plans and which memory products and plants the company assigns to the new equipment.",
+    "xcel-data-center-cost-power-contract": {
+      "title": "Xcel signs a 20-year data-centre power deal backed by plans for 4.4 GW",
+      "text": "Xcel Energy says it has signed a twenty-year agreement to supply electricity to a data centre for an unnamed large cloud company. The utility estimates about eight billion dollars of additional investment. It plans three gigawatts of generation that it would own, plus another one point four gigawatts it would buy under power purchase agreements. The number to keep in mind is the planned supply capacity. Xcel’s filing gives no timetable for when all of that power would start flowing. One part of the contract is especially worth watching. Xcel says the customer will cover the incremental costs of serving the new site throughout the agreement, with credit protections in place. A utility can spend a great deal before the first customer bill arrives. The details determine how much it can recover if a project slows down or uses less power than expected. Xcel expects to file for regulatory approval this year.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-sk-hynix-asml-duv-scanners-c4156c54b41c.mp3",
-          "duration": 60.5
+          "src": "audio/126/am_michael-xcel-data-center-cost-power-contract-fa2644450e36.mp3",
+          "duration": 60.96
         }
       }
     },
-    "woolworths-december-cyber-sales-recovery": {
-      "title": "Woolworths estimates an A$1 billion sales hit from December cyber incidents",
-      "text": "Woolworths says the disruption from two cyber incidents in December cost its group about a billion Australian dollars in sales between December eighth and thirtieth. The week before Christmas did the most damage. That was when customer demand was peaking and shopping availability was most constrained. The sequence of the recovery is worth a look. The company says systems that manage warehouses are operating again. People can use the Australian website to check products and prices. Some on-demand grocery delivery is available, while the company expects full Australian online shopping to return before the end of January. Each step restores a different part of the shopping experience. A customer might be able to see whether a product is on special before they can check out online. The company says it will give a financial update by its February results. That will tell us more about the effect on earnings and the costs of the recovery.",
+    "kroger-price-pledge-store-memo": {
+      "title": "Kroger puts a $5 billion grocery-price promise behind its overhaul",
+      "text": "Reuters has reported a previously undisclosed memo that Kroger sent to store workers on December twenty-second. It offered guidance on questions about planned job cuts, grocery prices, consumer data and the company’s missed cage-free egg commitment. Kroger responded on Thursday that it plans to lower grocery prices by five billion dollars over three years, while reducing its corporate workforce and opening new stores. The company is asking customers to judge the overhaul by its prices. One practical way to do that is to compare a basket of the same products over time. The size of any saving can vary with where people shop, which products are included and how long discounts last. A three-year corporate total cannot tell a shopper how much a weekly grocery bill will move. The memo tells us how Kroger wants workers to explain the changes. The evidence to watch is the set of prices that customers actually see.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-woolworths-december-cyber-sales-recovery-bd2f82f7fb21.mp3",
-          "duration": 61.94
+          "src": "audio/126/am_michael-kroger-price-pledge-store-memo-d37f61122028.mp3",
+          "duration": 62.64
         }
       }
     },
-    "history-fuggerei-rent-endowment": {
-      "title": "How the Fuggerei kept an Augsburg rent affordable for five centuries",
-      "text": "How the Fuggerei kept an Augsburg rent affordable for five centuries\n\nJakob Fugger’s housing foundation fixed the rent at one Rhenish guilder a year. The apartments endured because the money that paid for their upkeep could change with the times.\n\nA tradesman’s week for a year of rent. In 1516, construction began on a housing settlement backed by the merchant and banker Jakob Fugger. The deed he signed in 1521 required the foundation to endure and develop. The annual rent was one Rhenish guilder, roughly a tradesman’s weekly pay at the time. The city granted tax exemption as long as the rent stayed at or below that amount.\n\nThe rent came with conditions. The housing was for Augsburg residents who met the foundation’s requirements, including financial need and Catholic faith. Residents owed three daily prayers for the Fugger family and could help with tasks such as gardening or night watch. The scheme offered stable housing to people who qualified, and made religious observance part of the bargain. Its modern annual base rent is eighty-eight euro cents.\n\nLeasing a flat and paying to maintain it were different jobs. At first, interest on the endowment funded the foundation. That exposed the housing to trouble in the Fugger business and to defaults elsewhere. The administrators spread the money among borrowers and eventually shifted the assets into estates in 1660. Today forestry, real estate and visitor admission help pay for ongoing work. The arrangement lets maintenance depend on several sources of income while residents continue to pay the old nominal rent.\n\nThe buildings changed to keep the promise. The settlement suffered serious damage over the centuries, including a devastating air raid in 1944. Rebuilding after the war retained the external appearance where possible and modernised the interiors. The foundation later bought adjoining land and enlarged the estate. To keep an institution recognisable through centuries, the administrators had to decide which terms to hold steady and which parts of the property and its financing to change.",
+    "history-mexico-city-nixtamal-mills": {
+      "title": "The mill took over the grinding. Mexico City’s tortilla makers opened shops.",
+      "text": "The mill took over the grinding. Mexico City’s tortilla makers opened shops.\n\nMachines changed who earned money grinding maize. Women built businesses around the work still done by hand.\n\nOne food, several jobs. A corn tortilla begins with maize treated with an alkaline solution, commonly limewater. The softened kernels are called nixtamal. Grinding them produces masa, the dough that gets shaped into rounds and cooked on a griddle. Preparing the dough and turning it into tortillas were separate jobs, even when one cook did both. In nineteenth-century Mexico, women generally carried out this work, and grinding wet maize on a stone took time and effort.\n\nMills spread during the Revolution. Mechanical milling was already known, but new milling technology spread in the 1910s, as Mexico was going through its revolution. A household or shop could get dough from a mill and do the rest of the work itself. Historian Aurora Gómez-Galvarriato examined records of maize mills and tortilla shops in Mexico City in 1924. Mechanised milling drew men into an occupation that had largely been women’s work, and the gap between men’s and women’s wages grew.\n\nA business between the mill and the table. Shaping and cooking tortillas were still generally done by hand in the businesses Gómez-Galvarriato studied. Hundreds of women set up tortilla shops that mostly hired women. Their businesses used a market that the mills had helped create. The mill could supply the dough. The shop still needed people who knew how to shape and cook it, and customers who would pay for the finished food. Gómez-Galvarriato describes the shops as a way for women to make a living as their old position in milling changed.\n\nFollow the stage that changes. Inventors later pushed mechanisation further. A Mexican university history traces machines that combined shaping and cooking, including a Celorio model that produced cooked tortillas mechanically in 1947. In the 1920s, the shift in Mexico City had reached grinding sooner than the rest of production. Looking at those stages separately explains how men gained ground at the mills while women were building businesses around the finished food.",
       "recordings": {
         "am_michael": {
-          "src": "audio/125/am_michael-history-fuggerei-rent-endowment-521ee6424cf3.mp3",
-          "duration": 141.58
+          "src": "audio/126/am_michael-history-mexico-city-nixtamal-mills-b2b2a8e87c79.mp3",
+          "duration": 147.24
         }
       }
     }
