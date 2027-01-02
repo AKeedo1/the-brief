@@ -1,0 +1,384 @@
+{
+  "date": {
+    "display": "Friday, 1 January 2027",
+    "edition": "126",
+    "updated": "7:04 AM"
+  },
+  "worldSentence": "Qatar raised the security of Gulf shipping with Washington, Russia and Ukraine completed another prisoner exchange, and new U.S. copper and Dutch air travel charges take effect today.",
+  "standfirst": "How an Amsterdam ticket to Doha is taxed, who pays for the power behind a data centre, and what Mexico City’s tortilla makers did when machines took over the grinding.",
+  "listenTime": "4 min",
+  "coverage": [
+    {
+      "count": 1,
+      "label": "Qatar & Gulf"
+    },
+    {
+      "count": 1,
+      "label": "World affairs"
+    },
+    {
+      "count": 1,
+      "label": "Economy & markets"
+    },
+    {
+      "count": 1,
+      "label": "Aviation & tourism"
+    },
+    {
+      "count": 1,
+      "label": "AI & technology"
+    },
+    {
+      "count": 1,
+      "label": "Business & consumer"
+    }
+  ],
+  "connected": {
+    "title": "What to watch after New Year’s Day",
+    "signals": [
+      {
+        "label": "ORTHODOX CHRISTMAS PAUSE",
+        "value": "6–8 January",
+        "text": "Russia and Ukraine are due to observe a further holiday truce."
+      },
+      {
+        "label": "XCEL POWER DEAL",
+        "value": "2027 filings",
+        "text": "Xcel expects to seek approval for the contract and the new generation."
+      },
+      {
+        "label": "U.S. REFINED COPPER",
+        "value": "January 2028",
+        "text": "The proclamation schedules a rise to 30% unless changed."
+      }
+    ],
+    "note": "The dates come from announced plans. The next test is whether they are carried out."
+  },
+  "stories": [
+    {
+      "number": "01",
+      "id": "qatar-us-new-years-eve-call",
+      "category": "Qatar & Gulf",
+      "sourceNote": "Amiri Diwan · Axios",
+      "title": "Qatar’s Amir and Trump discuss de-escalation and freedom of navigation",
+      "changed": "The Amiri Diwan said the two leaders spoke late Thursday about containing regional tensions and keeping shipping routes open. Trump told Axios earlier Thursday he had made no decision on renewed major strikes against Iran.",
+      "matters": "Qatar has put maritime access on the agenda while Washington weighs its next move. Gulf exporters need ships to be able to sail predictably.",
+      "watch": "Look for a concrete diplomatic or maritime announcement and independently confirmed changes in shipping. Doha’s readout described the discussion without announcing an agreement.",
+      "sources": [
+        {
+          "label": "Amiri Diwan · 31 December call readout",
+          "url": "https://diwan.gov.qa/en/briefing-room/news/calls/2026/december/31/hh-the-amir-holds-phone-call-with-us-president"
+        },
+        {
+          "label": "Axios · Trump’s earlier account of the U.S. decision",
+          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+        }
+      ],
+      "group": {
+        "label": "The lead",
+        "title": "Diplomacy on New Year’s Eve",
+        "note": "Doha’s readout put maritime navigation on the agenda.",
+        "break": false
+      },
+      "lead": true
+    },
+    {
+      "number": "02",
+      "id": "ukraine-russia-new-year-truce-second-handover",
+      "category": "World affairs",
+      "sourceNote": "Associated Press",
+      "title": "Russia and Ukraine exchange another 700 prisoners as the New Year truce begins",
+      "changed": "Each side returned 350 prisoners on Thursday in Belarus, officials told AP. The 48-hour pause began at midnight Moscow time, and AP could not independently confirm early reports of violations.",
+      "matters": "The second 700-person handover in two days brought more prisoners home while the truce’s effect on fighting remained uncertain.",
+      "watch": "Track whether fighting eases through the pause, then whether a separate Orthodox Christmas truce and further exchange go ahead.",
+      "sources": [
+        {
+          "label": "Associated Press · confirmed handover, truce and reported violations",
+          "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-prisoner-exchange-bd174b4676c52a669054ea42af13f14a"
+        }
+      ],
+      "group": {
+        "label": "The world beyond the lead",
+        "title": "Another handover in Belarus",
+        "note": "The exchange went ahead as the holiday pause began.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "03",
+      "id": "us-refined-copper-tariff-start",
+      "category": "Economy & markets",
+      "sourceNote": "White House proclamation · Associated Press",
+      "title": "The U.S. puts a 15% duty on refined copper imports from today",
+      "changed": "The White House set a 15% tariff on covered refined copper products from 12:01 a.m. U.S. Eastern time on 1 January, with a 30% rate scheduled from January 2028.",
+      "matters": "American buyers turned to refined imports after the 2025 duties on semi-finished copper. The new tariff reaches further upstream into the supply chain for wiring, construction and electrical equipment.",
+      "watch": "Watch U.S. inventories and the price premium over overseas markets. How much of the duty ultimately reaches users depends in part on how quickly stockpiles are used.",
+      "background": {
+        "title": "Why the stage of production matters",
+        "text": "A fabricator can use refined copper as the feedstock for wire or other products. The earlier U.S. duty targeted many imports after that fabrication step and buyers increased imports of refined copper. Taxing the feedstock as well changes the cost of that alternative. AP reports that the increase in refined imports left substantial stocks in the country, which could delay the impact on procurement.",
+        "known": "The proclamation specifies the covered products and the two scheduled tariff rates.",
+        "new": "The tariff now covers the relevant refined feedstock at customs entry.",
+        "unknown": "The size and timing of any cost increase for buyers or boost to U.S. output."
+      },
+      "evidence": {
+        "left": {
+          "label": "July 2025",
+          "text": "The U.S. imposed a 50% duty on certain semi-finished products, and refined imports subsequently increased."
+        },
+        "right": {
+          "label": "January 2027",
+          "text": "The new duty applies to covered refined products at 15%. The proclamation schedules its next step for 2028."
+        }
+      },
+      "sources": [
+        {
+          "label": "White House · proclamation and timing",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+        },
+        {
+          "label": "Associated Press · stockpiles and industries exposed",
+          "url": "https://apnews.com/article/copper-tariffs-trump-88066bd6a635b91e5f14e7f0351b4995"
+        }
+      ],
+      "group": {
+        "label": "Economy & markets",
+        "title": "A tariff moves up the supply chain",
+        "note": "The new duty reaches a material that U.S. fabricators buy to make finished products.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "04",
+      "id": "dutch-departure-tax-destination-bands",
+      "category": "Aviation & tourism",
+      "sourceNote": "Dutch Tax Administration · KLM",
+      "title": "Dutch departure tax now follows the final destination",
+      "changed": "From today, the Netherlands replaces a flat €30.25 charge with rates of €31.04, €49.87 or €59.43. Qatar is in the middle band, and transfer passengers remain exempt.",
+      "matters": "The same first flight out of Amsterdam can carry a different Dutch tax depending on where the passenger’s ticket ends.",
+      "watch": "Look for the new amounts in departure fares and watch how airlines price itineraries toward markets in different bands. The rule alone gives no measure of changes in demand.",
+      "background": {
+        "title": "Two passengers on the same flight can owe different amounts",
+        "text": "A passenger starting in Amsterdam and ending in Doha is in the middle band. A passenger starting in Amsterdam on the same flight with Singapore as the final destination on the same ticket is in the high band. A qualifying passenger merely changing planes at Schiphol is exempt. For an airline, the rule makes the mix of final destinations relevant even on a single flight.",
+        "known": "The Dutch tax authority uses the final destination on the contract of carriage and publishes country lists.",
+        "new": "The distance bands replace the 2026 flat rate for passengers who owe the tax.",
+        "unknown": "How much airlines will absorb in their fares and whether the change influences where people fly."
+      },
+      "evidence": {
+        "left": {
+          "label": "2026",
+          "text": "The flat rate was €30.25 for each taxable departure."
+        },
+        "right": {
+          "label": "From 1 January 2027",
+          "text": "Doha as final destination is €49.87. A destination outside both published lists, such as Singapore, is €59.43."
+        }
+      },
+      "sources": [
+        {
+          "label": "Dutch Tax Administration · exemptions and country bands",
+          "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/belastingdienst/business/air-passenger-tax/dutch-air-passenger-tax/dutch-air-passenger-tax"
+        },
+        {
+          "label": "KLM · approved rates and effective date",
+          "url": "https://news.klm.com/air-passenger-tax-increase-confirmed-2027-tax-plan-approved/"
+        }
+      ],
+      "group": {
+        "label": "Aviation & tourism",
+        "title": "One aircraft, different tax bills",
+        "note": "The destination on the ticket determines the band.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "05",
+      "id": "xcel-data-center-cost-power-contract",
+      "category": "AI & technology",
+      "sourceNote": "Xcel Energy SEC filing · Bloomberg",
+      "title": "Xcel signs a 20-year data-centre power deal backed by plans for 4.4 GW",
+      "changed": "Xcel disclosed a signed contract with an unnamed cloud-scale customer and estimated about $8 billion in additional investment. Its plan calls for 3 GW of company-owned generation and 1.4 GW under power purchase agreements.",
+      "matters": "The filing shows how one utility is trying to fund new capacity for a very large data centre by assigning the extra cost of serving it to the customer.",
+      "watch": "Regulatory filings are expected in 2027. Look for the generation mix, start dates and details of the credit protections.",
+      "background": {
+        "title": "Who pays for capacity built for a new customer?",
+        "text": "A utility has to commit money to generation before a large data centre can use it. Xcel says the customer will be responsible for the extra costs of serving its site throughout the 20-year term, with credit protections and subject to regulation. The value of those protections depends on what the contract covers and how much it would recover if the project were delayed or demand fell.",
+        "known": "The contract has been signed and the filing gives the intended split between Xcel-owned and contracted generation.",
+        "new": "The additional generation and investment estimate are attached to a specific customer agreement.",
+        "unknown": "The filing leaves the customer’s identity and the site undisclosed and provides no construction schedule."
+      },
+      "evidence": {
+        "left": {
+          "label": "31 December filing",
+          "text": "Xcel disclosed the signed agreement, planned generation and who is responsible for incremental costs."
+        },
+        "right": {
+          "label": "2027 expected",
+          "text": "Xcel anticipates filings seeking approval for the agreement and the associated generation."
+        }
+      },
+      "sources": [
+        {
+          "label": "Xcel Energy SEC filing · terms, investment and approval path",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+        },
+        {
+          "label": "Bloomberg · context on the planned power supply",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler"
+        }
+      ],
+      "group": {
+        "label": "AI & technology",
+        "title": "Who pays to power a data centre?",
+        "note": "Xcel’s filing assigns the extra supply costs to the customer.",
+        "break": true
+      },
+      "lead": false
+    },
+    {
+      "number": "06",
+      "id": "kroger-price-pledge-store-memo",
+      "category": "Business & consumer",
+      "sourceNote": "Reuters",
+      "title": "Kroger puts a $5 billion grocery-price promise behind its overhaul",
+      "changed": "Reuters reported a previously undisclosed 22 December memo sent to Kroger store employees. Responding on Thursday, the grocer said it plans $5 billion in price reductions over three years as it cuts corporate jobs and opens stores.",
+      "matters": "Management is turning a cost overhaul into a promise customers can test at checkout.",
+      "watch": "Follow prices for a repeatable basket over time. Kroger’s announced total gives no measure of the saving on a particular shop.",
+      "sources": [
+        {
+          "label": "Reuters · 22 December memo and Kroger’s 31 December response",
+          "url": "https://www.investing.com/news/stock-market-news/kroger-sends-workers-talking-points-amid-media-government-criticismmemo-5108874"
+        }
+      ],
+      "group": {
+        "label": "Business & consumer",
+        "title": "A grocery turnaround reaches the shop floor",
+        "note": "Store workers received guidance on how to answer questions about prices and jobs.",
+        "break": true
+      },
+      "lead": false
+    }
+  ],
+  "radar": [
+    {
+      "label": "Curiosity Corner",
+      "title": "A pine cone can close when it gets wet",
+      "text": "From the research archive. A mature cone’s scales have two layers that swell by different amounts in humid air. The mismatch bends each scale inward. As the cone dries, the bend reverses. Most of the movement starts near the point where the scale attaches to the cone.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/"
+    },
+    {
+      "label": "Qatar today",
+      "title": "Marmi’s falconry festival opens at Sealine",
+      "text": "The programme runs from 1 to 27 January. The first competition starts this evening at Marmi Sabkha, with the next qualifiers on Saturday.",
+      "url": "https://www.fananews.com/language/en/18th-qatar-international-falcons-and-hunting-festival-marmi-2027-begins-friday/"
+    },
+    {
+      "label": "Gulf hospitality",
+      "title": "One 2027 opening to watch sits next to The Pearl",
+      "text": "The National’s year-end survey includes Corinthia’s planned Gewan Island resort. The hotel, golf course and beach club give it several ways to attract visitors. The operator currently lists 2027 for the hotel opening.",
+      "url": "https://www.thenationalnews.com/travel/2026/12/31/nineteen-hotels-opening-in-the-gulf-in-2027-from-al-marjan-island-to-kuwait/"
+    }
+  ],
+  "attention": {
+    "title": "Read the Dutch tax authority’s destination lists",
+    "text": "Look up Qatar in the middle band, then check the transfer exemption. The two rules explain why even passengers sitting next to each other can face different charges.",
+    "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/belastingdienst/business/air-passenger-tax/dutch-air-passenger-tax/dutch-air-passenger-tax"
+  },
+  "ignore": {
+    "title": "The last stock-market session as a forecast for 2027",
+    "text": "The holiday close is one data point. The new tariff schedules and the evidence on what buyers actually pay will tell you more about how costs are changing."
+  },
+  "history": {
+    "id": "history-mexico-city-nixtamal-mills",
+    "number": "126",
+    "readTime": "3 min",
+    "era": "1910s–1920s\nMEXICO CITY",
+    "title": "The mill took over the grinding. Mexico City’s tortilla makers opened shops.",
+    "deck": "Machines changed who earned money grinding maize. Women built businesses around the work still done by hand.",
+    "sections": [
+      {
+        "title": "One food, several jobs",
+        "text": "A corn tortilla begins with maize treated with an alkaline solution, commonly limewater. The softened kernels are called nixtamal. Grinding them produces masa, the dough that gets shaped into rounds and cooked on a griddle. Preparing the dough and turning it into tortillas were separate jobs, even when one cook did both. In nineteenth-century Mexico, women generally carried out this work, and grinding wet maize on a stone took time and effort."
+      },
+      {
+        "title": "Mills spread during the Revolution",
+        "text": "Mechanical milling was already known, but new milling technology spread in the 1910s, as Mexico was going through its revolution. A household or shop could get dough from a mill and do the rest of the work itself. Historian Aurora Gómez-Galvarriato examined records of maize mills and tortilla shops in Mexico City in 1924. Mechanised milling drew men into an occupation that had largely been women’s work, and the gap between men’s and women’s wages grew."
+      },
+      {
+        "title": "A business between the mill and the table",
+        "text": "Shaping and cooking tortillas were still generally done by hand in the businesses Gómez-Galvarriato studied. Hundreds of women set up tortilla shops that mostly hired women. Their businesses used a market that the mills had helped create. The mill could supply the dough. The shop still needed people who knew how to shape and cook it, and customers who would pay for the finished food. Gómez-Galvarriato describes the shops as a way for women to make a living as their old position in milling changed."
+      },
+      {
+        "title": "Follow the stage that changes",
+        "text": "Inventors later pushed mechanisation further. A Mexican university history traces machines that combined shaping and cooking, including a Celorio model that produced cooked tortillas mechanically in 1947. In the 1920s, the shift in Mexico City had reached grinding sooner than the rest of production. Looking at those stages separately explains how men gained ground at the mills while women were building businesses around the finished food."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "19th century",
+        "text": "Women generally grind the dough and make tortillas by hand."
+      },
+      {
+        "date": "1910s",
+        "text": "Maize milling technology spreads during the Mexican Revolution."
+      },
+      {
+        "date": "1924",
+        "text": "Records show separate mills and many tortilla shops led by women in Mexico City."
+      },
+      {
+        "date": "1947",
+        "text": "A Celorio model produces mechanically cooked tortillas, according to a UNAM history."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aurora Gómez-Galvarriato · Mexico City mills and shops in 1924",
+        "url": "https://www.cambridge.org/core/journals/continuity-and-change/article/abs/female-entrepreneurship-as-a-survival-strategy-women-during-the-early-mechanisation-of-corn-tortilla-production-in-mexico-city/84E76DB094B1C02F54DEC60DD9962EE3"
+      },
+      {
+        "label": "The Indigenous Foods of Mexico and Central America · the process of making masa",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/195F165DBFC7DDD1603B56FBB35765B1/S0029665153000152a.pdf/indigenous_foods_of_mexico_and_central_america.pdf#page=4"
+      },
+      {
+        "label": "UNAM · technology in Mexico’s masa and tortilla industry",
+        "url": "https://www.puec.unam.mx/pdf/libros_digitales/Publicaciones/industria_masa_y_tortilla.pdf#page=149"
+      }
+    ],
+    "thesis": "Milling changed first. That moved some paid work away from women, while the remaining handwork gave women a way to build businesses."
+  },
+  "threads": [
+    {
+      "status": "Freedom of navigation discussed",
+      "title": "Gulf shipping and LNG deliveries",
+      "text": "Qatar raised navigation in its call with Washington. Look for a maritime arrangement and evidence that commercial schedules can become more reliable.",
+      "progress": 45
+    },
+    {
+      "status": "Second handover confirmed",
+      "title": "Russia–Ukraine exchanges and holiday pauses",
+      "text": "Each side returned 350 more people on Thursday. Watch for another exchange and the next planned holiday ceasefire in early January.",
+      "progress": 70
+    },
+    {
+      "status": "Hosting facility ready",
+      "title": "Qatar’s local AI infrastructure",
+      "text": "MEEZA’s facility is ready. Qai’s deployment and the date customers can use the capacity remain the next milestones.",
+      "progress": 45
+    },
+    {
+      "status": "December minutes available",
+      "title": "U.S. rates and persistent inflation",
+      "text": "The next inflation and jobs reports will inform the Fed’s late-January decision. Follow the price effects of the new import duties separately.",
+      "progress": 45
+    },
+    {
+      "status": "Customer agreement signed",
+      "title": "Who pays for AI power infrastructure",
+      "text": "Xcel says the customer will cover the extra costs of serving its data centre. Follow the regulator’s treatment of the contract and the credit protections.",
+      "progress": 40
+    }
+  ]
+}
